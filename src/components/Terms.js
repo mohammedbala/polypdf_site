@@ -74,7 +74,7 @@ const Terms = () => {
           <div className="legal-hero">
             <h1>Terms of Use</h1>
             <p className="legal-subtitle">Terms for the PolyPDF website and direct desktop downloads</p>
-            <p className="last-updated">Commercial terms version: September 9, 2026 · Website terms reviewed September 9, 2026</p>
+            <p className="last-updated">Desktop purchase terms: September 9, 2026 · Website terms and mobile benefit addendum: November 27, 2026</p>
           </div>
 
           <div className="legal-intro">
@@ -107,6 +107,14 @@ const Terms = () => {
               </motion.section>
             ))}
           </div>
+
+          <section className="legal-section" id="mobile-pro">
+            <h2>Mobile Pro activation for individual website buyers</h2>
+            <p>When website-purchase activation becomes available in the PolyPDF app for iPhone and iPad, we will provide one year of Pro activation and reactivation on compatible devices at no additional charge. This benefit applies to new and existing individual Pro licenses bought on polypdf.com, including Founder and grandfathered licenses.</p>
+            <p>The year begins on the later of your purchase date and the date we first make the benefit available to eligible buyers. Reinstalling the app or changing devices does not start another year. After that year, you may still activate or restore mobile Pro while we offer the service and can verify your purchase. We do not guarantee continued activation or reactivation after the included year.</p>
+            <p>We have no obligation under this benefit to keep records solely to verify mobile activation after the included year. We handle purchase, desktop licensing and other records under our <Link to="/privacy/">Privacy Policy</Link> and applicable law.</p>
+            <p>Your desktop license and included updates continue under the terms of your original purchase. Separate purchases made through Apple and PolyPDF Teams licenses are governed by their own terms.</p>
+          </section>
 
           <section className="legal-section">
             <h2>Refunds</h2>

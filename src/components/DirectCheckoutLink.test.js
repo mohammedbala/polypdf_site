@@ -18,6 +18,8 @@ test('requires an unchecked terms agreement before creating any Stripe session',
   await act(async()=>root.render(<CheckoutReviewProvider><DirectCheckoutLink source="website_hero" redirect={redirect}>Buy once</DirectCheckoutLink></CheckoutReviewProvider>));
   await act(async()=>container.querySelector('a').click());
   expect(container.querySelector('dialog').open).toBe(true);
+  expect(container.querySelector('dialog').textContent).toContain('one year of Pro activation on iPhone and iPad');
+  expect(container.querySelector('dialog').textContent).toContain('Activation may continue after that year');
   expect(container.querySelector('dialog').textContent).toContain('Verified .edu email addresses receive 50% off');
   expect(container.querySelector('input').checked).toBe(false);
   expect(container.querySelector('button[type="submit"]').disabled).toBe(true);
@@ -26,7 +28,7 @@ test('requires an unchecked terms agreement before creating any Stripe session',
   await act(async()=>container.querySelector('form').dispatchEvent(new Event('submit',{bubbles:true,cancelable:true})));
   expect(createStripeCheckoutSession).toHaveBeenCalledTimes(1);
   expect(createStripeCheckoutSession.mock.calls[0][0]).toEqual({});
-  expect(createStripeCheckoutSession.mock.calls[0][2]).toEqual({accepted:true,version:'2026-09-09'});
+  expect(createStripeCheckoutSession.mock.calls[0][2]).toEqual({accepted:true,version:'2026-11-27'});
   expect(redirect).toHaveBeenCalledWith('https://checkout.stripe.com/c/pay/cs_test_direct');
   act(()=>root.unmount()); container.remove();
 });

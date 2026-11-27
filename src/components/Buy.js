@@ -21,6 +21,7 @@ import { detectPlatform, usePlatform } from '../lib/platform';
 import {
   commercialOffer,
   licenseRightsText,
+  mobileActivationSummary,
   licenseDeliveryText,
   refundSummaryText
 } from '../lib/commercialOffer';
@@ -337,6 +338,7 @@ const Buy = ({ forceInApp = false }) => {
               </ul>
 
               <p className="plan-note">{licenseRightsText}</p>
+              <p className="plan-note">{mobileActivationSummary} <Link to="/terms/#mobile-pro">Mobile benefit terms</Link>.</p>
             </motion.section>
 
             <motion.section

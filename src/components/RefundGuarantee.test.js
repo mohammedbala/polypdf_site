@@ -55,3 +55,13 @@ test('legal and support routes state the same 14-day money-back guarantee', asyn
   expect(combined).not.toContain('generally non-refundable');
   expect(combined).not.toContain('does not guarantee a refund');
 });
+
+test('individual buyers can read the scope and limits of mobile activation', async () => {
+  const document = new DOMParser().parseFromString(await renderRoute(Terms), 'text/html');
+  const section = document.getElementById('mobile-pro');
+  expect(section.textContent).toContain('including Founder and grandfathered licenses');
+  expect(section.textContent).toContain('later of your purchase date');
+  expect(section.textContent).toContain('you may still activate or restore mobile Pro');
+  expect(section.textContent).toContain('no obligation under this benefit to keep records solely to verify mobile activation');
+  expect(section.querySelector('a').getAttribute('href')).toBe('/privacy/');
+});

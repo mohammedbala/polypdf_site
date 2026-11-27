@@ -8,6 +8,10 @@ export const commercialOffer = Object.freeze({
   termsVersion: '2026-09-09'
 });
 
+export const websiteTermsVersion = '2026-11-27';
+export const mobileActivationSummary =
+  'Individual website purchases include one year of Pro activation on iPhone and iPad, starting at purchase or when the mobile benefit launches, whichever is later. Activation may continue after that year.';
+
 export const licenseRightsText =
   'Use PolyPDF 1.x forever on up to 3 Mac or Windows computers. Every PolyPDF 1.x update is included. Future major versions may be optional paid upgrades.';
 
