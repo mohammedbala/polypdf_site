@@ -394,10 +394,10 @@
     }
   ],
   "sourceReleaseReference": {
-    "version": "1.6.35",
-    "build": "117",
-    "releaseDate": "2026-11-20",
-    "summary": "Align drawing revisions with three matching points, open images as PDFs, and keep your zoom and position when turning pages in single-page view.",
+    "version": "1.6.36",
+    "build": "121",
+    "releaseDate": "2026-11-28",
+    "summary": "Isolate CAD layers, reuse approval stamps, and place a signature field as soon as a drawing opens.",
     "screenshotVersion": "1.4.3",
     "screenshotBuild": "20",
     "screenshotCacheToken": "1.4.3-20",

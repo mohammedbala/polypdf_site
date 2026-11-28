@@ -284,6 +284,7 @@ const FALLBACK_RELEASES = [
   { platform: 'macOS', version: siteRelease.version, build: Number(siteRelease.build), date: formatFeedDate(siteRelease.releaseDate), notes: `/downloads/PolyPDFMac-v${siteRelease.version}-${siteRelease.build}.html` },
   { platform: 'Windows', version: siteRelease.version, build: Number(siteRelease.build), date: formatFeedDate(siteRelease.releaseDate), notes: `/downloads/windows/PolyPDFWin-v${siteRelease.version}-${siteRelease.build}.html` },
   ...[
+    { version: '1.6.35', build: 117, macDate: 'November 20, 2026', windowsDate: 'November 20, 2026' },
     { version: '1.6.34', build: 116, macDate: 'November 18, 2026', windowsDate: 'November 19, 2026' },
     { version: '1.6.33', build: 115, macDate: 'November 13, 2026', windowsDate: 'November 13, 2026' },
     { version: '1.6.32', build: 114, macDate: 'November 10, 2026', windowsDate: 'November 12, 2026' }
