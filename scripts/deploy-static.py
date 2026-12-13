@@ -26,7 +26,7 @@ import urllib.error
 from concurrent.futures import ThreadPoolExecutor
 
 DEFAULT_ROOT = "/var/www/polypdf-site"
-DEFAULT_HOST = "root@134.209.123.154"
+DEFAULT_HOST = os.environ.get("POLYPDF_SITE_HOST", "")
 ORIGIN = "https://www.polypdf.com"
 MIB = 1024 * 1024
 
@@ -66,6 +66,36 @@ def inventory(directory):
             files[name] = {"sha256": digest(path), "bytes": path.stat().st_size}
     require(files, "Release contains no files")
     return files
+
+
+def fingerprint(files):
+    return hashlib.sha256(json.dumps(files, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+
+
+def release_state(root, sha, expected):
+    """Read-only reconciliation. Never infer success from a directory or symlink alone."""
+    require(re.fullmatch("[0-9a-f]{40}", sha), "Expected full site commit")
+    require(re.fullmatch("[0-9a-f]{64}", expected), "Expected site inventory digest")
+    target = root / "releases" / sha
+    metadata = root / "deployments" / sha
+    current = current_target(root)
+    result = {"sourceCommit": sha, "inventorySha256": expected, "phase": "absent"}
+    if not target.exists() and not metadata.exists():
+        return result
+    manifest = json.loads((metadata / "manifest.json").read_text())
+    validate_manifest(manifest, root)
+    require(manifest["sourceCommit"] == sha and fingerprint(manifest["files"]) == expected,
+            "Staged website differs from the frozen inventory")
+    verify_inventory(target, manifest["files"])
+    if current == target:
+        receipt = json.loads((metadata / "activation-receipt.json").read_text())
+        require(receipt.get("sourceCommit") == sha and receipt.get("phase") == "published"
+                and receipt.get("published") is True and receipt.get("verifiedFiles") == len(manifest["files"]),
+                "Current site has no complete public verification receipt")
+        return {**result, **receipt}
+    require(str(current) == manifest["previousWebsite"], "Unrelated website is current")
+    require(digest(current / "index.html") == manifest["previousIndexSha256"], "Predecessor changed")
+    return {**result, "phase": "staged", "previousWebsite": str(current)}
 
 
 def verify_inventory(directory, expected):
@@ -213,11 +243,13 @@ def switch_current(root, target, expected):
             temporary.unlink()
 
 
-def activate(root, sha, fetch_hash=public_hash):
+def activate(root, sha, fetch_hash=public_hash, expected=None):
     metadata = root / "deployments" / sha
     manifest = json.loads((metadata / "manifest.json").read_text())
     validate_manifest(manifest, root)
     require(sha == manifest["sourceCommit"], "Staged source does not match requested commit")
+    if expected is not None:
+        require(fingerprint(manifest["files"]) == expected, "Activation inventory differs from authorization")
     target, previous = Path(manifest["candidateWebsite"]), Path(manifest["previousWebsite"])
     require(str(current_target(root)) == str(previous), "Current is no longer the staged predecessor; refusing activation")
     verify_inventory(target, manifest["files"])
@@ -255,8 +287,9 @@ def activate(root, sha, fetch_hash=public_hash):
 
 def ssh_command(args, operation):
     script = Path(__file__).read_text()
-    command = shlex.join(["python3", "-c", script, "--remote", operation, "--root", args.root, "--source-sha", args.source_sha])
-    return ["ssh", "-o", "BatchMode=yes", "-o", "IdentitiesOnly=yes", "-i", str(Path(args.identity).expanduser()), args.host, command]
+    command = shlex.join(["python3", "-c", script, "--remote", operation, "--root", args.root, "--source-sha", args.source_sha, "--digest", args.digest])
+    require(args.host and re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.@-]*", args.host), "Configure a trusted deployment SSH host")
+    return ["ssh", "-o", "StrictHostKeyChecking=yes", "-o", "ConnectTimeout=15", "-o", "BatchMode=yes", "-o", "IdentitiesOnly=yes", "-i", str(Path(args.identity).expanduser()), args.host, command]
 
 
 def clean_source(repo, sha):
@@ -270,6 +303,18 @@ def clean_source(repo, sha):
 def run_local(args):
     repo = Path(__file__).resolve().parent.parent
     clean_source(repo, args.source_sha)
+    if args.inspect:
+        files = inventory((repo / args.build).resolve())
+        print(json.dumps({"sourceCommit": args.source_sha, "inventorySha256": fingerprint(files), "count": len(files)}))
+        return
+    require(os.environ.get("POLYPDF_RELEASE_PUBLICATION_AUTHORIZED") == "1"
+            and os.environ.get("POLYPDF_WEBSITE_SHA") == args.source_sha
+            and re.fullmatch("[a-f0-9]{64}", args.digest or "")
+            and os.environ.get("POLYPDF_WEBSITE_DIGEST") == args.digest,
+            "Use the owner-authorized desktop release coordinator")
+    if args.status:
+        print(subprocess.check_output(ssh_command(args, "status"), text=True).strip())
+        return
     subprocess.run(["node", "scripts/post-deploy-smoke.mjs", "--base-url", ORIGIN, "--release-feeds-only"],
                    cwd=repo, check=True)
     evidence = repo / ".tmp" / "deploy-static" / args.source_sha
@@ -286,6 +331,7 @@ def run_local(args):
     for gate in ("scripts/verify-prerender.mjs", "scripts/international/verify.cjs", "scripts/toolkit/verify-international.cjs"):
         subprocess.run(["node", gate], cwd=repo, env=env, check=True)
     files = inventory(build)
+    require(fingerprint(files) == args.digest, "Build differs from authorized inventory")
     assets = json.loads((build / "asset-manifest.json").read_text())
     for asset in assets["files"].values():
         require(urllib.parse.urlsplit(asset).path.lstrip("/") in files, f"Missing bundled asset: {asset}")
@@ -327,9 +373,12 @@ def run_local(args):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group(required=True)
+    modes.add_argument("--inspect", action="store_true", help="Read local build inventory without connecting to production")
+    modes.add_argument("--status", action="store_true")
+    parser.add_argument("--digest")
     modes.add_argument("--stage", action="store_true")
     modes.add_argument("--activate", action="store_true")
-    modes.add_argument("--remote", choices=("inventory", "stage", "activate"), help=argparse.SUPPRESS)
+    modes.add_argument("--remote", choices=("inventory", "stage", "activate", "status"), help=argparse.SUPPRESS)
     parser.add_argument("--source-sha", required=True)
     parser.add_argument("--build", default="build")
     parser.add_argument("--root", default=DEFAULT_ROOT)
@@ -342,7 +391,11 @@ def main():
         return
     root = Path(args.root)
     require(root.is_absolute() and root.is_dir(), "Invalid server root")
-    if args.remote == "inventory":
+    require(re.fullmatch("[0-9a-f]{64}", args.digest or ""), "Missing frozen inventory")
+    require(re.fullmatch("[0-9a-f]{40}", args.source_sha), "Expected full site commit")
+    if args.remote == "status":
+        print(json.dumps(release_state(root, args.source_sha, args.digest)))
+    elif args.remote == "inventory":
         target = current_target(root)
         print(json.dumps({"current": str(target), "files": inventory(target), "freeBytes": shutil.disk_usage(root).free}))
     else:
@@ -351,7 +404,7 @@ def main():
         for signum in (signal.SIGTERM, signal.SIGHUP):
             signal.signal(signum, interrupted)
         with deployment_lock(root):
-            result = stage_archive(root, sys.stdin.buffer) if args.remote == "stage" else activate(root, args.source_sha)
+            result = stage_archive(root, sys.stdin.buffer) if args.remote == "stage" else activate(root, args.source_sha, expected=args.digest)
             print(json.dumps(result))
 
 

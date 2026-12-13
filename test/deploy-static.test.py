@@ -71,6 +71,22 @@ class DeploymentFixture(unittest.TestCase):
         self.assertEqual(deploy.current_target(self.root), self.previous)
         deploy.verify_inventory(self.target, self.files)
 
+    def test_resume_requires_exact_inventory_and_completed_public_verification(self):
+        self.assertEqual(deploy.release_state(self.root, SHA, "a"*64)["phase"], "absent")
+        self.stage()
+        frozen = deploy.fingerprint(deploy.inventory(self.target))
+        self.assertEqual(deploy.release_state(self.root, SHA, frozen)["phase"], "staged")
+        with self.assertRaisesRegex(RuntimeError, "frozen inventory"):
+            deploy.release_state(self.root, SHA, "b"*64)
+        with self.assertRaisesRegex(RuntimeError, "differs"):
+            deploy.activate(self.root, SHA, expected="b"*64)
+        self.assertEqual(deploy.current_target(self.root), self.previous)
+        deploy.activate(self.root, SHA, lambda name, _: deploy.digest(self.target / name), expected=frozen)
+        self.assertTrue(deploy.release_state(self.root, SHA, frozen)["published"])
+        (self.root / "deployments" / SHA / "activation-receipt.json").write_text("{}")
+        with self.assertRaisesRegex(RuntimeError, "complete public verification"):
+            deploy.release_state(self.root, SHA, frozen)
+
     def test_disk_refusal_happens_before_candidate_creation(self):
         with self.assertRaisesRegex(RuntimeError, "Insufficient disk"):
             deploy.stage_archive(self.root, self.archive(), free_bytes=0)

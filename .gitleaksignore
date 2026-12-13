@@ -1,0 +1,7 @@
+# Reviewed historical false positives only. New commits are scanned independently.
+# Checksums, translated shortcuts, documentation and synthetic redaction markers.
+0d7cb4acf5e974941b975959b3c7f5e6a30d1982:public/localized-media/de/samples/redaction/source-manifest.json:generic-api-key:4
+0d7cb4acf5e974941b975959b3c7f5e6a30d1982:scripts/localization/generate-redaction-de.py:generic-api-key:18
+bde8fa523d5742ef4480575ca01a1c7afde8f958:docs/localization/turkish-library-2026-10-21/checkpoint.json:generic-api-key:80
+bde8fa523d5742ef4480575ca01a1c7afde8f958:docs/localization/turkish-library-2026-10-21/checkpoint.json:generic-api-key:95
+bde8fa523d5742ef4480575ca01a1c7afde8f958:docs/localization/turkish-library-2026-10-21/regeneration.json:generic-api-key:6

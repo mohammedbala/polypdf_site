@@ -96,6 +96,8 @@ export const fetchWindowsRelease = async () => {
 const release115 = ['Print the current view, use Full Screen Editing, and sort filenames in natural order when combining PDFs.'];
 const release116 = ['Open detailed drawings more reliably, synchronize zoom and pan in split views, and retain visible signatures on printed copies.'];
 const RELEASE_PROSE = {
+  'macOS 1.6.36 (121)': ['Isolate CAD layers, reuse approval stamps, and place a signature field as soon as a drawing opens.'],
+  'Windows 1.6.36 (121)': ['Isolate CAD layers, reuse approval stamps, and place a signature field as soon as a drawing opens.'],
   'macOS 1.6.34 (116)': release116,
   'Windows 1.6.34 (116)': release116,
   'macOS 1.6.33 (115)': release115,
@@ -284,6 +286,11 @@ const FALLBACK_RELEASES = [
   { platform: 'macOS', version: siteRelease.version, build: Number(siteRelease.build), date: formatFeedDate(siteRelease.releaseDate), notes: `/downloads/PolyPDFMac-v${siteRelease.version}-${siteRelease.build}.html` },
   { platform: 'Windows', version: siteRelease.version, build: Number(siteRelease.build), date: formatFeedDate(siteRelease.releaseDate), notes: `/downloads/windows/PolyPDFWin-v${siteRelease.version}-${siteRelease.build}.html` },
   ...[
+    { version: '1.6.40', build: 125, macDate: 'December 7, 2026', windowsDate: 'December 7, 2026' },
+    { version: '1.6.39', build: 124, macDate: 'December 7, 2026', windowsDate: 'December 7, 2026' },
+    { version: '1.6.38', build: 123, macDate: 'December 6, 2026', windowsDate: 'December 6, 2026' },
+    { version: '1.6.37', build: 122, macDate: 'December 6, 2026', windowsDate: 'December 6, 2026' },
+    { version: '1.6.36', build: 121, macDate: 'November 28, 2026', windowsDate: 'November 28, 2026' },
     { version: '1.6.35', build: 117, macDate: 'November 20, 2026', windowsDate: 'November 20, 2026' },
     { version: '1.6.34', build: 116, macDate: 'November 18, 2026', windowsDate: 'November 19, 2026' },
     { version: '1.6.33', build: 115, macDate: 'November 13, 2026', windowsDate: 'November 13, 2026' },

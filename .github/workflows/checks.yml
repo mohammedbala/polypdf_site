@@ -1,0 +1,22 @@
+name: Manual site validation
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    if: github.repository == 'mohammedbala/polypdf_site' && github.ref == 'refs/heads/trunk'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci --include=dev
+      - run: npm audit --omit=dev
+      - run: npm test -- --watchAll=false --runInBand
+      - run: node --test test/*.test.cjs test/*.test.mjs
+      - run: python3 test/deploy-static.test.py

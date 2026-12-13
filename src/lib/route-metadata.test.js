@@ -106,11 +106,11 @@ test('unknown URLs receive a truthful noindex 404 identity instead of home-page 
 
 test('separates the current app release from the verified screenshot release', () => {
   expect(siteRelease).toMatchObject({
-    version: '1.6.36',
-    build: '121',
+    version: '1.6.41',
+    build: '126',
     featuredCaptureVersion: '1.5.1',
     featuredCaptureBuild: '23',
-    releaseDate: '2026-11-28',
+    releaseDate: '2026-12-08',
     screenshotVersion: '1.4.3',
     screenshotBuild: '20',
     screenshotCacheToken: '1.4.3-20'
