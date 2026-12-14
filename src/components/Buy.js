@@ -437,11 +437,14 @@ const Buy = ({ forceInApp = false }) => {
         </div>
       </Reveal>
 
-      {showStickyCheckout && offer.available && checkoutStatus !== 'loading' && (
+      {/* Keep the invoker mounted so closing review restores keyboard focus. */}
+      {showStickyCheckout && offer.available && (
         <div className="buy-sticky-checkout" role="region" aria-label="Checkout">
           <button
             type="button"
             className="primary-btn offer-cta"
+            aria-disabled={checkoutStatus === 'loading'}
+            aria-busy={checkoutStatus === 'loading'}
             onClick={(event) => handleBuyClick(event, 'sticky')}
           >
             <LockKey aria-hidden="true" weight="bold" /> <OfferButtonLabel action="Checkout with Stripe"

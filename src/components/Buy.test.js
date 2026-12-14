@@ -1,6 +1,7 @@
 import React, { act } from 'react';
 import { createRoot } from 'react-dom/client';
 import { MemoryRouter } from 'react-router';
+import CheckoutReviewProvider from './CheckoutReview';
 import Buy, { isSecureStripeCheckoutUrl } from './Buy';
 
 class TestIntersectionObserver {
@@ -10,7 +11,7 @@ class TestIntersectionObserver {
 }
 TestIntersectionObserver.instances = [];
 
-const renderBuy = async (url, founder, { studentEligible = false, studentOfferAvailable = true } = {}) => {
+const renderBuy = async (url, founder, { studentEligible = false, studentOfferAvailable = true, review = false } = {}) => {
   globalThis.IS_REACT_ACT_ENVIRONMENT = true;
   const container = document.createElement('div');
   document.body.appendChild(container);
@@ -28,7 +29,7 @@ const renderBuy = async (url, founder, { studentEligible = false, studentOfferAv
         initialEntries={[url]}
         future={{ v7_startTransition: true, v7_relativeSplatPath: true }}
       >
-        <Buy />
+        {review ? <CheckoutReviewProvider><Buy /></CheckoutReviewProvider> : <Buy />}
       </MemoryRouter>
     );
     await new Promise((resolve) => setTimeout(resolve, 0));
@@ -124,6 +125,30 @@ test('disables checkout when the standard offer is unavailable', async () => {
   );
   expect(view.container.querySelector('.buy-plan a.primary-btn')).toBeNull();
   view.unmount();
+});
+
+test('retains the same shortcut while review opens and closes without creating a checkout', async () => {
+  const view = await renderBuy('/buy/', { available: true }, { review: true });
+  try {
+    const dialog = view.container.querySelector('dialog');
+    dialog.showModal = () => { dialog.open = true; };
+    dialog.close = () => { dialog.open = false; };
+    const observer = TestIntersectionObserver.instances.find((entry) => entry.target?.matches('.buy-plan .primary-btn'));
+    await act(async () => observer.callback([{ isIntersecting: false }]));
+    const shortcut = view.container.querySelector('.buy-sticky-checkout button');
+    shortcut.focus();
+    await act(async () => shortcut.click());
+    expect(dialog.open).toBe(true);
+    expect(view.container.querySelector('.buy-sticky-checkout button')).toBe(shortcut);
+    expect(shortcut.getAttribute('aria-disabled')).toBe('true');
+    await act(async () => dialog.querySelector('button[type="button"]').click());
+    expect(dialog.open).toBe(false);
+    expect(view.container.querySelector('.buy-sticky-checkout button')).toBe(shortcut);
+    expect(shortcut.getAttribute('aria-busy')).toBe('false');
+    expect(global.fetch.mock.calls.some(([path]) => String(path).includes('/checkout/'))).toBe(false);
+  } finally {
+    view.unmount();
+  }
 });
 
 test('keeps the offscreen checkout shortcut available after purchase review is cancelled', async () => {

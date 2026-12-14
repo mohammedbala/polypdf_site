@@ -2941,18 +2941,23 @@ body {
 }
 
 @media (max-width: 640px) {
+  /* Keep checkout above the cookie bar, but only inside the purchase
+     page. A fixed bar covered the footer's privacy and motion controls. */
   .buy-sticky-checkout {
-    position: fixed;
+    position: sticky;
     z-index: 1200;
-    right: 0;
     bottom: 0;
-    left: 0;
     display: block;
     padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom));
     background: rgba(255, 255, 255, 0.96);
     border-top: 1px solid var(--gray-200);
     backdrop-filter: blur(18px);
     box-shadow: 0 -12px 32px rgba(0, 0, 0, 0.12);
+  }
+
+  /* Leave room for the sticky header and checkout when tabbing into a form. */
+  .buy .legal-content :is(input, a, button) {
+    scroll-margin-block: 90px calc(100px + env(safe-area-inset-bottom));
   }
 
   .buy-sticky-checkout .primary-btn {
@@ -5311,18 +5316,20 @@ h3 {
   }
 }
 
-/* Let the browser defer layout and paint for long, below-the-fold homepage sections. The
-   intrinsic fallback keeps scroll geometry stable until each section approaches the viewport. */
-.Home .revision-release,
-.Home .pricing,
-.Home .feature-index-section,
-.Home .showcase,
-.Home .benefits,
-.Home .how-it-works,
-.Home .faq,
-.Home .cta-section {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 900px;
+/* Avoid replacing placeholder heights while reduced-motion readers move
+   through the page. Retain deferred layout for ordinary scrolling. */
+@media (prefers-reduced-motion: no-preference) {
+  .Home .revision-release,
+  .Home .pricing,
+  .Home .feature-index-section,
+  .Home .showcase,
+  .Home .benefits,
+  .Home .how-it-works,
+  .Home .faq,
+  .Home .cta-section {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 900px;
+  }
 }
 
 @media (max-width: 430px) {
