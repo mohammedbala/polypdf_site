@@ -5,12 +5,12 @@ The public site tracks the direct desktop channel in src/lib/siteRelease.json. S
 ## Storage on the Mac mini
 
 1. Before installing tools or freezing a candidate, record the host, commit, working tree and available bytes on each volume holding source, scratch or evidence. Use `df -k "$HOME"` and multiply the Available column by 1,024 for the mini’s Data volume.
-2. Reserve 40 GB (40,000,000,000 bytes, about 37.25 GiB) plus the estimated peak for concurrent jobs, native builds, simulators and staging. Serialize large jobs or move completed runs to approved private storage if needed. Recheck before packaging, retries and handoff. Stop new heavy work if the reserve is at risk.
+2. Reserve 20 GB (20,000,000,000 bytes, about 18.63 GiB) plus the estimated peak for concurrent jobs, native builds, simulators and staging. Serialize large jobs or move completed runs to approved private storage if needed. Recheck before packaging, retries and handoff. Stop new heavy work if the reserve is at risk.
 3. Reuse a clean checkout and one scratch directory per job. Reference existing verified inputs by hash. Keep durable receipts, signed outputs and recovery material separate from disposable files.
 4. On success, failure or cancellation, check active files, symlinks, Git status, unpushed commits and worktree links. Retire only task-owned, reproducible outputs. Preserve unfinished work, customer inputs, credentials and rollback evidence. Verify checksums and a test restore before retiring archived originals. Never purge system or shared folders by age alone.
-5. Record free bytes before and after cleanup, retained paths and their owners in the private handoff. If the mini remains below 40 GB, report the shortfall before another release.
+5. Record free bytes before and after cleanup, retained paths and their owners in the private handoff. If the mini remains below 20 GB, report the shortfall before another release.
 
-The desktop coordinator rechecks the site volume before installing dependencies. With the default 12 GiB working budget, the mini needs 52,884,901,888 free bytes including the reserve. Check the same budget before running the manual commands below and increase the estimate for larger jobs.
+The desktop coordinator rechecks the site volume before installing dependencies. With the default 12 GiB working budget, the mini needs 32,884,901,888 free bytes including the reserve. Check the same budget before running the manual commands below and increase the estimate for larger jobs.
 
 ## Local verification
 
