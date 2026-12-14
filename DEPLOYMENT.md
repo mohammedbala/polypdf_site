@@ -12,6 +12,12 @@ The public site tracks the direct desktop channel in src/lib/siteRelease.json. S
 
 The desktop coordinator rechecks the site volume before installing dependencies. The 3 GiB serial site budget requires 23,221,225,472 free bytes including the reserve. The December 14, 2026 rehearsal measured about 1.42 GB from a clean checkout through the multilingual build and its dependency setup. Check the same budget before running the manual commands below and increase the estimate for larger jobs.
 
+## Local development
+
+After installing dependencies, use `npm start` for local development. It listens on `127.0.0.1` by default. Set `PORT` to select a different port or `BROWSER=none` to skip opening a tab. The launcher uses the React application compiler with webpack-dev-server 5. Only `/api/` and `/downloads/` go to the proxy in package.json. The default proxy connects to the live site. Use the local fixture in `node --test test/start-browser.test.cjs` for request tests.
+
+When upgrading build tools, check `npm audit --include=dev`, run the local verification below and compare the complete deployment inventories from two independent builds. Check hot reload and the development proxy after a server change.
+
 ## Local verification
 
 Use the Node version in .nvmrc and Python 3.12 in a virtual environment. Install requirements-test.txt for the regional drawing checks.

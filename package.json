@@ -18,7 +18,7 @@
     "react-router": "^7.18.3"
   },
   "scripts": {
-    "start": "react-scripts start",
+    "start": "node scripts/start-browser.cjs",
     "build": "node scripts/toolkit/icons.cjs && node scripts/toolkit/prepare.cjs && node scripts/toolkit/package.mjs && python3 scripts/generate-evaluation-kit.py && python3 scripts/generate-electrical-review.py && node scripts/generate-discovery-files.js && npm run verify:screenshots && node scripts/build-browser.cjs && node scripts/generate-route-metadata.mjs && node scripts/prerender.js && node scripts/verify-prerender.mjs && NODE_ENV=production node scripts/build-localized-tracking.cjs && node scripts/international/build.cjs && TOOLKIT_ONLY=1 node scripts/prerender.js && node scripts/international/page-dates.cjs && node scripts/international/verify.cjs && node scripts/toolkit/verify-international.cjs && npm run verify:seo && node scripts/verify-browser-paths.cjs",
     "test": "react-scripts test",
     "test:screenshot-evidence": "node --test test/verify-screenshot-evidence.test.mjs",
@@ -51,11 +51,18 @@
     "verify:seo": "node scripts/verify-sitewide-seo.cjs"
   },
   "overrides": {
+    "@svgr/webpack": "8.1.0",
     "@tootallnate/once": "^1.1.2",
     "nth-check": "^2.1.1",
     "postcss": "^8.5.12",
+    "qs": "6.17.2",
     "serialize-javascript": "^7.0.5",
+    "sockjs": {
+      "uuid": "11.1.1"
+    },
     "underscore": "^1.13.8",
+    "webpack-dev-middleware": "7.4.6",
+    "webpack-dev-server": "5.2.7",
     "websocket-driver": "0.8.3"
   },
   "eslintConfig": {
@@ -82,6 +89,9 @@
     "jsdom": "16.7.0",
     "opencc-js": "1.4.2",
     "pngjs": "7.0.0",
-    "react-scripts": "5.0.1"
+    "react-dev-utils": "12.0.1",
+    "react-scripts": "5.0.1",
+    "webpack": "5.106.2",
+    "webpack-dev-server": "5.2.7"
   }
 }
