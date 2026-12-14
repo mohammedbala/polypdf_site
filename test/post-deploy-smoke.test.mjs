@@ -1,7 +1,10 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { createServer } from 'node:http';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
 import test from 'node:test';
+import { pathToFileURL } from 'node:url';
 import {
   articleRoutes,
   canonicalFooterRoutes,
@@ -375,4 +378,19 @@ test('escapes exact smoke failures for GitHub workflow annotations', () => {
     escapeWorkflowCommand('bad 100%\nsecond line\r'),
     'bad 100%25%0Asecond line%0D'
   );
+});
+
+test('loads local release metadata from a checkout with spaces and URL delimiters', async t => {
+  const root = fs.mkdtempSync(path.join(tmpdir(), 'smoke test #100% '));
+  t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+  fs.mkdirSync(path.join(root, 'scripts'));
+  fs.mkdirSync(path.join(root, 'src/lib'), { recursive: true });
+  for (const script of ['post-deploy-smoke.mjs', 'reconcile-nginx-config.mjs', 'workflow-demo-evidence.mjs']) {
+    fs.copyFileSync(new URL('../scripts/' + script, import.meta.url), path.join(root, 'scripts', script));
+  }
+  fs.writeFileSync(path.join(root, 'src/lib/route-metadata.json'), '{"/only/":{}}');
+  fs.writeFileSync(path.join(root, 'src/lib/siteRelease.json'), '{"build":"fixture"}');
+  const smoke = await import(pathToFileURL(path.join(root, 'scripts/post-deploy-smoke.mjs')).href);
+  assert.deepEqual(smoke.htmlRoutes, ['/only/']);
+  assert.equal(smoke.siteRelease.build, 'fixture');
 });
