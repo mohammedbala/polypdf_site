@@ -140,14 +140,14 @@ const BuildYourOwnPlugin = () => {
           <section className="legal-section">
             <div className="section-header">
               <div className="section-icon"><FaBoxOpen /></div>
-              <h2>What you write</h2>
+              <h2 id="plugin-files">What you write</h2>
             </div>
             <p>
               A plugin is a folder. The manifest describes what it is and what it adds to the Tools
               menu; the catalogue lists your symbols and their printed sizes; the assets are plain
               SVG files.
             </p>
-            <pre style={treeStyle}>{`my-plugin/
+            <pre role="region" aria-labelledby="plugin-files" tabIndex={0} style={treeStyle}>{`my-plugin/
   manifest.json          identity, permissions, commands, the form
   data/symbols.json      each symbol: id, label, artwork, size in inches
   assets/*.svg           the artwork
@@ -157,14 +157,14 @@ const BuildYourOwnPlugin = () => {
           <section className="legal-section">
             <div className="section-header">
               <div className="section-icon"><FaTerminal /></div>
-              <h2>How you build it</h2>
+              <h2 id="plugin-commands">How you build it</h2>
             </div>
             <p>
               One file, no dependencies, Node 18 or newer. It validates the whole package before it
               writes anything — layout, manifest, permission names, your catalogue, and whether
               your artwork is acceptable — and names the file and the fix for anything wrong.
             </p>
-            <pre style={codeBlockStyle}>{`curl -O https://www.polypdf.com/plugins/polypdf-plugin-pack.mjs
+            <pre role="region" aria-labelledby="plugin-commands" tabIndex={0} style={codeBlockStyle}>{`curl -O https://www.polypdf.com/plugins/polypdf-plugin-pack.mjs
 
 node polypdf-plugin-pack.mjs keygen --out ~/.polypdf-keys
 node polypdf-plugin-pack.mjs pack my-plugin --key ~/.polypdf-keys/polypdf-plugin-key.pem`}</pre>

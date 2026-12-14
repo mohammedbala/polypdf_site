@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { MemoryRouter } from 'react-router';
 import axe from 'axe-core';
 import Privacy from './Privacy';
+import BuildYourOwnPlugin from './BuildYourOwnPlugin';
 import Cookies from './Cookies';
 import Accessibility from './Accessibility';
 import Terms from './Terms';
@@ -52,4 +53,26 @@ test('cookie choices and the granular settings dialog have labelled controls and
     await act(async () => container.querySelector('dialog').dispatchEvent(new Event('cancel')));
     expect(window.localStorage.length).toBe(0);
   } finally { act(() => root.unmount()); container.remove(); }
+});
+
+test('both horizontally scrollable plugin examples are labelled keyboard stops', async () => {
+  const container = document.createElement('div');
+  document.body.appendChild(container);
+  const root = createRoot(container);
+  try {
+    await act(async () => root.render(<MemoryRouter><BuildYourOwnPlugin /></MemoryRouter>));
+    const examples = [...container.querySelectorAll('pre')];
+    expect(examples).toHaveLength(2);
+    for (const example of examples) {
+      expect(example.getAttribute('role')).toBe('region');
+      expect(example.getAttribute('aria-labelledby')).toBe(example.closest('section').querySelector('h2').id);
+      expect(example.tabIndex).toBe(0);
+      example.focus();
+      expect(document.activeElement).toBe(example);
+    }
+    expect((await scan(container)).violations).toEqual([]);
+  } finally {
+    act(() => root.unmount());
+    container.remove();
+  }
 });
