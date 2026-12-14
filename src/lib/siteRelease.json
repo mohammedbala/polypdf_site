@@ -1,8 +1,8 @@
 {
-  "version": "1.6.41",
-  "build": "126",
-  "releaseDate": "2026-12-08",
-  "summary": "Save smaller PDFs after deleting snapshots and copy editable snapshots between drawings, even after reopening the original.",
+  "version": "1.6.42",
+  "build": "127",
+  "releaseDate": "2026-12-13",
+  "summary": "Keep precise polygon cutouts when reopening a drawing and reach the Library controls at higher zoom levels.",
   "screenshotVersion": "1.4.3",
   "screenshotBuild": "20",
   "screenshotCacheToken": "1.4.3-20",
