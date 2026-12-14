@@ -31,8 +31,8 @@
     "rendererEntry": "polypdf/dist/renderer/app.js",
     "rendererHtmlSha256": "c697fcb0d3382abced131b517434952f8ac092e84ac486739492544065a89a68",
     "rendererCssSha256": "fb2751eb3551fbcd8a6322d562187109e3ad738238b550049d742d1e1efdf4ed",
-    "rendererUrl": "file:///Users/mohammedbala/Projects/polypdfmac/polypdf/dist/renderer/index.html",
-    "appBundle": "/Users/mohammedbala/Projects/polypdfmac/node_modules/electron/dist/Electron.app",
+    "rendererUrl": "./polypdf/dist/renderer/index.html",
+    "appBundle": "./node_modules/electron/dist/Electron.app",
     "profiles": [
       "isolated community development profile for full product workflow access"
     ],

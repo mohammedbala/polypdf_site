@@ -50,3 +50,21 @@ test('an unexpected local file URL stops the browser build', async t => {
   t.after(() => rm(dir, { recursive: true, force: true }));
   await assert.rejects(compile(dir, ['unreviewed/example.mjs']), /Unexpected build directory/);
 });
+
+test('copied HTML, public metadata and source maps cannot disclose private directories', async t => {
+  const check = require('../scripts/verify-browser-paths.cjs');
+  const dir = await mkdtemp(path.join(os.tmpdir(), 'site-artifacts-'));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+  const checkout = path.join(dir, 'example root');
+  for (const [name, value] of [
+    ['README.md', '/Users/example/file'],
+    ['manifest.json', 'file:///home/example/folder'],
+    ['client.js.map', JSON.stringify('C:\\Users\\example\\project')],
+    ['index.html', require('node:url').pathToFileURL(checkout + path.sep).href],
+  ]) {
+    await writeFile(path.join(dir, name), value);
+    assert.throws(() => check(dir, checkout), { message: 'Local build path in ' + name });
+    await writeFile(path.join(dir, name), './public/resource');
+  }
+  assert.equal(check(dir, checkout), 4);
+});

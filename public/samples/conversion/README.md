@@ -30,8 +30,6 @@ pdftoppm -scale-to 1800 -png -singlefile output/pdf/site-conversion/Northline-St
 python3 marketing/site-conversion/validate_sample_drawings.py
 ```
 
-The bundled runtime used for authoring and validation was
-`/Users/mohammedbala/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3`.
 The generator uses ReportLab's deterministic PDF mode. Rebuilding unchanged
 source produces byte-identical PDFs. Visually inspect both previews after edits;
 text/geometry checks alone do not prove a good layout.
