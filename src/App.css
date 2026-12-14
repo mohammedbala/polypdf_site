@@ -50,6 +50,20 @@ body {
   overflow-x: hidden;
 }
 
+/* Finish in-flight entrances immediately if motion is paused or the OS
+   preference changes. Limit overrides to the inline styles on Reveal. */
+.site-motion-paused [data-reveal] {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
 .site-skip-link {
   position: fixed;
   z-index: 3000;

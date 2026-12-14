@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router';
-import { motion } from 'framer-motion';
+import { Reveal } from './SiteMotion';
 import {
   FaArrowLeft,
   FaClock,
@@ -61,7 +61,7 @@ const Refund = () => {
         </nav>
       </header>
 
-      <motion.main
+      <Reveal as="main"
         className="legal-content"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -84,7 +84,7 @@ const Refund = () => {
 
           <div className="legal-sections">
             {sections.map((section, index) => (
-              <motion.section
+              <Reveal as="section"
                 key={section.title}
                 className="legal-section"
                 initial={{ opacity: 0, y: 20 }}
@@ -101,7 +101,7 @@ const Refund = () => {
                     <li key={item}>{item}</li>
                   ))}
                 </ul>
-              </motion.section>
+              </Reveal>
             ))}
           </div>
 
@@ -146,7 +146,7 @@ const Refund = () => {
             </p>
           </section>
         </div>
-      </motion.main>
+      </Reveal>
 
     </div>
   );

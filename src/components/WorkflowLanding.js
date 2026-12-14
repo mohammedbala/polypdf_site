@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { motion } from 'framer-motion';
+import { Reveal } from './SiteMotion';
 import { Link } from 'react-router';
 import { FaArrowRight, FaCheck, FaInfinity } from 'react-icons/fa';
 import { HiOutlineCloudDownload } from 'react-icons/hi';
@@ -140,7 +140,7 @@ const WorkflowLanding = ({ page, children }) => {
             {page.workflowNote && <p className="workflow-step-note">{page.workflowNote}</p>}
             <ol className={page.workflowNote ? 'workflow-step-list workflow-step-list--illustrated' : 'workflow-step-list'}>
               {page.workflow.map(([title, description, image], index) => (
-                <motion.li
+                <Reveal as="li"
                   key={title}
                   initial={{ opacity: 0, y: 16 }}
                   whileInView={{ opacity: 1, y: 0 }}
@@ -151,7 +151,7 @@ const WorkflowLanding = ({ page, children }) => {
                   <h3>{title}</h3>
                   <p>{description}</p>
                   {image && <a className="workflow-step-image-link" href={image.src}><img className="workflow-step-image" src={image.src} srcSet={image.srcSet} sizes="(max-width: 900px) 100vw, 1100px" alt={image.alt} width="1536" height="936" loading="lazy" /></a>}
-                </motion.li>
+                </Reveal>
               ))}
             </ol>
           </div>

@@ -1,9 +1,8 @@
-import { useSiteMotion } from './SiteMotion';
+import { Reveal, useSiteMotion } from './SiteMotion';
 import { trackEvent } from '../lib/analytics';
 import GrowthNav from './GrowthNav';
 import GrowthEvidence, { WorkflowEntrances } from './GrowthEvidence';
 import React, { memo, useEffect, useRef, useState } from 'react';
-import { motion } from 'framer-motion';
 import { Link } from 'react-router';
 import {
   ArrowRight,
@@ -452,7 +451,7 @@ ProductShotMedia.displayName = 'ProductShotMedia';
 export const FeatureIndex = () => (
   <section className="feature-index-section" id="features">
     <div className="container">
-      <motion.div
+      <Reveal as="div"
         className="section-header feature-index-header"
         initial={{ opacity: 0, y: 14 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -461,7 +460,7 @@ export const FeatureIndex = () => (
         <span className="section-kicker"><SquaresFour aria-hidden="true" weight="bold" /> Capability index</span>
         <h2>One PDF workspace, organized by the work.</h2>
         <p>Scan the complete product by job: measurement, review, search, document preparation, standards, protection, and extensions.</p>
-      </motion.div>
+      </Reveal>
 
       <p className="capability-scroll-hint">Swipe to compare tools and outcomes</p>
       <div
@@ -509,7 +508,7 @@ export const FeatureIndex = () => (
 export const WorkflowGrid = () => (
   <section className="showcase showcase-compact" id="workflows">
     <div className="container">
-      <motion.div
+      <Reveal as="div"
         className="section-header workflow-grid-header"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
@@ -518,12 +517,12 @@ export const WorkflowGrid = () => (
         <span className="section-kicker"><Sparkle aria-hidden="true" weight="bold" /> Eight product workflows</span>
         <h2>Full app context, then close enough to inspect.</h2>
         <p>These authentic PolyPDF {siteRelease.screenshotVersion} captures preserve the complete desktop context while moving close enough to inspect each useful control. The {releaseSeries} Revision Package interface appears above.</p>
-      </motion.div>
+      </Reveal>
 
       <p className="workflow-scroll-hint">Swipe to scan all eight workflows</p>
       <div className="workflow-grid" tabIndex="0" role="region" aria-label="PolyPDF workflow screenshots">
         {homeScreenshots.map((shot, index) => (
-          <motion.figure
+          <Reveal as="figure"
             key={shot.title}
             id={shot.motion ? `${shot.motion}-demo` : undefined}
             className={`workflow-card theme-${shot.theme} is-${shot.framing}${shot.focus ? ` focus-${shot.focus}` : ''}`}
@@ -547,7 +546,7 @@ export const WorkflowGrid = () => (
               <h3>{shot.title}</h3>
               <p>{shot.caption}</p>
             </figcaption>
-          </motion.figure>
+          </Reveal>
         ))}
       </div>
     </div>
@@ -557,7 +556,7 @@ export const WorkflowGrid = () => (
 const PricingSection = ({ offer, onDownload, primaryPlatform }) => (
   <section className="pricing pricing-early" id="pricing" data-conversion-section="pricing">
     <div className="container">
-      <motion.div
+      <Reveal as="div"
         className="section-header"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
@@ -566,10 +565,10 @@ const PricingSection = ({ offer, onDownload, primaryPlatform }) => (
         <span className="section-kicker">One app. A clear upgrade.</span>
         <h2>Start free. Go Pro for $74.95 once.</h2>
         <p>Use your own drawings before you decide. When you need the full toolkit, one Pro license covers up to 3 Mac or Windows computers.</p>
-      </motion.div>
+      </Reveal>
 
       <div className="pricing-grid">
-        <motion.article
+        <Reveal as="article"
           className="pricing-card"
           initial={{ opacity: 0, y: 18 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -589,9 +588,9 @@ const PricingSection = ({ offer, onDownload, primaryPlatform }) => (
           <a href={primaryPlatform.url} className="secondary-btn full-width" download onClick={() => onDownload('pricing_free')}>
             <DownloadSimple aria-hidden="true" weight="bold" /> Download free for {primaryPlatform.name}
           </a>
-        </motion.article>
+        </Reveal>
 
-        <motion.article
+        <Reveal as="article"
           className="pricing-card pricing-card-pro"
           initial={{ opacity: 0, y: 18 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -624,7 +623,7 @@ const PricingSection = ({ offer, onDownload, primaryPlatform }) => (
           {offer.available && <OfferGuarantee compact inverse />}
           <p className="plan-note">{licenseRightsText}</p>
           <p className="plan-note">Secure Stripe checkout, license key emailed on payment. {refundSummaryText}</p>
-        </motion.article>
+        </Reveal>
       </div>
       <PlanComparison />
     </div>
@@ -664,10 +663,7 @@ const Home = () => {
       <main>
       <section className="hero">
         <div className="container hero-layout">
-          <motion.div
-            className="hero-content"
-            initial={false}
-          >
+          <div className="hero-content">
             <div className="hero-badge">
               <LockKey aria-hidden="true" weight="bold" /> PolyPDF {siteRelease.version} · Mac &amp; Windows
             </div>
@@ -699,11 +695,11 @@ const Home = () => {
 
             <OfferGuarantee compact />
             <p className="hero-note">No subscription. Up to 3 computers. Every 1.x update included.</p>
-          </motion.div>
+          </div>
 
           <HeroProductBoard />
 
-          <motion.div
+          <Reveal as="div"
             className="hero-stats compact-stats"
             aria-label="Pro license facts"
             initial={{ opacity: 0, y: 18 }}
@@ -726,7 +722,7 @@ const Home = () => {
               <strong>1.x</strong>
               <p>Every public update included</p>
             </div>
-          </motion.div>
+          </Reveal>
         </div>
       </section>
       <WorkflowEntrances />
@@ -747,7 +743,7 @@ const Home = () => {
 
       <section className="how-it-works">
         <div className="container">
-          <motion.div
+          <Reveal as="div"
             className="section-header"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -756,11 +752,11 @@ const Home = () => {
             <span className="section-kicker">Try it on your next drawing</span>
             <h2>Try it on your workflow before you buy.</h2>
             <p>Download free, test it on your own drawings, and pay once only if you want the complete Pro workflow.</p>
-          </motion.div>
+          </Reveal>
 
           <div className="step-path">
             {steps.map((step, index) => (
-              <motion.article
+              <Reveal as="article"
                 key={step.title}
                 className="step-path-item"
                 initial={{ opacity: 0, y: 18 }}
@@ -771,7 +767,7 @@ const Home = () => {
                 <div className="step-number">0{index + 1}</div>
                 <h3>{step.title}</h3>
                 <p>{step.description}</p>
-              </motion.article>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -779,7 +775,7 @@ const Home = () => {
 
       <section className="faq" id="faq">
         <div className="container">
-          <motion.div
+          <Reveal as="div"
             className="section-header"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -788,11 +784,11 @@ const Home = () => {
             <span className="section-kicker">Before you decide</span>
             <h2>A few things worth knowing.</h2>
             <p>What you get, how the license works, and what happens after checkout.</p>
-          </motion.div>
+          </Reveal>
 
           <div className="faq-grid">
             {homeFaqs.map((item, index) => (
-              <motion.article
+              <Reveal as="article"
                 key={item.question}
                 className="faq-card"
                 initial={{ opacity: 0, y: 18 }}
@@ -802,7 +798,7 @@ const Home = () => {
               >
                 <h3>{item.question}</h3>
                 <p>{item.answer}</p>
-              </motion.article>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -810,7 +806,7 @@ const Home = () => {
 
       <section className="cta-section">
         <div className="container">
-          <motion.div
+          <Reveal as="div"
             className="cta-content"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -845,7 +841,7 @@ const Home = () => {
                 <span>Secure Stripe checkout</span>
               </div>
             </div>
-          </motion.div>
+          </Reveal>
         </div>
       </section>
       </main>

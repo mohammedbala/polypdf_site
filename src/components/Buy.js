@@ -1,7 +1,7 @@
 import { useCheckoutReview } from './CheckoutReview';
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import { motion } from 'framer-motion';
+import { Reveal } from './SiteMotion';
 import {
   ArrowCounterClockwise,
   ArrowLeft,
@@ -222,7 +222,7 @@ const Buy = ({ forceInApp = false }) => {
         </nav>
       </header>
 
-      <motion.main
+      <Reveal as="main"
         className="legal-content buy-content"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -285,7 +285,7 @@ const Buy = ({ forceInApp = false }) => {
           </div>
 
           <div className="buy-grid">
-            <motion.section
+            <Reveal as="section"
               className="pricing-card pricing-card-pro buy-plan"
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
@@ -339,9 +339,9 @@ const Buy = ({ forceInApp = false }) => {
 
               <p className="plan-note">{licenseRightsText}</p>
               <p className="plan-note">{mobileActivationSummary} <Link to="/terms/#mobile-pro">Mobile benefit terms</Link>.</p>
-            </motion.section>
+            </Reveal>
 
-            <motion.section
+            <Reveal as="section"
               className="legal-section buy-summary"
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
@@ -381,7 +381,7 @@ const Buy = ({ forceInApp = false }) => {
                   </div>
                 </>
               )}
-            </motion.section>
+            </Reveal>
           </div>
 
           {!cameFromApp && <PlanComparison />}
@@ -435,7 +435,7 @@ const Buy = ({ forceInApp = false }) => {
             </section>
           </div>
         </div>
-      </motion.main>
+      </Reveal>
 
       {showStickyCheckout && offer.available && checkoutStatus !== 'loading' && (
         <div className="buy-sticky-checkout" role="region" aria-label="Checkout">

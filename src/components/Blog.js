@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import { Link } from 'react-router';
-import { motion, useReducedMotion } from 'framer-motion';
+import { Reveal } from './SiteMotion';
 import { FaArrowLeft, FaArrowRight, FaRegClock } from 'react-icons/fa';
 import parrotIcon from '../assets/polypdf_icon-96.png';
 import { blogPostPath, blogPosts } from '../lib/blogPosts';
@@ -44,7 +44,6 @@ export const resolveBlogCardImage = (entry) => {
 };
 
 const Blog = () => {
-  const reduceMotion = useReducedMotion();
   const headingRef = useRef(null);
 
   useEffect(() => {
@@ -68,18 +67,18 @@ const Blog = () => {
 
       <main className="legal-content">
         <div className="container">
-          <motion.header
+          <Reveal as="header"
             className="legal-hero blog-index-hero"
-            initial={reduceMotion ? false : { opacity: 0, y: 16 }}
-            animate={reduceMotion ? undefined : { opacity: 1, y: 0 }}
-            transition={reduceMotion ? undefined : { duration: 0.45 }}
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.45 }}
           >
             <p className="blog-eyebrow">PolyPDF guides &amp; reference</p>
             <h1 ref={headingRef} tabIndex="-1">Practical answers for working with PDF drawings</h1>
             <p className="legal-subtitle">
               Practical guides to PDF measurement, takeoff, markup, revisions, forms, and document preparation. Each guide identifies its example files and the scope of its screenshots or checks.
             </p>
-          </motion.header>
+          </Reveal>
 
           <div className="legal-sections blog-grid">
             {blogPosts.map((entry, index) => {
@@ -91,13 +90,13 @@ const Blog = () => {
               };
 
               return (
-                <motion.article
+                <Reveal as="article"
                   key={entry.slug}
                   className={`legal-section blog-card${image ? ' blog-card-with-image' : ''}`}
-                  initial={reduceMotion ? false : { opacity: 0, y: 18 }}
-                  whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
+                  initial={{ opacity: 0, y: 18 }}
+                  whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.12 }}
-                  transition={reduceMotion ? undefined : { delay: Math.min(index, 6) * 0.045 }}
+                  transition={{ delay: Math.min(index, 6) * 0.045 }}
                 >
                   {image && (
                     <Link
@@ -134,7 +133,7 @@ const Blog = () => {
                       Read guide <FaArrowRight aria-hidden="true" />
                     </Link>
                   </div>
-                </motion.article>
+                </Reveal>
               );
             })}
           </div>

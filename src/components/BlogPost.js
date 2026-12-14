@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import { Link, Navigate, useParams } from 'react-router';
-import { motion, useReducedMotion } from 'framer-motion';
+import { Reveal } from './SiteMotion';
 import {
   FaCheckCircle,
   FaColumns,
@@ -313,7 +313,6 @@ const CtaLink = ({ className, href, children }) => {
 const BlogPost = () => {
   const { slug } = useParams();
   const entry = blogPostBySlug(slug);
-  const reduceMotion = useReducedMotion();
   const headingRef = useRef(null);
 
   useEffect(() => {
@@ -353,12 +352,12 @@ const BlogPost = () => {
 
       <main className="legal-content">
         <div className="container">
-          <motion.article
+          <Reveal as="article"
             className="blog-article"
             aria-labelledby="blog-article-title"
-            initial={reduceMotion ? false : { opacity: 0, y: 18 }}
-            animate={reduceMotion ? undefined : { opacity: 1, y: 0 }}
-            transition={reduceMotion ? undefined : { duration: 0.45 }}
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.45 }}
           >
             <header className="legal-hero blog-hero">
               <div className="blog-card-meta blog-hero-meta">
@@ -420,13 +419,13 @@ const BlogPost = () => {
             {entry.slug === 'create-fillable-pdf-form' && <FormPractice />}
             <div className="legal-sections">
               {(entry.sections || []).map((section, index) => (
-                <motion.section
+                <Reveal as="section"
                   key={`${section.title}-${index}`}
                   className="legal-section"
-                  initial={reduceMotion ? false : { opacity: 0, y: 16 }}
-                  whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
+                  initial={{ opacity: 0, y: 16 }}
+                  whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.1 }}
-                  transition={reduceMotion ? undefined : { delay: Math.min(index, 6) * 0.045 }}
+                  transition={{ delay: Math.min(index, 6) * 0.045 }}
                 >
                   <div className="section-header">
                     <div className="section-icon" aria-hidden="true">{sectionIcon(section.icon)}</div>
@@ -442,7 +441,7 @@ const BlogPost = () => {
                     if (blockImage?.src && blockImage.src === heroImage?.src) return null;
                     return renderBlock(block, blockIndex);
                   })}
-                </motion.section>
+                </Reveal>
               ))}
 
               {entry.faqs?.length > 0 && (
@@ -525,7 +524,7 @@ const BlogPost = () => {
                 </div>
               </section>
             </div>
-          </motion.article>
+          </Reveal>
         </div>
       </main>
     </div>

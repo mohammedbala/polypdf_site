@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router';
-import { motion } from 'framer-motion';
+import { Reveal } from './SiteMotion';
 import { FaArrowLeft, FaTag, FaApple, FaWindows } from 'react-icons/fa';
 import parrotIcon from '../assets/polypdf_icon-96.png';
 import stampBuilderImage from '../assets/screenshots/stamp-builder-v1-5-1.png';
@@ -416,7 +416,7 @@ const VersionHistory = () => {
         </nav>
       </header>
 
-      <motion.main
+      <Reveal as="main"
         className="legal-content"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -461,7 +461,7 @@ const VersionHistory = () => {
             {releases.map((release, index) => {
               const highlights = RELEASE_PROSE[proseKey(release)];
               return (
-                <motion.section
+                <Reveal as="section"
                   key={proseKey(release)}
                   className="legal-section"
                   initial={{ opacity: 0, y: 20 }}
@@ -491,12 +491,12 @@ const VersionHistory = () => {
                       </a>
                     </p>
                   )}
-                </motion.section>
+                </Reveal>
               );
             })}
           </div>
         </div>
-      </motion.main>
+      </Reveal>
 
     </div>
   );

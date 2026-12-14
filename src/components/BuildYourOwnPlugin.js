@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router';
-import { motion } from 'framer-motion';
+import { Reveal } from './SiteMotion';
 import {
   FaArrowLeft,
   FaBoxOpen,
@@ -87,7 +87,7 @@ const BuildYourOwnPlugin = () => {
         </nav>
       </header>
 
-      <motion.main
+      <Reveal as="main"
         className="legal-content"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -116,7 +116,7 @@ const BuildYourOwnPlugin = () => {
 
           <div className="legal-sections">
             {sections.map((section, index) => (
-              <motion.section
+              <Reveal as="section"
                 key={section.title}
                 className="legal-section"
                 initial={{ opacity: 0, y: 20 }}
@@ -133,7 +133,7 @@ const BuildYourOwnPlugin = () => {
                     <li key={item}>{item}</li>
                   ))}
                 </ul>
-              </motion.section>
+              </Reveal>
             ))}
           </div>
 
@@ -239,7 +239,7 @@ node polypdf-plugin-pack.mjs pack my-plugin --key ~/.polypdf-keys/polypdf-plugin
             </div>
           </section>
         </div>
-      </motion.main>
+      </Reveal>
 
     </div>
   );

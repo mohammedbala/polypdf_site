@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router';
-import { motion } from 'framer-motion';
+import { Reveal } from './SiteMotion';
 import {
   FaArrowLeft,
   FaArrowRight,
@@ -67,7 +67,7 @@ const FeatureRequests = () => {
 
       <main className="feature-request-main">
         <section className="feature-request-hero container">
-          <motion.div
+          <Reveal as="div"
             className="feature-request-intro"
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
@@ -90,9 +90,9 @@ const FeatureRequests = () => {
             <p className="feature-request-account-note">
               No account, public post, or forum sign-in required.
             </p>
-          </motion.div>
+          </Reveal>
 
-          <motion.aside
+          <Reveal as="aside"
             className="request-ledger"
             aria-label="Feature request status examples"
             initial={{ opacity: 0, x: 18 }}
@@ -124,7 +124,7 @@ const FeatureRequests = () => {
                 <strong>Callout shapes and connection points</strong>
               </span>
             </div>
-          </motion.aside>
+          </Reveal>
         </section>
 
         <section id="request-guide" className="feature-request-process container" aria-labelledby="request-process-title">

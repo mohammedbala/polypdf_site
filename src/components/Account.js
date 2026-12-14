@@ -1,7 +1,7 @@
 import { CONSENT_CHANGED, hasConsent } from '../lib/consent';
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import { motion } from 'framer-motion';
+import { Reveal } from './SiteMotion';
 import {
   FaArrowLeft,
   FaCheckCircle,
@@ -226,7 +226,7 @@ const Account = () => {
         </nav>
       </header>
 
-      <motion.main
+      <Reveal as="main"
         className="legal-content account-content"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -408,7 +408,7 @@ const Account = () => {
             </section>
           )}
         </div>
-      </motion.main>
+      </Reveal>
 
     </div>
   );

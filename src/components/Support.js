@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router';
-import { motion } from 'framer-motion';
+import { Reveal } from './SiteMotion';
 import {
   FaArrowLeft,
   FaDownload,
@@ -122,7 +122,7 @@ const Support = () => {
         </nav>
       </header>
 
-      <motion.main
+      <Reveal as="main"
         className="legal-content"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -147,7 +147,7 @@ const Support = () => {
 
           <div className="legal-sections">
             {sections.map((section, index) => (
-              <motion.section
+              <Reveal as="section"
                 key={section.title}
                 className="legal-section"
                 initial={{ opacity: 0, y: 20 }}
@@ -164,7 +164,7 @@ const Support = () => {
                     <li key={item}>{item}</li>
                   ))}
                 </ul>
-              </motion.section>
+              </Reveal>
             ))}
           </div>
 
@@ -217,7 +217,7 @@ const Support = () => {
             </div>
           </section>
         </div>
-      </motion.main>
+      </Reveal>
 
     </div>
   );
