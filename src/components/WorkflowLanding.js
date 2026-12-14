@@ -101,7 +101,7 @@ const WorkflowLanding = ({ page, children }) => {
             </figure>
           </div>
 
-          <div className="container workflow-proof-strip" aria-label="Product facts">
+          <div className="container workflow-proof-strip" role="group" aria-label="Product facts">
             {page.proofPoints.map(([label, value]) => (
               <div key={label} className="workflow-proof-point">
                 <span>{label}</span>

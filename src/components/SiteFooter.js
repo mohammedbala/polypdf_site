@@ -76,7 +76,7 @@ const SiteFooter = () => {
           <span>PolyPDF</span>
         </Link>
         <p>Measure, count, compare, manage revisions, and mark up PDF drawings on Mac and Windows—without a yearly bill.</p>
-        <div className="site-footer-downloads" aria-label="PolyPDF downloads">
+        <div className="site-footer-downloads" role="group" aria-label="PolyPDF downloads">
           {Object.values(DOWNLOADS).map((platform) => (
             <a
               key={platform.key}

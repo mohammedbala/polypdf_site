@@ -701,6 +701,7 @@ const Home = () => {
 
           <Reveal as="div"
             className="hero-stats compact-stats"
+            role="group"
             aria-label="Pro license facts"
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}

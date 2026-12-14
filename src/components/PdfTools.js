@@ -129,7 +129,7 @@ export function PdfToolsHub() {
               Find your tool <ArrowRight size={19} />
             </a>
           </div>
-          <div className="pdf-hero-sheet" aria-label="Popular PDF workflows">
+          <div className="pdf-hero-sheet" role="group" aria-label="Popular PDF workflows">
             <div className="pdf-sheet-heading">
               <FilePdf size={29} />
               <span>FROM FILE TO FINISHED</span>
@@ -176,7 +176,7 @@ export function PdfToolsHub() {
               <input type="search" placeholder="Search tools…" value={query} onChange={e => setQuery(e.target.value)} />
             </label>
           </div>
-          <div className="pdf-filters" aria-label="Tool categories">
+          <div className="pdf-filters" role="group" aria-label="Tool categories">
             {groups.map(g => <button key={g} aria-pressed={group === g} onClick={() => setGroup(g)}>
                 {g}
               </button>)}
@@ -739,7 +739,7 @@ function Workspace({
           ...o,
           [f.key]: v
         }))} />)}
-          {order.length > 0 && order.length <= 80 && <div className="pdf-page-order" aria-label="Page order">
+          {order.length > 0 && order.length <= 80 && <div className="pdf-page-order" role="group" aria-label="Page order">
               {order.map((p, i) => <div key={`${i}-${p}`}>
                   <span>Page {p}</span>
                   <button type="button" aria-label={`Move page ${p} earlier`} disabled={i === 0} onClick={() => {

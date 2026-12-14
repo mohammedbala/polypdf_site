@@ -37,6 +37,11 @@ function idsFor(file) {
     const ids = [...document.querySelectorAll('[id]')].map(element => element.id);
     targetIds.set(fileFor(route), new Set(ids));
     if (new Set(ids).size !== ids.length) issues.push({ route, issue: 'duplicate IDs' });
+    // A generic div has no accessible name. Check the translated HTML too,
+    // since axe can report these labels as incomplete instead of violations.
+    for (const element of document.querySelectorAll('div[aria-label]:not([role]), div[aria-labelledby]:not([role])')) {
+      issues.push({ route, issue: 'Label on a generic div', target: element.id || element.className });
+    }
     for (const link of document.querySelectorAll('a[href]')) {
       const url = new URL(link.getAttribute('href'), origin + (route.endsWith('/') || path.extname(route) ? route : route + '/'));
       if (!['www.polypdf.com', 'polypdf.com'].includes(url.hostname) || !['http:', 'https:'].includes(url.protocol)) continue;

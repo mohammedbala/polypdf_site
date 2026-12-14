@@ -279,7 +279,7 @@ const QuickAnswer = ({ value }) => {
   const paragraphs = Array.isArray(answer) ? answer : [answer];
 
   return (
-    <div className="blog-quick-answer" aria-labelledby="quick-answer-heading">
+    <div className="blog-quick-answer" role="group" aria-labelledby="quick-answer-heading">
       <h2 id="quick-answer-heading">{title}</h2>
       {paragraphs.filter(Boolean).map((paragraph, index) => (
         <p key={index}>{paragraph}</p>
