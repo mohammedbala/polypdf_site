@@ -10,6 +10,8 @@ The public site tracks the direct desktop channel in src/lib/siteRelease.json. S
 4. On success, failure or cancellation, check active files, symlinks, Git status, unpushed commits and worktree links. Retire only task-owned, reproducible outputs. Preserve unfinished work, customer inputs, credentials and rollback evidence. Verify checksums and a test restore before retiring archived originals. Never purge system or shared folders by age alone.
 5. Record free bytes before and after cleanup, retained paths and their owners in the private handoff. If the mini remains below 40 GB, report the shortfall before another release.
 
+The desktop coordinator rechecks the site volume before installing dependencies. With the default 12 GiB working budget, the mini needs 52,884,901,888 free bytes including the reserve. Check the same budget before running the manual commands below and increase the estimate for larger jobs.
+
 ## Local verification
 
 Use the Node version in .nvmrc and Python 3.12 in a virtual environment. Install requirements-test.txt for the regional drawing checks.
