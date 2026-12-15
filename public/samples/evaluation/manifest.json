@@ -396,8 +396,8 @@
   "sourceReleaseReference": {
     "version": "1.6.42",
     "build": "127",
-    "releaseDate": "2026-12-13",
-    "summary": "Keep precise polygon cutouts when reopening a drawing and reach the Library controls at higher zoom levels.",
+    "releaseDate": "2026-12-14",
+    "summary": "Save combined forms without losing field values and choose when to add a timestamp to a digital signature.",
     "screenshotVersion": "1.4.3",
     "screenshotBuild": "20",
     "screenshotCacheToken": "1.4.3-20",

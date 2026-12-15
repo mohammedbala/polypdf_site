@@ -110,7 +110,7 @@ test('separates the current app release from the verified screenshot release', (
     build: '127',
     featuredCaptureVersion: '1.5.1',
     featuredCaptureBuild: '23',
-    releaseDate: '2026-12-13',
+    releaseDate: '2026-12-14',
     screenshotVersion: '1.4.3',
     screenshotBuild: '20',
     screenshotCacheToken: '1.4.3-20'

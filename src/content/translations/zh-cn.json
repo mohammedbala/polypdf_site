@@ -3003,7 +3003,7 @@
     "Current version 1.6.42 (build 127).": "当前版本 1.6.42（build 127）。",
     "PolyPDF 1.6.42 (build 127) · Mac & Windows": "PolyPDF 1.6.42（build 127）· Mac 和 Windows",
     "Get help with installation, product workflows, purchases, and license activation. The current public release is PolyPDF 1.6.42 (build 127) on Mac and Windows. When you write in, include the version shown in About, your operating system, and Stripe receipt details when relevant.": "获取有关安装、产品工作流程、购买和许可证激活的帮助。当前的公开版本是 Mac 和 Windows 上的 PolyPDF 1.6.42（build 127）。当您写入时，请包括“关于”中显示的版本、您的操作系统以及相关的 Stripe 收据详细信息。",
-    "PolyPDF 1.6.42 (build 127). Keep precise polygon cutouts when reopening a drawing and reach the Library controls at higher zoom levels.": "PolyPDF 1.6.42（构建版本 127）。重新打开图纸时，多边形镂空仍能保持原有精度。即使放大显示，也能使用资源库控件。"
+    "PolyPDF 1.6.42 (build 127). Save combined forms without losing field values and choose when to add a timestamp to a digital signature.": "PolyPDF 1.6.42（构建版本 127）。保存合并后的表单时保留各字段的值，并选择何时为数字签名添加时间戳。"
   },
   "sourceHash": "31c6c9aa6af6f2a976c05acdd5e3b1e754bf904f0d81475e2df3dc42b484169e",
   "editorialReview": "Brand spelling, construction vocabulary and separately authored SEO titles; machine-assisted full prose, not certified native-speaker review.",

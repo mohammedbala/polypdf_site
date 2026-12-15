@@ -3003,7 +3003,7 @@
     "Current version 1.6.42 (build 127).": "現在のバージョン 1.6.42 (ビルド 127)。",
     "PolyPDF 1.6.42 (build 127) · Mac & Windows": "PolyPDF 1.6.42 (ビルド 127) · Mac および Windows",
     "Get help with installation, product workflows, purchases, and license activation. The current public release is PolyPDF 1.6.42 (build 127) on Mac and Windows. When you write in, include the version shown in About, your operating system, and Stripe receipt details when relevant.": "インストール、製品のワークフロー、購入、ライセンスのアクティベーションに関するサポートが受けられます。現在のパブリック リリースは、Mac および Windows 上の PolyPDF 1.6.42 (ビルド 127) です。記入する際は、「バージョン情報」に表示されているバージョン、オペレーティング システム、および該当する場合は Stripe の領収書の詳細を含めてください。",
-    "PolyPDF 1.6.42 (build 127). Keep precise polygon cutouts when reopening a drawing and reach the Library controls at higher zoom levels.": "PolyPDF 1.6.42（ビルド127）。図面を開き直しても多角形の切り抜きの精度が保たれます。表示を拡大してもライブラリの操作ボタンを使えます。"
+    "PolyPDF 1.6.42 (build 127). Save combined forms without losing field values and choose when to add a timestamp to a digital signature.": "PolyPDF 1.6.42（ビルド127）。フォームを結合しても各フィールドの値を保持したまま保存でき、デジタル署名にタイムスタンプを付けるタイミングを選べます。"
   },
   "sourceHash": "31c6c9aa6af6f2a976c05acdd5e3b1e754bf904f0d81475e2df3dc42b484169e",
   "editorialReview": "Brand spelling, construction vocabulary and separately authored SEO titles; machine-assisted full prose, not certified native-speaker review.",
