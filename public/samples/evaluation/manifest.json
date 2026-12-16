@@ -394,10 +394,10 @@
     }
   ],
   "sourceReleaseReference": {
-    "version": "1.6.42",
-    "build": "127",
-    "releaseDate": "2026-12-14",
-    "summary": "Save combined forms without losing field values and choose when to add a timestamp to a digital signature.",
+    "version": "1.6.43",
+    "build": "128",
+    "releaseDate": "2026-12-16",
+    "summary": "Snap measurements to linework on detailed drawings, even when the PDF includes a particularly complex sheet.",
     "screenshotVersion": "1.4.3",
     "screenshotBuild": "20",
     "screenshotCacheToken": "1.4.3-20",
