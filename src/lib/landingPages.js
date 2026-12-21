@@ -1,15 +1,27 @@
-import shotCalibration768 from '../assets/screenshots/calibration-verified-second-span-v1-4-dark-web-768.webp';
-import shotCalibration1536 from '../assets/screenshots/calibration-verified-second-span-v1-4-dark-web-1536.webp';
-import shotMarkup768 from '../assets/screenshots/markup-v1-4-dark-web-768.webp';
-import shotMarkup1536 from '../assets/screenshots/markup-v1-4-dark-web-1536.webp';
-import shotRevisionCompare768 from '../assets/screenshots/compare-editable-clouds-v1-4-dark-web-768.webp';
-import shotRevisionCompare1536 from '../assets/screenshots/compare-editable-clouds-v1-4-dark-web-1536.webp';
-import shotRevisionPackage768 from '../assets/screenshots/revision-package-changes-impact-v1-5-dark-768.webp';
-import shotRevisionPackage1536 from '../assets/screenshots/revision-package-changes-impact-v1-5-dark-1536.webp';
-import shotSymbolSearch768 from '../assets/screenshots/symbol-search-review-v1-4-dark-web-768.webp';
-import shotSymbolSearch1536 from '../assets/screenshots/symbol-search-review-v1-4-dark-web-1536.webp';
-import shotTakeoff768 from '../assets/screenshots/takeoff-v1-4-dark-web-768.webp';
-import shotTakeoff1536 from '../assets/screenshots/takeoff-v1-4-dark-web-1536.webp';
+import shotCount768 from '../assets/screenshots/guide-symbol-count-1643-768.webp';
+import shotCount1536 from '../assets/screenshots/guide-symbol-count-1643-1536.webp';
+import shotCalibration768 from '../assets/screenshots/guide-calibration-check-1643-768.webp';
+import shotCalibration1536 from '../assets/screenshots/guide-calibration-check-1643-1536.webp';
+import shotMarkup768 from '../assets/screenshots/guide-markup-1643-768.webp';
+import shotMarkup1536 from '../assets/screenshots/guide-markup-1643-1536.webp';
+import shotRevisionCompare768 from '../assets/screenshots/guide-compare-1643-768.webp';
+import shotRevisionCompare1536 from '../assets/screenshots/guide-compare-1643-1536.webp';
+import shotRevisionPackage768 from '../assets/screenshots/guide-revision-package-1643-768.webp';
+import shotRevisionPackage1536 from '../assets/screenshots/guide-revision-package-1643-1536.webp';
+import shotSymbolSearch768 from '../assets/screenshots/guide-symbol-review-1643-768.webp';
+import shotSymbolSearch1536 from '../assets/screenshots/guide-symbol-review-1643-1536.webp';
+import shotTakeoff768 from '../assets/screenshots/guide-takeoff-1643-768.webp';
+import shotTakeoff1536 from '../assets/screenshots/guide-takeoff-1643-1536.webp';
+import macScale768 from '../assets/screenshots/guide-mac-scale-1643-768.webp';
+import macScale1536 from '../assets/screenshots/guide-mac-scale-1643-1536.webp';
+import macCalibrate768 from '../assets/screenshots/guide-mac-calibrate-1643-768.webp';
+import macCalibrate1536 from '../assets/screenshots/guide-mac-calibrate-1643-1536.webp';
+import macDimensions768 from '../assets/screenshots/guide-mac-dimensions-1643-768.webp';
+import macDimensions1536 from '../assets/screenshots/guide-mac-dimensions-1643-1536.webp';
+import macArea768 from '../assets/screenshots/guide-mac-area-1643-768.webp';
+import macArea1536 from '../assets/screenshots/guide-mac-area-1643-1536.webp';
+import macRecords768 from '../assets/screenshots/guide-mac-records-1643-768.webp';
+import macRecords1536 from '../assets/screenshots/guide-mac-records-1643-1536.webp';
 import { commercialOffer, licenseRightsText } from './commercialOffer';
 
 const landingPage = (page) => Object.freeze(page);
@@ -18,6 +30,12 @@ const responsiveScreenshot = (small, large) => ({
   image: small,
   imageSrcSet: `${small} 768w, ${large} 1536w`,
   imageSizes: workflowImageSizes
+});
+
+const stepScreenshot = (small, large, alt) => ({
+  src: large,
+  srcSet: small + ' 768w, ' + large + ' 1536w',
+  alt
 });
 
 export const landingPages = Object.freeze({
@@ -29,9 +47,9 @@ export const landingPages = Object.freeze({
     lede: 'Import a new issue, reconcile every sheet, carry reviewed work forward, inspect changes and quantity impact, review references, and publish one current package with a revision report.',
     qualifier: 'Revision Packages are portable project files for controlled drawing updates. Original PDFs remain unchanged; PolyPDF preserves verified source copies inside the package workflow.',
     ...responsiveScreenshot(shotRevisionPackage768, shotRevisionPackage1536),
-    imageWidth: 3078,
-    imageHeight: 1932,
-    imageAlt: 'PolyPDF 1.5 showing a Revision Package sidebar and Change Review dialog with a changed A-101 sheet, two differences, one changed quantity group, and a 150 dollar cost impact',
+    imageWidth: 1920,
+    imageHeight: 1050,
+    imageAlt: 'New Revision Package dialog with a package name and Choose Location button for the .polyset file',
     audience: 'For project teams receiving addenda, bulletins, permit revisions, and other drawing issues that must be reconciled against an established review record.',
     proofPoints: [
       ['Portable record', 'Sources + revision history'],
@@ -41,7 +59,7 @@ export const landingPages = Object.freeze({
     problemTitle: 'A new issue should not erase the work already invested in the old one.',
     problemCopy: 'A visual comparison can show that two pages differ, but an issue-wide update also has to identify each sheet, decide what replaces what, carry forward approved review work, resolve references, and publish an auditable current set. Revision Packages keep those decisions in one portable project instead of scattering them across filenames and hand-maintained notes.',
     workflow: [
-      ['Import the new issue', 'Choose the revised PDF files or folder and record the issue label, date, and whether it is a partial update or a full reissue. PolyPDF preserves verified source copies; it does not rewrite the originals.'],
+      ['Import the new issue', 'Start with New Revision Package, name it and choose a location for the .polyset file. Import the baseline sheets first. When the next issue arrives, open that package and record the revision label, date and scope.'],
       ['Recognize and reconcile sheets', 'Review proposed sheet identities and replacement targets. You—not a revision code—decide which sheets replace, add, match manually, skip, or retire.'],
       ['Carry review work forward', 'For reviewed replacements, bring forward markups, page scales, Spaces, and manual links, then confirm alignment where the old and new sheet geometry differs.'],
       ['Review changes, quantities, and references', 'Inspect each current sheet against its superseded revision, review detected differences and available quantity or cost impact, and verify references before publication.'],
@@ -79,8 +97,8 @@ export const landingPages = Object.freeze({
     lede: 'Calibrate a sheet once, measure lengths, areas, perimeters, angles, radii, diameters, and counts, then keep the results beside the drawing and export them to CSV or PDF.',
     qualifier: 'Built for estimators and contractors who receive PDFs—not perfect CAD files—and need a direct path from drawing to quantity record.',
     ...responsiveScreenshot(shotTakeoff768, shotTakeoff1536),
-    imageWidth: 1710,
-    imageHeight: 1073,
+    imageWidth: 1920,
+    imageHeight: 1050,
     imageAlt: 'PolyPDF takeoff worksheet showing 14 items beside a sample plan with a 540 square foot area, a 30 foot length, and 12 supply diffusers',
     audience: 'For preconstruction, estimating, and trade workflows that need quantities from architectural or engineering PDF sheets.',
     proofPoints: [
@@ -90,11 +108,12 @@ export const landingPages = Object.freeze({
     ],
     problemTitle: 'Keep the quantity and its drawing context together.',
     problemCopy: 'A takeoff is easier to audit when every result still points back to the sheet it came from. PolyPDF places measurements on the drawing while the worksheet tracks subject, quantity, units, and totals in one desktop workspace.',
+    workflowNote: 'The worksheet below uses T-101 from the worked takeoff guide. Check these figures only on that sheet.',
     workflow: [
       ['Confirm the page scale', 'Choose a common architectural or engineering preset, or calibrate against a known distance. Set the unit system in Settings to match the source sheet. New metric dimensions default to millimetres; a saved format is kept when the file matches that unit system.'],
       ['Create measurement subjects', 'Organize results by the material, assembly, or scope you are quantifying so repeated measurements land in a consistent worksheet row.'],
       ['Measure and count on the sheet', 'Place distance, area, perimeter, angle, and count annotations directly on the drawing while PolyPDF updates the worksheet.'],
-      ['Export for pricing or review', 'Send the worksheet to CSV for estimating calculations or PDF for a readable project record.']
+      ['Check the worksheet before exporting', 'Open Measurements → Records on T-101. Confirm 540 sq ft of floor finish, 30 ft of partition and 12 supply diffusers. The 14 items represent three subjects. Export CSV for pricing or PDF for review.', stepScreenshot(shotTakeoff768, shotTakeoff1536, 'Takeoff Worksheet on T-101 with 14 items grouped into area, length and count')]
     ],
     outcomeTitle: 'Useful takeoff fundamentals without a recurring seat fee.',
     outcomes: [
@@ -136,8 +155,8 @@ export const landingPages = Object.freeze({
     lede: 'Open the plan, set its scale, and pull real distances, areas, perimeters, angles, radii, diameters, and counts directly from the PDF in a desktop app for macOS.',
     qualifier: 'Start with the free Mac download and validate scale accuracy on a drawing you already know. Upgrade only when you need more than 3 hand-created measurements in a document.',
     ...responsiveScreenshot(shotCalibration768, shotCalibration1536),
-    imageWidth: 1710,
-    imageHeight: 1073,
+    imageWidth: 1920,
+    imageHeight: 1050,
     imageAlt: 'PolyPDF for Mac showing a calibrated quarter-inch equals one-foot page scale and a second known span measured as 12 feet',
     audience: 'For architects, engineers, facilities teams, contractors, and homeowners who need dimensions from a PDF drawing on a Mac.',
     proofPoints: [
@@ -147,13 +166,13 @@ export const landingPages = Object.freeze({
     ],
     problemTitle: 'The scale is what turns pixels into useful dimensions.',
     problemCopy: 'A PDF viewer can show a drawing, but the measurement only becomes meaningful after the page is calibrated. PolyPDF lets you use a printed scale preset or define a known distance, then applies that calibration to the measurements you place on the sheet.',
-    workflowNote: 'Screens from PolyPDF for Mac 1.6.27 build 99, on the Willow Creek A101 practice drawing.',
+    workflowNote: 'Follow along on sheet A101 of Willow Creek Architectural Revision A. These screens show PolyPDF 1.6.43 for Mac.',
     workflow: [
-      ['Open the drawing and the Measurements panel', 'Open the DMG, drag PolyPDF to Applications, and launch it. Open your PDF with File > Open, then click the Measurements icon in the left sidebar. The Scale tab says Scale not set until you set one.', { src: '/samples/evaluation/public-mac-1.6.27-99/guide/mac-measure-1-measurements-panel-1536.webp', srcSet: '/samples/evaluation/public-mac-1.6.27-99/guide/mac-measure-1-measurements-panel-768.webp 768w, /samples/evaluation/public-mac-1.6.27-99/guide/mac-measure-1-measurements-panel-1536.webp 1536w', alt: 'PolyPDF for Mac with the A101 practice plan open and the Measurements panel showing Scale not set' }],
-      ['Calibrate against a printed dimension', 'Turn on View > Snap to Content. Click Calibrate by Drawing Line, drag from one end of a dimension you trust to the other, and type its length in Known Distance. On the A101 practice plan, the printed 20 ft scale bar spans 360 PDF points.', { src: '/samples/evaluation/public-mac-1.6.27-99/guide/mac-measure-2-calibrate-1536.webp', srcSet: '/samples/evaluation/public-mac-1.6.27-99/guide/mac-measure-2-calibrate-768.webp 768w, /samples/evaluation/public-mac-1.6.27-99/guide/mac-measure-2-calibrate-1536.webp 1536w', alt: 'Calibrate Page Scale dialog with 20 entered as the known distance, after capturing 360 PDF points between snapped endpoints' }],
-      ['Check dimensions you did not calibrate from', 'Choose Linear Dimension in the measuring toolbar, or press Shift-L, then drag along a printed dimension. Stop if the reading disagrees with the sheet. On A101, the width reads 96 ft and the depth reads 60 ft.', { src: '/samples/evaluation/public-mac-1.6.27-99/guide/mac-measure-3-check-dimensions-1536.webp', srcSet: '/samples/evaluation/public-mac-1.6.27-99/guide/mac-measure-3-check-dimensions-768.webp 768w, /samples/evaluation/public-mac-1.6.27-99/guide/mac-measure-3-check-dimensions-1536.webp 1536w', alt: 'A101 plan with 96 ft and 60 ft dimensions added, and a Takeoff Worksheet showing a Linear Dimension total of 156 ft' }],
-      ['Trace the area', 'Choose Area, or press Shift-A. Click each corner, then click the first corner again to close the shape. On A101, the outside boundary reads 5,760 sq ft gross, which includes the walls.', { src: '/samples/evaluation/public-mac-1.6.27-99/guide/mac-measure-4-trace-area-1536.webp', srcSet: '/samples/evaluation/public-mac-1.6.27-99/guide/mac-measure-4-trace-area-768.webp 768w, /samples/evaluation/public-mac-1.6.27-99/guide/mac-measure-4-trace-area-1536.webp 1536w', alt: 'A101 outside boundary selected as an area, with a panel showing a base area of 5760.00 sq ft' }],
-      ['Review the worksheet and export it', 'Open the Records tab to see the Takeoff Worksheet. Its CSV and PDF buttons export the quantities. The 156 ft total is the sum of the two lengths, not a perimeter. Save with File > Save As, then reopen the copy and compare. This example uses all 3 of Free\u2019s hand-created measurements per document.', { src: '/samples/evaluation/public-mac-1.6.27-99/guide/mac-measure-5-worksheet-1536.webp', srcSet: '/samples/evaluation/public-mac-1.6.27-99/guide/mac-measure-5-worksheet-768.webp 768w, /samples/evaluation/public-mac-1.6.27-99/guide/mac-measure-5-worksheet-1536.webp 1536w', alt: 'Takeoff Worksheet listing an area of 5760 sq ft and a Linear Dimension total of 156 ft, with CSV and PDF export buttons' }]
+      ['Open the drawing and the Measurements panel', 'Open the DMG, drag PolyPDF to Applications, and launch it. Open your PDF with File > Open, then click the Measurements icon in the left sidebar. The Scale tab says Scale not set until you set one.', stepScreenshot(macScale768, macScale1536, 'PolyPDF for Mac with the A101 practice plan open and the Measurements panel showing Scale not set')],
+      ['Calibrate against a printed dimension', 'Enable snapping in the footer. Choose Calibrate by Drawing Line and drag across the full 20 ft scale bar near the bottom of A101. Check for 360 PDF points between snapped endpoints, enter 20 in Known Distance with feet active and choose OK.', stepScreenshot(macCalibrate768, macCalibrate1536, 'Calibrate Page Scale dialog with 20 entered as the known distance, after capturing 360 PDF points between snapped endpoints')],
+      ['Check dimensions you did not calibrate from', 'Choose Linear Dimension (Shift-L) and drag along the outside bottom edge. Choose the tool again for the left edge. Check for 96 ft and 60 ft, then open Measurements → Records. Stop if either reading disagrees with the sheet.', stepScreenshot(macDimensions768, macDimensions1536, 'A101 plan with 96 ft and 60 ft dimensions added, and a Takeoff Worksheet showing a Linear Dimension total of 156 ft')],
+      ['Trace the area', 'Choose Area, or press Shift-A. Click each corner, then click the first corner again to close the shape. On A101, the outside boundary reads 5,760 sq ft gross, which includes the walls.', stepScreenshot(macArea768, macArea1536, 'A101 outside boundary selected as an area, with a panel showing a base area of 5760.00 sq ft')],
+      ['Review the worksheet and export it', 'Open the Records tab to see the Takeoff Worksheet. Its CSV and PDF buttons export the quantities. The 156 ft total adds the width and depth. Select the area to see the full 312 ft perimeter. Save with File > Save As, then reopen the copy and compare. This example uses all 3 of Free\u2019s hand-created measurements per document.', stepScreenshot(macRecords768, macRecords1536, 'Takeoff Worksheet listing an area of 5760 sq ft and a Linear Dimension total of 156 ft, with CSV and PDF export buttons')]
     ],
     outcomeTitle: 'A direct Mac workflow for everyday drawing questions.',
     outcomes: [
@@ -191,8 +210,8 @@ export const landingPages = Object.freeze({
     lede: 'Add callouts, text, highlights, shapes, interactive review stamps, and revision clouds directly to plan sets, then use the Markup Table to track what has been flagged.',
     qualifier: 'A local desktop workflow for design review, RFIs, field observations, punch notes, and drawing handoff on Mac or Windows.',
     ...responsiveScreenshot(shotMarkup768, shotMarkup1536),
-    imageWidth: 1710,
-    imageHeight: 1073,
+    imageWidth: 1920,
+    imageHeight: 1050,
     imageAlt: 'PolyPDF showing an open RFI callout, an in-progress revision cloud, and a completed green rectangle with three matching Markup Table rows',
     audience: 'For project teams that need comments to remain visually connected to the exact room, detail, symbol, or revision they describe.',
     proofPoints: [
@@ -202,11 +221,12 @@ export const landingPages = Object.freeze({
     ],
     problemTitle: 'A useful markup should survive the handoff.',
     problemCopy: 'Construction comments lose value when the recipient cannot tell which part of the drawing they describe. PolyPDF keeps each annotation on the page and lists it in the sidebar, so reviewers can scan the record and jump back to the visual context.',
+    workflowNote: 'Follow one door-clearance question on the A-301 coordination sheet in PolyPDF for Mac.',
     workflow: [
-      ['Open the issued drawing set', 'Review the same PDF sheets your team already distributes instead of converting the project into another proprietary format.'],
-      ['Place the comment where it belongs', 'Use a leader callout for a specific condition, a revision cloud for an affected region, or text, shapes, highlights, and stamps for the rest.'],
-      ['Check the Markup Table', 'Use the table to see annotations together and reduce the chance that a note disappears in a visually dense plan.'],
-      ['Save or export the reviewed PDF', 'Create a marked drawing that can be sent through the project’s existing document-control process.']
+      ['Open the issued drawing set', 'Check the sheet number and revision before adding a comment. Save a working copy so you can return to the issued file.'],
+      ['Place the comment where it belongs', 'Point a callout at the door to Room 302. Ask whether the latch side has 18 inches of clearance. In Properties, give it the subject “RFI - door clearance” and set its status to Open.'],
+      ['Check the Markup Table', 'Choose Show Markup Table in the footer. Select the RFI row and check that it locates the callout at the door. The cloud is In Progress and the green rectangle is Completed.', stepScreenshot(shotMarkup768, shotMarkup1536, 'The selected door-clearance callout and three matching rows in the Markup Table on A-301')],
+      ['Save and export the register', 'Save the reviewed copy. Clear filters before exporting all three rows, then check the subjects and statuses in the export. Issue the RFI through your normal project process.']
     ],
     outcomeTitle: 'Review tools built around the drawing, not a chat thread.',
     outcomes: [
@@ -242,22 +262,23 @@ export const landingPages = Object.freeze({
     lede: 'Capture a symbol from the sheet, let PolyPDF find visual matches, review the results, and commit the accepted set as a count series.',
     qualifier: 'Symbol Search is a PolyPDF Pro workflow. Capture one example, review every candidate, and commit the accepted matches as one linked Count series.',
     ...responsiveScreenshot(shotSymbolSearch768, shotSymbolSearch1536),
-    imageWidth: 1710,
-    imageHeight: 1073,
-    imageAlt: 'PolyPDF Symbol Search review showing five matches, all five selected, with five candidate boxes and Count 5 ready',
+    imageWidth: 1920,
+    imageHeight: 1050,
+    imageAlt: 'M-201 in Symbol Search with 13 matches, the legend excluded and Count 12 ready',
     audience: 'For estimators and reviewers counting fixtures, devices, diffusers, outlets, symbols, or other repeated graphics on PDF drawings.',
     proofPoints: [
       ['Start with one', 'Capture a visual example'],
       ['Review matches', 'Accept the useful result set'],
-      ['Commit counts', 'Numbered series + worksheet']
+      ['Commit counts', 'Linked series + worksheet']
     ],
     problemTitle: 'Auto-count is fastest when the human stays in control.',
     problemCopy: 'Drawing symbols vary with scan quality, line weight, rotation, and nearby geometry. PolyPDF treats Symbol Search as a reviewable workflow: you choose the example, inspect the candidate matches, and commit the results you are prepared to use.',
+    workflowNote: 'The M-201 ceiling plan has three rows of four diffusers. A thirteenth symbol in the legend shows what to look for.',
     workflow: [
-      ['Select a clean example', 'Draw a capture box tightly around one representative symbol and avoid unrelated labels or lines when possible.'],
-      ['Run Symbol Search', 'PolyPDF scans the PDF for visually similar regions and returns candidate matches without requiring OCR text or a CAD model.'],
-      ['Review the candidates', 'Inspect the highlighted results and adjust the selection or search threshold when the drawing contains similar-looking symbols.'],
-      ['Commit the count series', 'Turn the accepted matches into numbered count annotations that feed the takeoff worksheet and remain visible on the page.']
+      ['Set up the count', 'On M-201, open Symbol Search, set Create to Count Series and enter Supply diffuser as the subject. Choose Current Page.'],
+      ['Box one diffuser', 'Start at 84% confidence with Match rotations enabled and 15% scale tolerance. Drag around one complete square with a diagonal cross. Leave the room label outside the box.'],
+      ['Review the candidates', 'Check each highlight. Use Previous or Next to focus the example in the legend and press Space to exclude it. Check for 13 matches and 12 selected.'],
+      ['Check the worksheet', 'Choose Count 12. Open Measurements → Records and look for Supply diffuser with COUNT(12). If that differs from your plan count, review the markers on the sheet.', stepScreenshot(shotCount768, shotCount1536, 'Twelve linked markers on M-201 and a Supply diffuser total of 12 under Records')]
     ],
     outcomeTitle: 'A repeatable count you can check against the drawing.',
     outcomes: [
@@ -289,8 +310,8 @@ export const landingPages = Object.freeze({
     lede: 'Bring drawing versions into one desktop review workflow, inspect their differences, and mark the areas that need a decision, RFI, or handoff note.',
     qualifier: 'Built for the review that follows an addendum or revised issue: compare the two sheets, then record the decision, RFI, or coordination note on the drawing.',
     ...responsiveScreenshot(shotRevisionCompare768, shotRevisionCompare1536),
-    imageWidth: 1710,
-    imageHeight: 1073,
+    imageWidth: 1920,
+    imageHeight: 1050,
     imageAlt: 'PolyPDF comparison result showing four editable purple revision clouds and four matching rows in the Markup Table',
     audience: 'For architects, engineers, contractors, and owners reviewing addenda, coordination updates, redlines, and issued drawing revisions.',
     proofPoints: [
@@ -300,11 +321,12 @@ export const landingPages = Object.freeze({
     ],
     problemTitle: 'A detected change still needs project context.',
     problemCopy: 'A comparison can show that pixels differ, but the reviewer decides whether the change affects scope, constructability, pricing, or coordination. PolyPDF pairs visual comparison with markup tools so the next action can be recorded on the drawing.',
+    workflowNote: 'The video demonstrates Overlay Pages. Use the steps below for Compare Documents, which produces a separate review file.',
     workflow: [
-      ['Confirm the two source sheets', 'Check sheet number, revision, page size, orientation, and scale before treating visual differences as design changes.'],
-      ['Run the drawing comparison', 'Use the current and prior PDFs to surface regions that differ and focus the review on likely revision areas.'],
-      ['Inspect each meaningful change', 'Distinguish actual design revisions from title-block updates, raster noise, shifted scans, or alignment differences.'],
-      ['Mark the required response', 'Add a revision cloud, callout, note, or stamp where the team needs clarification, pricing, coordination, or acknowledgement.']
+      ['Confirm the two source sheets', 'Open revision A of A-401. Check the sheet number, page size, orientation and scale against revision B.'],
+      ['Run the drawing comparison', 'Choose Document → Compare Documents. Check Current File, choose Browse under Revised File and select revision B. Choose Compare and wait for the result to open in a new tab.'],
+      ['Inspect each marked region', 'Show the Markup Table. On the A-401 example, select each of the four cloud rows and inspect the page. Check the title-block change separately from the plan changes.', stepScreenshot(shotRevisionCompare768, shotRevisionCompare1536, 'Comparison of A-401 revisions with four violet clouds and four rows in the Markup Table')],
+      ['Record the required response', 'Add comments to the clouds that need clarification. Save the comparison under a new name and open it again to check the comments.']
     ],
     outcomeTitle: 'Move from “something changed” to a reviewable action.',
     outcomes: [

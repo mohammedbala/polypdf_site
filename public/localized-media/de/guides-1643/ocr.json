@@ -1,0 +1,47 @@
+{
+  "locale": "de-DE",
+  "platform": "macOS",
+  "status": "passed",
+  "build": {
+    "schemaVersion": 1,
+    "recipe": "desktop-performance-source-v2",
+    "sourceSha256": "cd2693af846011dffc0a0c4514f8b7251957053cef1527c0c451889f4ffe04f8",
+    "productDigest": "e7af2cc440b1106e38f3ded8d23310d208791701d27abdc5e77ed1f73e0cf26f",
+    "buildReceiptKey": null,
+    "version": "1.6.43",
+    "bundleSetSha256": "b61358286b218a3ad2c4d5c074f3e605894a06651f1f67c454a89bbfe9de033d"
+  },
+  "scope": "Current interface and visible results. Previously saved samples retain their own original validation records.",
+  "captures": {
+    "ocr-before": {
+      "action": "Search for MEHRZWECKRAUM before OCR.",
+      "fixture": "bestandsplaene-a101-c101.pdf",
+      "fixtureSha256": "1ff545884111c602bc82966867f1015257afee466f690491f33d500cff875687",
+      "capturedAt": "2026-12-21T14:14:49.881Z",
+      "path": "/localized-media/de/guides-1643/ocr-before.png",
+      "sha256": "a207e5e015262a9633bb6b34aa0a67f1d466ed8769daee68c179a634c4facb04",
+      "width": 1920,
+      "height": 1050
+    },
+    "ocr-complete": {
+      "action": "Run OCR on the two image-only plans and wait for completion.",
+      "fixture": "bestandsplaene-a101-c101.pdf",
+      "fixtureSha256": "1ff545884111c602bc82966867f1015257afee466f690491f33d500cff875687",
+      "capturedAt": "2026-12-21T14:14:58.002Z",
+      "path": "/localized-media/de/guides-1643/ocr-complete.png",
+      "sha256": "53b27e34950fa7790863925bff6c8835ee379c7460342edb3b2514e918ee9a61",
+      "width": 1920,
+      "height": 1050
+    },
+    "ocr-search": {
+      "action": "Open the previously saved German result and repeat the search in the current app.",
+      "fixture": "bestandsplaene-durchsuchbar.pdf",
+      "fixtureSha256": "4f15e296964326a43de7550d4ff17d7f014457ed3f39359b95dcdb4ad673dae4",
+      "capturedAt": "2026-12-21T14:15:09.415Z",
+      "path": "/localized-media/de/guides-1643/ocr-search.png",
+      "sha256": "25ebb954edcf35ea2d5da3657e3eb6cedd99c6092bad3377eccf67e6a293ccf8",
+      "width": 1920,
+      "height": 1050
+    }
+  }
+}

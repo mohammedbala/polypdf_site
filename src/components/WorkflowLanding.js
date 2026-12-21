@@ -150,7 +150,7 @@ const WorkflowLanding = ({ page, children }) => {
                   <span className="workflow-step-number">0{index + 1}</span>
                   <h3>{title}</h3>
                   <p>{description}</p>
-                  {image && <a className="workflow-step-image-link" href={image.src}><img className="workflow-step-image" src={image.src} srcSet={image.srcSet} sizes="(max-width: 900px) 100vw, 1100px" alt={image.alt} width="1536" height="936" loading="lazy" /></a>}
+                  {image && <a className="workflow-step-image-link" href={image.src}><img className="workflow-step-image" src={image.src} srcSet={image.srcSet} sizes="(max-width: 900px) 100vw, 1100px" alt={image.alt} width="1536" height="840" loading="lazy" /></a>}
                 </Reveal>
               ))}
             </ol>

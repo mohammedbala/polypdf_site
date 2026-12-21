@@ -1,9 +1,10 @@
 import { guidePosts } from './index';
+import { blogPosts } from '../../lib/blogPosts';
 
 const valuesAreUnique = (values) => new Set(values.map((value) => value.toLowerCase())).size === values.length;
 
-test('publishes one deliberate set of exactly fourteen distinct guides', () => {
-  expect(guidePosts).toHaveLength(14);
+test('publishes one deliberate set of exactly fifteen distinct guides', () => {
+  expect(guidePosts).toHaveLength(15);
   expect(valuesAreUnique(guidePosts.map(({ slug }) => slug))).toBe(true);
   expect(valuesAreUnique(guidePosts.map(({ title }) => title))).toBe(true);
   // The first keyword is the guide's primary search/answer intent rather than a hidden second list.
@@ -51,12 +52,54 @@ test('high-risk product limits stay explicit in the public guides', () => {
   expect(redaction).toContain('does not generalize to every PDF structure');
   expect(redaction).toContain('the black area is never the check');
   expect(redaction).toContain('direct FileAttachment annotation and its embedded payload survived');
-  expect(redaction).toContain('new PolyPDF /Producer and /ModDate');
-  expect(issuedSet).toContain('No user-facing cross-file Batch Process is exposed in build 23');
+  expect(redaction).toContain('zero of the nine original metadata entries');
+  expect(redaction).toContain('58-byte page attachment');
+  expect(issuedSet).toContain('ISSUED-IFC-0105');
+  expect(issuedSet).toContain('start at 106');
   expect(issuedSet).toContain('10 automated checks');
   expect(takeoff).toContain('12 committed Supply diffuser counts');
   expect(takeoff).toContain('depends on your drawing, its calibration, and the boundary you choose to trace');
   expect(takeoff).toContain('not a professional estimate or bid');
   expect(area).toContain('does not prove that every connecting edge stays inside');
   expect(form).toContain('restricted safe subset');
+});
+
+test('the blueprint exercise keeps its paired plans, revision check and quantity handoff together', () => {
+  const guide = guidePosts.find(({ slug }) => slug === 'how-to-read-blueprints');
+  const blocks = guide.sections.flatMap(section => section.body);
+  const links = blocks.filter(block => block.kind === 'link').map(block => block.href);
+  expect(links).toEqual(expect.arrayContaining([
+    '/samples/construction/02-Architectural-Revision-A.pdf',
+    '/samples/construction/10-Interiors-Finishes-and-Millwork.pdf',
+    '/samples/construction/03-Architectural-Revision-B.pdf',
+    '/blog/quantity-takeoff/'
+  ]));
+  expect(blocks.find(block => block.kind === 'formula').formula).toBe('288 + 288 = 576 sq ft');
+  const revision = blocks.find(block => block.caption === 'Answer key for the north rooms');
+  expect(revision.rows.map(row => row[3])).toEqual(['+144 sq ft', '−144 sq ft']);
+});
+
+test('current guides use full desktop captures and keep the separate test cases straight', () => {
+  const current = blogPosts.filter(({ slug }) => !slug.startsWith('polypdf-1-'));
+  expect(current).toHaveLength(17);
+  current.forEach((guide) => {
+    expect(guide).toMatchObject({
+      productVersion: 'PolyPDF 1.6.43',
+      platforms: 'macOS',
+      lastVerified: '2026-12-21',
+      dateModified: '2026-12-21',
+      heroImage: { width: 1920, height: 1050 }
+    });
+    expect(guide.releaseReviewed).toBeUndefined();
+  });
+  const body = (slug) => JSON.stringify(current.find(entry => entry.slug === slug));
+  expect(body('count-pdf-symbols')).toContain('13 matches — 12 selected');
+  expect(body('count-pdf-symbols')).toContain('COUNT(12)');
+  expect(body('create-interactive-pdf-stamps')).toContain('180 × 84 pt');
+  expect(body('create-fillable-pdf-form')).toContain('Run PDF Scripts');
+  expect(body('ocr-scanned-pdf-drawings')).toContain('five results for SURFACE');
+  expect(body('measure-pdf-area-cutouts-depth')).toContain('43,202.498 cu ft');
+  expect(body('digital-signature-vs-visual-signature-vs-seal')).toContain('Recipient trust is Untrusted');
+  expect(body('how-to-use-polypdf-collaboration-beta')).toContain('Choose .polypdfinvite');
+  expect(body('how-to-use-polypdf-collaboration-beta')).not.toContain('bootstrapToken');
 });

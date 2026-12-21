@@ -1,0 +1,47 @@
+{
+  "locale": "de-DE",
+  "platform": "macOS",
+  "status": "passed",
+  "build": {
+    "schemaVersion": 1,
+    "recipe": "desktop-performance-source-v2",
+    "sourceSha256": "cd2693af846011dffc0a0c4514f8b7251957053cef1527c0c451889f4ffe04f8",
+    "productDigest": "e7af2cc440b1106e38f3ded8d23310d208791701d27abdc5e77ed1f73e0cf26f",
+    "buildReceiptKey": null,
+    "version": "1.6.43",
+    "bundleSetSha256": "b61358286b218a3ad2c4d5c074f3e605894a06651f1f67c454a89bbfe9de033d"
+  },
+  "scope": "Current interface and visible results. Previously saved samples retain their own original validation records.",
+  "captures": {
+    "calibration-start": {
+      "action": "massstab-nicht-gesetzt",
+      "capturedAt": "2026-12-21",
+      "viewportEmulation": true,
+      "fixtureSha256": "2225016bafc5c55964a7bdd1e51b4766a80281675f6f2c86f93287c833f4bd60",
+      "path": "/localized-media/de/guides-1643/calibration-start.png",
+      "sha256": "6194867392a93b83acb2d734b9f53aed120093d8c8631e88d57d771d216e8206",
+      "width": 1710,
+      "height": 1073
+    },
+    "calibration-line": {
+      "action": "bekannte-strecke",
+      "capturedAt": "2026-12-21",
+      "viewportEmulation": true,
+      "fixtureSha256": "2225016bafc5c55964a7bdd1e51b4766a80281675f6f2c86f93287c833f4bd60",
+      "path": "/localized-media/de/guides-1643/calibration-line.png",
+      "sha256": "185d1b5b0328421cba76f793ead160c402fb28cf68e3f1b24b223ee40a9f3a80",
+      "width": 1710,
+      "height": 1073
+    },
+    "calibration-check": {
+      "action": "unabhaengige-hoehenpruefung",
+      "capturedAt": "2026-12-21",
+      "viewportEmulation": true,
+      "fixtureSha256": "2225016bafc5c55964a7bdd1e51b4766a80281675f6f2c86f93287c833f4bd60",
+      "path": "/localized-media/de/guides-1643/calibration-check.png",
+      "sha256": "72aef8e27f489d5eca9fcba9bfd091932f90395f572ab49e15aa2873650642d3",
+      "width": 1710,
+      "height": 1073
+    }
+  }
+}

@@ -1,3 +1,4 @@
+import howToReadBlueprints from './how-to-read-blueprints';
 import quantityTakeoff from './quantity-takeoff';
 import createInteractivePdfStamps from './create-interactive-pdf-stamps';
 import calibratePdfDrawingScale from './calibrate-pdf-drawing-scale';
@@ -16,6 +17,7 @@ import whyPdfMeasurementsAreWrong from './why-pdf-measurements-are-wrong';
 // Keep the editorial set explicit. The build and tests treat this registry as the one source of
 // truth for guide routes, discovery files, structured data, related-guide links, and the blog list.
 export const guidePosts = Object.freeze([
+  howToReadBlueprints,
   quantityTakeoff,
   createInteractivePdfStamps,
   calibratePdfDrawingScale,

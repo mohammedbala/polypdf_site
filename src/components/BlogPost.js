@@ -115,7 +115,7 @@ export const ResponsiveBlogImage = ({
       tabIndex="0"
       style={{ '--blog-image-pan-width': `${panWidth}px` }}
     >
-      {picture}
+      <a className="blog-image-original" href={image.src}>{picture}</a>
     </div>
   );
 };
@@ -375,6 +375,18 @@ const BlogPost = () => {
               {entry.slug === 'calibrate-pdf-drawing-scale' && <p><a href="#practice-calibration">Try the downloadable calibration exercise</a></p>}
               {entry.slug === 'create-fillable-pdf-form' && <p><a href="#practice-form">Download a fillable practice form</a></p>}
               {heroImage && renderFigure(heroImage, 'hero-image', true)}
+              {entry.practiceFiles?.length > 0 && (
+                <div className="blog-practice-files" data-guide-files>
+                  <strong>Practice files</strong>
+                  <ul>
+                    {entry.practiceFiles.map((file) => (
+                      <li key={file}>
+                        <a href={`/samples/guides/${file}`} download translate="no">{file}</a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
               {entry.lede && <p className="legal-subtitle blog-lede">{entry.lede}</p>}
               {entry.author && <p className="blog-byline">By {entry.author}</p>}
 
@@ -410,12 +422,12 @@ const BlogPost = () => {
 
             {constructionExampleForGuide[entry.slug] && <>
               <ConstructionExample kind={constructionExampleForGuide[entry.slug]} context="guide" />
-              <p className="construction-example-history">The exercise above uses the Willow Creek library. Earlier walkthrough screenshots and saved examples below retain their original drawings, versions, and quantities.</p>
+              <p className="construction-example-history">The Willow Creek exercise uses separate files. Check the sheet number before comparing quantities with the walkthrough.</p>
             </>}
             {entry.slug === 'calibrate-pdf-drawing-scale' && <CalibrationPractice />}
             {entry.slug === 'measure-pdf-area-cutouts-depth' && <AreaPractice />}
-            {entry.slug === 'count-pdf-symbols' && <section className="growth-file-panel"><h2>Practice a count with known reference quantities</h2><p>The separate E-101 drawing contains 8 Type A fixtures and 4 Type B fixtures. Its source counts are reference quantities, not verified automatic results; the screenshots in this guide use different demo sheets. The Symbol Search exercise requires Pro.</p><Link to="/visual-search-pdf-count/#check-symbol-count">Get the drawing and review the fixture counts →</Link></section>}
-            {['quantity-takeoff','pdf-takeoff-worked-example','why-pdf-measurements-are-wrong'].includes(entry.slug) && <section className="growth-file-panel"><h2>Try calibration on the practice drawing</h2><p>The separate F-101 exercise provides labeled dimensions, reference quantities, and two independent scale checks before a net-area measurement. Its drawing and scale differ from the historical screenshots in this guide.</p><Link to="/blog/calibrate-pdf-drawing-scale/#practice-calibration">Get the drawing and follow the three-measurement exercise</Link></section>}
+            {entry.slug === 'count-pdf-symbols' && <section className="growth-file-panel"><h2>Practice a count with known reference quantities</h2><p>The separate E-101 drawing contains 8 Type A fixtures and 4 Type B fixtures. Its source counts are reference quantities, not verified automatic results; the illustrated count uses M-201. The Symbol Search exercise requires Pro.</p><Link to="/visual-search-pdf-count/#check-symbol-count">Get the drawing and review the fixture counts →</Link></section>}
+            {['pdf-takeoff-worked-example','why-pdf-measurements-are-wrong'].includes(entry.slug) && <section className="growth-file-panel"><h2>Try calibration on the practice drawing</h2><p>The separate F-101 exercise provides labeled dimensions, reference quantities, and two independent scale checks before a net-area measurement. Its drawing and scale differ from the example above.</p><Link to="/blog/calibrate-pdf-drawing-scale/#practice-calibration">Get the drawing and follow the three-measurement exercise</Link></section>}
             {entry.slug === 'create-fillable-pdf-form' && <FormPractice />}
             <div className="legal-sections">
               {(entry.sections || []).map((section, index) => (

@@ -2,7 +2,7 @@
   "locale": "fr-FR",
   "region": "FR",
   "project": "Maison de quartier des Tilleuls",
-  "date": "12/11/2026",
+  "date": "21/12/2026",
   "labels": {
     "edition": "Exercices pour la France",
     "files": "Fichiers de l’exercice",
@@ -14,7 +14,7 @@
     "download": "Télécharger PolyPDF",
     "mac": "Mac",
     "windows": "Windows",
-    "evidence": "Interface réelle de PolyPDF 1.6.32, build 114, sur Mac. Les captures montrent l’étape indiquée ; les valeurs de référence viennent des dessins d’exercice.",
+    "evidence": "Captures de PolyPDF 1.6.43 sur Mac. Les valeurs de référence proviennent des plans de l’exercice.",
     "scope": "Projet fictif. Plans en mètres, détails en millimètres et dates au format JJ/MM/AAAA. Ces documents servent à apprendre les outils ; ils ne constituent pas un dossier d’exécution.",
     "source": "Ouvrir le dessin",
     "practice": "Formulaire A4 à remplir",
@@ -54,15 +54,15 @@
       ],
       "steps": [
         "Étalonnez A101 avec la barre de 5,00 m et contrôlez une seconde cote avant de tracer une surface.",
-        "Choisissez l’outil Surface. Pointez les quatre angles extérieurs et terminez le polygone par un double-clic.",
+        "Activez l’accrochage aux extrémités. Avec l’outil de surface, cliquez sur les quatre angles extérieurs puis à nouveau sur le premier pour fermer le contour.",
         "Sélectionnez la surface et contrôlez son contour. Ne confondez pas l’emprise extérieure avec la surface utile intérieure.",
-        "Ajoutez une découpe correspondant au local WC 1, repère 107. Vérifiez que la zone est retranchée de la bonne surface.",
+        "Pour la surface nette, retracez le périmètre en contournant les WC 1 (107) qui touchent le bord extérieur. Ne déduisez pas ces 18 m² une seconde fois.",
         "Renseignez une profondeur de 120 mm, soit 0,12 m, dans les propriétés de la surface.",
         "Consultez les mesures et exportez le relevé. Gardez séparées la surface brute, la découpe, la surface nette et la profondeur."
       ],
       "check": "Références géométriques : 360,00 − 18,00 = 342,00 m² nets ; 342,00 × 0,12 = 41,04 m³. Les pertes et règles de métré du projet se traitent séparément.",
       "pitfall": "La capture montre un tracé manuel et son volume brut. Ce n’est pas le résultat net de l’exercice. Corrigez un écart de tracé ou d’étalonnage avant d’utiliser une quantité.",
-      "caption": "Surface tracée manuellement et profondeur de 120 mm dans l’interface française.",
+      "caption": "Avant déduction du local 107, le contour de la feuille A101 mesure 360,00 m². Une épaisseur de 120 mm donne un volume brut de 43,20 m³.",
       "description": "Mesurez une surface nette et calculez un volume dans PolyPDF. Plan français à télécharger, déduction d’un local et contrôle séparé des valeurs de référence."
     },
     {
@@ -74,16 +74,16 @@
       ],
       "steps": [
         "Ouvrez le PDF 05, page M101. Repérez une bouche de soufflage et la légende située à droite.",
-        "Dans la recherche, choisissez la recherche de symboles et délimitez un symbole propre, sans son repère ni les traits voisins.",
-        "Limitez la recherche à la première page et lancez-la. La recherche de symboles nécessite Pro.",
+        "Ouvrez Recherche › Symbole avec PolyPDF Pro. Limitez la recherche à la page actuelle, saisissez Diffuseurs et gardez une confiance de 84 %.",
+        "Encadrez la bouche en haut à gauche sans son repère. La recherche commence quand vous relâchez le bouton.",
         "Examinez chaque proposition. Écartez le symbole de légende et toute détection portant sur un autre équipement.",
         "Transformez les correspondances retenues en marqueurs de comptage ; ajoutez manuellement un symbole manqué après contrôle visuel.",
         "Nommez la série, vérifiez les marqueurs sur le dessin et exportez le tableau avec la feuille et l’indice."
       ],
       "check": "16 bouches de soufflage dans le plan. La légende en ajoute une : 17 symboles dessinés ne signifient donc pas 17 équipements à poser.",
-      "pitfall": "Le nombre de correspondances brutes dépend du cadrage et des réglages. Ne publiez pas ce nombre avant d’avoir examiné chaque résultat. Contrôle du 12/11/2026 sur Mac, build 114 : la sélection d’un échantillon par partage d’écran a renvoyé « Invalid PDF tile render request ». La capture conserve ce message ; aucun comptage automatique n’est validé par ce contrôle. Si ce message apparaît, arrêtez la recherche et comptez les 16 symboles du plan manuellement ; n’utilisez pas un résultat incomplet.",
-      "caption": "Recherche de symboles en français sur M101 : message d’erreur rencontré pendant le contrôle par partage d’écran. La quantité de référence doit être vérifiée manuellement.",
-      "description": "Comptez les symboles d’un plan PDF sans inclure la légende. Exercice de ventilation français, comptage manuel et limites observées de la recherche de symboles."
+      "pitfall": "Une correspondance peut venir de la légende ou d’un autre équipement. Vérifiez les deux rangées du plan, avec huit bouches par rangée.",
+      "caption": "M101 présente 18 correspondances dont 16 sélectionnées. Vérifiez leur emplacement avant de choisir Compter 16.",
+      "description": "Recherchez les symboles sur M101 et vérifiez les 16 bouches de soufflage en excluant la légende."
     },
     {
       "id": "compare",
@@ -103,7 +103,7 @@
       ],
       "check": "Trois changements géométriques sont annoncés : cloison 103/104 déplacée de 1,50 m ; porte 104 déplacée de 0,75 m vers l’est ; fenêtre de 1,50 m ajoutée en façade sud.",
       "pitfall": "Le nombre de nuages n’est pas un nombre contractuel de modifications. Des zones proches peuvent être regroupées et le cartouche peut aussi être signalé.",
-      "caption": "Choix des fichiers et des pages pour une comparaison en français.",
+      "caption": "La révision A est le fichier de départ. Choisissez le PDF 03 comme fichier révisé pour comparer A et B.",
       "description": "Comparez deux révisions d’un plan PDF dans PolyPDF. Téléchargez les indices A et B du projet français et contrôlez les changements feuille par feuille."
     },
     {
@@ -123,7 +123,7 @@
       ],
       "check": "Retrouvez les trois notes initiales, les quatre calques et chaque annotation ajoutée. Un export doit conserver le lien logique entre remarque, feuille, responsable et suite à donner.",
       "pitfall": "Les noms des calques viennent du PDF ; ils peuvent différer des intitulés des outils. Évitez de remplacer une observation précise par un simple statut.",
-      "caption": "Tableau des annotations en français, illustré ici avec les nuages de comparaison du plan A101. L’exercice ci-dessous utilise la feuille de synthèse X101.",
+      "caption": "Sur X101, le nuage repère la traversée de la gaine de la note 01. Le tableau contient les trois notes et le nuage.",
       "description": "Organisez les annotations d’un plan PDF pour suivre les remarques de chantier. Exercice français avec calques, responsables et contrôle du tableau des annotations."
     },
     {
@@ -183,9 +183,9 @@
         "02"
       ],
       "steps": [
-        "Ouvrez Outils > Tampons > Créer un tampon interactif.",
-        "Nommez le modèle et réglez ses dimensions en points PDF. Cette taille correspond au tampon sur la page, pas à l’échelle du bâtiment.",
-        "Ajoutez une étiquette de revue et un champ texte Responsable. Activez la demande lors du placement et rendez ce champ obligatoire.",
+        "Ouvrez la flèche à côté de l’outil Tampon et choisissez la création d’un tampon interactif.",
+        "Nommez le tampon et réglez le canevas sur 180 × 84 points PDF.",
+        "Ajoutez le texte fixe VÉRIFIÉ et un champ Responsable. Activez la demande lors du placement et rendez ce champ obligatoire.",
         "Ajoutez un champ de date, vérifiez sa source de valeur et le format affiché.",
         "Alignez les éléments et prévisualisez le tampon. Conservez le modèle dans le jeu d’outils pour le réutiliser.",
         "Insérez-le sur une copie du plan, renseignez les valeurs demandées et vérifiez le tampon après enregistrement et réouverture."
@@ -205,13 +205,13 @@
       "steps": [
         "Repérez l’adresse fictive dans le cartouche et recherchez ses autres occurrences dans le document.",
         "Activez Caviarder et tracez une zone sur l’adresse de la copie. La confirmation apparaît dès que vous terminez le rectangle.",
-        "Vérifiez la zone avant de confirmer le caviardage ; annulez si elle est incorrecte. Un rectangle de dessin opaque ne supprime pas le contenu sous-jacent.",
+        "Vérifiez la zone avant de confirmer. Annulez si elle déborde. Un rectangle opaque peut masquer le texte sans le supprimer.",
         "Ouvrez Document > Assainir le document. Examinez les catégories proposées, notamment les métadonnées et pièces jointes.",
         "Enregistrez un nouveau fichier de diffusion, fermez-le et rouvrez-le.",
         "Contrôlez visuellement les zones et recherchez le texte retiré. Vérifiez aussi les commentaires, pièces jointes et propriétés avant de transmettre."
       ],
       "check": "L’adresse visée doit être absente de la recherche et de la sélection de texte dans la copie finale, avec une apparence de page cohérente.",
-      "pitfall": "Le contrôle d’un exercice ne garantit pas le nettoyage de tous les PDF. Examinez les données réellement présentes et les éléments conservés par les options choisies.",
+      "pitfall": "Une pièce jointe à une page peut subsister même si le panneau indique zéro. Inspectez les objets du PDF enregistré.",
       "caption": "Options d’assainissement dans l’interface française.",
       "description": "Caviardez du texte pris en charge et contrôlez une copie PDF dans PolyPDF. Exercice français, recherche après enregistrement et limites à connaître."
     }

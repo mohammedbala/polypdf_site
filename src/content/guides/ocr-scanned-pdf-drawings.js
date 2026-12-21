@@ -1,6 +1,6 @@
-import ocrCompleteScreenshot from '../../assets/screenshots/ocr-uss-akron-complete-v1-4-light-web.png';
-import ocrNoTextBeforeScreenshot from '../../assets/screenshots/ocr-uss-akron-no-text-before-v1-4-light-web.png';
-import ocrSearchHitScreenshot from '../../assets/screenshots/ocr-uss-akron-search-hit-v1-4-light-web.png';
+import ocrCompleteScreenshot from '../../assets/screenshots/guide-ocr-complete-1643.png';
+import ocrNoTextBeforeScreenshot from '../../assets/screenshots/guide-ocr-before-1643.png';
+import ocrSearchHitScreenshot from '../../assets/screenshots/guide-ocr-search-1643.png';
 
 const sourceProvenance =
   'The scan is a public-domain NACA report on the U.S.S. Akron from NASA’s technical reports server.';
@@ -13,14 +13,14 @@ const noTextBeforeCaption =
 const ocrCompleteCaption =
   'The whole-document run has reached “OCR complete” at 100%, while the dialog title still reads “OCR in Progress.” Completion means the run finished, not that every character came through correctly.';
 const searchHitCaption =
-  'Searching SURFACE in the saved, reopened PDF returns three results and highlights the selected one in yellow on the drawing. The recognized text is saved into the PDF, so the search still works after closing and reopening the file.';
+  'The reopened PDF has five results for SURFACE. The second is selected. Search also matches longer words such as “surfaces”, so read each hit on the scan.';
 
 const post = {
   slug: 'ocr-scanned-pdf-drawings',
   title: 'How to OCR Scanned PDF Drawings',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-10-17',
+  dateModified: '2026-12-21',
   author: 'The PolyPDF team',
   readingTime: '8 min read',
   tag: 'Search & OCR',
@@ -32,17 +32,19 @@ const post = {
   lede:
     'OCR can turn a flat scan into a document you can search, but it does not turn uncertain pixels into authoritative text. The useful workflow is recognition, targeted testing, and manual verification of anything consequential.',
   quickAnswer:
-    'To OCR a scanned PDF drawing in PolyPDF 1.5, save a working copy, choose Document › OCR, and let the whole-document recognition run finish. PolyPDF uses local OCR, adds a best-effort searchable layer where supported, and analyzes AEC structure such as schedules, title blocks, drawing labels, and dimensions. Export recognized tables from File › Export › Excel Workbook (Tables + Text)… while that OCR session is still open. Reopen the saved PDF, search representative terms, and visually verify every critical value.',
-  lastVerified: '2026-09-03',
-  productVersion: 'PolyPDF 1.5.0 (build 22); screenshots from 1.4.0 (build 17)',
-  platforms: 'macOS and Windows',
+    'To OCR a scanned PDF drawing in PolyPDF, save a working copy, choose Document › OCR, and let the whole-document recognition run finish. PolyPDF uses local OCR, adds a best-effort searchable layer where supported, and analyzes AEC structure such as schedules, title blocks, drawing labels, and dimensions. Export recognized tables from File › Export › Excel Workbook (Tables + Text)… while that OCR session is still open. Reopen the saved PDF, search representative terms, and visually verify every critical value.',
+  lastVerified: '2026-12-21',
+  productVersion: 'PolyPDF 1.6.43',
+  imageCacheToken: 'guides-20261221',
+  platforms: 'macOS',
+  practiceFiles: ['nasa-akron-page-6-image-only.pdf'],
   heroImage: {
     src: ocrSearchHitScreenshot,
-    alt: 'PolyPDF search panel showing three SURFACE results and a selected highlight on the U.S.S. Akron engineering scan after OCR',
+    alt: 'PolyPDF search panel showing five SURFACE results and a selected highlight on the U.S.S. Akron engineering scan after OCR',
     caption: searchHitCaption,
     provenance: screenshotProvenance,
-    width: 1710,
-    height: 1073
+    width: 1920,
+    height: 1050
   },
   keywords: [
     'OCR scanned PDF drawings',
@@ -67,8 +69,8 @@ const post = {
           alt: 'PolyPDF search panel showing No matches for SURFACE before OCR on an image-only U.S.S. Akron engineering scan',
           caption: noTextBeforeCaption,
           provenance: screenshotProvenance,
-          width: 1710,
-          height: 1073
+          width: 1920,
+          height: 1050
         },
         {
           kind: 'table',
@@ -110,8 +112,8 @@ const post = {
           alt: 'PolyPDF OCR dialog showing OCR complete at 100 percent over the U.S.S. Akron engineering scan',
           caption: ocrCompleteCaption,
           provenance: screenshotProvenance,
-          width: 1710,
-          height: 1073
+          width: 1920,
+          height: 1050
         }
       ]
     },
@@ -122,7 +124,7 @@ const post = {
         {
           kind: 'p',
           text:
-            'Since PolyPDF 1.4.4, OCR also builds a current-session model of likely schedules, title-block fields, drawing and detail labels, dimensions, regions, rows, and cells. This is useful for review and spreadsheet handoff, but it is still inferred from page pixels and selectable text—not an authoritative schedule database.'
+            'OCR also builds a current-session model of likely schedules, title-block fields, drawing and detail labels, dimensions, regions, rows, and cells. This is useful for review and spreadsheet handoff, but it is still inferred from page pixels and selectable text—not an authoritative schedule database.'
         },
         {
           kind: 'table',
@@ -192,11 +194,11 @@ const post = {
         {
           kind: 'figure',
           src: ocrSearchHitScreenshot,
-          alt: 'Reopened searchable U.S.S. Akron scan in PolyPDF with three SURFACE results and a selected on-page highlight',
+          alt: 'Reopened searchable U.S.S. Akron scan in PolyPDF with five SURFACE results and a selected on-page highlight',
           caption: searchHitCaption,
           provenance: screenshotProvenance,
-          width: 1710,
-          height: 1073
+          width: 1920,
+          height: 1050
         }
       ]
     },
@@ -207,7 +209,7 @@ const post = {
         {
           kind: 'p',
           text:
-            'The NACA page shown here is a raster scan with no extractable text before OCR: searching SURFACE returns “No matches.” After the whole-document run finished, we saved the result, quit PolyPDF, reopened the saved PDF, and repeated the same search. PolyPDF returned three results and selected one “Surface of ship” occurrence on the drawing.'
+            'Before OCR, SURFACE returned “No matches”. After Document › OCR finished, we saved and reopened the file. The same search returned five matches on page 1.'
         },
         {
           kind: 'p',
@@ -285,9 +287,9 @@ const post = {
       url: 'https://learn.microsoft.com/en-us/uwp/api/windows.media.ocr'
     },
     {
-      label: 'PolyPDF 1.5: local AEC OCR and table export',
+      label: 'PolyPDF OCR and Excel export',
       note:
-        'AEC structure and Excel export were introduced in 1.4.4. The embedded searchable layer covers Latin, Greek, and Cyrillic scripts, and language availability depends on the computer’s operating system and installed support.'
+        'The embedded searchable layer covers Latin, Greek, and Cyrillic scripts, and language availability depends on the computer’s operating system and installed support.'
     }
   ],
   cta: {

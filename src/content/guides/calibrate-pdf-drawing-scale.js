@@ -1,13 +1,13 @@
-import calibratedVerificationScreenshot from '../../assets/screenshots/calibration-verified-second-span-v1-4-dark-web.png';
-import knownDistanceDialogScreenshot from '../../assets/screenshots/calibration-known-distance-dialog-v1-4-dark-web.png';
-import uncalibratedScreenshot from '../../assets/screenshots/calibration-uncalibrated-v1-4-dark-web.png';
+import calibratedVerificationScreenshot from '../../assets/screenshots/guide-calibration-check-1643.png';
+import knownDistanceDialogScreenshot from '../../assets/screenshots/guide-calibration-line-1643.png';
+import uncalibratedScreenshot from '../../assets/screenshots/guide-calibration-start-1643.png';
 
 const post = {
   slug: 'calibrate-pdf-drawing-scale',
   title: 'How to Calibrate a PDF Drawing Scale',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-10-17',
+  dateModified: '2026-12-21',
   author: 'The PolyPDF team',
   readingTime: '8 min read',
   tag: 'Measure & Takeoff',
@@ -20,17 +20,19 @@ const post = {
     'A trustworthy takeoff starts with one page-specific scale and an independent check. PolyPDF lets you apply the scale printed in a title block or draw over a known dimension when the sheet does not state one.',
   quickAnswer:
     'To calibrate a PDF drawing, open the page in PolyPDF, choose Measurements › Scale, and either apply the scale notation printed on the sheet or choose Calibrate by Drawing Line. For line calibration, snap the two endpoints to a known span, enter its real-world length, and then measure a different labeled span. Do not begin takeoff until that second value agrees within the tolerance your work requires.',
-  lastVerified: '2026-09-03',
-  productVersion: 'PolyPDF 1.5.0 (build 22); screenshots from 1.4.0 (build 17)',
-  platforms: 'macOS and Windows',
+  lastVerified: '2026-12-21',
+  productVersion: 'PolyPDF 1.6.43',
+  imageCacheToken: 'guides-20261221',
+  platforms: 'macOS',
+  practiceFiles: ['measurement-diagnostics.pdf'],
   heroImage: {
     src: calibratedVerificationScreenshot,
     alt: 'PolyPDF dark-mode window showing an 18 PDF point per foot calibration and selected 12-foot verification measurement',
     caption:
       'The Page Scale card reports 18 PDF pt per ft, and a second, independently drawn 216-point span reads 12′-0″ with its measurement style controls open.',
     provenance: 'The screenshots in this guide use a sample plan sheet.',
-    width: 1710,
-    height: 1073
+    width: 1920,
+    height: 1050
   },
   keywords: [
     'calibrate PDF drawing scale',
@@ -40,7 +42,7 @@ const post = {
     'construction drawing scale'
   ],
   sections: [
-    { icon: 'ruler', title: 'Metric dimensions in 1.5.1', body: [{ kind: 'p', text: "In PolyPDF 1.5.1, new metric dimensions default to millimetres. Existing documents retain their explicit display formats, and metric area and volume remain in square and cubic metres. Changing the displayed unit does not establish the page scale: verify a known dimension after any scale or unit change." }] },
+    { icon: 'ruler', title: 'Metric dimensions', body: [{ kind: 'p', text: "New metric dimensions default to millimetres. Existing documents retain their explicit display formats, and metric area and volume remain in square and cubic metres. Changing the displayed unit does not establish the page scale: verify a known dimension after any scale or unit change." }] },
     {
       icon: 'ruler',
       title: 'Pick the right calibration path',
@@ -55,7 +57,7 @@ const post = {
           items: [
             'Prefer a long, straight reference dimension. The same endpoint error is a smaller percentage of a long span than of a short one.',
             'Use a dimension whose value is explicitly printed on the drawing. Do not infer it from a door, grid, or object that only appears standard.',
-            'Zoom in and enable Snap to Content when the reference endpoints coincide with vector linework. PolyPDF reports when one or both calibration endpoints were not snapped.',
+            'Zoom in. If snapping is off, click the magnet in the bottom bar to enable Markup and Content. Right-click it to check the snap options.',
             'Calibrate the page you are actually measuring. PolyPDF stores page calibration per page rather than assuming every sheet in a set shares one scale.'
           ]
         },
@@ -65,8 +67,8 @@ const post = {
           alt: 'PolyPDF dark-mode window showing Scale not set beside printed 20-foot and 12-foot plan dimensions',
           caption:
             'Before calibration, the Page Scale card reads “Scale not set.” This sheet prints two references: a 20′-0″ horizontal span to calibrate from, and a separate 12′-0″ vertical span to check the result against.',
-          width: 1710,
-          height: 1073
+          width: 1920,
+          height: 1050
         }
       ]
     },
@@ -82,8 +84,8 @@ const post = {
             'Under “The sheet does not,” choose Calibrate by Drawing Line.',
             'Click or drag from the first known endpoint to the second. Use a horizontal or vertical span when possible because its endpoints are usually easier to identify.',
             'In Calibrate Page Scale, enter the real-world Known Distance. With the feet-and-inches format active, the bare value 20 is read as 20 feet.',
-            'Confirm the card says Calibrated and shows the captured ratio in PDF points per base unit.',
-            'Switch to a length measurement tool and measure a second labeled dimension that was not used for calibration.'
+            'Choose OK. On M-101, Page Scale should read Calibrated and show 18 PDF pt per ft.',
+            'Choose Linear Dimension and measure the left wall from top to bottom. It should read 12′-0″. If it does not, check the endpoints and units before tracing quantities.'
           ]
         },
         {
@@ -92,8 +94,8 @@ const post = {
           alt: 'PolyPDF Calibrate Page Scale dialog showing 360 captured PDF points and a known distance of 20 feet',
           caption:
             'After snapping across the printed 20′-0″ reference, PolyPDF reports “Captured 360 PDF points between snapped endpoints.” The Known Distance field contains 20, interpreted as feet in the active ft-in format.',
-          width: 1710,
-          height: 1073
+          width: 1920,
+          height: 1050
         },
         {
           kind: 'note',
@@ -167,7 +169,7 @@ const post = {
             'Check a second span far from the calibration line, and check both horizontal and vertical references when the file is a scan.',
             'If one direction agrees and the other does not, do not average the error into a single scale. Obtain a better source or limit the work to a documented local region and state the limitation.',
             'Do not use the displayed zoom percentage as drawing scale. Zoom changes the on-screen size, not the PDF-space geometry used by measurement.',
-            'Do not mix values from calibrated and uncalibrated pages. In PolyPDF 1.4.0, an uncalibrated page reports physical PDF points or square points rather than inventing a real-world scale.'
+            'Do not mix values from calibrated and uncalibrated pages. In PolyPDF, an uncalibrated page reports physical PDF points or square points rather than inventing a real-world scale.'
           ]
         }
       ]

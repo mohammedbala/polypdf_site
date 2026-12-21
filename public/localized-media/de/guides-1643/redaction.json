@@ -1,0 +1,87 @@
+{
+  "locale": "de-DE",
+  "platform": "macOS",
+  "status": "passed",
+  "build": {
+    "schemaVersion": 1,
+    "recipe": "desktop-performance-source-v2",
+    "sourceSha256": "cd2693af846011dffc0a0c4514f8b7251957053cef1527c0c451889f4ffe04f8",
+    "productDigest": "e7af2cc440b1106e38f3ded8d23310d208791701d27abdc5e77ed1f73e0cf26f",
+    "buildReceiptKey": null,
+    "version": "1.6.43",
+    "bundleSetSha256": "b61358286b218a3ad2c4d5c074f3e605894a06651f1f67c454a89bbfe9de033d"
+  },
+  "scope": "Current interface and visible results. Previously saved samples retain their own original validation records.",
+  "captures": {
+    "redact-search": {
+      "action": "Open the previously saved German result and repeat the search in the current app.",
+      "fixture": "pruefplan-geschwaerzt.pdf",
+      "fixtureSha256": "e563219a1c699167735260120e18c0cc2abd5233359a885472283101e3f85644",
+      "capturedAt": "2026-12-21T14:14:26.974Z",
+      "path": "/localized-media/de/guides-1643/redact-search.png",
+      "sha256": "e75a621b857632a2d66adf8e490c0e86166b4351f0f17bcfb59150cb3fda3909",
+      "width": 1920,
+      "height": 1050
+    },
+    "redact-start": {
+      "action": "Locate VORGANG-LINDE-742 on the A-101 exercise.",
+      "fixture": "pruefplan-schwaerzen.pdf",
+      "fixtureSha256": "31e37ad6f9db7f10db3f733a0cd5da2f47d1dc06865def5629ce785122a657d8",
+      "capturedAt": "2026-12-21T14:14:12.232Z",
+      "path": "/localized-media/de/guides-1643/redact-start.png",
+      "sha256": "62aeae2057b04690654bc2b736c600e45d36998f04f5ed9f9b72158fad889f2b",
+      "width": 1920,
+      "height": 1050
+    },
+    "redact-mark": {
+      "action": "Drag over the fictional case identifier, stopping before releasing the mouse.",
+      "fixture": "pruefplan-schwaerzen.pdf",
+      "fixtureSha256": "31e37ad6f9db7f10db3f733a0cd5da2f47d1dc06865def5629ce785122a657d8",
+      "capturedAt": "2026-12-21T14:15:27.132Z",
+      "path": "/localized-media/de/guides-1643/redact-mark.png",
+      "sha256": "792a996c887f4e20e6e86a41c357366c218c82a3833b5685ac8415301143a6c6",
+      "width": 1920,
+      "height": 1050
+    },
+    "redact-prompt": {
+      "action": "Check the redaction confirmation before applying.",
+      "fixture": "pruefplan-schwaerzen.pdf",
+      "fixtureSha256": "31e37ad6f9db7f10db3f733a0cd5da2f47d1dc06865def5629ce785122a657d8",
+      "capturedAt": "2026-12-21T14:14:14.831Z",
+      "path": "/localized-media/de/guides-1643/redact-prompt.png",
+      "sha256": "d0ca3360e12547fe430ba18b58c2c528d22f8c965278bc642f0e28a63a87b60c",
+      "width": 1920,
+      "height": 1050
+    },
+    "redact-result": {
+      "action": "Read the confirmation after removing the test identifier.",
+      "fixture": "pruefplan-schwaerzen.pdf",
+      "fixtureSha256": "31e37ad6f9db7f10db3f733a0cd5da2f47d1dc06865def5629ce785122a657d8",
+      "capturedAt": "2026-12-21T14:14:16.693Z",
+      "path": "/localized-media/de/guides-1643/redact-result.png",
+      "sha256": "31964d30e900a50626ed492b887fd8f004fef2c672b414b1fd047509d41a690a",
+      "width": 1920,
+      "height": 1050
+    },
+    "sanitize": {
+      "action": "Open the cleanup options on the separate German example.",
+      "fixture": "pruefplan-bereinigen.pdf",
+      "fixtureSha256": "c1fd5aa3f350db7d30d67667ecbfd857f7170b3e6d7145bfdcc1e14b3be80e89",
+      "capturedAt": "2026-12-21T14:14:37.163Z",
+      "path": "/localized-media/de/guides-1643/sanitize.png",
+      "sha256": "606093ddf7f4cd4a5af15d5a55b660e15e670b93e3be30ff4518d516b6b04e48",
+      "width": 1920,
+      "height": 1050
+    },
+    "sanitize-result": {
+      "action": "Inspect the summary of the cleanup pass.",
+      "fixture": "pruefplan-bereinigen.pdf",
+      "fixtureSha256": "c1fd5aa3f350db7d30d67667ecbfd857f7170b3e6d7145bfdcc1e14b3be80e89",
+      "capturedAt": "2026-12-21T14:14:39.405Z",
+      "path": "/localized-media/de/guides-1643/sanitize-result.png",
+      "sha256": "4026f72e6a8ac4643053caefbd5c7157c105600a161c0cd2eb1f5f1e9ff87dac",
+      "width": 1920,
+      "height": 1050
+    }
+  }
+}

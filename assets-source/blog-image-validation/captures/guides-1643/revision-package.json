@@ -1,0 +1,64 @@
+{
+  "action": "Choose New Revision Package. Enter a package name before choosing a location for the .polyset manifest.",
+  "fixture": "auto-area-review.pdf",
+  "fixtureSha256": "0df301f0a7c0dc0f050b1557a1d8067f5264b4d21cdf243fc70a3b79ba8a9990",
+  "capturePng": "revision-package.png",
+  "captureSha256": "d215a4d9b5fa4f02ba67e1bbca6722d0ebdb09d034131cff6a777742ad6ecded",
+  "capturedAt": "2026-12-21T14:28:53.943Z",
+  "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+  "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c",
+  "build": {
+    "schemaVersion": 1,
+    "recipe": "desktop-performance-source-v2",
+    "sourceSha256": "cd2693af846011dffc0a0c4514f8b7251957053cef1527c0c451889f4ffe04f8",
+    "productDigest": "e7af2cc440b1106e38f3ded8d23310d208791701d27abdc5e77ed1f73e0cf26f",
+    "buildReceiptKey": null,
+    "version": "1.6.43",
+    "bundleSetSha256": "b61358286b218a3ad2c4d5c074f3e605894a06651f1f67c454a89bbfe9de033d"
+  },
+  "platform": "macOS",
+  "geometry": {
+    "appTitle": "PolyPDF",
+    "windowSize": [
+      1920,
+      1050
+    ],
+    "viewport": [
+      1920,
+      1050
+    ],
+    "workArea": [
+      1920,
+      1050
+    ],
+    "devicePixelRatio": 1,
+    "chrome": 45,
+    "styleToolbar": [
+      0,
+      45,
+      1920,
+      36
+    ],
+    "styleControls": "NAME\nauto-area-review.pdf\nPAGES\n1\nADD PAGE",
+    "toolbar": [
+      0,
+      0,
+      1920,
+      45
+    ],
+    "dialog": "drawingSet",
+    "body": "has-document is-select-mode appearance-dark",
+    "visiblePage": [
+      395,
+      119,
+      1163,
+      899
+    ],
+    "annotations": [
+      [
+        "areaMeasurement",
+        "Area"
+      ]
+    ]
+  }
+}

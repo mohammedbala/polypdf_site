@@ -10,7 +10,7 @@ export default function CalibrationPractice() {
   return <section id="practice-calibration" className="calibration-practice" aria-labelledby="practice-calibration-title">
     <h2 id="practice-calibration-title">Practice PDF calibration with a drawing you can check</h2>
     <p><span data-regional-copy="takeoff.calibration.source">Use F-101, Revision A, a separate synthetic flooring sheet at 1/8 inch = 1 foot. Calibrate from its 20 ft span, check independent 15 ft and 12 ft spans, then trace one net area. This exercise fits the Free allowance of three hand-created measurements.</span></p>
-    <p><strong><span data-regional-copy="takeoff.calibration.scale">This download uses 9 PDF points per foot.</span></strong><span data-regional-copy="takeoff.calibration.older"> The older screenshots in this guide use a different drawing at 18 PDF points per foot. Use the scale and dimensions of the file you actually open.</span></p>
+    <p><strong><span data-regional-copy="takeoff.calibration.scale">This download uses 9 PDF points per foot.</span></strong><span data-regional-copy="takeoff.calibration.older"> The M-101 screenshot uses 18 PDF points per foot. Check which plan you have open before you calibrate.</span></p>
     <figure className="calibration-practice-figure">
       <img src="/samples/takeoff/flooring-practice-preview.png" width="1100" height="850" loading="lazy" alt="F-101 practice drawing: Room 1 is 20 by 12 feet with a 4 by 3 foot corner exclusion; Room 2 is 15 by 12 feet." />
       <figcaption>Preview of the source PDF. This synthetic drawing is for practice, not construction.</figcaption>

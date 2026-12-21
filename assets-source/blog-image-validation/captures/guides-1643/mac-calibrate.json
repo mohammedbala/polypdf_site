@@ -1,0 +1,69 @@
+{
+  "action": "Snap to both ends of the 20-foot bar. Check that the captured length is 360 PDF points and type 20.",
+  "fixture": "02-Architectural-Revision-A.pdf",
+  "fixtureSha256": "0a05c64b7074e55576952ccc493fcc3f07761fe038c53f3ec0ac73562bcebe51",
+  "capturePng": "mac-calibrate.png",
+  "captureSha256": "8ea062caa3f8eb35438fa3b6fae649298ed41b22a9ac050d12ba7cb45654fcae",
+  "capturedAt": "2026-12-21T14:29:28.205Z",
+  "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+  "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c",
+  "build": {
+    "schemaVersion": 1,
+    "recipe": "desktop-performance-source-v2",
+    "sourceSha256": "cd2693af846011dffc0a0c4514f8b7251957053cef1527c0c451889f4ffe04f8",
+    "productDigest": "e7af2cc440b1106e38f3ded8d23310d208791701d27abdc5e77ed1f73e0cf26f",
+    "buildReceiptKey": null,
+    "version": "1.6.43",
+    "bundleSetSha256": "b61358286b218a3ad2c4d5c074f3e605894a06651f1f67c454a89bbfe9de033d"
+  },
+  "platform": "macOS",
+  "geometry": {
+    "appTitle": "PolyPDF",
+    "windowSize": [
+      1920,
+      1050
+    ],
+    "viewport": [
+      1920,
+      1050
+    ],
+    "workArea": [
+      1920,
+      1050
+    ],
+    "devicePixelRatio": 1,
+    "chrome": 45,
+    "styleToolbar": [
+      0,
+      45,
+      1920,
+      36
+    ],
+    "styleControls": "LINE:\n100%\n⌄\n⌄\nTEXT:\nSystem\n⌄\nft in\n⌄\n1/4\"\n⌄\nLeader\nSTART:\n⌄\nEND:\n⌄",
+    "toolbar": [
+      0,
+      0,
+      1920,
+      45
+    ],
+    "selectedPanel": "Measurements",
+    "dialog": "input",
+    "body": "has-document appearance-dark view-snap-content view-snap-markup is-drawing-mode",
+    "visiblePage": [
+      444,
+      119,
+      1349,
+      899
+    ],
+    "annotations": [
+      [
+        "hyperlink",
+        "Hyperlink"
+      ],
+      [
+        "hyperlink",
+        "Hyperlink"
+      ]
+    ]
+  }
+}

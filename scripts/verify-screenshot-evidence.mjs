@@ -223,44 +223,48 @@ async function discoverGuideHeroRelations(root, records) {
 
   for (const file of files) {
     const text = await readFile(file, 'utf8');
-    const declaredSlug = text.match(/\bslug\s*:\s*['"]([^'"]+)['"]/)?.[1];
-    const heroIdentifier = text.match(/\bheroImage\s*:\s*\{[\s\S]{0,1600}?\bsrc\s*:\s*([A-Za-z_$][\w$]*)/)?.[1];
-    if (!declaredSlug && !heroIdentifier) continue;
-    const slug = declaredSlug ?? basename(file, '.js');
     const imports = parseStaticImports(text, root, file);
-    const heroFile = heroIdentifier ? imports.get(heroIdentifier) : null;
-    const publicFile = resolve(root, 'public/guides', slug + '.png');
-    const relation = {
-      slug,
-      guideFile: file,
-      heroFile: heroFile ?? null,
-      publicFile
-    };
-    relations.push(relation);
+    // The product articles share one module. Resolve each hero within its own post.
+    const entries = file === productPosts ? text.split(/(?=^  post\(\{\s*slug\s*:)/m) : [text];
+    for (const entry of entries) {
+      const declaredSlug = entry.match(/\bslug\s*:\s*['"]([^'"]+)['"]/)?.[1];
+      const heroIdentifier = entry.match(/\bheroImage\s*:\s*\{[\s\S]{0,1600}?\bsrc\s*:\s*([A-Za-z_$][\w$]*)/)?.[1];
+      if (!declaredSlug && !heroIdentifier) continue;
+      const slug = declaredSlug ?? basename(file, '.js');
+      const heroFile = heroIdentifier ? imports.get(heroIdentifier) : null;
+      const publicFile = resolve(root, 'public/guides', slug + '.png');
+      const relation = {
+        slug,
+        guideFile: file,
+        heroFile: heroFile ?? null,
+        publicFile
+      };
+      relations.push(relation);
 
-    if (!heroFile || classifyFinalPath(root, heroFile) !== 'site-screenshot') {
-      issues.push({
-        code: 'guide-hero-unresolved',
-        file: repoPath(root, file),
-        message: 'Could not resolve heroImage.src to a local file under src/assets/screenshots.',
-        references: []
-      });
-      continue;
+      if (!heroFile || classifyFinalPath(root, heroFile) !== 'site-screenshot') {
+        issues.push({
+          code: 'guide-hero-unresolved',
+          file: repoPath(root, file),
+          message: 'Could not resolve heroImage.src to a local file under src/assets/screenshots.',
+          references: []
+        });
+        continue;
+      }
+
+      addAsset(
+        records,
+        heroFile,
+        'guide-hero-source',
+        repoPath(root, file) + ' -> heroImage.src'
+      );
+      const publicRecord = addAsset(
+        records,
+        publicFile,
+        'guide-public-hero',
+        repoPath(root, file) + ' -> public/guides/' + slug + '.png'
+      );
+      publicRecord.heroSource = heroFile;
     }
-
-    addAsset(
-      records,
-      heroFile,
-      'guide-hero-source',
-      repoPath(root, file) + ' -> heroImage.src'
-    );
-    const publicRecord = addAsset(
-      records,
-      publicFile,
-      'guide-public-hero',
-      repoPath(root, file) + ' -> public/guides/' + slug + '.png'
-    );
-    publicRecord.heroSource = heroFile;
   }
 
   return { relations, issues };

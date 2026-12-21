@@ -1,11 +1,11 @@
-import compareEditableCloudsImage from '../../assets/screenshots/compare-editable-clouds-v1-4-dark-web.png';
+import compareEditableCloudsImage from '../../assets/screenshots/guide-compare-1643.png';
 
 const comparePdfDrawingRevisionsGuide = {
   slug: 'compare-pdf-drawing-revisions',
   title: 'How to Compare PDF Drawing Revisions',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-10-17',
+  dateModified: '2026-12-21',
   author: 'The PolyPDF team',
   readingTime: '9 min read',
   tag: 'Review & Markup',
@@ -18,16 +18,18 @@ const comparePdfDrawingRevisionsGuide = {
     'A visual diff can make a revision review faster, but only when the two files are actually comparable and every highlighted region is checked in drawing context.',
   quickAnswer:
     'For a focused visual diff, open the baseline PDF, choose Document > Compare Documents, select the revised PDF, and run Compare. PolyPDF opens a new comparison document and normally marks detected regions with editable violet revision clouds. First confirm sheet identity, page order, size, rotation, scale, and alignment. If a fallback warning says the marks are page content, they are not editable. For a complete drawing issue with sheet reconciliation, carried review work, impact review, references, and publication history, use a Revision Package instead.',
-  lastVerified: '2026-09-03',
-  productVersion: 'PolyPDF 1.5.0 (build 22); screenshot from 1.4.0 (build 17)',
-  platforms: 'macOS and Windows',
+  lastVerified: '2026-12-21',
+  productVersion: 'PolyPDF 1.6.43',
+  imageCacheToken: 'guides-20261221',
+  platforms: 'macOS',
+  practiceFiles: ['compare-rev-a.pdf', 'compare-rev-b.pdf'],
   heroImage: {
     src: compareEditableCloudsImage,
     alt: 'Dark-mode PolyPDF comparison result with four violet revision clouds, one selected cloud, full cloud style controls, and four visible Markup Table rows',
     caption:
-      'PolyPDF 1.4.0 after comparing two revisions of a sample drawing: four violet revision clouds mark the regions that differ. One cloud is selected with its Line, Cloud, and Fill controls open, and every cloud has a matching row in the Markup Table.',
-    width: 1710,
-    height: 1073
+      'Reopen the comparison PDF and select a violet cloud. Check its Properties and find the matching row in the Markup Table. This example has four editable clouds.',
+    width: 1920,
+    height: 1050
   },
   keywords: [
     'compare PDF drawing revisions',
@@ -38,9 +40,7 @@ const comparePdfDrawingRevisionsGuide = {
     'compare two PDF files'
   ],
   sections: [
-    { icon: 'document', title: 'Review navigation and layers in 1.5.1', body: [
-      { kind: 'p', text: 'Version 1.5.1 improves PDF layer visibility, bookmarks, and thumbnail navigation. Confirm the intended layer state and sheet identity when reviewing a revision. Presentation Mode is useful for walking through one PDF; use Compare Documents or a Revision Package when you need an actual comparison or issue history.' }
-    ] },
+
     {
       icon: 'shield',
       title: 'Confirm that the two PDFs are comparable',
@@ -130,7 +130,7 @@ const comparePdfDrawingRevisionsGuide = {
           kind: 'link',
           href: '/revision-packages/',
           label: 'See the Revision Package workflow',
-          text: 'Use the five-step 1.5 process for import, reconciliation, carried review work, impact review, references, and publication.'
+          text: 'Follow the package steps to reconcile sheets, review carried markups and impacts, check references and publish the issue.'
         }
       ]
     },
@@ -279,7 +279,7 @@ const comparePdfDrawingRevisionsGuide = {
   ],
   sources: [
     {
-      label: 'PolyPDF 1.5.0: Compare Documents, Revision Packages, and in-app guidance',
+      label: 'PolyPDF Compare Documents and Revision Packages',
       note: 'The current distinction between a focused two-document comparison and the issue-wide Revision Package workflow, plus the comparison output paths and completion status described in this guide.'
     },
     {

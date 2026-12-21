@@ -1,15 +1,15 @@
-import symbolSearchReviewImage from '../../assets/screenshots/symbol-search-review-v1-4-dark-web.png';
-import committedCountImage from '../../assets/screenshots/count-committed-v1-4-dark-web.png';
+import symbolSearchReviewImage from '../../assets/screenshots/guide-symbol-review-1643.png';
+import committedCountImage from '../../assets/screenshots/guide-symbol-count-1643.png';
 
 const committedCountCaption =
-  'A second sample sheet, after its count was committed: twelve Supply diffuser markers on the plan and a worksheet total of 12, with the legend copy of the symbol left out. The markers are one linked Count series, so the page and the worksheet report the same number.';
+  'After Count 12, the same M-201 sheet has 12 linked Supply diffuser markers. Open Measurements › Records and check that COUNT(12) agrees with the plan.';
 
 const countPdfSymbolsGuide = {
   slug: 'count-pdf-symbols',
   title: 'How to Count Symbols in a PDF Drawing',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-10-17',
+  dateModified: '2026-12-21',
   author: 'The PolyPDF team',
   readingTime: '9 min read',
   tag: 'Review & Markup',
@@ -22,16 +22,18 @@ const countPdfSymbolsGuide = {
     'Symbol Search can turn one boxed example into a reviewable set of count candidates. The useful result comes from pairing that automation with a deliberate human check before anything is added to the PDF.',
   quickAnswer:
     'Choose Symbol Search, set the pages and matching options, then drag a close box around one clean example. PolyPDF highlights candidate matches without changing the document. Include or exclude each candidate, then choose Count to create one linked Count series. Treat the result as assisted counting: legends, schedules, similar symbols, and low-quality scans can all need manual correction.',
-  lastVerified: '2026-09-03',
-  productVersion: 'PolyPDF 1.5.0 (build 22); screenshots from 1.4.0 (build 17)',
-  platforms: 'macOS and Windows',
+  lastVerified: '2026-12-21',
+  productVersion: 'PolyPDF 1.6.43',
+  imageCacheToken: 'guides-20261221',
+  platforms: 'macOS',
+  practiceFiles: ['symbol-count-demo.pdf'],
   heroImage: {
     src: symbolSearchReviewImage,
-    alt: 'PolyPDF dark-mode Symbol Search review showing five matched symbols, five selected candidates, and a Count 5 action',
+    alt: 'M-201 in Symbol Search with 13 matches, 12 selected, the legend excluded and Count 12 ready',
     caption:
-      'Symbol Search in PolyPDF 1.4.0, paused at the review step after the matcher returned “5 matches — 5 selected”. Nothing reaches the document until you press Count, so this is the moment to include or exclude each candidate.',
-    width: 1710,
-    height: 1073,
+      'The legend contains a thirteenth diffuser. Excluding that match leaves three rows of four in the plan. The button reads Count 12.',
+    width: 1920,
+    height: 1050,
     provenance:
       'The drawing is our demo sheet rather than a real project.'
   },
@@ -72,13 +74,13 @@ const countPdfSymbolsGuide = {
         {
           kind: 'ol',
           items: [
-            'Open the drawing and go to the sheet that contains a clean example of the item you want to count.',
-            'Choose Symbol Search from the measurement toolbar or from Tools > Measure. The Search sidebar switches to its Symbol view.',
-            'Enter a subject that will make sense in the takeoff later, such as Level 2 Supply Diffuser rather than a generic Auto Count label.',
+            'Open M-201 and locate the first supply diffuser in the upper left of the reflected ceiling plan.',
+            'Choose Symbol Search on the toolbar. In Search › Symbol, set Create to Count Series.',
+            'Set Subject to Supply diffuser. Use a separate series for each type of fixture.',
             'Choose Current Page, All Pages, or a specific page range. Start narrow when title blocks and legends repeat across many sheets.',
-            'Set confidence, Match rotations, and scale tolerance. Keep the defaults for a first pass unless the drawing gives you a reason to broaden the search.',
+            'For this example use Current Page, 84% confidence, Match rotations on and 15% scale tolerance.',
             'Drag a tight box around one complete symbol. Avoid including its identifier, nearby walls, or dimension lines when those elements vary between placements.',
-            'Review the highlights. Click a candidate to include or exclude it, or use Previous and Next to inspect them one at a time. Candidates overlapping an existing Count are marked Already counted and excluded by default.',
+            'Use Previous or Next to focus the legend match, then press Space to exclude it. Check the selected total before committing.',
             'Choose Count only after the selected total matches what you can defend. PolyPDF converts the accepted candidates into one linked Count series under the subject you entered.'
           ]
         }
@@ -86,22 +88,22 @@ const countPdfSymbolsGuide = {
     },
     {
       icon: 'document',
-      title: 'Worked example: five symbols, five reviewed matches',
+      title: 'Worked example on M-201',
       body: [
         {
           kind: 'p',
           text:
-            'The sheet in the screenshot above carries five identical small symbols, plus one oversized copy of the same graphic further down the page. Boxing one of the small symbols returns exactly those five candidates; the oversized copy stays out of the set.'
+            'The sample is the square with a diagonal cross. The circular return air symbol belongs to a different series. Inspect each room and the legend at the right.'
         },
         {
           kind: 'p',
           text:
-            'All five candidates are the symbol being counted, so all five stay selected and Count 5 commits them. The five markers arrive on the page as one linked series, sharing the subject that was typed into the search and numbered in sequence. On a project drawing, the include-and-exclude pass is where the time goes: match quality depends on the sheet you are working from.'
+            'Check for “13 matches — 12 selected”. Choose Count 12, then open Measurements › Records. If you see 13, check the legend before using the quantity.'
         },
         {
           kind: 'formula',
           label: 'What the run produced',
-          formula: '5 small symbols → 5 reviewed candidates → 5 committed counts',
+          formula: '13 − 1 = 12',
           explanation:
             'A count is only as good as its scope. Check for legend and detail copies of the symbol before the total goes anywhere.'
         },
@@ -110,8 +112,8 @@ const countPdfSymbolsGuide = {
           src: committedCountImage,
           alt: 'PolyPDF dark mode showing 12 committed Supply diffuser count markers and a worksheet total of 12 with the legend excluded',
           caption: committedCountCaption,
-          width: 1710,
-          height: 1073
+          width: 1920,
+          height: 1050
         }
       ]
     },
@@ -220,12 +222,12 @@ const countPdfSymbolsGuide = {
   ],
   sources: [
     {
-      label: 'PolyPDF 1.4.0 (build 17) in-app guide: Symbol Search + Auto-Count',
-      note: 'UI steps, on-device matching behavior, and review controls. PolyPDF 1.4.1 changed access to require Pro without changing the captured search interface.'
+      label: 'PolyPDF Symbol Search',
+      note: 'On-device matching and review controls in the Pro workflow.'
     },
     {
-      label: 'Screenshots in this guide: PolyPDF 1.4.0 on our demo plan',
-      note: 'The search returned five matches, and Count committed five sequential markers in one linked series. The second screenshot shows a committed 12-marker series beside its worksheet total.'
+      label: 'M-201 · Supply diffuser',
+      note: '13 − 1 = 12'
     }
   ],
   cta: {

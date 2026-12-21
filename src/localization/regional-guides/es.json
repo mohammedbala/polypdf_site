@@ -2,7 +2,7 @@
   "locale": "es-ES",
   "region": "ES",
   "project": "Centro Vecinal Los Olmos",
-  "date": "12/11/2026",
+  "date": "21/12/2026",
   "labels": {
     "edition": "Ejercicios para España",
     "files": "Archivos del ejercicio",
@@ -14,7 +14,7 @@
     "download": "Descargar PolyPDF",
     "mac": "Mac",
     "windows": "Windows",
-    "evidence": "Interfaz real de PolyPDF 1.6.32, compilación 114, en Mac. Las capturas muestran el paso indicado; los valores de referencia proceden de los planos de práctica.",
+    "evidence": "Capturas de PolyPDF 1.6.43 para Mac. Los valores de referencia proceden de los planos del ejercicio.",
     "scope": "Proyecto ficticio. Planos en metros, detalles en milímetros y fechas DD/MM/AAAA. Estos documentos permiten aprender las herramientas; no son planos de ejecución.",
     "source": "Abrir el plano",
     "practice": "Ficha A4 rellenable",
@@ -54,15 +54,15 @@
       ],
       "steps": [
         "Calibre A101 con la referencia de 5,00 m y compruebe una segunda cota.",
-        "Elija la herramienta de área, marque las cuatro esquinas exteriores y termine el polígono con un doble clic.",
+        "Active el ajuste a los extremos. Con Área, marque las cuatro esquinas exteriores y vuelva a pulsar la primera para cerrar el contorno.",
         "Seleccione la medición y revise el contorno. La huella exterior incluye elementos que no forman parte de la superficie útil.",
-        "Añada un recorte en el aseo 1, recinto 107. Compruebe que se resta de la medición correcta.",
+        "Para obtener el área neta, vuelva a trazar el perímetro rodeando el aseo 1 (107), que toca el borde exterior. No reste esos 18 m² una segunda vez.",
         "Introduzca una profundidad de 120 mm, equivalente a 0,12 m.",
         "Revise el registro de medidas y exporte el resultado. Mantenga identificadas el área bruta, el recorte, el área neta y la profundidad."
       ],
       "check": "Referencias geométricas: 360,00 − 18,00 = 342,00 m² netos; 342,00 × 0,12 = 41,04 m³. Las mermas y los criterios del proyecto se añaden por separado.",
       "pitfall": "La imagen ilustra los controles de área y profundidad. No sustituye la comprobación de las cotas ni representa una cantidad certificada.",
-      "caption": "Medición manual en A101 con la interfaz en español: 358,26 m² y profundidad de 120 mm, con 42,99 m³ mostrados. Es una captura ilustrativa; los 360 m² nominales y el recorte de 18 m² se comprueban por separado.",
+      "caption": "Antes de descontar el recinto 107, el contorno de A101 mide 360,00 m². Con 120 mm de profundidad se obtienen 43,20 m³ brutos.",
       "description": "Mida la superficie neta y calcule el volumen de un plano PDF en PolyPDF. Descargue el ejercicio español y compruebe huecos, profundidad y valores de referencia."
     },
     {
@@ -74,16 +74,16 @@
       ],
       "steps": [
         "Abra el PDF 05 y sitúese en M101. Localice un difusor y la leyenda de la derecha.",
-        "Abra la búsqueda de símbolos y encuadre un símbolo limpio, sin su etiqueta ni líneas cercanas.",
-        "Limite la búsqueda a la primera página. La búsqueda de símbolos requiere Pro.",
+        "Abra Buscar › Símbolo con PolyPDF Pro. Seleccione Página actual, escriba Difusores y mantenga la confianza en el 84 %.",
+        "Encuadre el difusor superior izquierdo sin incluir su etiqueta. La búsqueda comienza al soltar.",
         "Revise cada coincidencia. Descarte el ejemplo de la leyenda y las detecciones de otros equipos.",
         "Convierta las coincidencias aceptadas en marcadores de recuento. Añada manualmente un símbolo omitido solo después de comprobarlo.",
         "Asigne un nombre a la serie y exporte el registro con la hoja y la revisión. Contraste el total con los marcadores visibles."
       ],
       "check": "16 difusores en el plano. Los 17 símbolos dibujados incluyen uno de leyenda, que no corresponde a un equipo que deba instalarse.",
-      "pitfall": "Las coincidencias iniciales dependen del encuadre y de los ajustes. El total válido es el revisado, no el resultado automático sin comprobar. En una comprobación con la interfaz francesa del 12/11/2026 en Mac, build 114, la selección de una muestra mediante pantalla compartida devolvió « Invalid PDF tile render request ». La captura muestra la preparación, no un recuento automático validado. Si aparece ese mensaje, detenga la búsqueda y cuente manualmente los 16 símbolos del plano; no use un resultado incompleto.",
-      "caption": "Búsqueda de símbolos en la interfaz española.",
-      "description": "Cuente símbolos de un plano PDF sin incluir la leyenda. Ejercicio español de ventilación, recuento manual y límites observados de la búsqueda de símbolos."
+      "pitfall": "Una coincidencia puede pertenecer a la leyenda o a otro equipo. Recorra las dos filas del plano y compruebe ocho difusores por fila.",
+      "caption": "En M101 aparecen 18 coincidencias y 16 seleccionadas. Verifique las ubicaciones antes de pulsar Contar 16.",
+      "description": "Practique la búsqueda de símbolos en M101 y compruebe los 16 difusores sin contar la leyenda."
     },
     {
       "id": "compare",
@@ -103,7 +103,7 @@
       ],
       "check": "Se anuncian tres cambios geométricos: tabique 103/104 desplazado 1,50 m; puerta 104 desplazada 0,75 m al este; ventana de 1,50 m añadida en la fachada sur.",
       "pitfall": "El número de nubes no equivale necesariamente al número de cambios de proyecto: pueden agrupar zonas próximas o señalar el cajetín.",
-      "caption": "Preparación de la comparación en español con las revisiones A y B del proyecto Los Olmos. La captura muestra la selección de archivos antes de limitar las páginas y ejecutar la comparación.",
+      "caption": "La revisión A ocupa el primer campo. En Archivo revisado, elija Examinar… y seleccione la revisión B (PDF 03).",
       "description": "Compare dos revisiones de un plano PDF en PolyPDF. Descargue las revisiones A y B del proyecto español y revise los cambios de cada hoja."
     },
     {
@@ -123,7 +123,7 @@
       ],
       "check": "Deben conservarse las tres notas de origen, las cuatro capas y las anotaciones añadidas. Cada observación debe permitir identificar su ubicación y la acción correspondiente.",
       "pitfall": "Los nombres de capa proceden del propio PDF. Un estado aislado no sustituye una descripción clara de la incidencia.",
-      "caption": "Tabla de anotaciones en la interfaz española.",
+      "caption": "En X101, la nube señala el paso del conducto de la nota 01. El inspector muestra el comentario y la tabla contiene las tres notas originales y la nube.",
       "description": "Organice anotaciones PDF para seguir incidencias de obra en PolyPDF. Ejercicio español con capas, responsables y comprobación de la tabla de anotaciones."
     },
     {
@@ -183,9 +183,9 @@
         "02"
       ],
       "steps": [
-        "En Herramientas, abra los sellos y elija crear un sello interactivo.",
-        "Asigne un nombre y ajuste las dimensiones en puntos PDF. Son medidas del sello sobre el papel, independientes de la escala del edificio.",
-        "Añada una etiqueta y un campo de texto Responsable. Solicite el valor al colocarlo y marque el campo como obligatorio.",
+        "Abra la flecha junto a Sello en la barra de herramientas y elija crear un sello interactivo.",
+        "Asigne un nombre y ajuste el lienzo a 180 × 84 puntos PDF.",
+        "Añada el texto fijo REVISADO y un campo Responsable. Active la solicitud al colocar el sello y marque el campo como obligatorio.",
         "Añada la fecha y compruebe su origen y formato visible.",
         "Alinee los elementos, revise la vista previa y guarde el modelo en el conjunto de herramientas.",
         "Insértelo en la copia del plano, rellene los datos solicitados y compruebe el resultado después de guardar y reabrir."
@@ -205,13 +205,13 @@
       "steps": [
         "Localice la dirección del cajetín y busque otras apariciones en el documento.",
         "Active Censurar y trace una zona sobre la dirección de la copia. Al terminar el rectángulo aparece la confirmación.",
-        "Compruebe la zona antes de confirmar Aplicar censura; cancele si es incorrecta. Un rectángulo opaco de dibujo no elimina el contenido subyacente.",
+        "Compruebe el área antes de confirmar. Cancele si incluye contenido ajeno. Un rectángulo opaco puede ocultar texto sin eliminarlo.",
         "Abra Documento > Sanear documento. Examine las categorías ofrecidas, como metadatos y archivos adjuntos; el cuadro se titula Sanitizar documento.",
         "Guarde un archivo nuevo para la entrega, ciérrelo y ábralo de nuevo.",
         "Inspeccione las zonas y busque el texto eliminado. Revise también comentarios, adjuntos y propiedades antes de compartirlo."
       ],
       "check": "La dirección elegida debe dejar de aparecer en la búsqueda y selección de texto de la copia final, sin dañar el contenido que debe conservarse.",
-      "pitfall": "Este ejercicio no garantiza el saneamiento de cualquier PDF. Compruebe los datos reales del archivo y las categorías que la operación conserva.",
+      "pitfall": "Un archivo adjunto a una página puede permanecer aunque el panel indique cero. Inspeccione los objetos del PDF guardado.",
       "caption": "Opciones de saneamiento en la interfaz española.",
       "description": "Censure texto compatible y compruebe una copia PDF en PolyPDF. Ejercicio español, revisión tras guardar y límites de la eliminación de información."
     }

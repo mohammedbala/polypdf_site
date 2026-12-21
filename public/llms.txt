@@ -41,6 +41,7 @@ Publisher tests of the public Mac 1.6.27 build 99 app on synthetic drawings, wit
 
 ## Practical guides
 
+- [How to Read Blueprints with a Free Construction Drawing Set](https://www.polypdf.com/blog/how-to-read-blueprints/): Find a room, follow a drawing reference, read its finish tag and catch a revision that changes two rooms without changing the total floor area.
 - [What Is a Quantity Takeoff? From Drawing to Checked Quantities](https://www.polypdf.com/blog/quantity-takeoff/): Separate measured quantities from waste and pricing. Follow a practical area, length, and count workflow with downloadable practice files.
 - [Create Interactive PDF Review Stamps](https://www.polypdf.com/blog/create-interactive-pdf-stamps/): Build a review stamp from a blank canvas, arrange its fields, ask for details when placing it, and choose whether to save it for reuse.
 - [How to Calibrate a PDF Drawing Scale](https://www.polypdf.com/blog/calibrate-pdf-drawing-scale/): Set an accurate PDF drawing scale from a printed ratio or a known dimension, then check it against a second reference before starting takeoff.

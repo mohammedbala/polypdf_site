@@ -35,7 +35,7 @@ function articlePreview(locale, route, base = path.join(root, 'public')) {
   if (guide) {
     const capture = regional.assets(guide, base).capture;
     return { title, description: guide.description, image: capture, alt: guide.caption,
-      modified: '2026-11-12', modifiedLabel: guide.pack.labels.updated + ' ' + guide.pack.date };
+      modified: '2026-12-21', modifiedLabel: guide.pack.labels.updated + ' ' + guide.pack.date };
   }
   const catalog = catalogFor(locale);
   const page = media.locales[locale.id]?.pages?.[route];

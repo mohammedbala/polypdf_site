@@ -1,0 +1,72 @@
+{
+  "action": "Expand Technical details and scroll to the CMS results, trust status, revision and DocMDP permissions.",
+  "fixture": "save-as-forms-signatures-working.pdf",
+  "fixtureSha256": "bf5986d60fd37de6c5c78ed0239ef2e3c6a2d4d4f9dc76854dbdd136467d5b83",
+  "capturePng": "technical.png",
+  "captureSha256": "fce0106afd436f227d037c3be73f4ae328acfc98ebba8a428cbeeb4b3519e2c4",
+  "capturedAt": "2026-12-21T13:43:47.047Z",
+  "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+  "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c",
+  "build": {
+    "schemaVersion": 1,
+    "recipe": "desktop-performance-source-v2",
+    "sourceSha256": "cd2693af846011dffc0a0c4514f8b7251957053cef1527c0c451889f4ffe04f8",
+    "productDigest": "e7af2cc440b1106e38f3ded8d23310d208791701d27abdc5e77ed1f73e0cf26f",
+    "buildReceiptKey": null,
+    "version": "1.6.43",
+    "bundleSetSha256": "b61358286b218a3ad2c4d5c074f3e605894a06651f1f67c454a89bbfe9de033d"
+  },
+  "platform": "macOS",
+  "geometry": {
+    "appTitle": "PolyPDF",
+    "windowSize": [
+      1920,
+      1050
+    ],
+    "viewport": [
+      1920,
+      1050
+    ],
+    "workArea": [
+      1920,
+      1050
+    ],
+    "devicePixelRatio": 1,
+    "chrome": 45,
+    "styleToolbar": [
+      0,
+      45,
+      1920,
+      36
+    ],
+    "styleControls": "Sketch to Scale\nLINE:\n100%\n⌄\n⌄\nFILL:\nHighlight\nHATCH:\n⌄",
+    "toolbar": [
+      0,
+      0,
+      1920,
+      45
+    ],
+    "selectedPanel": "Signatures",
+    "body": "appearance-system is-select-mode has-document",
+    "visiblePage": [
+      771,
+      119,
+      695,
+      899
+    ],
+    "annotations": [
+      [
+        "signature",
+        "Visual QA Signer"
+      ],
+      [
+        "imageStamp",
+        "Signature"
+      ],
+      [
+        "rectangle",
+        "Post-sign markup"
+      ]
+    ]
+  }
+}

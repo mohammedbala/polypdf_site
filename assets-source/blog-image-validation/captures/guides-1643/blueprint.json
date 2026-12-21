@@ -1,0 +1,68 @@
+{
+  "action": "Open Architectural Revision A. Use Thumbnails to find the first floor plan and check A101.",
+  "fixture": "02-Architectural-Revision-A.pdf",
+  "fixtureSha256": "0a05c64b7074e55576952ccc493fcc3f07761fe038c53f3ec0ac73562bcebe51",
+  "capturePng": "blueprint.png",
+  "captureSha256": "34d873b8fd20b15263929f0c991a43158092a8cd4d7c6f18f50c65496e01811f",
+  "capturedAt": "2026-12-21T13:37:07.351Z",
+  "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+  "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c",
+  "build": {
+    "schemaVersion": 1,
+    "recipe": "desktop-performance-source-v2",
+    "sourceSha256": "cd2693af846011dffc0a0c4514f8b7251957053cef1527c0c451889f4ffe04f8",
+    "productDigest": "e7af2cc440b1106e38f3ded8d23310d208791701d27abdc5e77ed1f73e0cf26f",
+    "buildReceiptKey": null,
+    "version": "1.6.43",
+    "bundleSetSha256": "b61358286b218a3ad2c4d5c074f3e605894a06651f1f67c454a89bbfe9de033d"
+  },
+  "platform": "macOS",
+  "geometry": {
+    "appTitle": "PolyPDF",
+    "windowSize": [
+      1920,
+      1050
+    ],
+    "viewport": [
+      1920,
+      1050
+    ],
+    "workArea": [
+      1920,
+      1050
+    ],
+    "devicePixelRatio": 1,
+    "chrome": 45,
+    "styleToolbar": [
+      0,
+      45,
+      1920,
+      36
+    ],
+    "styleControls": "NAME\n02-Architectural-Revision-A.pdf\nPAGES\n2\nADD PAGE",
+    "toolbar": [
+      0,
+      0,
+      1920,
+      45
+    ],
+    "selectedPanel": "Thumbnails",
+    "body": "appearance-system is-select-mode has-document",
+    "visiblePage": [
+      444,
+      119,
+      1349,
+      899
+    ],
+    "annotations": [
+      [
+        "hyperlink",
+        "Hyperlink"
+      ],
+      [
+        "hyperlink",
+        "Hyperlink"
+      ]
+    ]
+  }
+}

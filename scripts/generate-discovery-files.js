@@ -94,8 +94,8 @@ const xmlEscape = (value) => String(value)
   .replaceAll("'", '&apos;');
 
 const validatePosts = () => {
-  assert(guidePosts.length === 14, `Expected exactly 14 guides, found ${guidePosts.length}`);
-  assert(blogPosts.length === 19, `Expected 14 guides plus five product posts, found ${blogPosts.length}`);
+  assert(guidePosts.length === 15, `Expected exactly 15 guides, found ${guidePosts.length}`);
+  assert(blogPosts.length === 20, `Expected 15 guides plus five product posts, found ${blogPosts.length}`);
 
   const fields = [
     ['slug', (value) => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value)],

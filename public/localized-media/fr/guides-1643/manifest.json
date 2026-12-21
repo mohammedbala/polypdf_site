@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "locale": "fr-FR",
+  "appBuild": 128,
+  "version": "1.6.43",
+  "platform": "macOS",
+  "captures": {
+    "calibration": {
+      "path": "/localized-media/fr/guides-1643/calibration.png",
+      "sha256": "a0460d690da52e2caffea9ebe2e0b3199bbb92b917af47a22549ff9658d67c1e",
+      "width": 1920,
+      "height": 1050,
+      "kind": "native-interface",
+      "sourceSha256": "a0460d690da52e2caffea9ebe2e0b3199bbb92b917af47a22549ff9658d67c1e",
+      "sourceSize": [
+        1920,
+        1050
+      ],
+      "fixture": "02-Architecture-Indice-A.pdf",
+      "fixtureSha256": "1c74b81bab45046991836c27adfd3e60a5573787a88bf0b41dce3d7e45d727af",
+      "capturedAt": "2026-12-21T14:11:01.788Z",
+      "scope": "Snap to the two ends of the 5 m scale bar on A101. Enter 5000 mm."
+    },
+    "area": {
+      "path": "/localized-media/fr/guides-1643/area.png",
+      "sha256": "fd3f0f217badd989f8bae841cee641dadefa0d52cf7e98b05a6f6b8616208554",
+      "width": 1920,
+      "height": 1050,
+      "kind": "native-interface",
+      "sourceSha256": "fd3f0f217badd989f8bae841cee641dadefa0d52cf7e98b05a6f6b8616208554",
+      "sourceSize": [
+        1920,
+        1050
+      ],
+      "fixture": "02-Architecture-Indice-A.pdf",
+      "fixtureSha256": "1c74b81bab45046991836c27adfd3e60a5573787a88bf0b41dce3d7e45d727af",
+      "capturedAt": "2026-12-21T14:11:05.793Z",
+      "scope": "Measure the snapped outside corners of A101 and set the depth to 120 mm."
+    },
+    "count": {
+      "path": "/localized-media/fr/guides-1643/count.png",
+      "sha256": "3e905c9aa3f0d54d8d90b88b25225bc526df1856a28459f561b9b93ed333a440",
+      "width": 1920,
+      "height": 1050,
+      "kind": "native-interface",
+      "sourceSha256": "3e905c9aa3f0d54d8d90b88b25225bc526df1856a28459f561b9b93ed333a440",
+      "sourceSize": [
+        1920,
+        1050
+      ],
+      "fixture": "05-Ventilation.pdf",
+      "fixtureSha256": "85be8f2049ab0d1888d8c969223d8217a0a1f047772f9d85f93c9e5693b7d2cc",
+      "capturedAt": "2026-12-21T14:11:37.976Z",
+      "scope": "Box the top-left diffuser in M101 in the Symbol Search tool and review proposed matches before committing."
+    },
+    "compare": {
+      "path": "/localized-media/fr/guides-1643/compare.png",
+      "sha256": "24bfece5137b0fa7516ec6222346c213f1d769ce23591bf738530c01b86f7044",
+      "width": 1920,
+      "height": 1050,
+      "kind": "native-interface",
+      "sourceSha256": "24bfece5137b0fa7516ec6222346c213f1d769ce23591bf738530c01b86f7044",
+      "sourceSize": [
+        1920,
+        1050
+      ],
+      "fixture": "02-Architecture-Indice-A.pdf",
+      "fixtureSha256": "1c74b81bab45046991836c27adfd3e60a5573787a88bf0b41dce3d7e45d727af",
+      "capturedAt": "2026-12-21T14:11:08.616Z",
+      "scope": "Open Compare Documents with revision A and check the baseline before selecting revision B."
+    },
+    "markup": {
+      "path": "/localized-media/fr/guides-1643/markup.png",
+      "sha256": "21db3bf67d0221b04eed45e1de572897f5f0975fe48fef9e7c4a72e9324e72e3",
+      "width": 1920,
+      "height": 1050,
+      "kind": "native-interface",
+      "sourceSha256": "21db3bf67d0221b04eed45e1de572897f5f0975fe48fef9e7c4a72e9324e72e3",
+      "sourceSize": [
+        1920,
+        1050
+      ],
+      "fixture": "11-Synthese-et-verification.pdf",
+      "fixtureSha256": "47e7f5a121041ac7d8e0f350c3234bdca1b1c1c4a0a9866acf0e929bcf004027",
+      "capturedAt": "2026-12-21T14:11:26.638Z",
+      "scope": "Add a cloud, edit the subject, author and comment, then check the selected markup in the table."
+    },
+    "ocr": {
+      "path": "/localized-media/fr/guides-1643/ocr.png",
+      "sha256": "8e874ce9b9920525477b748bb8ffe3f66a928c3522d88231533499d24456578c",
+      "width": 1920,
+      "height": 1050,
+      "kind": "native-interface",
+      "sourceSha256": "8e874ce9b9920525477b748bb8ffe3f66a928c3522d88231533499d24456578c",
+      "sourceSize": [
+        1920,
+        1050
+      ],
+      "fixture": "12-Plans-existants-numerises.pdf",
+      "fixtureSha256": "586173211ca8bf882acb2aa7de93c7c788c9c8375dfc667dbc2ad3417ec014f3",
+      "capturedAt": "2026-12-21T14:11:57.604Z",
+      "scope": "Start OCR on the regional image-only archive and monitor page progress."
+    },
+    "forms": {
+      "path": "/localized-media/fr/guides-1643/forms.png",
+      "sha256": "3a73c48f2bbad6cb63f2d48a9a26cb1c03bb2553b85ae85cfbbf93f961e97d72",
+      "width": 1920,
+      "height": 1050,
+      "kind": "native-interface",
+      "sourceSha256": "3a73c48f2bbad6cb63f2d48a9a26cb1c03bb2553b85ae85cfbbf93f961e97d72",
+      "sourceSize": [
+        1920,
+        1050
+      ],
+      "fixture": "construction-review-form-fr.pdf",
+      "fixtureSha256": "16fca8fa5cd1507f6ebb224236d1b6593cfe78fb25629d92268ef97a2fe14775",
+      "capturedAt": "2026-12-21T14:11:46.964Z",
+      "scope": "Open the localized A4 review form and inspect the authoring palette in Forms."
+    },
+    "stamps": {
+      "path": "/localized-media/fr/guides-1643/stamps.png",
+      "sha256": "b5cea0f9fd0c0bfdd0c19df862edaa108b30e48e77a2d6f680c92970bb0f3c3a",
+      "width": 1920,
+      "height": 1050,
+      "kind": "native-interface",
+      "sourceSha256": "b5cea0f9fd0c0bfdd0c19df862edaa108b30e48e77a2d6f680c92970bb0f3c3a",
+      "sourceSize": [
+        1920,
+        1050
+      ],
+      "fixture": "02-Architecture-Indice-A.pdf",
+      "fixtureSha256": "1c74b81bab45046991836c27adfd3e60a5573787a88bf0b41dce3d7e45d727af",
+      "capturedAt": "2026-12-21T14:11:13.110Z",
+      "scope": "Build a three-field review stamp with a required prompt and an automatic date."
+    },
+    "redaction": {
+      "path": "/localized-media/fr/guides-1643/redaction.png",
+      "sha256": "db8c2642c54487029ea2bf78ff27b5c77df51ffa081c05235d2a0f18645567fa",
+      "width": 1920,
+      "height": 1050,
+      "kind": "native-interface",
+      "sourceSha256": "db8c2642c54487029ea2bf78ff27b5c77df51ffa081c05235d2a0f18645567fa",
+      "sourceSize": [
+        1920,
+        1050
+      ],
+      "fixture": "02-Architecture-Indice-A.pdf",
+      "fixtureSha256": "1c74b81bab45046991836c27adfd3e60a5573787a88bf0b41dce3d7e45d727af",
+      "capturedAt": "2026-12-21T14:11:10.156Z",
+      "scope": "Review the Sanitize Document choices before applying any changes."
+    }
+  },
+  "resources": [
+    {
+      "path": "/localized-media/fr/samples/construction/01-Plan-de-masse-et-terrain.pdf",
+      "sha256": "354403216dd1474e9cb17aa324b3e59d42efb3b146f026c9768692a45a993ab5"
+    },
+    {
+      "path": "/localized-media/fr/samples/construction/02-Architecture-Indice-A.pdf",
+      "sha256": "1c74b81bab45046991836c27adfd3e60a5573787a88bf0b41dce3d7e45d727af"
+    },
+    {
+      "path": "/localized-media/fr/samples/construction/03-Architecture-Indice-B.pdf",
+      "sha256": "3f5c40af9e0239c116c1c28b99bdd0940d0d6985725c4acc75dcb71e5ae3c20f"
+    },
+    {
+      "path": "/localized-media/fr/samples/construction/04-Fondations-et-structure.pdf",
+      "sha256": "f811af1b75e09f586be574429d6e3a83376c4377aa479d172669b40590275580"
+    },
+    {
+      "path": "/localized-media/fr/samples/construction/05-Ventilation.pdf",
+      "sha256": "85be8f2049ab0d1888d8c969223d8217a0a1f047772f9d85f93c9e5693b7d2cc"
+    },
+    {
+      "path": "/localized-media/fr/samples/construction/06-Eclairage-et-electricite.pdf",
+      "sha256": "6f892ae33c460d3e1f1a3ebe7b2c48f5f506988a44369c0e0671192b1dde771c"
+    },
+    {
+      "path": "/localized-media/fr/samples/construction/07-Eau-potable-et-evacuation.pdf",
+      "sha256": "4b166b450dc7f3c9bcaeff93da48627a2be859951fefb6e8172847d47ac0ea31"
+    },
+    {
+      "path": "/localized-media/fr/samples/construction/08-Securite-incendie-Exercice.pdf",
+      "sha256": "0f161707a35464ec8f18fb30b079bcbd0ce1964a8613d3d5f2d37e0199cddb56"
+    },
+    {
+      "path": "/localized-media/fr/samples/construction/09-Amenagements-paysagers.pdf",
+      "sha256": "54c63765da4582cdcad9a341dcaf629193a6562d4227956ab95d3b501c3d9874"
+    },
+    {
+      "path": "/localized-media/fr/samples/construction/10-Revetements-et-mobilier-integre.pdf",
+      "sha256": "45a557222e6e0c4dce9730201d765e30c7244b0a9ddea55953b5a820b4881ec8"
+    },
+    {
+      "path": "/localized-media/fr/samples/construction/11-Synthese-et-verification.pdf",
+      "sha256": "47e7f5a121041ac7d8e0f350c3234bdca1b1c1c4a0a9866acf0e929bcf004027"
+    },
+    {
+      "path": "/localized-media/fr/samples/construction/12-Plans-existants-numerises.pdf",
+      "sha256": "586173211ca8bf882acb2aa7de93c7c788c9c8375dfc667dbc2ad3417ec014f3"
+    },
+    {
+      "path": "/localized-media/fr/samples/forms114/construction-review-field-map.csv",
+      "sha256": "ae15057a2e329c0a7b52bdb3c3610962ac305caa89630d111bbd332be3e3b4c1"
+    },
+    {
+      "path": "/localized-media/fr/samples/forms114/construction-review-form-fr.pdf",
+      "sha256": "16fca8fa5cd1507f6ebb224236d1b6593cfe78fb25629d92268ef97a2fe14775"
+    },
+    {
+      "path": "/localized-media/fr/samples/forms114/manifest.json",
+      "sha256": "f36d7db85f6ea046818bcda000f749eaea4e6380757b27bb56d1570af87253fb"
+    },
+    {
+      "path": "/localized-media/fr/samples/forms114/source-verification.json",
+      "sha256": "d2a0a0bbb558d76572507ef4e69e2b812f48d97a345627a2a1dd42c1e7db086c"
+    }
+  ],
+  "bundleSetSha256": "b61358286b218a3ad2c4d5c074f3e605894a06651f1f67c454a89bbfe9de033d"
+}

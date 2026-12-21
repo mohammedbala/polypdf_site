@@ -21,7 +21,7 @@ test('foreign-language and changed evidence are rejected before rendering',()=>{
  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'polypdf-guides-evidence-'));
  try{
   fs.cpSync(path.join(publicRoot,'localized-media/fr'),path.join(tmp,'localized-media/fr'),{recursive:true});
-  const file=path.join(tmp,'localized-media/fr/guides114/manifest.json');
+  const file=path.join(tmp,'localized-media/fr/guides-1643/manifest.json');
   const original=JSON.parse(fs.readFileSync(file));
   const guide=guides.find('fr',guides.routes.calibration);
   let altered=structuredClone(original);altered.locale='es-ES';fs.writeFileSync(file,JSON.stringify(altered));

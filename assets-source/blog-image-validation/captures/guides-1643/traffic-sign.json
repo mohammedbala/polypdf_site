@@ -1,0 +1,64 @@
+{
+  "action": "Open Tools > MUTCD Regulatory, choose R1-1 Stop and drag the selected sign into the placement guide.",
+  "fixture": "mutcd-r1-1-reference-sheet.pdf",
+  "fixtureSha256": "fc39aa00ee56628d9930737914b9b8a399b465a7a80fee65bcce7969d7e78075",
+  "capturePng": "traffic-sign.png",
+  "captureSha256": "dc90d0e2631befbd04c74ca0561d107fb97a89fa9bfd3f0ede27318c67e04d55",
+  "capturedAt": "2026-12-21T13:50:06.902Z",
+  "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+  "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c",
+  "build": {
+    "schemaVersion": 1,
+    "recipe": "desktop-performance-source-v2",
+    "sourceSha256": "cd2693af846011dffc0a0c4514f8b7251957053cef1527c0c451889f4ffe04f8",
+    "productDigest": "e7af2cc440b1106e38f3ded8d23310d208791701d27abdc5e77ed1f73e0cf26f",
+    "buildReceiptKey": null,
+    "version": "1.6.43",
+    "bundleSetSha256": "b61358286b218a3ad2c4d5c074f3e605894a06651f1f67c454a89bbfe9de033d"
+  },
+  "platform": "macOS",
+  "geometry": {
+    "appTitle": "PolyPDF",
+    "windowSize": [
+      1920,
+      1050
+    ],
+    "viewport": [
+      1920,
+      1050
+    ],
+    "workArea": [
+      1920,
+      1050
+    ],
+    "devicePixelRatio": 1,
+    "chrome": 45,
+    "styleToolbar": [
+      0,
+      45,
+      1920,
+      36
+    ],
+    "styleControls": "Edit…\n⌄\nFILL:\nBORDER:\n⌄\nIMAGE:\n100%\n⌄\nNormal\n⌄",
+    "toolbar": [
+      0,
+      0,
+      1920,
+      45
+    ],
+    "selectedPanel": "Tools",
+    "body": "is-select-mode has-document appearance-dark",
+    "visiblePage": [
+      536,
+      119,
+      1163,
+      899
+    ],
+    "annotations": [
+      [
+        "imageStamp",
+        "R1-1 Stop"
+      ]
+    ]
+  }
+}

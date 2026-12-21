@@ -1,11 +1,11 @@
-import formsBuilderImage from '../../assets/screenshots/forms-v1-4-light-web.png';
+import formsBuilderImage from '../../assets/screenshots/guide-forms-1643.png';
 
 const createFillablePdfFormGuide = {
   slug: 'create-fillable-pdf-form',
   title: 'How to Create a Fillable PDF Form',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-10-17',
+  dateModified: '2026-12-21',
   author: 'The PolyPDF team',
   readingTime: '10 min read',
   tag: 'Forms',
@@ -18,16 +18,18 @@ const createFillablePdfFormGuide = {
     'A reliable fillable PDF is more than boxes over a page. Its fields need stable names, useful tooltips, sensible tab order, compatible behavior, and a saved-file test in the viewers recipients will use.',
   quickAnswer:
     'For an unsigned, unrestricted PDF, open Forms and place Text, Multiline Text, Checkbox, Radio, Combo Box, or List Box fields. Give each a unique name, tooltip, options, flags, and tab order, then test a saved copy in PolyPDF and another target viewer. PolyPDF authors AcroForms; signed or secured PDFs block authoring, and dynamic XFA is preserved but not filled as an ordinary AcroForm.',
-  lastVerified: '2026-09-03',
-  productVersion: 'PolyPDF 1.5.0 (build 22); screenshot from 1.4.0 (build 17)',
-  platforms: 'macOS and Windows',
+  lastVerified: '2026-12-21',
+  productVersion: 'PolyPDF 1.6.43',
+  imageCacheToken: 'guides-20261221',
+  platforms: 'macOS',
+  practiceFiles: ['form-inspection-checklist.pdf'],
   heroImage: {
     src: formsBuilderImage,
     alt: 'The PolyPDF Forms panel showing six field types beside a ten-field site inspection checklist',
     caption:
       'The Forms palette holds all six field types you can author, next to a finished ten-field Site Inspection Checklist. That form uses three text fields, two choice fields, one radio group, and four independent checkboxes.',
-    width: 1710,
-    height: 1073,
+    width: 1920,
+    height: 1050,
     provenance:
       'The checklist is a sample form we built for this guide, not a real project document.'
   },
@@ -41,7 +43,7 @@ const createFillablePdfFormGuide = {
   ],
   sections: [
     { icon: 'seal', title: 'A form or an interactive stamp?', body: [
-      { kind: 'p', text: 'Use AcroForm fields when recipients should fill in the PDF itself. Use the interactive stamp builder in 1.5.1 for a reusable review mark whose values are entered when it is placed. The saved stamp is an annotation appearance; it does not add fillable AcroForm fields or execute imported stamp JavaScript.' },
+      { kind: 'p', text: 'Use AcroForm fields when recipients should fill in the PDF itself. Use the interactive stamp builder for a reusable review mark whose values are entered when it is placed. The saved stamp is an annotation appearance; it does not add fillable AcroForm fields or execute imported stamp JavaScript.' },
       { kind: 'link', label: 'Build an interactive review stamp', href: '/blog/create-interactive-pdf-stamps/' }
     ] },
     {
@@ -179,6 +181,10 @@ const createFillablePdfFormGuide = {
           kind: 'p',
           text:
             'PolyPDF preserves JavaScript actions it encounters and evaluates a restricted safe subset used by supported form calculations. It is not a full Acrobat JavaScript runtime. Explicitly test calculations, validation, submission actions, and any enterprise dependency in the viewer your recipients are required to use.'
+        },
+        {
+          kind: 'note',
+          text: 'Run PDF Scripts opens a separate session. For a trusted form that needs scripts, test it there and use Download to keep the result. Changes in that session stay separate from the open PDF.'
         }
       ]
     }
@@ -211,7 +217,7 @@ const createFillablePdfFormGuide = {
   ],
   sources: [
     {
-      label: 'PolyPDF 1.5.0 (build 22) Forms panel, form-authoring model, and in-app guidance',
+      label: 'PolyPDF Forms',
       note: 'Covers the field types, naming rules, authoring limits, read-only behavior, and XFA handling described above.'
     },
     {

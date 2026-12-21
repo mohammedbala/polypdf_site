@@ -35,8 +35,8 @@ test('motion overlays avoid fictional routes and leave the full-map workflow to 
   expect(markup).not.toContain('placement-route');
   expect(renderMotion('pdf-maps')).toBe('');
   expect(markup).toContain('auto-area-region-mask');
-  expect(markup).toContain('M412 328H820V574H412Z');
-  expect(markup).toContain('cx="412" cy="328"');
+  expect(markup).toContain('M531 325H927V563H531Z');
+  expect(markup).toContain('cx="531" cy="325"');
 });
 
 test('the map workflow uses a poster plus viewport-activated video and homepage copy contains no steel showcase', () => {

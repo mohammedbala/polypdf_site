@@ -49,6 +49,8 @@ for (const locale of allLocales) {
     const t = pageTranslator(baseTranslate,page);
     const {dom,assets,schema,meta} = c.sourcePage(build,route);
     const d = dom.window.document;
+    // Regional walkthroughs supply different drawings and their own checked downloads.
+    if (page || guide) d.querySelector('[data-guide-files]')?.remove();
     localizePageElements(d,locale,page);
     if (useRegionalMedia) localizeRegionalCopy(d, locale, walkthroughMedia, page);
     c.translateDOM(d.body,t);
@@ -78,7 +80,7 @@ for (const locale of allLocales) {
     if (useRegionalMedia) localizeArticleImages(blocks,locale,walkthroughMedia);
     for (const block of blocks) {
       if (block['@type'] === 'BlogPosting') {
-        if(guide){block.description=guide.description;block.image=c.ORIGIN+guideCapture.path;block.dateModified='2026-11-12';}
+        if(guide){block.description=guide.description;block.image=c.ORIGIN+guideCapture.path;block.dateModified='2026-12-21';}
         block.inLanguage = locale.language;
         block.headline = visibleTitle;
         block.translationOfWork = {'@type':'BlogPosting',url:c.ORIGIN+c.routePath(route),inLanguage:'en'};

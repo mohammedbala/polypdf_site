@@ -12,6 +12,7 @@ import {
   FaShieldAlt,
   FaTerminal
 } from 'react-icons/fa';
+import pluginsSidebar from '../assets/screenshots/guide-plugins-1643.png';
 import parrotIcon from '../assets/polypdf_icon-96.png';
 import siteRelease from '../lib/siteRelease.json';
 
@@ -100,8 +101,8 @@ const BuildYourOwnPlugin = () => {
               Add your office’s symbols to PolyPDF. No code, no marketplace, no approval queue.
             </p>
             <p className="last-updated">
-              Current app: PolyPDF {siteRelease.version} (build {siteRelease.build}) · Package format:
-              PolyPDF 1.3.1+ · Installing and running plugins requires PolyPDF Pro in 1.4.1+
+              PolyPDF {siteRelease.version} (build {siteRelease.build}) ·
+              PolyPDF Pro is required to install and run plugins.
             </p>
           </div>
 
@@ -169,8 +170,12 @@ const BuildYourOwnPlugin = () => {
 node polypdf-plugin-pack.mjs keygen --out ~/.polypdf-keys
 node polypdf-plugin-pack.mjs pack my-plugin --key ~/.polypdf-keys/polypdf-plugin-key.pem`}</pre>
             <p style={{ marginTop: '1rem' }}>
-              Then install it in PolyPDF: <strong>Plugins… ▸ Install from File</strong>.
+              Open the Plugins sidebar and choose <strong>Manage… → Install from File…</strong>. Select your package and review its publisher and permissions before installing it.
             </p>
+            <a href={pluginsSidebar}>
+              <img src={pluginsSidebar} alt="Plugins sidebar with Manage above the installed plugins" loading="lazy"
+                width="1920" height="1050" style={{ display: 'block', width: '100%', height: 'auto', marginTop: '1rem' }} />
+            </a>
           </section>
 
           <section className="legal-section">

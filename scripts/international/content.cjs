@@ -26,6 +26,8 @@ function mapSchema(value, translate, locale, parentKey = '') {
   if (Array.isArray(value)) return value.map((v) => mapSchema(v, translate, locale, parentKey));
   if (value && typeof value === 'object') {
     if (skipSchemaTypes.has(value['@type'])) return value;
+    if (value['@type'] === 'BlogPosting' && value.url &&
+        englishOnly.includes(new URL(value.url, ORIGIN).pathname.replace(/\/+$/, ''))) return {...value, inLanguage: 'en'};
     return Object.fromEntries(Object.entries(value).map(([key, v]) => [key, mapSchema(v, translate, locale, key)]));
   }
   if (typeof value !== 'string') return value;
@@ -115,6 +117,15 @@ const homeProductSchema = (schema) => schema.filter((block)=>['Organization','So
 function sourcePage(build, route) {
   const dom = new JSDOM(fs.readFileSync(fileFor(build,route),'utf8'));
   const d = dom.window.document;
+  // Preserve English-only card copy until localizeBlogIndex adds the language label.
+  if (route === '/blog') for (const card of d.querySelectorAll('.blog-card')) {
+    const href = card.querySelector('.blog-card-title a')?.getAttribute('href');
+    if (!href || !englishOnly.includes(new URL(href, ORIGIN).pathname.replace(/\/+$/, ''))) continue;
+    for (const node of card.querySelectorAll('.blog-card-title, .blog-card-image-link, .blog-card-copy > p, time')) {
+      node.setAttribute('translate', 'no');
+      node.lang = 'en';
+    }
+  }
   const content = route === '/' ? hubHTML() : d.querySelector('#site-content').innerHTML;
   const footer = d.querySelector('[data-site-footer]')?.cloneNode(true);
   if (!footer) throw new Error(`Missing footer: ${route}`);

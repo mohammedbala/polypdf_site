@@ -1,13 +1,11 @@
-import markupReviewImage from '../../assets/screenshots/markup-v1-4-dark-web.png';
+import markupReviewImage from '../../assets/screenshots/guide-markup-1643.png';
 
 const pdfMarkupTableGuide = {
   slug: 'pdf-markup-table-rfi-punch-list',
   title: 'Use a PDF Markup Table for RFI and Punch-List Review',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-10-17',
-  releaseReviewed: '2026-09-11',
-  releaseReviewVersion: '1.5.4 (build 26)',
+  dateModified: '2026-12-21',
   author: 'The PolyPDF team',
   readingTime: '9 min read',
   tag: 'Review & Markup',
@@ -20,16 +18,18 @@ const pdfMarkupTableGuide = {
     'A cloud on a plan explains where an issue is. A disciplined markup row explains what it is, who must review it, and what can be handed to the system that owns the formal record.',
   quickAnswer:
     'Create one markup per issue, give it a stable subject, put the actionable question or observation in Comments, and assign a review status. Open the Markup Table to select and reveal rows, sort or filter the register, and update statuses. Clear filters for a full register, or document the filters for a focused review. Check exported rows and summary counts against the intended scope. PolyPDF does not create or attach a formal RFI, submittal, or punch record.',
-  lastVerified: '2026-09-03',
-  productVersion: 'PolyPDF 1.5.0 (build 22); screenshot from 1.4.0 (build 17)',
-  platforms: 'macOS and Windows',
+  lastVerified: '2026-12-21',
+  productVersion: 'PolyPDF 1.6.43',
+  imageCacheToken: 'guides-20261221',
+  platforms: 'macOS',
+  practiceFiles: ['markup-coordination-demo.pdf', 'markup-review.pdf'],
   heroImage: {
     src: markupReviewImage,
     alt: 'A PolyPDF drawing review with an RFI callout, a revision cloud, a completed-work rectangle, and three matching Markup Table rows',
     caption:
       'Three markups on a clinic coordination sheet — an Open RFI callout, an In Progress revision cloud, and a Completed verification rectangle — each with its own row in the Markup Table. Selecting a row reveals the markup it describes, so a review meeting can work straight down the register.',
-    width: 1710,
-    height: 1073,
+    width: 1920,
+    height: 1050,
     provenance:
       'The sheet is a demo clinic plan we drew for this guide, not a real project.'
   },
@@ -42,8 +42,8 @@ const pdfMarkupTableGuide = {
     'markup status tracking'
   ],
   sections: [
-    {"icon": "document", "title": "Highlight a review area without hiding its details", "body": [{"kind": "p", "text": "In PolyPDF 1.5.4, highlights blend with the drawing so text and linework remain readable. Select a filled annotation and use Highlight beside Fill in the style toolbar to turn the shape into a highlight. Add a callout or comment to record what the highlighted region needs."}]},
-    { icon: 'seal', title: 'Use a repeatable review stamp in 1.5.1', body: [
+    {"icon": "document", "title": "Highlight a review area without hiding its details", "body": [{"kind": "p", "text": "Highlights blend with the drawing so text and linework remain readable. Select a filled annotation and use Highlight beside Fill in the style toolbar to turn the shape into a highlight. Add a callout or comment to record what the highlighted region needs."}]},
+    { icon: 'seal', title: 'Use a repeatable review stamp', body: [
       { kind: 'p', text: 'The interactive stamp builder lets you prepare a fixed review heading with prompted reviewer or status fields and an automatic date. Save the template to a toolset if you will reuse it, then complete the values for each placement. A stamp records visible review information; it does not replace the Markup Table discussion or a certificate signature.' },
       { kind: 'link', label: 'Follow the interactive stamp walkthrough', href: '/blog/create-interactive-pdf-stamps/' }
     ] },
@@ -102,7 +102,7 @@ const pdfMarkupTableGuide = {
         {
           kind: 'p',
           text:
-            'PolyPDF offers No Status, Open, In Progress, Completed, Accepted, Rejected, and Reviewed. Your project may define those words differently. Document the team\'s meaning before review begins; for example, Completed may mean the field work is reported complete, while Reviewed means someone independently checked it.'
+            'PolyPDF offers No Status, Open, In Progress, Completed, Accepted, Rejected, Cancelled, and Reviewed. Your project may define those words differently. Document the team\'s meaning before review begins; for example, Completed may mean the field work is reported complete, while Reviewed means someone independently checked it.'
         }
       ]
     },
@@ -115,8 +115,8 @@ const pdfMarkupTableGuide = {
           items: [
             'Open the correct drawing revision and save a working copy if your document-control procedure requires one.',
             'Add a cloud, callout, text, shape, photo stamp, or other markup at the exact issue location. Keep one independently closeable issue per markup or logical group.',
-            'Set a specific Subject. Put the requested decision, observed condition, dimension, or acceptance criterion in Comments.',
-            'Open the Markup Table from the footer control, Window > Panels > Markup Table, or the sidebar context menu.',
+            'Open Inspector. Enter the Subject and Comments in Properties, then choose Apply Markup Properties.',
+            'Choose Show Markup Table in the bottom bar. Use Columns… to show the fields you need.',
             'Select a row to reveal its associated page markup. Use the Status control in the row to apply the agreed review state.',
             'Sort a column by its heading. Use the funnel controls on supported columns to keep only the values relevant to the current review.',
             'Review the visible rows against the page, choose a detailed export or summary, and verify the exported scope for the receiving workflow.'
@@ -219,7 +219,7 @@ const pdfMarkupTableGuide = {
     {
       question: 'Which markup statuses are available?',
       answer:
-        'No Status, Open, In Progress, Completed, Accepted, Rejected, and Reviewed. Define what each state means for your team before using them as a controlled process.'
+        'No Status, Open, In Progress, Completed, Accepted, Rejected, Cancelled, and Reviewed. Define what each state means for your team before using them as a controlled process.'
     },
     {
       question: 'Can I export PDF comments to CSV?',
@@ -234,7 +234,7 @@ const pdfMarkupTableGuide = {
   ],
   sources: [
     {
-      label: 'PolyPDF 1.5.0 (build 22) Markups List implementation and in-app guidance',
+      label: 'PolyPDF Markup Table',
       note: 'Covers the row fields, status vocabulary, filtering, selection, and export formats described above.'
     },
     {

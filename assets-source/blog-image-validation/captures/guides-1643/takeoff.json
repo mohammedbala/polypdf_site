@@ -1,0 +1,116 @@
+{
+  "action": "Open the prepared T-101 PDF, review the 14 imported items in Measurements > Records, and reconcile them against the Markup Table.",
+  "fixture": "takeoff-review.pdf",
+  "fixtureSha256": "3e1516f0bb0ef1d25cb8291b681bbc44bd8456b24a619685be74c5854ab092ad",
+  "capturePng": "takeoff.png",
+  "captureSha256": "9222be8b436f179c22e30d6835c773e2b8ae95cdecc5ccc1167a7d2c2feed05f",
+  "capturedAt": "2026-12-21T13:41:12.246Z",
+  "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+  "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c",
+  "build": {
+    "schemaVersion": 1,
+    "recipe": "desktop-performance-source-v2",
+    "sourceSha256": "cd2693af846011dffc0a0c4514f8b7251957053cef1527c0c451889f4ffe04f8",
+    "productDigest": "e7af2cc440b1106e38f3ded8d23310d208791701d27abdc5e77ed1f73e0cf26f",
+    "buildReceiptKey": null,
+    "version": "1.6.43",
+    "bundleSetSha256": "b61358286b218a3ad2c4d5c074f3e605894a06651f1f67c454a89bbfe9de033d"
+  },
+  "platform": "macOS",
+  "geometry": {
+    "appTitle": "PolyPDF",
+    "windowSize": [
+      1920,
+      1050
+    ],
+    "viewport": [
+      1920,
+      1050
+    ],
+    "workArea": [
+      1920,
+      1050
+    ],
+    "devicePixelRatio": 1,
+    "chrome": 45,
+    "styleToolbar": [
+      0,
+      45,
+      1920,
+      36
+    ],
+    "styleControls": "NAME\ntakeoff-review.pdf\nPAGES\n1\nADD PAGE",
+    "toolbar": [
+      0,
+      0,
+      1920,
+      45
+    ],
+    "selectedPanel": "Measurements",
+    "body": "is-select-mode has-document appearance-dark",
+    "visiblePage": [
+      683,
+      119,
+      871,
+      673
+    ],
+    "annotations": [
+      [
+        "areaMeasurement",
+        "Gross floor area"
+      ],
+      [
+        "lineMeasurement",
+        "South partition run"
+      ],
+      [
+        "count",
+        "Supply diffuser"
+      ],
+      [
+        "count",
+        "Supply diffuser"
+      ],
+      [
+        "count",
+        "Supply diffuser"
+      ],
+      [
+        "count",
+        "Supply diffuser"
+      ],
+      [
+        "count",
+        "Supply diffuser"
+      ],
+      [
+        "count",
+        "Supply diffuser"
+      ],
+      [
+        "count",
+        "Supply diffuser"
+      ],
+      [
+        "count",
+        "Supply diffuser"
+      ],
+      [
+        "count",
+        "Supply diffuser"
+      ],
+      [
+        "count",
+        "Supply diffuser"
+      ],
+      [
+        "count",
+        "Supply diffuser"
+      ],
+      [
+        "count",
+        "Supply diffuser"
+      ]
+    ]
+  }
+}

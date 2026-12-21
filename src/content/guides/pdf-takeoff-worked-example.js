@@ -1,4 +1,4 @@
-import screenshot from '../../assets/screenshots/takeoff-v1-4-dark-web.png';
+import screenshot from '../../assets/screenshots/guide-takeoff-1643.png';
 
 const screenshotCaption =
   'A small takeoff on a sample plan, with Measurements › Records and the Markup Table open beside it: 14 records covering one 540.00 sq ft area, one 30.00 ft partition length, and 12 Supply diffuser counts. Each record keeps its own subject, status, unit, and formula, so a reviewer can trace a total back to the rows that produced it.';
@@ -8,9 +8,7 @@ const post = {
   title: 'PDF Takeoff Worked Example: Scale, Area, Length, and Count',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-10-17',
-  releaseReviewed: '2026-09-11',
-  releaseReviewVersion: '1.5.4 (build 26)',
+  dateModified: '2026-12-21',
   author: 'The PolyPDF team',
   readingTime: '10 min read',
   tag: 'Measure & Takeoff',
@@ -23,15 +21,17 @@ const post = {
     'This worked example follows one small takeoff end to end: calibrate the page, trace an area and a length, count a repeated symbol, review the worksheet, export. The same sequence applies to your own drawing once you have verified its scale.',
   quickAnswer:
     'A reliable PDF takeoff follows this order: confirm the sheet and revision, calibrate the current page, verify a second known dimension, trace area and length quantities, review any repeated-symbol candidates, inspect the Takeoff Worksheet, then export CSV or a PDF summary. The plan used here is plotted at 1/4 inch = 1 foot, or 18 PDF points per foot, and it carries 540.00 sq ft of floor finish, 30.00 ft of partition length, and 12 committed Supply diffuser counts across 14 records.',
-  lastVerified: '2026-09-03',
-  productVersion: 'PolyPDF 1.5.0 (build 22); screenshots from 1.4.0 (build 17)',
-  platforms: 'macOS and Windows',
+  lastVerified: '2026-12-21',
+  productVersion: 'PolyPDF 1.6.43',
+  imageCacheToken: 'guides-20261221',
+  platforms: 'macOS',
+  practiceFiles: ['takeoff-demo.pdf', 'takeoff-review.pdf'],
   heroImage: {
     src: screenshot,
     alt: 'PolyPDF dark-mode takeoff with a 540 square foot area, 30 foot length, 12 count markers, Records panel, and Markup Table',
     caption: screenshotCaption,
-    width: 1710,
-    height: 1073,
+    width: 1920,
+    height: 1050,
     provenance:
       'Your own quantities will depend on your drawing, its calibration, and where you place each boundary.'
   },
@@ -43,8 +43,8 @@ const post = {
     'export takeoff CSV'
   ],
   sections: [
-    {"icon": "table", "title": "Scroll through estimates in 1.5.4", "body": [{"kind": "p", "text": "The estimate workspace now scrolls vertically through rows and horizontally across columns, retaining its position while you edit values. Area cutouts also have aligned resize handles and can be moved by dragging inside the opening; review the resulting net quantity after changing its geometry."}]},
-    { icon: 'ruler', title: 'Metric dimensions in 1.5.1', body: [{ kind: 'p', text: "In PolyPDF 1.5.1, new metric dimensions default to millimetres. Existing documents retain their explicit display formats, and metric area and volume remain in square and cubic metres. Changing the displayed unit does not establish the page scale: verify a known dimension after any scale or unit change." }] },
+
+    { icon: 'ruler', title: 'Metric dimensions', body: [{ kind: 'p', text: "New metric dimensions default to millimetres. Existing documents retain their explicit display formats, and metric area and volume remain in square and cubic metres. Changing the displayed unit does not establish the page scale: verify a known dimension after any scale or unit change." }] },
     {
       icon: 'document',
       title: 'The sample and the takeoff question',
@@ -68,8 +68,8 @@ const post = {
           src: screenshot,
           alt: 'The T-101 sample plan with area, length, 12 count markers, Records, and the Markup Table open',
           caption: screenshotCaption,
-          width: 1710,
-          height: 1073
+          width: 1920,
+          height: 1050
         }
       ]
     },
@@ -123,7 +123,7 @@ const post = {
         {
           kind: 'p',
           text:
-            'In the screenshot, the selected 30.00 ft partition-length record sits beside the 540.00 sq ft area record. Each one stays identifiable on the page and in the worksheet, carrying its own subject, status, unit, and formula.'
+            'On T-101, check the three worksheet formulas in Records. SUM(540) is floor area in square feet, SUM(30) is partition length in feet and COUNT(12) is the diffuser count. The Markup Table lists all 14 items.'
         }
       ]
     },

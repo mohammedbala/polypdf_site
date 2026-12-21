@@ -55,6 +55,8 @@ test('keeps a large desktop capture pannable when no honest mobile crop exists',
 
   const viewport = host.querySelector('.blog-image-viewport-scroll-mobile');
   expect(viewport).not.toBeNull();
+  expect(viewport.querySelector('a').getAttribute('href')).toBe('/shots/desktop-window.png');
+  expect(viewport.querySelector('a img').getAttribute('src')).toBe('/shots/desktop-window.png');
   expect(viewport.getAttribute('role')).toBe('region');
   expect(viewport.getAttribute('tabindex')).toBe('0');
   expect(host.querySelector('source')).toBeNull();

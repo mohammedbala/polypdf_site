@@ -9,7 +9,7 @@ import './CalibrationPractice.css';
 export default function AreaPractice() {
   return <section id="practice-net-area" className="calibration-practice" aria-labelledby="practice-net-area-title">
     <h2 id="practice-net-area-title">Check a net area against the drawing and its export</h2>
-    <p><span data-regional-copy="takeoff.area.source">Use the separate F-101 flooring practice sheet: Room 1 is 20 ft × 12 ft with a 4 ft × 3 ft corner exclusion. Room 2 is 15 ft × 12 ft. The source uses 9 PDF points per foot; the historical screenshots in this guide use a different drawing.</span></p>
+    <p><span data-regional-copy="takeoff.area.source">Use the separate F-101 flooring practice sheet: Room 1 is 20 ft × 12 ft with a 4 ft × 3 ft corner exclusion. Room 2 is 15 ft × 12 ft. The source uses 9 PDF points per foot. The paving screenshot uses a separate survey.</span></p>
     <h3>Interior opening or edge-connected notch?</h3>
     <p>For an opening wholly inside an area, trace the outer boundary and add an interior cutout. If an exclusion touches the outer edge, trace the net outline around it. F-101 uses this second method: the corner exclusion is part of the outline, so do not also subtract it as a cutout.</p>
     <figure className="calibration-practice-figure">

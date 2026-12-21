@@ -1,14 +1,14 @@
-import screenshot from '../../assets/screenshots/wrong-scale-v1-4-dark-web.png';
+import screenshot from '../../assets/screenshots/guide-diagnose-1643.png';
 
 const screenshotCaption =
-  'A line drawn over the printed 20′-0″ reference reads 360.00 PDF points, while Measurements › Scale and the footer both report that no scale is set. Until the page is calibrated, PolyPDF reports PDF points instead of real-world units.';
+  'On M-101, Linear Dimension reads 360.00 pt across the 20-foot wall. Measurements › Scale shows “Scale not set”. Calibrate the page, then check the 12-foot wall before you use the result.';
 
 const post = {
   slug: 'why-pdf-measurements-are-wrong',
   title: 'Why PDF Measurements Are Wrong (and How to Fix Them)',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-10-17',
+  dateModified: '2026-12-21',
   author: 'The PolyPDF team',
   readingTime: '9 min read',
   tag: 'Measure & Takeoff',
@@ -21,15 +21,17 @@ const post = {
     'A wrong PDF measurement is usually traceable to the scale, the selected geometry, or the source file. Fixing the cause is safer than applying a correction factor to the final quantities.',
   quickAnswer:
     'If a PDF measurement is wrong, first confirm that the current page has the correct real-world scale and units. Then remeasure a long labeled dimension with snapped endpoints. If that works but a detail does not, check for a different scale inside that detail. If horizontal and vertical reference dimensions disagree by different percentages, the scan is probably nonuniformly distorted and one calibration cannot make the whole page accurate.',
-  lastVerified: '2026-09-03',
-  productVersion: 'PolyPDF 1.5.0 (build 22); screenshots from 1.4.0 (build 17)',
-  platforms: 'macOS and Windows',
+  lastVerified: '2026-12-21',
+  productVersion: 'PolyPDF 1.6.43',
+  imageCacheToken: 'guides-20261221',
+  platforms: 'macOS',
+  practiceFiles: ['measurement-diagnostics.pdf'],
   heroImage: {
     src: screenshot,
     alt: 'PolyPDF dark mode showing Scale Not set and a 360.00 PDF-point line over a printed 20-foot reference',
     caption: screenshotCaption,
-    width: 1710,
-    height: 1073,
+    width: 1920,
+    height: 1050,
     provenance: 'The screenshots in this guide use a sample plan sheet.'
   },
   keywords: [
@@ -40,7 +42,7 @@ const post = {
     'scanned plan measurement accuracy'
   ],
   sections: [
-    { icon: 'ruler', title: 'Metric dimensions in 1.5.1', body: [{ kind: 'p', text: "In PolyPDF 1.5.1, new metric dimensions default to millimetres. Existing documents retain their explicit display formats, and metric area and volume remain in square and cubic metres. Changing the displayed unit does not establish the page scale: verify a known dimension after any scale or unit change." }] },
+    { icon: 'ruler', title: 'Metric dimensions', body: [{ kind: 'p', text: "New metric dimensions default to millimetres. Existing documents retain their explicit display formats, and metric area and volume remain in square and cubic metres. Changing the displayed unit does not establish the page scale: verify a known dimension after any scale or unit change." }] },
     {
       icon: 'shield',
       title: 'Start with the symptom, not a guessed correction',
@@ -68,8 +70,8 @@ const post = {
           src: screenshot,
           alt: 'PolyPDF showing the page scale status beside a line measured over a printed 20-foot reference',
           caption: screenshotCaption,
-          width: 1710,
-          height: 1073
+          width: 1920,
+          height: 1050
         }
       ]
     },
@@ -85,7 +87,7 @@ const post = {
         {
           kind: 'p',
           text:
-            'In PolyPDF 1.4.0, a page with no real-world calibration reports lengths in PDF points and areas in square points. It does not silently invent a plausible drawing scale. Use the Scale view for the current page: apply a trustworthy printed ratio, or choose Calibrate by Drawing Line and enter the real length represented by the captured span.'
+            'In PolyPDF, a page with no real-world calibration reports lengths in PDF points and areas in square points. It does not silently invent a plausible drawing scale. Use the Scale view for the current page: apply a trustworthy printed ratio, or choose Calibrate by Drawing Line and enter the real length represented by the captured span.'
         },
         {
           kind: 'note',

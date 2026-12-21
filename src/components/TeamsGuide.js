@@ -4,6 +4,7 @@ import { ArrowRight, Check, Printer } from '@phosphor-icons/react';
 import logo from '../assets/polypdf_icon-96.png';
 import { ManagerDownload } from './TeamsJourney';
 import siteRelease from '../lib/siteRelease.json';
+import companyLicense from '../assets/screenshots/guide-teams-1643.png';
 import './TeamsGuide.css';
 
 const chapters = [
@@ -80,6 +81,13 @@ export default function TeamsGuide() {
       </Chapter>
       <Chapter id="employees" number="FOR EMPLOYEES" title="Three steps. No license key to copy.">
         <ol className="team-guide-employee-steps"><li><strong>Install PolyPDF.</strong><p>Use the Teams-compatible Mac or Windows release supplied by IT. Connect to your company network or VPN if your license service requires it.</p></li><li><strong>Open your company profile.</strong><p>In PolyPDF, open <strong>Upgrade → Company license</strong>, choose <strong>Open company profile</strong> and select IT’s <code>polypdf-company.json</code> file. You can also enter the company HTTPS address manually.</p></li><li><strong>Sign in with your company.</strong><p>Choose <strong>Sign in with your company</strong>. For Microsoft mode, complete sign-in and any MFA in your browser and confirm the computer. For local mode, enter IT’s private invitation in the browser, then contact IT to confirm the matching code and approve this computer. Keep PolyPDF open and return after approval.</p></li></ol>
+        <figure className="team-guide-company-license">
+          <a href={companyLicense}>
+            <img src={companyLicense} width="1920" height="1050" loading="lazy"
+              alt="Upgrade window on Mac with the Company license manager address, Sign in with your company and Open company profile controls" />
+          </a>
+          <figcaption>Look for Company license below the individual purchase options. Use Open company profile for the JSON file from IT, or enter the HTTPS address in Company license manager address.</figcaption>
+        </figure>
         <p>Check the company-license status for your organization, assigned user, computer, connection and offline expiry. If no seat is assigned, ask your IT administrator to assign one, then retry. Keep any existing personal key; company sign-in is separate.</p>
         <h3 id="multiple-computers">Use another computer without replacing your first.</h3>
         <p>IT: back up the manager, upgrade to License Manager 1.0.3, then choose <strong>Service health → Validate purchased licenses</strong>. If you use collaboration, back up each host’s configuration and update every paired Collaboration Host to {siteRelease.collaborationHostVersion}, retaining its existing company name, shared folder, address and port in the host installer. Check connectivity first. In <strong>Devices</strong>, set <strong>Company limit</strong> to 2 or 3 and choose <strong>Save limit</strong>. One seat still covers one named employee; no additional purchase or Entra setup is needed.</p>

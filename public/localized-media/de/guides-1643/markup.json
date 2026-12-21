@@ -1,0 +1,27 @@
+{
+  "locale": "de-DE",
+  "platform": "macOS",
+  "status": "passed",
+  "build": {
+    "schemaVersion": 1,
+    "recipe": "desktop-performance-source-v2",
+    "sourceSha256": "cd2693af846011dffc0a0c4514f8b7251957053cef1527c0c451889f4ffe04f8",
+    "productDigest": "e7af2cc440b1106e38f3ded8d23310d208791701d27abdc5e77ed1f73e0cf26f",
+    "buildReceiptKey": null,
+    "version": "1.6.43",
+    "bundleSetSha256": "b61358286b218a3ad2c4d5c074f3e605894a06651f1f67c454a89bbfe9de033d"
+  },
+  "scope": "Current interface and visible results. Previously saved samples retain their own original validation records.",
+  "captures": {
+    "markup": {
+      "action": "Open the previously saved German markup sample. Select a Markup Table row to inspect its page location.",
+      "fixture": "x101-pruefregister.pdf",
+      "fixtureSha256": "73cc554690d758c46932ea9d91b9755375c74612991805765f5ed255db60fbda",
+      "capturedAt": "2026-12-21T14:13:37.883Z",
+      "path": "/localized-media/de/guides-1643/markup.png",
+      "sha256": "d858ed682af3faaf489cdbf1ce73bf0292acaf97646d05b056ccc815dc611cb8",
+      "width": 1920,
+      "height": 1050
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "locale": "pt-BR",
   "region": "BR",
   "project": "Centro Comunitário dos Ipês",
-  "date": "12/11/2026",
+  "date": "21/12/2026",
   "labels": {
     "edition": "Exercícios para o Brasil",
     "files": "Arquivos do exercício",
@@ -14,7 +14,7 @@
     "download": "Baixar o PolyPDF",
     "mac": "Mac",
     "windows": "Windows",
-    "evidence": "Interface real do PolyPDF 1.6.32, build 114, no Mac. As capturas mostram a etapa indicada; os valores de referência vêm das plantas de exercício.",
+    "evidence": "Capturas do PolyPDF 1.6.43 no Mac. Os valores de referência vêm das plantas do exercício.",
     "scope": "Projeto fictício. Plantas em metros, detalhes em milímetros e datas DD/MM/AAAA. Estes documentos servem para aprender as ferramentas; não são projetos executivos.",
     "source": "Abrir a planta",
     "practice": "Ficha A4 preenchível",
@@ -54,15 +54,15 @@
       ],
       "steps": [
         "Calibre A101 com a referência de 5,00 m e confira uma segunda cota.",
-        "Escolha a ferramenta de área, marque os quatro cantos externos e finalize o polígono com um clique duplo.",
+        "Ative o ajuste aos pontos finais. Com Área, marque os quatro cantos externos e clique no primeiro para fechar o contorno.",
         "Selecione a medição e confira seu contorno. A projeção externa não equivale à área útil interna.",
-        "Adicione um recorte no sanitário 1, ambiente 107. Confira se ele foi subtraído da medição correta.",
+        "Para obter a área líquida, refaça o contorno desviando do sanitário 1 (107), que toca a borda externa. Não desconte os 18 m² duas vezes.",
         "Informe a profundidade de 120 mm, equivalente a 0,12 m.",
         "Revise o registro de medições e exporte os quantitativos, identificando área bruta, recorte, área líquida e profundidade."
       ],
       "check": "Referências geométricas: 360,00 − 18,00 = 342,00 m² líquidos; 342,00 × 0,12 = 41,04 m³. Perdas e critérios específicos do projeto devem ser tratados separadamente.",
       "pitfall": "A imagem apresenta os controles de área e profundidade. Ela não substitui a conferência das cotas nem representa um quantitativo certificado.",
-      "caption": "Medição manual na interface brasileira: 357,44 m² e profundidade de 120 mm resultam em 42,89 m³ nesta captura. A referência geométrica do exercício é 360,00 m² antes do recorte de 18,00 m².",
+      "caption": "Antes do desconto do ambiente 107, o contorno de A101 mede 360,00 m². Com 120 mm de profundidade, o volume bruto é de 43,20 m³.",
       "description": "Meça a área líquida e calcule o volume de uma planta PDF no PolyPDF. Baixe o exercício brasileiro e confira recortes, profundidade e valores de referência."
     },
     {
@@ -74,16 +74,16 @@
       ],
       "steps": [
         "Abra o PDF 05 na prancha M101. Localize um difusor e a legenda à direita.",
-        "Abra a busca de símbolos e delimite um símbolo limpo, sem sua identificação nem linhas próximas.",
-        "Restrinja a busca à primeira página. A busca de símbolos exige Pro.",
+        "Abra Pesquisar › Símbolo no PolyPDF Pro. Selecione a página atual, digite Difusores e mantenha a confiança em 84%.",
+        "Enquadre o difusor superior esquerdo sem a etiqueta. A busca começa ao soltar o botão.",
         "Revise cada correspondência. Exclua o símbolo da legenda e as detecções de outros equipamentos.",
         "Converta as correspondências aceitas em marcadores de contagem. Acrescente manualmente um símbolo omitido após conferência visual.",
         "Nomeie a série e exporte o registro com a prancha e a revisão. Compare o total com os marcadores visíveis."
       ],
       "check": "16 difusores na planta. Os 17 símbolos desenhados incluem um exemplo de legenda, que não representa um equipamento a instalar.",
-      "pitfall": "O resultado inicial depende do enquadramento e das configurações. Use o total revisado, não a quantidade automática sem conferência. Em uma conferência com a interface francesa de 12/11/2026 no Mac, build 114, a seleção de uma amostra pelo compartilhamento de tela retornou « Invalid PDF tile render request ». A captura mostra a preparação, não uma contagem automática validada. Se essa mensagem aparecer, interrompa a busca e conte manualmente os 16 símbolos da planta; não use um resultado incompleto.",
-      "caption": "Busca de símbolos na interface em português do Brasil.",
-      "description": "Conte símbolos em uma planta PDF sem incluir a legenda. Exercício brasileiro de ventilação, contagem manual e limites observados da busca de símbolos."
+      "pitfall": "Uma correspondência pode estar na legenda ou indicar outro equipamento. Confira as duas fileiras da planta, com oito difusores em cada uma.",
+      "caption": "Em M101 aparecem 18 correspondências e 16 selecionadas. Confira as posições antes de clicar em Contar 16.",
+      "description": "Pratique a busca de símbolos em M101 e confira os 16 difusores sem contar a legenda."
     },
     {
       "id": "compare",
@@ -103,7 +103,7 @@
       ],
       "check": "Há três mudanças geométricas anunciadas: divisória 103/104 deslocada 1,50 m; porta 104 deslocada 0,75 m para leste; janela de 1,50 m adicionada na fachada sul.",
       "pitfall": "A quantidade de nuvens não equivale necessariamente ao número de alterações: regiões próximas podem ser agrupadas, e o carimbo também pode ser apontado.",
-      "caption": "Revisões A e B selecionadas na interface brasileira, antes de limitar a comparação à página 1 e executar a análise.",
+      "caption": "A revisão A está no primeiro campo. Escolha o PDF 03 como arquivo revisado para comparar A e B.",
       "description": "Compare duas revisões de uma planta PDF no PolyPDF. Baixe as revisões A e B do projeto brasileiro e confira as alterações de cada prancha."
     },
     {
@@ -123,7 +123,7 @@
       ],
       "check": "Confira as três notas de origem, as quatro camadas e as marcações acrescentadas. Cada pendência deve permitir identificar seu local e a próxima ação.",
       "pitfall": "Os nomes das camadas vêm do próprio PDF. Uma situação isolada não substitui a descrição clara de uma pendência.",
-      "caption": "Tabela de marcações na interface em português do Brasil.",
+      "caption": "Em X101, a nuvem indica a passagem do duto da nota 01. A tabela contém as três notas originais e a nuvem.",
       "description": "Organize anotações PDF para acompanhar pendências de obra no PolyPDF. Exercício brasileiro com camadas, responsáveis e conferência da tabela de anotações."
     },
     {
@@ -183,9 +183,9 @@
         "02"
       ],
       "steps": [
-        "Em Ferramentas, abra os carimbos e escolha criar um carimbo interativo.",
-        "Nomeie o modelo e ajuste suas dimensões em pontos PDF. Essa é a medida do carimbo no papel, independente da escala da edificação.",
-        "Adicione um rótulo e um campo de texto Responsável. Solicite o valor ao posicionar o carimbo e torne o campo obrigatório.",
+        "Abra a seta ao lado de Carimbo na barra de ferramentas e escolha criar um carimbo interativo.",
+        "Dê um nome ao carimbo e ajuste a tela para 180 × 84 pontos PDF.",
+        "Adicione o texto fixo REVISADO e um campo Responsável. Solicite o valor ao posicionar o carimbo e marque o campo como obrigatório.",
         "Acrescente a data e confira a origem do valor e seu formato visível.",
         "Alinhe os elementos, revise a prévia e salve o modelo no conjunto de ferramentas.",
         "Insira o carimbo na cópia da planta, preencha os valores solicitados e confira o resultado após salvar e reabrir."
@@ -205,13 +205,13 @@
       "steps": [
         "Localize o endereço no carimbo e pesquise outras ocorrências no documento.",
         "Ative Ocultar e desenhe uma região sobre o endereço da cópia. A confirmação aparece assim que o retângulo é concluído.",
-        "Confira a região antes de confirmar Aplicar ocultação; cancele se estiver incorreta. Um retângulo opaco de desenho não elimina o conteúdo por baixo dele.",
+        "Confira a região antes de confirmar. Cancele se incluir outro conteúdo. Um retângulo opaco pode ocultar texto sem removê-lo.",
         "Abra Documento > Sanitizar Documento. Confira as categorias disponíveis, como metadados e anexos.",
         "Salve um arquivo novo para entrega, feche e abra novamente.",
         "Inspecione as regiões e pesquise o texto removido. Confira também comentários, anexos e propriedades antes de compartilhar."
       ],
       "check": "O endereço escolhido deve deixar de aparecer na pesquisa e na seleção de texto da cópia final, preservando a aparência do conteúdo que deve permanecer.",
-      "pitfall": "O exercício não garante a higienização de qualquer PDF. Examine os dados realmente presentes e as categorias preservadas pelas opções selecionadas.",
+      "pitfall": "Um anexo da página pode permanecer mesmo que o painel indique zero. Inspecione os objetos do PDF salvo.",
       "caption": "Opções de higienização na interface brasileira.",
       "description": "Remova texto compatível e confira uma cópia PDF no PolyPDF. Exercício brasileiro, pesquisa após salvar e limites da remoção de informações."
     }

@@ -26,25 +26,24 @@ import { commercialOffer, licenseRightsText, refundSummaryText } from '../lib/co
 import siteRelease from '../lib/siteRelease.json';
 import { releaseAnswer } from '../lib/releaseHighlights';
 import { closedOfferMessage, useCommercialOffer } from '../lib/useCommercialOffer';
-import shotSymbolSearch768 from '../assets/screenshots/symbol-search-review-v1-4-dark-web-768.webp';
-import shotSymbolSearch1536 from '../assets/screenshots/symbol-search-review-v1-4-dark-web-1536.webp';
-import shotTakeoff768 from '../assets/screenshots/takeoff-v1-4-dark-web-768.webp';
-import shotTakeoff1536 from '../assets/screenshots/takeoff-v1-4-dark-web-1536.webp';
-import shotCompare768 from '../assets/screenshots/compare-editable-clouds-v1-4-dark-web-768.webp';
-import shotCompare1536 from '../assets/screenshots/compare-editable-clouds-v1-4-dark-web-1536.webp';
-import shotAutoArea768 from '../assets/screenshots/auto-area-v1-4-dark-web-768.webp';
-import shotAutoArea1536 from '../assets/screenshots/auto-area-v1-4-dark-web-1536.webp';
-import shotOcrSearch768 from '../assets/screenshots/ocr-uss-akron-search-hit-v1-4-light-web-768.webp';
-import shotOcrSearch1536 from '../assets/screenshots/ocr-uss-akron-search-hit-v1-4-light-web-1536.webp';
-import shotCustomShortcuts768 from '../assets/screenshots/custom-shortcuts-v1-4-light-web-768.webp';
-import shotCustomShortcuts1536 from '../assets/screenshots/custom-shortcuts-v1-4-light-web-1536.webp';
-import shotSanitize768 from '../assets/screenshots/sanitize-options-v1-4-light-web-768.webp';
-import shotSanitize1536 from '../assets/screenshots/sanitize-options-v1-4-light-web-1536.webp';
+import shotSymbolSearch768 from '../assets/screenshots/guide-symbol-review-1643-768.webp';
+import shotSymbolSearch1536 from '../assets/screenshots/guide-symbol-review-1643-1536.webp';
+import shotTakeoff768 from '../assets/screenshots/guide-takeoff-1643-768.webp';
+import shotTakeoff1536 from '../assets/screenshots/guide-takeoff-1643-1536.webp';
+import shotCompare768 from '../assets/screenshots/guide-compare-1643-768.webp';
+import shotCompare1536 from '../assets/screenshots/guide-compare-1643-1536.webp';
+import shotAutoArea768 from '../assets/screenshots/guide-auto-area-1643-768.webp';
+import shotAutoArea1536 from '../assets/screenshots/guide-auto-area-1643-1536.webp';
+import shotOcrSearch768 from '../assets/screenshots/guide-ocr-search-1643-768.webp';
+import shotOcrSearch1536 from '../assets/screenshots/guide-ocr-search-1643-1536.webp';
+import shotCustomShortcuts768 from '../assets/screenshots/guide-shortcuts-1643-768.webp';
+import shotCustomShortcuts1536 from '../assets/screenshots/guide-shortcuts-1643-1536.webp';
+import shotSanitize768 from '../assets/screenshots/guide-sanitize-1643-768.webp';
+import shotSanitize1536 from '../assets/screenshots/guide-sanitize-1643-1536.webp';
 import shotPdfMapsMotion from '../assets/motion/pdf-map-plan-v1-4-1024.mp4';
 import shotPdfMapsPoster768 from '../assets/motion/pdf-map-plan-v1-4-poster-768.webp';
 import shotPdfMapsPoster1536 from '../assets/motion/pdf-map-plan-v1-4-poster-1536.webp';
 
-const releaseSeries = siteRelease.version.split('.').slice(0, 2).join('.');
 const homeWorkflowImageSizes = '(max-width: 760px) calc(100vw - 56px), (max-width: 1120px) calc(50vw - 64px), 590px';
 const responsiveWorkflowShot = (small, large) => ({
   image: small,
@@ -64,10 +63,10 @@ export const homeScreenshots = [
     category: 'Count',
     access: 'Pro',
     title: 'Review Symbol Search matches before counting',
-    alt: 'PolyPDF Symbol Search showing five matches, all five selected, on a sample drawing',
-    caption: 'Box one symbol, inspect the candidates, and commit only the matches you accept. Five reviewed matches are ready here.',
-    width: 1710,
-    height: 1073
+    alt: 'Symbol Search on M-201 with 13 matches, the legend excluded and Count 12 ready',
+    caption: 'Box one diffuser and review all 13 matches. Exclude the example in the legend, then choose Count 12 for the three rows of four on the plan.',
+    width: 1920,
+    height: 1050
   },
   {
     ...responsiveWorkflowShot(shotTakeoff768, shotTakeoff1536),
@@ -78,8 +77,8 @@ export const homeScreenshots = [
     title: 'Measured quantities stay tied to the sheet',
     alt: 'PolyPDF takeoff worksheet showing 14 items beside a sample plan with a 540 square foot area, a 30 foot length, and 12 supply diffusers',
     caption: 'The Records view keeps a 540 sq ft area, 30 ft length, and 12 diffuser counts beside the drawing they came from.',
-    width: 1710,
-    height: 1073
+    width: 1920,
+    height: 1050
   },
   {
     ...responsiveWorkflowShot(shotOcrSearch768, shotOcrSearch1536),
@@ -88,10 +87,10 @@ export const homeScreenshots = [
     focus: 'ocr-search',
     category: 'OCR',
     title: 'Search scanned pages after OCR',
-    alt: 'PolyPDF in light mode showing OCR text search results for Akron on a scanned historical drawing',
-    caption: 'Run OCR on a received scan, then search the recognized text without losing the original page image or document context.',
-    width: 1710,
-    height: 1073
+    alt: 'Search shows five matches for SURFACE on the scanned Akron drawing after OCR',
+    caption: 'Search the scan for SURFACE before OCR. After OCR, reopen the saved copy and check the five matches against the page image.',
+    width: 1920,
+    height: 1050
   },
   {
     ...responsiveWorkflowShot(shotCustomShortcuts768, shotCustomShortcuts1536),
@@ -101,9 +100,9 @@ export const homeScreenshots = [
     category: 'Shortcuts',
     title: 'Make every command feel familiar',
     alt: 'PolyPDF light-mode Keyboard Shortcuts settings showing searchable, editable command assignments',
-    caption: 'Search commands, assign the keys you already use, clear individual mappings, or reset the complete shortcut set.',
-    width: 1710,
-    height: 1073
+    caption: 'In Settings → Shortcuts, search for “dimension”. Linear Dimension uses Shift-L and Dimension uses D on this Mac.',
+    width: 1920,
+    height: 1050
   },
   {
     ...responsiveWorkflowShot(shotCompare768, shotCompare1536),
@@ -114,8 +113,8 @@ export const homeScreenshots = [
     title: 'Turn drawing changes into review-ready markups',
     alt: 'PolyPDF Compare Documents showing four editable purple revision clouds and their matching Markup Table records',
     caption: 'Compare two revisions, inspect the detected changes as editable clouds, and track every result in the Markup Table.',
-    width: 1710,
-    height: 1073
+    width: 1920,
+    height: 1050
   },
   {
     ...responsiveWorkflowShot(shotPdfMapsPoster768, shotPdfMapsPoster1536),
@@ -140,10 +139,10 @@ export const homeScreenshots = [
     focus: 'auto-area',
     category: 'Auto Area',
     title: 'Detect enclosed rooms with Auto Area',
-    alt: 'PolyPDF 1.4 Auto Area previewing the detected Assembly room boundary at 135 square feet with a Space to capture room hint',
-    caption: 'Choose Area, hover inside an enclosed room, and press Space to capture the detected boundary as a measured area.',
-    width: 1710,
-    height: 1073
+    alt: 'PolyPDF Auto Area previewing the detected Assembly room boundary at 135 square feet with a Space to capture room hint',
+    caption: 'Calibrate the page, choose Area and enable Helper Dimensions Auto in the footer. Hover in Assembly, check the 135 sq ft outline and press Space.',
+    width: 1920,
+    height: 1050
   },
   {
     ...responsiveWorkflowShot(shotSanitize768, shotSanitize1536),
@@ -153,9 +152,9 @@ export const homeScreenshots = [
     category: 'Document prep',
     title: 'Review what sanitization will remove',
     alt: 'PolyPDF light-mode Sanitize Document dialog with document-data removal options selected',
-    caption: 'Choose the supported document data to remove, review the consequences, and keep destructive options explicit before saving.',
-    width: 1710,
-    height: 1073
+    caption: 'Work on a copy. Review the removal options, then reopen the output and inspect page attachments separately. The Attachments list can miss them.',
+    width: 1920,
+    height: 1050
   }
 ];
 
@@ -297,34 +296,36 @@ const HeroProductBoard = () => (
 export const ShowcaseMotionLayer = memo(({ motionType }) => {
   if (motionType === 'symbol-search') {
     return (
-      <svg className="shot-motion-layer shot-motion-symbol-search" viewBox="0 0 1710 1073" aria-hidden="true">
+      <svg className="shot-motion-layer shot-motion-symbol-search" viewBox="0 0 1920 1050" aria-hidden="true">
         {[
-          [831, 221], [1006, 221], [1181, 221], [831, 397], [1006, 397]
+          [739, 422], [945, 422], [1150, 422], [1356, 422],
+          [739, 570], [945, 570], [1150, 570], [1356, 570],
+          [739, 720], [945, 720], [1150, 720], [1356, 720]
         ].map(([x, y], index) => (
           <g key={`${x}-${y}`} className="symbol-match-glint" style={{ '--motion-index': index }}>
             <path d={`M${x - 10} ${y}H${x + 10}M${x} ${y - 10}V${y + 10}`} />
             <circle cx={x} cy={y} r="16" />
           </g>
         ))}
-        <circle className="symbol-count-ripple" cx="117" cy="343" r="27" />
+        <circle className="symbol-count-ripple" cx="119" cy="411" r="27" />
       </svg>
     );
   }
 
   if (motionType === 'takeoff-records') {
     return (
-      <svg className="shot-motion-layer shot-motion-takeoff" viewBox="0 0 1710 1073" aria-hidden="true">
+      <svg className="shot-motion-layer shot-motion-takeoff" viewBox="0 0 1920 1050" aria-hidden="true">
         <g className="takeoff-pair-glow" style={{ '--motion-index': 0 }}>
-          <ellipse cx="962" cy="558" rx="80" ry="28" />
-          <rect x="204" y="420" width="79" height="39" rx="9" />
+          <ellipse cx="1080" cy="450" rx="296" ry="177" />
+          <rect x="200" y="421" width="79" height="39" rx="9" />
         </g>
         <g className="takeoff-pair-glow" style={{ '--motion-index': 1 }}>
-          <ellipse cx="962" cy="851" rx="76" ry="25" />
-          <rect x="212" y="510" width="71" height="39" rx="9" />
+          <ellipse cx="1080" cy="655" rx="76" ry="25" />
+          <rect x="207" y="512" width="71" height="39" rx="9" />
         </g>
         <g className="takeoff-pair-glow" style={{ '--motion-index': 2 }}>
-          <ellipse cx="681" cy="425" rx="78" ry="30" />
-          <rect x="216" y="594" width="67" height="39" rx="9" />
+          <ellipse cx="876" cy="343" rx="29" ry="29" />
+          <rect x="211" y="592" width="67" height="39" rx="9" />
         </g>
       </svg>
     );
@@ -332,18 +333,18 @@ export const ShowcaseMotionLayer = memo(({ motionType }) => {
 
   if (motionType === 'calibration-check') {
     return (
-      <svg className="shot-motion-layer shot-motion-calibration" viewBox="0 0 1710 1073" aria-hidden="true">
-        <circle className="calibration-endpoint calibration-endpoint-start" cx="594" cy="401" r="18" />
-        <circle className="calibration-endpoint calibration-endpoint-end" cx="594" cy="727" r="18" />
-        <circle className="calibration-status-ring" cx="83" cy="267" r="24" />
-        <path className="calibration-cursor" d="M574 374L606 397L591 401L584 417Z" />
+      <svg className="shot-motion-layer shot-motion-calibration" viewBox="0 0 1920 1050" aria-hidden="true">
+        <circle className="calibration-endpoint calibration-endpoint-start" cx="710" cy="395" r="18" />
+        <circle className="calibration-endpoint calibration-endpoint-end" cx="710" cy="713" r="18" />
+        <circle className="calibration-status-ring" cx="84" cy="270" r="24" />
+        <path className="calibration-cursor" d="M690 368L722 391L707 395L700 411Z" />
       </svg>
     );
   }
 
   if (motionType === 'auto-area') {
     return (
-      <svg className="shot-motion-layer shot-motion-auto-area" viewBox="0 0 1710 1073" aria-hidden="true">
+      <svg className="shot-motion-layer shot-motion-auto-area" viewBox="0 0 1920 1050" aria-hidden="true">
         <defs>
           <linearGradient id="auto-area-detection-sheen" x1="0" x2="1">
             <stop offset="0" stopColor="#b5b5b5" stopOpacity="0" />
@@ -351,21 +352,21 @@ export const ShowcaseMotionLayer = memo(({ motionType }) => {
             <stop offset="1" stopColor="#b5b5b5" stopOpacity="0" />
           </linearGradient>
           <mask id="auto-area-region-mask">
-            <rect width="1710" height="1073" fill="black" />
-            <path fill="white" d="M412 328H820V574H412Z" />
+            <rect width="1920" height="1050" fill="black" />
+            <path fill="white" d="M531 325H927V563H531Z" />
           </mask>
         </defs>
         <rect
           className="auto-area-detection-sweep"
-          x="300"
-          y="328"
+          x="371"
+          y="325"
           width="160"
-          height="246"
+          height="238"
           fill="url(#auto-area-detection-sheen)"
           mask="url(#auto-area-region-mask)"
         />
         {[
-          [412, 328], [820, 328], [820, 574], [412, 574]
+          [531, 325], [927, 325], [927, 563], [531, 563]
         ].map(([cx, cy], index) => (
           <circle
             key={`${cx}-${cy}`}
@@ -516,7 +517,7 @@ export const WorkflowGrid = () => (
       >
         <span className="section-kicker"><Sparkle aria-hidden="true" weight="bold" /> Eight product workflows</span>
         <h2>Full app context, then close enough to inspect.</h2>
-        <p>These authentic PolyPDF {siteRelease.screenshotVersion} captures preserve the complete desktop context while moving close enough to inspect each useful control. The {releaseSeries} Revision Package interface appears above.</p>
+        <p>Follow a symbol from the plan to the worksheet, check a room boundary or search a scanned drawing after OCR.</p>
       </Reveal>
 
       <p className="workflow-scroll-hint">Swipe to scan all eight workflows</p>
@@ -531,7 +532,7 @@ export const WorkflowGrid = () => (
             viewport={{ once: true, margin: '-40px' }}
             transition={{ duration: 0.52, delay: (index % 2) * 0.07, ease: [0.21, 0.65, 0.32, 1] }}
           >
-            <div className="shot-plate workflow-shot">
+            <div className="shot-plate workflow-shot" style={{ aspectRatio: shot.width + ' / ' + shot.height }}>
               <ProductShotMedia shot={shot} />
             </div>
             <figcaption>

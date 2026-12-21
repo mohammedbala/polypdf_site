@@ -8,11 +8,11 @@ const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 function find(id,route){const pack=packs[id];if(!pack)return null;const guide=pack.guides.find(g=>routes[g.id]===route);return guide?{...guide,pack,siteLocale:id}:null;}
 function assets(g,base=path.join(root,'public')){
  const prefix='/localized-media/'+g.siteLocale;
- const manifest=JSON.parse(fs.readFileSync(path.join(base,prefix,'guides114/manifest.json'),'utf8'));
+ const manifest=JSON.parse(fs.readFileSync(path.join(base,prefix,'guides-1643/manifest.json'),'utf8'));
  const capture=manifest.captures[g.id];assert(capture,'Missing capture '+g.siteLocale+'/'+g.id);
  assert.equal(manifest.schemaVersion,1);assert.equal(capture.kind,'native-interface');assert(Number.isInteger(capture.width)&&capture.width>0);assert(Number.isInteger(capture.height)&&capture.height>0);
- assert.equal(manifest.locale,g.pack.locale);assert.equal(manifest.appBuild,114);
- assert.equal(manifest.version,'1.6.32');assert.equal(manifest.platform,'macOS');
+ assert.equal(manifest.locale,g.pack.locale);assert.equal(manifest.appBuild,128);
+ assert.equal(manifest.version,'1.6.43');assert.equal(manifest.platform,'macOS');
  for(const asset of [capture,...manifest.resources]){
   assert.match(asset.sha256,/^[a-f0-9]{64}$/);assert(asset.path.startsWith(prefix+'/'),'Regional asset stays in its locale');
   assert.equal(sha(fs.readFileSync(path.join(base,asset.path))),asset.sha256,'Changed asset '+asset.path);
@@ -28,7 +28,7 @@ function render(d,g,base){
  const {capture,files,prefix}=assets(g,base),l=g.pack.labels;
  const article=d.querySelector('#localized-content .blog-article');assert(article,'Guide article exists');
  article.dataset.regionalGuide=g.id;article.dataset.guideLocale=g.pack.locale;
- article.innerHTML='<header class="legal-hero blog-hero"><p class="blog-card-meta">'+esc(l.edition)+' · <time datetime="2026-11-12">'+esc(g.pack.date)+'</time></p><h1 id="blog-article-title">'+esc(g.title)+'</h1><p class="regional-intro">'+esc(g.intro)+'</p></header>'
+ article.innerHTML='<header class="legal-hero blog-hero"><p class="blog-card-meta">'+esc(l.edition)+' · <time datetime="2026-12-21">'+esc(g.pack.date)+'</time></p><h1 id="blog-article-title">'+esc(g.title)+'</h1><p class="regional-intro">'+esc(g.intro)+'</p></header>'
  +'<section class="legal-section" aria-labelledby="regional-files"><h2 id="regional-files">'+esc(l.files)+'</h2><ul class="regional-files">'+files.map(f=>'<li><a href="'+esc(f.path)+'" download>'+esc(f.label)+'</a></li>').join('')+'</ul><p><a href="'+prefix+'/samples/construction/DEMO-GUIDE.html">'+esc(l.library)+'</a></p><p>'+esc(l.scope)+'</p></section>'
  +(g.id==='forms'?'<div class="blog-quick-answer" data-browser-form-guide><p>'+esc(l.browserFormNote)+'</p><a href="/'+g.siteLocale+'/tools/fill-pdf-form/">'+esc(l.browserForm)+'</a></div>':'')
  +'<figure class="regional-capture"><a href="'+esc(capture.path)+'"><img src="'+esc(capture.path)+'" width="'+capture.width+'" height="'+capture.height+'" alt="'+esc(g.caption)+'" loading="eager"></a><figcaption>'+esc(g.caption)+'</figcaption></figure>'

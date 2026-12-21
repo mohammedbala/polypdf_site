@@ -1,10 +1,10 @@
-import redactionSearchResultScreenshot from '../../assets/screenshots/redaction-reopened-search-no-matches-v1-4-light-web.png';
-import redactionBeforeScreenshot from '../../assets/screenshots/redaction-lab-before-v1-4-light-web.png';
-import redactionMarkedScreenshot from '../../assets/screenshots/redaction-marked-text-v1-4-light-web.png';
-import redactionConfirmationScreenshot from '../../assets/screenshots/redaction-apply-confirmation-v1-4-light-web.png';
-import redactionAppliedScreenshot from '../../assets/screenshots/redaction-applied-result-v1-4-light-web.png';
-import sanitizeOptionsScreenshot from '../../assets/screenshots/sanitize-options-v1-4-light-web.png';
-import sanitizeResultScreenshot from '../../assets/screenshots/sanitize-result-v1-4-light-web.png';
+import redactionSearchResultScreenshot from '../../assets/screenshots/guide-redact-search-1643.png';
+import redactionBeforeScreenshot from '../../assets/screenshots/guide-redact-start-1643.png';
+import redactionMarkedScreenshot from '../../assets/screenshots/guide-redact-mark-1643.png';
+import redactionConfirmationScreenshot from '../../assets/screenshots/guide-redact-prompt-1643.png';
+import redactionAppliedScreenshot from '../../assets/screenshots/guide-redact-result-1643.png';
+import sanitizeOptionsScreenshot from '../../assets/screenshots/guide-sanitize-1643.png';
+import sanitizeResultScreenshot from '../../assets/screenshots/guide-sanitize-result-1643.png';
 
 const captureProvenance = '';
 
@@ -13,7 +13,7 @@ const post = {
   title: 'How to Redact and Sanitize a PDF: Limits to Know',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-09-03',
+  dateModified: '2026-12-21',
   author: 'The PolyPDF team',
   readingTime: '12 min read',
   tag: 'Document Security',
@@ -25,17 +25,19 @@ const post = {
   lede:
     'A black rectangle is not redaction, and a finished sanitation pass does not mean every hidden object was found. PolyPDF removes ordinary searchable text under a marked region and clears the structures you select, but confidential release still needs checks that match the content actually inside the PDF.',
   quickAnswer:
-    'PolyPDF redaction removes a marked token when it is ordinary searchable text, but that behavior does not generalize to every PDF structure. Outlined lettering, vector artwork, and images nested inside reusable form content can remain under the black fill, so the black area is never the check: save the file, reopen it, then search and extract the text again. Sanitize Document offers separate choices for metadata, page thumbnails, attachments, and JavaScript actions; saving writes new PolyPDF /Producer and /ModDate entries, and an attachment placed directly on the page can survive. Use an approved specialist workflow whenever confidentiality depends on complete removal.',
-  lastVerified: '2026-09-03',
-  productVersion: 'PolyPDF 1.5.0 (build 22); screenshots from 1.4.0 (build 17)',
-  platforms: 'macOS and Windows',
+    'Removing ordinary searchable text does not generalize to every PDF structure. Save a copy, reopen it and check search, extraction and page objects. Inspect images and outlines separately because the black area is never the check. Sanitize Document removed metadata and a script in our test. A page attachment survived.',
+  lastVerified: '2026-12-21',
+  productVersion: 'PolyPDF 1.6.43',
+  imageCacheToken: 'guides-20261221',
+  platforms: 'macOS',
+  practiceFiles: ['Redaction-baseline.pdf'],
   heroImage: {
     src: redactionSearchResultScreenshot,
     alt: 'PolyPDF showing a reopened redaction result with a black region and Search reporting no matches for CASE-ORCHID-742',
     caption:
-      'After saving and reopening a sample file, Search reports no matches for CASE-ORCHID-742 and the black region stays on the page. The image beside it is untouched: redaction acts on text, not on pixels.',
-    width: 1710,
-    height: 1073,
+      'After saving and reopening the test copy, Search finds no matches for CASE-ORCHID-742. The black area covers the former text position. The separate image below remains intact.',
+    width: 1920,
+    height: 1050,
     provenance: captureProvenance
   },
   keywords: [
@@ -53,7 +55,7 @@ const post = {
         {
           kind: 'p',
           text:
-            'Redaction and Sanitize Document work on different parts of a PDF, and neither is a universal scrubber. Redaction rewrites the searchable text operators that intersect a marked region. When there is no supported text to remove, PolyPDF still draws the black fill and completes the operation, so vector outlines, text converted to paths, and other graphics can remain in the file underneath it.'
+            'Redact targets supported searchable text under the marked area. Sanitize Document targets selected data elsewhere in the PDF. Check both outcomes separately. An opaque rectangle can hide text or graphics that remain in the file.'
         },
         {
           kind: 'figure',
@@ -61,8 +63,8 @@ const post = {
           alt: 'PolyPDF showing the text CASE-ORCHID-742 before redaction with a separate raster image below it',
           caption:
             'Before redaction: CASE-ORCHID-742 sits on the page as ordinary searchable text, with a raster image below it. Those are two different problems.',
-          width: 1710,
-          height: 1073,
+          width: 1920,
+          height: 1050,
           provenance: captureProvenance
         },
         {
@@ -98,8 +100,8 @@ const post = {
           items: [
             'Duplicate the source PDF and keep the original where the working process cannot overwrite it.',
             'Confirm the target is ordinary searchable text by finding and selecting it. If it is a scan, an image, an outline, or a vector path, this workflow will not remove it.',
-            'Choose the Redact tool and draw a tight region around each supported text item. Review repeated names, headers, footers, and similar pages before applying anything.',
-            'Apply the redactions and read the result. A refusal, an error, or a “no text removed” outcome means nothing came out of the file — do not rely on the black appearance.',
+            'Choose Redact, then drag a tight box around CASE-ORCHID-742. Releasing the mouse opens Apply redaction. Check the region before continuing.',
+            'Choose Redact to confirm. Stop if an image overlaps, the app refuses the operation or it reports no text removed. Check each occurrence separately.',
             'Save under a new candidate filename, close it, and reopen that exact saved file.',
             'Search and extract text from the whole saved file. Try selecting and copying across the former region and inspect it in a second recipient-style viewer.',
             'For confidential, regulated, privileged, or legally sensitive content, follow the organization’s approved redaction and inspection process even when these checks pass.'
@@ -110,9 +112,9 @@ const post = {
           src: redactionMarkedScreenshot,
           alt: 'PolyPDF with a redaction region marked tightly over the text CASE-ORCHID-742',
           caption:
-            'Mark a tight region around each item you need gone. Marking only stages the change; the text comes out when you apply and save.',
-          width: 1710,
-          height: 1073,
+            'Drag over the identifier alone. Releasing the pointer opens the confirmation dialog.',
+          width: 1920,
+          height: 1050,
           provenance: captureProvenance
         },
         {
@@ -121,8 +123,8 @@ const post = {
           alt: 'PolyPDF confirmation dialog for applying one marked redaction region',
           caption:
             'PolyPDF states what it is about to do before it touches the page, because applying a redaction rewrites content rather than covering it.',
-          width: 1710,
-          height: 1073,
+          width: 1920,
+          height: 1050,
           provenance: captureProvenance
         },
         {
@@ -130,9 +132,9 @@ const post = {
           src: redactionAppliedScreenshot,
           alt: 'PolyPDF showing an applied black redaction region while the separate raster image remains visible',
           caption:
-            'After Apply, the black region covers the token and the image beside it is still there. Redaction touches the text under the mark; images and vector artwork need their own pass.',
-          width: 1710,
-          height: 1073,
+            'PolyPDF removed one text run. The adjacent image remains. Save a new copy and check the result after reopening.',
+          width: 1920,
+          height: 1050,
           provenance: captureProvenance
         },
         {
@@ -183,14 +185,14 @@ const post = {
           alt: 'PolyPDF Sanitize Document dialog with metadata, thumbnails, attachments, and JavaScript selected and form removal switched off',
           caption:
             'Sanitize Document selects metadata, thumbnails, attachments, and JavaScript/actions by default, and leaves the destructive form and signature-field removal switched off.',
-          width: 1710,
-          height: 1073,
+          width: 1920,
+          height: 1050,
           provenance: captureProvenance
         },
         {
           kind: 'ul',
           items: [
-            'Existing document metadata is cleared, but saving writes new PolyPDF /Producer and /ModDate entries. The result is never a metadata-free file.',
+            'The saved test copy had zero of the nine original metadata entries. Check the saved output of each job for remaining or newly written metadata.',
             'The catalog JavaScript name tree is removed. Actions reached through annotations, form fields, outlines, or nested chains are not guaranteed to go with it.',
             'Attachment cleanup is not exhaustive. With attachment cleanup selected, a direct FileAttachment annotation and its embedded payload survived the pass byte for byte.',
             'Page text and images stay exactly where they are, top-level images and images nested in a Form XObject alike. Sanitize Document is not a redaction step.',
@@ -203,9 +205,9 @@ const post = {
           src: sanitizeResultScreenshot,
           alt: 'PolyPDF after Sanitize Document with a footer reporting metadata and one JavaScript action entry removed',
           caption:
-            'PolyPDF reports what the pass touched: metadata and one JavaScript/action entry. Check the saved file yourself — the attachment and both images are still there, and saving wrote fresh Producer and ModDate metadata.',
-          width: 1710,
-          height: 1073,
+            'The dialog reports metadata and one JavaScript action removed. The saved test file still contained the 58-byte page attachment, even though the Attachments panel showed zero.',
+          width: 1920,
+          height: 1050,
           provenance: captureProvenance
         },
         {
@@ -253,7 +255,7 @@ const post = {
         {
           kind: 'p',
           text:
-            'Rehearse sanitation the same way. Start from a copy that carries document metadata, a JavaScript entry, an attachment, and images; run Sanitize Document; then inspect the saved file. Expect the JavaScript entry and the original metadata to be gone, fresh Producer and ModDate metadata written on save, and the attachment and both images still present.'
+            'Repeat the check on a disposable copy with metadata, a script and a page attachment. Inspect the saved objects and compare them with the original. An empty Attachments panel does not establish that all embedded files are gone.'
         },
         {
           kind: 'note',
@@ -296,7 +298,7 @@ const post = {
       url: 'https://csrc.nist.gov/pubs/sp/800/122/final'
     },
     {
-      label: 'PolyPDF 1.5.0 redaction and sanitation behavior',
+      label: 'PolyPDF Redact and Sanitize Document',
       note: 'Redaction removes ordinary searchable text under a marked region; pages that draw text through a Form XObject are declined rather than partly redacted. Sanitize Document clears the categories you select and does not traverse every structure in the file.'
     }
   ],

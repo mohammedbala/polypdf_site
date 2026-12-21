@@ -1,7 +1,7 @@
-import issuedFinalScreenshot from '../../assets/screenshots/shot-issued-final-v1-4-light-web.png';
-import headersFootersScreenshot from '../../assets/screenshots/shot-issued-headers-v1-4-light-web.png';
-import batesScreenshot from '../../assets/screenshots/shot-issued-bates-v1-4-light-web.png';
-import preflightScreenshot from '../../assets/screenshots/shot-issued-preflight-v1-4-light-web.png';
+import issuedFinalScreenshot from '../../assets/screenshots/guide-issued-1643.png';
+import headersFootersScreenshot from '../../assets/screenshots/guide-headers-1643.png';
+import batesScreenshot from '../../assets/screenshots/guide-bates-1643.png';
+import preflightScreenshot from '../../assets/screenshots/guide-preflight-1643.png';
 
 const captureProvenance = '';
 
@@ -10,7 +10,7 @@ const post = {
   title: 'How to Prepare an Issued PDF Set',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-09-07',
+  dateModified: '2026-12-21',
   author: 'The PolyPDF team',
   readingTime: '10 min read',
   tag: 'Document Production',
@@ -22,18 +22,20 @@ const post = {
   lede:
     'An issued set should tell a recipient what each page is, which issue it belongs to, and whether the file survived production intact. That takes a controlled sequence, not one large button press.',
   quickAnswer:
-    'To prepare an issued PDF set, preserve the sources, define a manifest and naming rule, and use a Revision Package when the issue replaces an already reviewed drawing set. For final page content, distinguish navigation labels from visible Bates identifiers, then add headers, footers, watermarks, and Bates numbers to each working document. PolyPDF 1.5.1 does not expose a cross-file Batch Process, so continue a Bates sequence by recording the last number you confirmed and setting the next document’s start value manually. Run Accessibility & Preflight, inspect every output in a recipient-style viewer, and sign only after page-content changes are finished.',
-  lastVerified: '2026-09-03',
-  productVersion: 'PolyPDF 1.5.0 (build 22); screenshots from 1.4.0 (build 17)',
-  platforms: 'macOS and Windows',
+    'Preserve the source files and list the expected sheets. Apply Headers & Footers, Bates Numbering and any watermark to each working PDF. Save a separate output and verify the last number before starting the next file. Run Accessibility & Preflight, inspect the pages and finish all changes before signing.',
+  lastVerified: '2026-12-21',
+  productVersion: 'PolyPDF 1.6.43',
+  imageCacheToken: 'guides-20261221',
+  platforms: 'macOS',
+  practiceFiles: ['issued-set.pdf'],
   heroImage: {
     src: issuedFinalScreenshot,
     alt: 'PolyPDF showing a five-sheet issue set with the Bates identifier ISSUED-IFC-0101 printed on sheet G-001',
     caption:
       'Sheet G-001 of a sample issue set, carrying the Bates identifier ISSUED-IFC-0101 in the footer after Apply.',
     provenance: captureProvenance,
-    width: 1710,
-    height: 1073
+    width: 1920,
+    height: 1050
   },
   keywords: [
     'prepare issued PDF set',
@@ -43,8 +45,8 @@ const post = {
     'PDF preflight checklist'
   ],
   sections: [
-    { icon: 'document', title: 'Review the visible result in 1.5.1', body: [
-      { kind: 'p', text: 'Version 1.5.1 improves layer visibility, bookmark and thumbnail navigation, and saved stamp and signature appearances. Before issuing, confirm the intended layers are visible, follow important bookmarks, and inspect the reopened output. Use View > Presentation Mode for a focused page review, then press Escape to return.' },
+    { icon: 'document', title: 'Review the visible result', body: [
+      { kind: 'p', text: 'Check the layers and bookmarks in the reopened output. Choose View › Presentation Mode for a page review and press Escape to return.' },
       { kind: 'p', text: 'If you add an interactive review stamp, check its placement values and saved appearance before certificate signing. A visual REVIEWED or APPROVED label is not a certificate signature or an automatic issue decision.' }
     ] },
     {
@@ -79,7 +81,7 @@ const post = {
         {
           kind: 'p',
           text:
-            'PolyPDF 1.5 adds Revision Packages for the issue-management work that comes before final page stamping. Import the new issue, review recognized sheet identities, decide what replaces or adds, carry approved markups and scale data forward, inspect changes and available quantity or cost impact, verify references, and publish a current package with a revision report.'
+            'Use Revision Packages for the issue-management work that comes before final page stamping. Import the new issue, review recognized sheet identities, decide what replaces or adds, carry approved markups and scale data forward, inspect changes and available quantity or cost impact, verify references, and publish a current package with a revision report.'
         },
         {
           kind: 'ol',
@@ -101,7 +103,7 @@ const post = {
           kind: 'link',
           text: 'See the complete five-step workflow: ',
           href: '/revision-packages/',
-          label: 'Revision Packages in PolyPDF 1.5'
+          label: 'Revision Packages in PolyPDF'
         }
       ]
     },
@@ -138,12 +140,12 @@ const post = {
         {
           kind: 'figure',
           src: headersFootersScreenshot,
-          alt: 'PolyPDF Headers and Footers dialog populated with issue text, page-label and page-number tokens, margins, and six position previews',
+          alt: 'Headers & Footers with issue text, Sheet {page} of 5 in the center footer and a 1.55 inch bottom margin',
           caption:
-            'Headers & Footers previews all six positions before you apply anything, so issue text can be checked against the title block first.',
+            'Set Header Left to ISSUE 02 - REVIEW SET and Footer Center to Sheet {page} of 5. Leave Footer Right empty for the Bates number. A 1.55 inch bottom margin clears the title block on these sheets.',
           provenance: captureProvenance,
-          width: 1710,
-          height: 1073
+          width: 1920,
+          height: 1050
         },
         {
           kind: 'p',
@@ -168,23 +170,23 @@ const post = {
         {
           kind: 'p',
           text:
-            'The current PolyPDF release does not expose a cross-file Batch Process, so plan this final page-content work one file at a time. Apply Bates numbering and any text watermark to a single working document, save a new output, check it, and only then calculate the starting number for the next file.'
+            'Work on one PDF at a time. After numbering, save a separate output and check it before continuing the sequence.'
         },
         {
           kind: 'figure',
           src: batesScreenshot,
-          alt: 'PolyPDF Bates Numbering dialog set to prefix ISSUED-IFC, start number 101, four digits, and Footer Right placement',
+          alt: 'Bates Numbering with prefix ISSUED-IFC-, start 101, four digits, Footer Right and a 1.55 inch bottom margin',
           caption:
-            'Prefix ISSUED-IFC, start number 101, four digits, footer right: the dialog previews ISSUED-IFC-0101 before you apply it to the document.',
+            'Enter ISSUED-IFC- including the final dash. Start at 101 with four digits and choose Footer Right. Set Bottom to 1.55 inches here too. The preview should read ISSUED-IFC-0101.',
           provenance: captureProvenance,
-          width: 1710,
-          height: 1073
+          width: 1920,
+          height: 1050
         },
         {
           kind: 'ol',
           items: [
             'Open the first working PDF in manifest order and confirm its page count and intended page range.',
-            'Open Bates Numbering and set the prefix, starting number, digit count, suffix, placement, page range, and styling required by the issue rule.',
+            'Open Document › Bates Numbering. Set the range to All for this five-page file. Check the prefix, starting number, digits, placement and margins.',
             'Apply the number, save to the clean output folder under the manifest name, close it, and reopen the saved copy.',
             'Check the first and last Bates value. Record the last number you saw rather than relying only on the expected page count.',
             'Open the next working document and use the recorded last value plus one as its start. Repeat until every volume is accounted for.',
@@ -202,7 +204,7 @@ const post = {
         {
           kind: 'note',
           text:
-            'PolyPDF 1.5.1 does not expose a user-facing cross-file Batch Process. Revision Packages coordinate drawing issues, but they do not batch-apply Bates numbers or watermarks across unrelated PDFs. If you need unattended multi-file page production, use an organization-approved external workflow.'
+            'In this five-sheet example, check ISSUED-IFC-0101 through ISSUED-IFC-0105 above the title blocks. For the next file, start at 106.'
         }
       ]
     },
@@ -220,10 +222,10 @@ const post = {
           src: preflightScreenshot,
           alt: 'PolyPDF Accessibility and Preflight results showing zero failures, two warnings, seven passes, and one informational result',
           caption:
-            'Preflight reports 0 failures, 2 warnings, 7 passes, and 1 informational finding for this issue set. It is a screening check, not PDF/UA certification or approval to issue.',
+            'The five sheets produced 0 failures, 2 warnings, 7 passes and 1 information item. Review the missing document language and tags before deciding whether the set meets delivery requirements.',
           provenance: captureProvenance,
-          width: 1710,
-          height: 1073
+          width: 1920,
+          height: 1050
         },
         {
           kind: 'ol',
@@ -263,9 +265,9 @@ const post = {
         'A page label is navigation metadata a viewer can display, such as A-101. A Bates number is a visible sequential identifier applied for controlled tracking. One does not automatically replace the other.'
     },
     {
-      question: 'Can PolyPDF 1.5 apply Bates numbers and watermarks to a whole folder at once?',
+      question: 'Can I number every PDF in a folder at once?',
       answer:
-        'No user-facing cross-file Batch Process is exposed in build 23. Apply headers, footers, Bates numbers, and watermarks to each document, save separate outputs, and verify the sequence against the manifest. Revision Packages are for reconciling and publishing drawing issues, not folder-wide page stamping.'
+        'Use Bates Numbering on each document. Reopen the saved result, record its last number and start the next PDF at that value plus one.'
     },
     {
       question: 'How do I continue Bates numbering across several PDF files?',
@@ -289,7 +291,7 @@ const post = {
       url: 'https://www.loc.gov/preservation/digital/formats/fdd/fdd000474.shtml'
     },
     {
-      label: 'PolyPDF 1.5 document-production and Revision Package behavior',
+      label: 'PolyPDF document production and Revision Packages',
       note: 'Headers, footers, Bates numbering, text watermarks, and the 10-check Accessibility & Preflight screen remain per-document operations. Revision Packages add issue reconciliation, carryover, change and impact review, reference review, and controlled publication. A cross-file Batch Process is not exposed.'
     }
   ],

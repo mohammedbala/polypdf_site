@@ -1,0 +1,72 @@
+{
+  "action": "Select the first row of the Markup Table, inspect its callout, and check Open, In Progress and Completed.",
+  "fixture": "markup-review.pdf",
+  "fixtureSha256": "8e65d76619bc5af8b9e22c5976569ccfd45a51ff0a2d301b66da5d525c8a13b8",
+  "capturePng": "markup.png",
+  "captureSha256": "ed548e9b89c6144c6b0a66ffeff583dd5f8d29cb45d11e29e5b5d8b6ecd906a3",
+  "capturedAt": "2026-12-21T13:48:12.199Z",
+  "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+  "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c",
+  "build": {
+    "schemaVersion": 1,
+    "recipe": "desktop-performance-source-v2",
+    "sourceSha256": "cd2693af846011dffc0a0c4514f8b7251957053cef1527c0c451889f4ffe04f8",
+    "productDigest": "e7af2cc440b1106e38f3ded8d23310d208791701d27abdc5e77ed1f73e0cf26f",
+    "buildReceiptKey": null,
+    "version": "1.6.43",
+    "bundleSetSha256": "b61358286b218a3ad2c4d5c074f3e605894a06651f1f67c454a89bbfe9de033d"
+  },
+  "platform": "macOS",
+  "geometry": {
+    "appTitle": "PolyPDF",
+    "windowSize": [
+      1920,
+      1050
+    ],
+    "viewport": [
+      1920,
+      1050
+    ],
+    "workArea": [
+      1920,
+      1050
+    ],
+    "devicePixelRatio": 1,
+    "chrome": 45,
+    "styleToolbar": [
+      0,
+      45,
+      1920,
+      36
+    ],
+    "styleControls": "LINE:\n100%\n⌄\n⌄\nFILL:\nHighlight\nCALLOUT\nRounded\n⌄\nTEXT:\nHelvetica\n⌄\nB\nI\nU\nS\nx²\nx₂\n≡\n≣\n≡\nAutosize after editing\nLEADER:\n⌄",
+    "toolbar": [
+      0,
+      0,
+      1920,
+      45
+    ],
+    "selectedPanel": "Inspector",
+    "body": "is-select-mode has-document appearance-dark",
+    "visiblePage": [
+      683,
+      119,
+      871,
+      673
+    ],
+    "annotations": [
+      [
+        "detailBubble",
+        "Confirm 18-inch latch-side clearance at Room 302 before framing."
+      ],
+      [
+        "revisionCloud",
+        "Punch - ceiling access"
+      ],
+      [
+        "rectangle",
+        "Verified - supply clearance"
+      ]
+    ]
+  }
+}

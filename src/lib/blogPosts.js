@@ -1,8 +1,8 @@
-import aiscGeneratorScreenshot from '../assets/screenshots/plugins-aisc-w24x55-generator-v1-4-dark-web.png';
-import aiscResultScreenshot from '../assets/screenshots/plugins-aisc-w24x55-result-v1-4-dark-web.png';
-import mutcdStopScreenshot from '../assets/screenshots/mutcd-r1-1-stop-v1-4-dark-web.png';
-import pluginSidebarScreenshot from '../assets/screenshots/plugins-sidebar-v1-4-dark-web.png';
-import collaborationBetaScreenshot from '../assets/screenshots/collaboration-beta-live-v1-4-3-web.png';
+import aiscGeneratorScreenshot from '../assets/screenshots/guide-steel-1643.png';
+import aiscResultScreenshot from '../assets/screenshots/guide-steel-result-1643.png';
+import mutcdStopScreenshot from '../assets/screenshots/guide-traffic-sign-1643.png';
+import pluginSidebarScreenshot from '../assets/screenshots/guide-plugins-1643.png';
+import collaborationBetaScreenshot from '../assets/screenshots/guide-collaboration-1643.png';
 import release151 from '../content/releases/polypdf-1-5-1';
 import release154 from '../content/releases/polypdf-1-5-4';
 import release155 from '../content/releases/polypdf-1-5-5';
@@ -27,10 +27,10 @@ import { guidePosts } from '../content/guides';
 //
 // `icon` names map to react-icons in BlogPost.js. Add the name there before using a new one.
 
-const post = (entry) => Object.freeze({ releaseReviewed: '2026-09-07', releaseReviewVersion: '1.5.1 (build 23)', ...entry });
+const post = (entry) => Object.freeze(entry);
 
 const pluginSidebarCaption =
-  'The Plugins sidebar in PolyPDF 1.4.0, listing the three generators that come with the app: AISC Steel Sections, PDF Maps, and Professional Seal Maker. The page behind it is a blank sample sheet, and the Polygon tool is selected so its Line, Fill, and Hatch style controls stay visible.';
+  'Open Plugins on the left of P-001. Use Manage… to inspect packages or Pin to keep a command handy. AISC Steel Sections, PDF Maps and Professional Seal Maker are listed here.';
 
 const productPosts = Object.freeze([
   post({
@@ -38,7 +38,7 @@ const productPosts = Object.freeze([
     title: 'Set Up PolyPDF Collaboration Beta',
     date: '2026-08-27',
     dateLabel: 'August 27, 2026',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-21',
     author: 'The PolyPDF team',
     readingTime: '9 min read',
     tag: 'Beta guide',
@@ -56,17 +56,18 @@ const productPosts = Object.freeze([
     lede:
       'Collaboration Beta lets approved Mac and Windows users work in the same shared PDF without uploading the drawing to a PolyPDF cloud account. This guide covers the company host, first connection, daily workflow, and beta safeguards.',
     quickAnswer:
-      'Install the customer-owned Collaboration Host on your private network, mount the same company PDF share on each computer, and give employees the nonsecret company connection file. The first Owner enrolls with a single-use invitation and approves later devices as Owner, Editor, or Viewer. Approved users open the same PDF to exchange live cursors and markup transactions; short offline interruptions queue encrypted changes for ordered replay.',
-    lastVerified: '2026-09-03',
-    productVersion: 'PolyPDF 1.5.0 (build 22) Collaboration Beta; screenshot from 1.4.3 (build 20)',
-    platforms: 'macOS and Windows clients; Windows Server 2022 host',
+      'For a standalone host, open Settings › Collaboration, choose the private .polypdfinvite file and join the company. The Owner can invite an Editor or Viewer. For a Teams host, use Upgrade › Company license. Open the same PDF from the company share to work together.',
+    lastVerified: '2026-12-21',
+    productVersion: 'PolyPDF 1.6.43',
+    imageCacheToken: 'guides-20261221',
+    platforms: 'macOS',
     heroImage: {
       src: collaborationBetaScreenshot,
-      alt: 'PolyPDF Collaboration Beta settings over a sample drawing, with company connection, mounted share, signed history, and conflict center sections',
+      alt: 'Settings open to Collaboration with Choose .polypdfinvite and Device settings before joining a company',
       caption:
-        'The Collaboration Beta setup in PolyPDF 1.4.3: connect a device to the customer-owned host, mount the company share, review signed history, and resolve offline conflicts.',
-      width: 1224,
-      height: 768
+        'This Mac has no active session. Under Company access, choose the invite supplied by your administrator. Teams users sign in through Company license.',
+      width: 1920,
+      height: 1050
     },
     sections: [
       {
@@ -97,7 +98,7 @@ const productPosts = Object.freeze([
           {
             kind: 'p',
             text:
-              'The normal beta path is the Windows Server installer. It creates the host identity and pinned TLS certificate, registers an automatic Windows service, applies local-share permissions, and produces the two files used to enroll employees.'
+              'On Windows Server, enter the company name and choose the PDF folder. Approve installation of the service. For a standalone host, Finish opens a protected folder containing the First Owner invite.'
           },
           {
             kind: 'link',
@@ -105,12 +106,12 @@ const productPosts = Object.freeze([
             label: 'Download the Windows Server Collaboration Host (Beta)',
             text: 'Run it as an administrator on Windows Server 2022.'
           },
-          { kind: 'sub', text: 'The installer produces two different files' },
+          { kind: 'sub', text: 'Handle the First Owner invite privately' },
           {
             kind: 'ul',
             items: [
-              'PolyPDF-company-connection.json is safe to distribute to employees. It identifies the host and pins its certificate and signing key.',
-              'PolyPDF-owner-bootstrap.invitation.json is secret and single-use. Give it only to the person who will enroll the first Owner, then delete it after that Owner connects.'
+              'Move Join <Company>.polypdfinvite to the First Owner’s computer. Delete the exported copy after the Owner joins.',
+              'For Teams, pair the host in License Manager › Collaboration. Employees use company sign-in.'
             ]
           },
           {
@@ -127,7 +128,7 @@ const productPosts = Object.freeze([
         "body": [
           {
             "kind": "p",
-            "text": "If your Collaboration Host is linked to PolyPDF Teams, employees open Upgrade → Company license in PolyPDF and connect with their company sign-in and an active seat on their approved computer. The standalone Owner, Editor, and Viewer enrollment steps below apply to hosts that have not been paired with a License Manager; the screenshots show the earlier standalone workflow."
+            "text": "If your Collaboration Host is linked to PolyPDF Teams, employees open Upgrade → Company license in PolyPDF and connect with their company sign-in and an active seat on their approved computer. The standalone Owner, Editor, and Viewer enrollment steps below apply to hosts that have not been paired with a License Manager."
           },
           {
             "kind": "ol",
@@ -156,12 +157,12 @@ const productPosts = Object.freeze([
             kind: 'ol',
             items: [
               'Install the current PolyPDF release on the Owner’s Mac or Windows computer and mount the company PDF share.',
-              'Open a PDF, then click Collaboration off in the title bar.',
-              'Turn on Enable collaboration and enter the Owner’s display name.',
-              'Open PolyPDF-company-connection.json in a text editor and paste its full JSON into Company connection file.',
-              'Enter the local mounted-share path in Mounted company share. Paths can differ by computer as long as they point to the same share.',
-              'From the private Owner invitation, paste only the bootstrapToken value into Single-use Owner invitation.',
-              'Choose Test host. When the connection succeeds, choose Save and connect.'
+              'Connect to the company network or VPN and open Settings › Collaboration.',
+              'Choose .polypdfinvite and open the First Owner invitation. You can also double-click the file.',
+              'Check the company and enter Your name. If the share is not found automatically, choose its mounted folder.',
+              'Choose Join company and check that the device connects with the Owner role.',
+              'Open Device settings to review Display name and Join shared PDFs automatically.',
+              'Choose Save device settings. Open a test PDF from the company share.'
             ]
           },
           {
@@ -178,7 +179,7 @@ const productPosts = Object.freeze([
           {
             kind: 'p',
             text:
-              'Every additional user follows the same connection steps but leaves the Owner invitation blank. Their status changes to Approval pending. The Owner opens the Collaboration panel, finds the request under Members, and approves the device as an Owner, Editor, or Viewer.'
+              'Under Invite people, choose Invite an Editor or Invite a Viewer. Each invite works once and expires in seven days. The recipient joins with their own file. If the device is waiting for approval, an Owner can review the request under Members.'
           },
           {
             kind: 'ul',
@@ -199,15 +200,7 @@ const productPosts = Object.freeze([
         icon: 'document',
         title: '4. Open the same PDF and work normally',
         body: [
-          {
-            kind: 'figure',
-            src: collaborationBetaScreenshot,
-            alt: 'PolyPDF Owner and Editor clients showing synchronized review markups and remote cursors',
-            caption:
-              'Both clients opened the same share-relative PDF. Independent markups synchronized, and each client identifies the other person’s authenticated cursor.',
-            width: 1710,
-            height: 962
-          },
+
           {
             kind: 'p',
             text:
@@ -337,7 +330,7 @@ const productPosts = Object.freeze([
     title: 'Introducing PolyPDF Plugins',
     date: '2026-08-07',
     dateLabel: 'August 7, 2026',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-21',
     author: 'The PolyPDF team',
     readingTime: '9 min read',
     tag: 'Product',
@@ -357,15 +350,17 @@ const productPosts = Object.freeze([
       'Plugins add content generators without executing downloaded plugin JavaScript. This article walks through the interface and the three generators included with PolyPDF Pro.',
     quickAnswer:
       'PolyPDF plugins are Pro workflows built from declarative packages rather than executable-code extensions. PolyPDF renders their forms and runs a fixed host-owned generator against bounded data or sanitized artwork. Three generators come with the app and are enabled on first run: AISC Steel Sections draws steel section profiles as vector geometry, Professional Seal Maker composes a seal graphic from a jurisdiction template, and PDF Maps places a map image for an address or place name.',
-    lastVerified: '2026-09-03',
-    productVersion: 'PolyPDF 1.5.0 (build 22); screenshots from 1.4.0 (build 17)',
-    platforms: 'macOS and Windows',
+    lastVerified: '2026-12-21',
+    productVersion: 'PolyPDF 1.6.43',
+    imageCacheToken: 'guides-20261221',
+    platforms: 'macOS',
+    practiceFiles: ['plugin-reference-sheet.pdf', 'mutcd-r1-1-reference-sheet.pdf'],
     heroImage: {
       src: pluginSidebarScreenshot,
       alt: 'The PolyPDF Plugins sidebar listing AISC Steel Sections, PDF Maps, and Professional Seal Maker beside a blank sample sheet',
       caption: pluginSidebarCaption,
-      width: 1710,
-      height: 1073
+      width: 1920,
+      height: 1050
     },
     sections: [
       {
@@ -460,8 +455,8 @@ const productPosts = Object.freeze([
             src: pluginSidebarScreenshot,
             alt: 'The PolyPDF Plugins sidebar with three first-party generators listed next to a blank sample PDF sheet',
             caption: pluginSidebarCaption,
-            width: 1710,
-            height: 1073
+            width: 1920,
+            height: 1050
           }
         ]
       },
@@ -490,8 +485,8 @@ const productPosts = Object.freeze([
             alt: 'PolyPDF AISC Steel Sections generator configured for a W24 by 55 profile in customary units with a blue 2 point line',
             caption:
               'The AISC Steel Sections generator is configured for W24×55 in customary units at 1 inch = 1 foot, with a 2 pt blue line. The live preview shows that profile before insertion.',
-            width: 1710,
-            height: 1073
+            width: 1920,
+            height: 1050
           },
           {
             kind: 'figure',
@@ -499,8 +494,8 @@ const productPosts = Object.freeze([
             alt: 'A selected blue W24 by 55 steel profile inserted as vector geometry on a sample PolyPDF sheet',
             caption:
               'After Insert, the W24×55 profile lands on the sheet as a blue 2 pt Polygon annotation. It is selected here, so it can be moved, resized, restyled, or deleted like any other markup.',
-            width: 1710,
-            height: 1073
+            width: 1920,
+            height: 1050
           }
         ]
       },
@@ -553,7 +548,7 @@ const productPosts = Object.freeze([
           {
             kind: 'p',
             text:
-              'MUTCD signs are not plugins. They are built into PolyPDF as Toolsets. The Regulatory chest contains 435 sign cards; choosing R1-1 Stop and placing it creates an image annotation that can be moved, resized, or deleted like other page content.'
+              'Open Tools › MUTCD Regulatory. The toolset contains 435 sign cards. Choose R1-1 Stop and click the target on the page. Select the inserted image to move or resize it.'
           },
           {
             kind: 'p',
@@ -565,9 +560,9 @@ const productPosts = Object.freeze([
             src: mutcdStopScreenshot,
             alt: 'The PolyPDF MUTCD Regulatory chest open beside a selected R1-1 Stop sign placed on a sample traffic-control sheet',
             caption:
-              'MUTCD signs are a built-in Toolset rather than a plugin: the Regulatory chest stays open on the R1-1 Stop card while the placed sign sits selected on the sheet, ready to move or resize.',
-            width: 1710,
-            height: 1073
+              'The R1-1 Stop sign is selected on the sheet. The Regulatory toolset stays open in Tools so you can place another sign.',
+            width: 1920,
+            height: 1050
           }
         ]
       },
@@ -676,7 +671,7 @@ const productPosts = Object.freeze([
 export const blogPosts = Object.freeze([
   Object.freeze(release155),
   Object.freeze(release154),
-  post(release151),
+  post({ releaseReviewed: '2026-09-07', releaseReviewVersion: '1.5.1 (build 23)', ...release151 }),
   ...guidePosts.map(post),
   ...productPosts
 ]);

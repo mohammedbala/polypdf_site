@@ -39,14 +39,6 @@
           "height": 1073,
           "derivedFrom": "assets-source/blog-image-validation/captures/wrong-scale-dark.png",
           "transform": "exact-50-percent"
-        },
-        {
-          "path": "public/guides/why-pdf-measurements-are-wrong.png",
-          "sha256": "4c16945802e27e59740ce954a73cdd4a807f3013dc10d9334c78e26e690fb168",
-          "width": 1710,
-          "height": 1073,
-          "derivedFrom": "src/assets/screenshots/wrong-scale-v1-4-dark-web.png",
-          "transform": "byte-identical"
         }
       ]
     },
@@ -89,22 +81,6 @@
           "height": 1073,
           "derivedFrom": "assets-source/blog-image-validation/captures/takeoff-dark.png",
           "transform": "exact-50-percent"
-        },
-        {
-          "path": "public/guides/pdf-takeoff-worked-example.png",
-          "sha256": "0b588bda5e0b59bcecc742eaedc1db9937639c265493511b4121b4677fba8ef1",
-          "width": 1710,
-          "height": 1073,
-          "derivedFrom": "src/assets/screenshots/takeoff-v1-4-dark-web.png",
-          "transform": "byte-identical"
-        },
-        {
-          "path": "public/guides/quantity-takeoff.png",
-          "sha256": "0b588bda5e0b59bcecc742eaedc1db9937639c265493511b4121b4677fba8ef1",
-          "width": 1710,
-          "height": 1073,
-          "derivedFrom": "src/assets/screenshots/takeoff-v1-4-dark-web.png",
-          "transform": "byte-identical"
         }
       ]
     },
@@ -146,14 +122,6 @@
           "height": 1073,
           "derivedFrom": "assets-source/blog-image-validation/captures/markup-dark.png",
           "transform": "exact-50-percent"
-        },
-        {
-          "path": "public/guides/pdf-markup-table-rfi-punch-list.png",
-          "sha256": "f418bffd7442d82a61e5f9ddc3424e98b824ff8a8e17639afa1c58a7c056ab05",
-          "width": 1710,
-          "height": 1073,
-          "derivedFrom": "src/assets/screenshots/markup-v1-4-dark-web.png",
-          "transform": "byte-identical"
         }
       ]
     },
@@ -195,14 +163,6 @@
           "height": 1073,
           "derivedFrom": "assets-source/blog-image-validation/captures/forms-light.png",
           "transform": "exact-50-percent"
-        },
-        {
-          "path": "public/guides/create-fillable-pdf-form.png",
-          "sha256": "15b2a6ed13ab1d3588a6a8c7d67a6992aa0d9487d1a4d7d83d41aa8af4fa4577",
-          "width": 1710,
-          "height": 1073,
-          "derivedFrom": "src/assets/screenshots/forms-v1-4-light-web.png",
-          "transform": "byte-identical"
         }
       ]
     },
@@ -244,14 +204,6 @@
           "height": 1073,
           "derivedFrom": "assets-source/blog-image-validation/captures/symbol-search-review-dark.png",
           "transform": "exact-50-percent"
-        },
-        {
-          "path": "public/guides/count-pdf-symbols.png",
-          "sha256": "100a77a559397db28f7e920081d1c837c4a544ff65b5c30305a8a940c94980b5",
-          "width": 1710,
-          "height": 1073,
-          "derivedFrom": "src/assets/screenshots/symbol-search-review-v1-4-dark-web.png",
-          "transform": "byte-identical"
         }
       ]
     },
@@ -334,14 +286,6 @@
           "height": 1073,
           "derivedFrom": "assets-source/blog-image-validation/captures/area-cutouts-depth-dark.png",
           "transform": "exact-50-percent"
-        },
-        {
-          "path": "public/guides/measure-pdf-area-cutouts-depth.png",
-          "sha256": "341c1c41edd71358fd345249bf2435ce6148b29c55cf8d7efeddd52bb23c62aa",
-          "width": 1710,
-          "height": 1073,
-          "derivedFrom": "src/assets/screenshots/area-cutouts-depth-v1-4-dark-web.png",
-          "transform": "byte-identical"
         },
         {
           "path": "public/guides/polypdf-1-5-4.png",
@@ -481,14 +425,6 @@
           "height": 1073,
           "derivedFrom": "assets-source/blog-image-validation/captures/calibration-verified-second-span-dark.png",
           "transform": "exact-50-percent"
-        },
-        {
-          "path": "public/guides/calibrate-pdf-drawing-scale.png",
-          "sha256": "27a2bb5ffe16d0867b7438b5c749606e1fcb531d53c9ba3c200e5d15e59d9a8b",
-          "width": 1710,
-          "height": 1073,
-          "derivedFrom": "src/assets/screenshots/calibration-verified-second-span-v1-4-dark-web.png",
-          "transform": "byte-identical"
         }
       ]
     },
@@ -530,14 +466,6 @@
           "height": 1073,
           "derivedFrom": "assets-source/blog-image-validation/captures/compare-editable-clouds-dark.png",
           "transform": "exact-50-percent"
-        },
-        {
-          "path": "public/guides/compare-pdf-drawing-revisions.png",
-          "sha256": "35e4f8725e08c29e55788d31db58dbbf9fc64a923871c646a1cc030f4b78f9f1",
-          "width": 1710,
-          "height": 1073,
-          "derivedFrom": "src/assets/screenshots/compare-editable-clouds-v1-4-dark-web.png",
-          "transform": "byte-identical"
         }
       ]
     },
@@ -661,14 +589,6 @@
           "height": 1073,
           "derivedFrom": "assets-source/blog-image-validation/captures/ocr-uss-akron-search-hit-light.png",
           "transform": "exact-50-percent"
-        },
-        {
-          "path": "public/guides/ocr-scanned-pdf-drawings.png",
-          "sha256": "c89eb58178ae38303cd5262cf443d875e7ed98e7433e28269f5c29d4485ce977",
-          "width": 1710,
-          "height": 1073,
-          "derivedFrom": "src/assets/screenshots/ocr-uss-akron-search-hit-v1-4-light-web.png",
-          "transform": "byte-identical"
         }
       ]
     },
@@ -710,14 +630,6 @@
           "height": 1073,
           "derivedFrom": "assets-source/blog-image-validation/captures/issued-final-light.png",
           "transform": "exact-50-percent"
-        },
-        {
-          "path": "public/guides/prepare-issued-pdf-set.png",
-          "sha256": "efe037a44f197b420840bd10f59990674fc8bc3228e8aa2476e4009f4c215443",
-          "width": 1710,
-          "height": 1073,
-          "derivedFrom": "src/assets/screenshots/shot-issued-final-v1-4-light-web.png",
-          "transform": "byte-identical"
         }
       ]
     },
@@ -882,14 +794,6 @@
           "height": 1073,
           "derivedFrom": "assets-source/blog-image-validation/captures/plugin-current-dev-sidebar-dark-maximized.png",
           "transform": "exact-50-percent"
-        },
-        {
-          "path": "public/guides/introducing-polypdf-plugins.png",
-          "sha256": "0cecb92c9760503ef9fc30b6103e74a4ccdd271bab02fcec7b799d1656043f3a",
-          "width": 1710,
-          "height": 1073,
-          "derivedFrom": "src/assets/screenshots/plugins-sidebar-v1-4-dark-web.png",
-          "transform": "byte-identical"
         }
       ]
     },
@@ -1054,14 +958,6 @@
           "height": 1073,
           "derivedFrom": "assets-source/blog-image-validation/captures/signature-valid-certificate-light.png",
           "transform": "exact-50-percent"
-        },
-        {
-          "path": "public/guides/digital-signature-vs-visual-signature-vs-seal.png",
-          "sha256": "b1ddc7aea6054a580971cad7a66e573b87849163b01eaaa87f2f1b77a03083e1",
-          "width": 1710,
-          "height": 1073,
-          "derivedFrom": "src/assets/screenshots/signature-valid-certificate-v1-4-light-web.png",
-          "transform": "byte-identical"
         }
       ]
     },
@@ -1308,14 +1204,6 @@
           "height": 1073,
           "derivedFrom": "assets-source/blog-image-validation/captures/redaction-reopened-search-no-matches-light.png",
           "transform": "exact-50-percent"
-        },
-        {
-          "path": "public/guides/redact-and-sanitize-pdf.png",
-          "sha256": "2dc88e556ad531a8407b039975f11ebf1db0b371ca697158d2feb9b665dd2453",
-          "width": 1710,
-          "height": 1073,
-          "derivedFrom": "src/assets/screenshots/redaction-reopened-search-no-matches-v1-4-light-web.png",
-          "transform": "byte-identical"
         }
       ]
     },
@@ -1768,14 +1656,6 @@
           "height": 768,
           "derivedFrom": "assets-source/blog-image-validation/captures/collaboration-beta-settings-dark.png",
           "transform": "byte-identical"
-        },
-        {
-          "path": "public/guides/how-to-use-polypdf-collaboration-beta.png",
-          "sha256": "52ccb1966dcbe43291a9cb2fa5a0fa50d750d2b7a180a292f93ffed62603e55e",
-          "width": 1224,
-          "height": 768,
-          "derivedFrom": "src/assets/screenshots/collaboration-beta-live-v1-4-3-web.png",
-          "transform": "byte-identical"
         }
       ]
     },
@@ -1857,14 +1737,6 @@
           "width": 1233,
           "height": 768,
           "derivedFrom": "assets-source/release-1.5.1/stamp-builder.png",
-          "transform": "byte-identical"
-        },
-        {
-          "path": "public/guides/create-interactive-pdf-stamps.png",
-          "sha256": "206c5fdb919f7c567d8a4b3509d46689fca1bdcbe5332710e4c9256967681096",
-          "width": 1233,
-          "height": 768,
-          "derivedFrom": "src/assets/screenshots/stamp-builder-v1-5-1.png",
           "transform": "byte-identical"
         },
         {
@@ -1996,6 +1868,2233 @@
           "width": 1233,
           "height": 768,
           "derivedFrom": "assets-source/release-1.5.1/architectural-tools.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-calibration-check-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/calibration-check.png",
+          "sha256": "e0141f491695b300e8d1a31a8bf80bdaac02f209eda589a164173b81f1c2a7c4",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/calibration-check.json",
+          "sha256": "bc5755859907f331748189045cdcd336f6ea012c1547eea662627d6609a52c2b"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/calibration-check.json",
+          "sha256": "bc5755859907f331748189045cdcd336f6ea012c1547eea662627d6609a52c2b"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-calibration-check-1643.png",
+          "sha256": "e0141f491695b300e8d1a31a8bf80bdaac02f209eda589a164173b81f1c2a7c4",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/calibration-check.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/calibrate-pdf-drawing-scale.png",
+          "sha256": "e0141f491695b300e8d1a31a8bf80bdaac02f209eda589a164173b81f1c2a7c4",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-calibration-check-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-calibration-line-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/calibration-line.png",
+          "sha256": "8667cae5d8ff7d4265acf018f73f46be6fa54cb7f771c5ea4f84cf5b6772c7d5",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/calibration-line.json",
+          "sha256": "3d897ac6d45ba8d6fdb88d5e718101f116f3bff0478191381644bbe5490a96a7"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/calibration-line.json",
+          "sha256": "3d897ac6d45ba8d6fdb88d5e718101f116f3bff0478191381644bbe5490a96a7"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-calibration-line-1643.png",
+          "sha256": "8667cae5d8ff7d4265acf018f73f46be6fa54cb7f771c5ea4f84cf5b6772c7d5",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/calibration-line.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-calibration-start-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/calibration-start.png",
+          "sha256": "73779ea77f750354e8ed857395ffb4f8abc24fd00f384e5c3239630a7f02900b",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/calibration-start.json",
+          "sha256": "0590d700413c8ebdd8e3a29bbaa930c6efff1967686b6f70ae3f36546323df78"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/calibration-start.json",
+          "sha256": "0590d700413c8ebdd8e3a29bbaa930c6efff1967686b6f70ae3f36546323df78"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-calibration-start-1643.png",
+          "sha256": "73779ea77f750354e8ed857395ffb4f8abc24fd00f384e5c3239630a7f02900b",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/calibration-start.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-compare-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/compare.png",
+          "sha256": "fd0424b7661ce5d6bdcac194fc316a086dce19c1f073cae6cac2f2e0414beab2",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/compare.json",
+          "sha256": "e6a86e07782bd587d6b3ee39eb402b51a86bcd4ad45ebb0de5ba690af9cdff14"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/compare.json",
+          "sha256": "e6a86e07782bd587d6b3ee39eb402b51a86bcd4ad45ebb0de5ba690af9cdff14"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-compare-1643.png",
+          "sha256": "fd0424b7661ce5d6bdcac194fc316a086dce19c1f073cae6cac2f2e0414beab2",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/compare.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/compare-pdf-drawing-revisions.png",
+          "sha256": "fd0424b7661ce5d6bdcac194fc316a086dce19c1f073cae6cac2f2e0414beab2",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-compare-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-symbol-review-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/symbol-review.png",
+          "sha256": "ce25ea9353194bbad23ac6406c13a10b55dd1338c4321d5fa6dedac20c58a549",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/symbol-review.json",
+          "sha256": "534b8d0136b6793fe7c1a54a2001ce7a67be565df98171e40a61f05ec6d7878b"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/symbol-review.json",
+          "sha256": "534b8d0136b6793fe7c1a54a2001ce7a67be565df98171e40a61f05ec6d7878b"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-symbol-review-1643.png",
+          "sha256": "ce25ea9353194bbad23ac6406c13a10b55dd1338c4321d5fa6dedac20c58a549",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/symbol-review.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/count-pdf-symbols.png",
+          "sha256": "ce25ea9353194bbad23ac6406c13a10b55dd1338c4321d5fa6dedac20c58a549",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-symbol-review-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-symbol-count-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/symbol-count.png",
+          "sha256": "88501802ef418c0eb07ef5e8a182254feced4b6c21623499fad9fd53b3a66f6d",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/symbol-count.json",
+          "sha256": "a0161f1bfcefe28c18d9502030296dbc14b88bea146d1b3fa75f753e761a013f"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/symbol-count.json",
+          "sha256": "a0161f1bfcefe28c18d9502030296dbc14b88bea146d1b3fa75f753e761a013f"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-symbol-count-1643.png",
+          "sha256": "88501802ef418c0eb07ef5e8a182254feced4b6c21623499fad9fd53b3a66f6d",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/symbol-count.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-forms-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/forms.png",
+          "sha256": "e9a148990d50f04a01eeebaeea7348406a487fa0cff7c3efd1155ad5d1d4a9dc",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/forms.json",
+          "sha256": "fb21e90b1e61dd702cd4dea9f42e70755c80d807252c77779086c44a7de1d6d6"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/forms.json",
+          "sha256": "fb21e90b1e61dd702cd4dea9f42e70755c80d807252c77779086c44a7de1d6d6"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-forms-1643.png",
+          "sha256": "e9a148990d50f04a01eeebaeea7348406a487fa0cff7c3efd1155ad5d1d4a9dc",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/forms.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/create-fillable-pdf-form.png",
+          "sha256": "e9a148990d50f04a01eeebaeea7348406a487fa0cff7c3efd1155ad5d1d4a9dc",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-forms-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-stamp-builder-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/stamp-builder.png",
+          "sha256": "671d95eccf791201d6e36b1cdea6ecac0b6f9d5f57498120a0a4d9bfd367259c",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/stamp-builder.json",
+          "sha256": "7f088fe2de2b975a4a6d0aa0a8267710c2ee721feb20058eb96e99def3c5ad7f"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/stamp-builder.json",
+          "sha256": "7f088fe2de2b975a4a6d0aa0a8267710c2ee721feb20058eb96e99def3c5ad7f"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-stamp-builder-1643.png",
+          "sha256": "671d95eccf791201d6e36b1cdea6ecac0b6f9d5f57498120a0a4d9bfd367259c",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/stamp-builder.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/create-interactive-pdf-stamps.png",
+          "sha256": "671d95eccf791201d6e36b1cdea6ecac0b6f9d5f57498120a0a4d9bfd367259c",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-stamp-builder-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-stamp-blank-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/stamp-blank.png",
+          "sha256": "0eca085d3f155dac3b44cd3e7336e2f0ae11083ba2255d2d15ed8217073d2acf",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/stamp-blank.json",
+          "sha256": "8bfa90bfa0d9bc77fa25ddb752b1071c74bd17a8cbd75fc5a43a5517d1e64c36"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/stamp-blank.json",
+          "sha256": "8bfa90bfa0d9bc77fa25ddb752b1071c74bd17a8cbd75fc5a43a5517d1e64c36"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-stamp-blank-1643.png",
+          "sha256": "0eca085d3f155dac3b44cd3e7336e2f0ae11083ba2255d2d15ed8217073d2acf",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/stamp-blank.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-stamp-prompt-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/stamp-prompt.png",
+          "sha256": "14c8a0196d73d238587b984d35b5858b0e97956056264097d8244c17a9407754",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/stamp-prompt.json",
+          "sha256": "6df71dafc68ffa3d274b2d9f275f1358401dab75500374011202826fa9b3bc79"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/stamp-prompt.json",
+          "sha256": "6df71dafc68ffa3d274b2d9f275f1358401dab75500374011202826fa9b3bc79"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-stamp-prompt-1643.png",
+          "sha256": "14c8a0196d73d238587b984d35b5858b0e97956056264097d8244c17a9407754",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/stamp-prompt.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-stamp-placed-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/stamp-placed.png",
+          "sha256": "9aeec4f955ed902ceb5c1e97a082de969448965f0180d99a2b6634053a732155",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/stamp-placed.json",
+          "sha256": "c8a761f2330ff1576610196387b186dc93d04c5780849539dfeb2054d4f8eae9"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/stamp-placed.json",
+          "sha256": "c8a761f2330ff1576610196387b186dc93d04c5780849539dfeb2054d4f8eae9"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-stamp-placed-1643.png",
+          "sha256": "9aeec4f955ed902ceb5c1e97a082de969448965f0180d99a2b6634053a732155",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/stamp-placed.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-signature-result-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/signature-result.png",
+          "sha256": "78905f4a80a9cdb8c4ceed44311dd3f790910042f2c33a2b152379bfceca97fb",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/signature-result.json",
+          "sha256": "6fb77625700b1ae2b5b092532014e73ef5c2fd4080778d8ddc2800c2332f8d07"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/signature-result.json",
+          "sha256": "6fb77625700b1ae2b5b092532014e73ef5c2fd4080778d8ddc2800c2332f8d07"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-signature-result-1643.png",
+          "sha256": "78905f4a80a9cdb8c4ceed44311dd3f790910042f2c33a2b152379bfceca97fb",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/signature-result.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/digital-signature-vs-visual-signature-vs-seal.png",
+          "sha256": "78905f4a80a9cdb8c4ceed44311dd3f790910042f2c33a2b152379bfceca97fb",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-signature-result-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-technical-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/technical.png",
+          "sha256": "fce0106afd436f227d037c3be73f4ae328acfc98ebba8a428cbeeb4b3519e2c4",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/technical.json",
+          "sha256": "1a1714f46bcca12275fbec2eb97d9ac8d1b3be942afa1b05fe6a8ef7f17e4b7a"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/technical.json",
+          "sha256": "1a1714f46bcca12275fbec2eb97d9ac8d1b3be942afa1b05fe6a8ef7f17e4b7a"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-technical-1643.png",
+          "sha256": "fce0106afd436f227d037c3be73f4ae328acfc98ebba8a428cbeeb4b3519e2c4",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/technical.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-signature-choice-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/signature-choice.png",
+          "sha256": "2f58ca624ca374109d293187d9dffd9d406a6398e1eb91215bd422092484fcde",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/signature-choice.json",
+          "sha256": "88159e5175407ce1ec246b89af9f844261be05b6a84e3685753227b2241d0987"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/signature-choice.json",
+          "sha256": "88159e5175407ce1ec246b89af9f844261be05b6a84e3685753227b2241d0987"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-signature-choice-1643.png",
+          "sha256": "2f58ca624ca374109d293187d9dffd9d406a6398e1eb91215bd422092484fcde",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/signature-choice.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-signature-styles-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/signature-styles.png",
+          "sha256": "dd66dacd7c57aa808372952053d0275ad2974f2dc69388096ecaf9a0c79a0fa4",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/signature-styles.json",
+          "sha256": "aaf6782ea1d278f6b9b5613b5d89d0f0b48c396b7ebdfb08b9b578317333dd13"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/signature-styles.json",
+          "sha256": "aaf6782ea1d278f6b9b5613b5d89d0f0b48c396b7ebdfb08b9b578317333dd13"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-signature-styles-1643.png",
+          "sha256": "dd66dacd7c57aa808372952053d0275ad2974f2dc69388096ecaf9a0c79a0fa4",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/signature-styles.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-seal-maker-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/seal-maker.png",
+          "sha256": "6955c3d910df758d65acc38bf4c2cc2ede301e42597bfc6db48dc2dd4950f1f2",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/seal-maker.json",
+          "sha256": "e153ae17e78647856ea5849bc64663a56c955939afaf981910c72b830410d891"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/seal-maker.json",
+          "sha256": "e153ae17e78647856ea5849bc64663a56c955939afaf981910c72b830410d891"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-seal-maker-1643.png",
+          "sha256": "6955c3d910df758d65acc38bf4c2cc2ede301e42597bfc6db48dc2dd4950f1f2",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/seal-maker.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-seal-placed-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/seal-placed.png",
+          "sha256": "0fb52e9a12e62b45cb9a3660aab42adda9bfb3d0b280582989c15177a3641040",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/seal-placed.json",
+          "sha256": "adb337e4d8811c83a4df95f4064050226c7266e2bb7df9a8216a96fca24cb25c"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/seal-placed.json",
+          "sha256": "adb337e4d8811c83a4df95f4064050226c7266e2bb7df9a8216a96fca24cb25c"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-seal-placed-1643.png",
+          "sha256": "0fb52e9a12e62b45cb9a3660aab42adda9bfb3d0b280582989c15177a3641040",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/seal-placed.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-blueprint-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/blueprint.png",
+          "sha256": "34d873b8fd20b15263929f0c991a43158092a8cd4d7c6f18f50c65496e01811f",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/blueprint.json",
+          "sha256": "80ebadf8795b3c9465c9cc87bd53dc14dd5de0ad2abf304f61b895150465c43a"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/blueprint.json",
+          "sha256": "80ebadf8795b3c9465c9cc87bd53dc14dd5de0ad2abf304f61b895150465c43a"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-blueprint-1643.png",
+          "sha256": "34d873b8fd20b15263929f0c991a43158092a8cd4d7c6f18f50c65496e01811f",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/blueprint.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/how-to-read-blueprints.png",
+          "sha256": "34d873b8fd20b15263929f0c991a43158092a8cd4d7c6f18f50c65496e01811f",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-blueprint-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-area-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/area.png",
+          "sha256": "8672c83fdf2a6d61ea0649d17dec4bf492ab4882b3a2a18349e70d54440573d7",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/area.json",
+          "sha256": "d7bf6c9643cf376e9b39410003420cf9184fd74a8aceb11059a7e98c60373572"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/area.json",
+          "sha256": "d7bf6c9643cf376e9b39410003420cf9184fd74a8aceb11059a7e98c60373572"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-area-1643.png",
+          "sha256": "8672c83fdf2a6d61ea0649d17dec4bf492ab4882b3a2a18349e70d54440573d7",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/area.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/measure-pdf-area-cutouts-depth.png",
+          "sha256": "8672c83fdf2a6d61ea0649d17dec4bf492ab4882b3a2a18349e70d54440573d7",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-area-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-ocr-complete-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/ocr-complete.png",
+          "sha256": "c9cb3c12fef087a33a935323c0d8b31ff29369a6695eb31e22995764de829558",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/ocr-complete.json",
+          "sha256": "6598d36184c4017407401a3e2a8941f3233e219efb4a313fbcd85c481be648c9"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/ocr-complete.json",
+          "sha256": "6598d36184c4017407401a3e2a8941f3233e219efb4a313fbcd85c481be648c9"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-ocr-complete-1643.png",
+          "sha256": "c9cb3c12fef087a33a935323c0d8b31ff29369a6695eb31e22995764de829558",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/ocr-complete.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-ocr-before-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/ocr-before.png",
+          "sha256": "e595dd9fcf06a1a0c92dd0f345edd347f42c5c4e0004d4886535240160b365bd",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/ocr-before.json",
+          "sha256": "5bd5d8fe0a1373001972fa29c0c44ad6345f0eec23dd1cf87f022f9d442d7ab4"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/ocr-before.json",
+          "sha256": "5bd5d8fe0a1373001972fa29c0c44ad6345f0eec23dd1cf87f022f9d442d7ab4"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-ocr-before-1643.png",
+          "sha256": "e595dd9fcf06a1a0c92dd0f345edd347f42c5c4e0004d4886535240160b365bd",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/ocr-before.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-ocr-search-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/ocr-search.png",
+          "sha256": "419f5fa9adc51c8a98f54b341534a0a61f4c4ca80d65b78b0ca9aa65ea6bae11",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/ocr-search.json",
+          "sha256": "ef1f229aab13af56f85734cec9fe41c50bb2495a5bbe566b5c9c9102cd72c405"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/ocr-search.json",
+          "sha256": "ef1f229aab13af56f85734cec9fe41c50bb2495a5bbe566b5c9c9102cd72c405"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-ocr-search-1643.png",
+          "sha256": "419f5fa9adc51c8a98f54b341534a0a61f4c4ca80d65b78b0ca9aa65ea6bae11",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/ocr-search.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/ocr-scanned-pdf-drawings.png",
+          "sha256": "419f5fa9adc51c8a98f54b341534a0a61f4c4ca80d65b78b0ca9aa65ea6bae11",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-ocr-search-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-markup-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/markup.png",
+          "sha256": "ed548e9b89c6144c6b0a66ffeff583dd5f8d29cb45d11e29e5b5d8b6ecd906a3",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/markup.json",
+          "sha256": "5fcbfbc5c29cb4381614e755eaafaed6e916729acc089d3b797e2c2c76c20e1c"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/markup.json",
+          "sha256": "5fcbfbc5c29cb4381614e755eaafaed6e916729acc089d3b797e2c2c76c20e1c"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-markup-1643.png",
+          "sha256": "ed548e9b89c6144c6b0a66ffeff583dd5f8d29cb45d11e29e5b5d8b6ecd906a3",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/markup.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/pdf-markup-table-rfi-punch-list.png",
+          "sha256": "ed548e9b89c6144c6b0a66ffeff583dd5f8d29cb45d11e29e5b5d8b6ecd906a3",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-markup-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-takeoff-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/takeoff.png",
+          "sha256": "9222be8b436f179c22e30d6835c773e2b8ae95cdecc5ccc1167a7d2c2feed05f",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/takeoff.json",
+          "sha256": "69f39e820ebf4de30ffde78161eb1ec15798ecec5bb12d0814611a960838fec5"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/takeoff.json",
+          "sha256": "69f39e820ebf4de30ffde78161eb1ec15798ecec5bb12d0814611a960838fec5"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-takeoff-1643.png",
+          "sha256": "9222be8b436f179c22e30d6835c773e2b8ae95cdecc5ccc1167a7d2c2feed05f",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/takeoff.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/pdf-takeoff-worked-example.png",
+          "sha256": "9222be8b436f179c22e30d6835c773e2b8ae95cdecc5ccc1167a7d2c2feed05f",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-takeoff-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-issued-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/issued.png",
+          "sha256": "a76fa1b5165d42c0b1206cc455929ef63b8d716025a8f57775b171dde7608fa8",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/issued.json",
+          "sha256": "daa4cdffa785145f413b3bc8c26b1f9b31496389219de720e747dea0065c8747"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/issued.json",
+          "sha256": "daa4cdffa785145f413b3bc8c26b1f9b31496389219de720e747dea0065c8747"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-issued-1643.png",
+          "sha256": "a76fa1b5165d42c0b1206cc455929ef63b8d716025a8f57775b171dde7608fa8",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/issued.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/prepare-issued-pdf-set.png",
+          "sha256": "a76fa1b5165d42c0b1206cc455929ef63b8d716025a8f57775b171dde7608fa8",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-issued-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-headers-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/headers.png",
+          "sha256": "efc53efb7922535473aa8fc55e203a1b17c89df42efa71c7f19a0e9ec4e08467",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/headers.json",
+          "sha256": "88c968f2ed4c26425c2d74e6d2554200faa9cbd3957816cdc7705a11c550bdbb"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/headers.json",
+          "sha256": "88c968f2ed4c26425c2d74e6d2554200faa9cbd3957816cdc7705a11c550bdbb"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-headers-1643.png",
+          "sha256": "efc53efb7922535473aa8fc55e203a1b17c89df42efa71c7f19a0e9ec4e08467",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/headers.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-bates-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/bates.png",
+          "sha256": "433d770f7c51571af46d34b947976c1d055d210355f2e15b0be57ccc8924a596",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/bates.json",
+          "sha256": "9c2686d7bfc9ed1fc75160642eeaec12d0a7c8a81819dd243a38db0742b5aa11"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/bates.json",
+          "sha256": "9c2686d7bfc9ed1fc75160642eeaec12d0a7c8a81819dd243a38db0742b5aa11"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-bates-1643.png",
+          "sha256": "433d770f7c51571af46d34b947976c1d055d210355f2e15b0be57ccc8924a596",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/bates.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-preflight-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/preflight.png",
+          "sha256": "94a8d6a80540b48f4b66f33badf8b3c2e9741558111c27f8f00354927c62f045",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/preflight.json",
+          "sha256": "e3c3d7ffc42038db40d22184ee2784387e5227abc9eff672f409ef72bfadb10d"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/preflight.json",
+          "sha256": "e3c3d7ffc42038db40d22184ee2784387e5227abc9eff672f409ef72bfadb10d"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-preflight-1643.png",
+          "sha256": "94a8d6a80540b48f4b66f33badf8b3c2e9741558111c27f8f00354927c62f045",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/preflight.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-quantity-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/quantity.png",
+          "sha256": "d98cf17229d047899fd5aea21eeb505da5d073693685a66bec11528326cb35ef",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/quantity.json",
+          "sha256": "10ea660f8aaaab51513860ef94baddc5c3f585d0bb48de1fdeeb7d95225948f4"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/quantity.json",
+          "sha256": "10ea660f8aaaab51513860ef94baddc5c3f585d0bb48de1fdeeb7d95225948f4"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-quantity-1643.png",
+          "sha256": "d98cf17229d047899fd5aea21eeb505da5d073693685a66bec11528326cb35ef",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/quantity.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/quantity-takeoff.png",
+          "sha256": "d98cf17229d047899fd5aea21eeb505da5d073693685a66bec11528326cb35ef",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-quantity-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-redact-search-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/redact-search.png",
+          "sha256": "c111fbe5f92fbe0198798b733449521484574a3b7a84509995f800676a2756e6",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/redact-search.json",
+          "sha256": "6ea2aabf67daff418cebd88e80db9b02e6ee5304c2d54d648510486fbcd0b171"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/redact-search.json",
+          "sha256": "6ea2aabf67daff418cebd88e80db9b02e6ee5304c2d54d648510486fbcd0b171"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-redact-search-1643.png",
+          "sha256": "c111fbe5f92fbe0198798b733449521484574a3b7a84509995f800676a2756e6",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/redact-search.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/redact-and-sanitize-pdf.png",
+          "sha256": "c111fbe5f92fbe0198798b733449521484574a3b7a84509995f800676a2756e6",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-redact-search-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-redact-start-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/redact-start.png",
+          "sha256": "9bcaea665de1522efd1f718d2ba192274b2d8346dee1abdb8456fa08287fd4c1",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/redact-start.json",
+          "sha256": "c24964e1c8ec7350d0c49782766e851dcbafeb1f7d4edb54d61c4c1e87da91ae"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/redact-start.json",
+          "sha256": "c24964e1c8ec7350d0c49782766e851dcbafeb1f7d4edb54d61c4c1e87da91ae"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-redact-start-1643.png",
+          "sha256": "9bcaea665de1522efd1f718d2ba192274b2d8346dee1abdb8456fa08287fd4c1",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/redact-start.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-redact-mark-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/redact-mark.png",
+          "sha256": "bd08cc673035471f1868c5679bac6fc3081fd2b111ed7c100d8888097d7b303c",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/redact-mark.json",
+          "sha256": "96c92bf0ac1dd3af981c2fafeeb762586a7ba5a759cf380d3ed2ddd6248cf1e1"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/redact-mark.json",
+          "sha256": "96c92bf0ac1dd3af981c2fafeeb762586a7ba5a759cf380d3ed2ddd6248cf1e1"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-redact-mark-1643.png",
+          "sha256": "bd08cc673035471f1868c5679bac6fc3081fd2b111ed7c100d8888097d7b303c",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/redact-mark.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-redact-prompt-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/redact-prompt.png",
+          "sha256": "a821ae7518536f17f14f28f0bbd5d6f1e607d5409e74748e98b11f57852ec149",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/redact-prompt.json",
+          "sha256": "e2ed5e9dac409c7ef644868a11f0f1eb4145003d6ce1d208c3ad13f0e26ec5d5"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/redact-prompt.json",
+          "sha256": "e2ed5e9dac409c7ef644868a11f0f1eb4145003d6ce1d208c3ad13f0e26ec5d5"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-redact-prompt-1643.png",
+          "sha256": "a821ae7518536f17f14f28f0bbd5d6f1e607d5409e74748e98b11f57852ec149",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/redact-prompt.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-redact-result-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/redact-result.png",
+          "sha256": "cf5019ef3b8e0a3d8c81274d0b20a5f84c2a59b5ddb68b5d5b1e1e58d65bdbe4",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/redact-result.json",
+          "sha256": "3ad1d4cdd1de081d922e9eee9bf4df2ab4e22cbf4b7f962e24929810e62ab0b4"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/redact-result.json",
+          "sha256": "3ad1d4cdd1de081d922e9eee9bf4df2ab4e22cbf4b7f962e24929810e62ab0b4"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-redact-result-1643.png",
+          "sha256": "cf5019ef3b8e0a3d8c81274d0b20a5f84c2a59b5ddb68b5d5b1e1e58d65bdbe4",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/redact-result.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-sanitize-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/sanitize.png",
+          "sha256": "f1775ba17b64d5d37aa4781499c12d7a13b20c42c53d7d95995367e5ea6df4d6",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/sanitize.json",
+          "sha256": "1aa39bcad891fc89ff9baad8279cc373c6ec5ccab3ffd42057e40b40e7f2b6ea"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/sanitize.json",
+          "sha256": "1aa39bcad891fc89ff9baad8279cc373c6ec5ccab3ffd42057e40b40e7f2b6ea"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-sanitize-1643.png",
+          "sha256": "f1775ba17b64d5d37aa4781499c12d7a13b20c42c53d7d95995367e5ea6df4d6",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/sanitize.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-sanitize-result-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/sanitize-result.png",
+          "sha256": "53fc57cc2160ce9e92d25bf821069c505fa0898c03662fd50e479b145b69b0b9",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/sanitize-result.json",
+          "sha256": "8c6eeda9dbe8f89fb1c37b1a5b093298158eea222662a05ee65dabf67d4a5d05"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/sanitize-result.json",
+          "sha256": "8c6eeda9dbe8f89fb1c37b1a5b093298158eea222662a05ee65dabf67d4a5d05"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-sanitize-result-1643.png",
+          "sha256": "53fc57cc2160ce9e92d25bf821069c505fa0898c03662fd50e479b145b69b0b9",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/sanitize-result.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-diagnose-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/diagnose.png",
+          "sha256": "ea248f9e3593ea3e4902018bc77d16e88a27853f768f3e4e437deb6e14381040",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/diagnose.json",
+          "sha256": "b6e3d6c583065283c4c20fc73178fba1dcd0bb5fefdc5afd8482983646a18335"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/diagnose.json",
+          "sha256": "b6e3d6c583065283c4c20fc73178fba1dcd0bb5fefdc5afd8482983646a18335"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-diagnose-1643.png",
+          "sha256": "ea248f9e3593ea3e4902018bc77d16e88a27853f768f3e4e437deb6e14381040",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/diagnose.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/why-pdf-measurements-are-wrong.png",
+          "sha256": "ea248f9e3593ea3e4902018bc77d16e88a27853f768f3e4e437deb6e14381040",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-diagnose-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-steel-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/steel.png",
+          "sha256": "29ba16991981a779068f3fa98ac7286ff7ecd050c28ca7a8bec8620ef9626b00",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/steel.json",
+          "sha256": "e07f1b13f1f779fa480b570776c03343f1618f847e2588a205118030e7d00ca1"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/steel.json",
+          "sha256": "e07f1b13f1f779fa480b570776c03343f1618f847e2588a205118030e7d00ca1"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-steel-1643.png",
+          "sha256": "29ba16991981a779068f3fa98ac7286ff7ecd050c28ca7a8bec8620ef9626b00",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/steel.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-steel-result-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/steel-result.png",
+          "sha256": "c90d20771730bfd40bae27a75801f456a77b680891f8a7ae3d6a623b44c4bd4c",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/steel-result.json",
+          "sha256": "8798829f5d62b8cdf7992202626ae641435225644a7dceb39a8b060ebb97ab62"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/steel-result.json",
+          "sha256": "8798829f5d62b8cdf7992202626ae641435225644a7dceb39a8b060ebb97ab62"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-steel-result-1643.png",
+          "sha256": "c90d20771730bfd40bae27a75801f456a77b680891f8a7ae3d6a623b44c4bd4c",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/steel-result.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-traffic-sign-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/traffic-sign.png",
+          "sha256": "dc90d0e2631befbd04c74ca0561d107fb97a89fa9bfd3f0ede27318c67e04d55",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/traffic-sign.json",
+          "sha256": "31e8bd9616c7418959fd41b594673ba90c25a5ee629a450d1e74c1c6417ffb04"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/traffic-sign.json",
+          "sha256": "31e8bd9616c7418959fd41b594673ba90c25a5ee629a450d1e74c1c6417ffb04"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-traffic-sign-1643.png",
+          "sha256": "dc90d0e2631befbd04c74ca0561d107fb97a89fa9bfd3f0ede27318c67e04d55",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/traffic-sign.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-plugins-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/plugins.png",
+          "sha256": "56ab22ce45d1e60126828ecbcda787cc736fc643762bf829c5e95abc3c925fa1",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/plugins.json",
+          "sha256": "5c19c94ae549f7686f6029f7f1b6034103aea0c625ca040d832962c67ebd8885"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/plugins.json",
+          "sha256": "5c19c94ae549f7686f6029f7f1b6034103aea0c625ca040d832962c67ebd8885"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-plugins-1643.png",
+          "sha256": "56ab22ce45d1e60126828ecbcda787cc736fc643762bf829c5e95abc3c925fa1",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/plugins.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/introducing-polypdf-plugins.png",
+          "sha256": "56ab22ce45d1e60126828ecbcda787cc736fc643762bf829c5e95abc3c925fa1",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-plugins-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-collaboration-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/collaboration.png",
+          "sha256": "e2c841f0f383ea5da8684103021a61513ec08be3e48f35d31b0c67fc676906f7",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/collaboration.json",
+          "sha256": "6a55c85603558bbae424aff5948f7a561898383a0ada71a090a216e47bf9729d"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/collaboration.json",
+          "sha256": "6a55c85603558bbae424aff5948f7a561898383a0ada71a090a216e47bf9729d"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-collaboration-1643.png",
+          "sha256": "e2c841f0f383ea5da8684103021a61513ec08be3e48f35d31b0c67fc676906f7",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/collaboration.png",
+          "transform": "byte-identical"
+        },
+        {
+          "path": "public/guides/how-to-use-polypdf-collaboration-beta.png",
+          "sha256": "e2c841f0f383ea5da8684103021a61513ec08be3e48f35d31b0c67fc676906f7",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "src/assets/screenshots/guide-collaboration-1643.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-teams-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/teams.png",
+          "sha256": "3b187fcd2e942a1152319cad89d44bdfeb9c77a0e31e61824ed2141635ce3355",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/teams.json",
+          "sha256": "a32527d2f310527bd96a17bc796ef3b6f5c9a925fc6997a9ba3061a74a88cbb1"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/teams.json",
+          "sha256": "a32527d2f310527bd96a17bc796ef3b6f5c9a925fc6997a9ba3061a74a88cbb1"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-teams-1643.png",
+          "sha256": "3b187fcd2e942a1152319cad89d44bdfeb9c77a0e31e61824ed2141635ce3355",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/teams.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-shortcuts-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/shortcuts.png",
+          "sha256": "7876cf10b6f58a12c90fe47a2a68f876b5c483233180add6da8ab18f8ec75ec7",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/shortcuts.json",
+          "sha256": "cab0d9fa48e98de2be88dd19ea6048443d3e3cb4858d40a81db18fc6cff75705"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/shortcuts.json",
+          "sha256": "cab0d9fa48e98de2be88dd19ea6048443d3e3cb4858d40a81db18fc6cff75705"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "light",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-shortcuts-1643.png",
+          "sha256": "7876cf10b6f58a12c90fe47a2a68f876b5c483233180add6da8ab18f8ec75ec7",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/shortcuts.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-auto-area-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/auto-area.png",
+          "sha256": "cc76d374b806df9d63ba33d4fc3f3d824ac715c552ee8d254c5aaacf3bd4ae44",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/auto-area.json",
+          "sha256": "0f9d61ac421b3781fac6528c90cd01d468e64502252391b1e8fd43e84f09ca60"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/auto-area.json",
+          "sha256": "0f9d61ac421b3781fac6528c90cd01d468e64502252391b1e8fd43e84f09ca60"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-auto-area-1643.png",
+          "sha256": "cc76d374b806df9d63ba33d4fc3f3d824ac715c552ee8d254c5aaacf3bd4ae44",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/auto-area.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-revision-package-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/revision-package.png",
+          "sha256": "d215a4d9b5fa4f02ba67e1bbca6722d0ebdb09d034131cff6a777742ad6ecded",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/revision-package.json",
+          "sha256": "9d5b204d61da8a89c474f762dd1a5f9a927761a37cad692f6f9901160a67b9bf"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/revision-package.json",
+          "sha256": "9d5b204d61da8a89c474f762dd1a5f9a927761a37cad692f6f9901160a67b9bf"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-revision-package-1643.png",
+          "sha256": "d215a4d9b5fa4f02ba67e1bbca6722d0ebdb09d034131cff6a777742ad6ecded",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/revision-package.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-mac-scale-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/mac-scale.png",
+          "sha256": "95afebf0d4f67a4c6c5e0a3959717b5e42b8286c1bb06c0b4c1511ca4771ce25",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/mac-scale.json",
+          "sha256": "8d5d03c8dc9a8206a1319646097f5bcd0fb170e105935f874b9dd784db67a2b9"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/mac-scale.json",
+          "sha256": "8d5d03c8dc9a8206a1319646097f5bcd0fb170e105935f874b9dd784db67a2b9"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-mac-scale-1643.png",
+          "sha256": "95afebf0d4f67a4c6c5e0a3959717b5e42b8286c1bb06c0b4c1511ca4771ce25",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/mac-scale.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-mac-calibrate-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/mac-calibrate.png",
+          "sha256": "8ea062caa3f8eb35438fa3b6fae649298ed41b22a9ac050d12ba7cb45654fcae",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/mac-calibrate.json",
+          "sha256": "3a1f87b236c7688b89f6fa227ceda1d713d54a214fc8c353546f212448abf85e"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/mac-calibrate.json",
+          "sha256": "3a1f87b236c7688b89f6fa227ceda1d713d54a214fc8c353546f212448abf85e"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-mac-calibrate-1643.png",
+          "sha256": "8ea062caa3f8eb35438fa3b6fae649298ed41b22a9ac050d12ba7cb45654fcae",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/mac-calibrate.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-mac-dimensions-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/mac-dimensions.png",
+          "sha256": "f297c70931e37745748b0d72f3743441e460fa236b04553414254d45d685d8ea",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/mac-dimensions.json",
+          "sha256": "5f5b7f861849d0d5f43db28150b0041c8edb6ea683e0b65d06159939a5824ece"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/mac-dimensions.json",
+          "sha256": "5f5b7f861849d0d5f43db28150b0041c8edb6ea683e0b65d06159939a5824ece"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-mac-dimensions-1643.png",
+          "sha256": "f297c70931e37745748b0d72f3743441e460fa236b04553414254d45d685d8ea",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/mac-dimensions.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-mac-area-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/mac-area.png",
+          "sha256": "5c560965189fdcdb4a02691628264550cc68da94eb6933de6313c560181baa76",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/mac-area.json",
+          "sha256": "3a8a106b3614dca3f70df5d40411233b9c15cdf13128070e3c6949ea94655c27"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/mac-area.json",
+          "sha256": "3a8a106b3614dca3f70df5d40411233b9c15cdf13128070e3c6949ea94655c27"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-mac-area-1643.png",
+          "sha256": "5c560965189fdcdb4a02691628264550cc68da94eb6933de6313c560181baa76",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/mac-area.png",
+          "transform": "byte-identical"
+        }
+      ]
+    },
+    {
+      "id": "guide-mac-records-1643",
+      "publicationStatus": "publication-approved",
+      "source": {
+        "raw": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/mac-records.png",
+          "sha256": "5e9242916d23b4e4b5c04db7fc0df9078ecc4a0d64e467be77a11733a4fe1f2b",
+          "width": 1920,
+          "height": 1050
+        },
+        "proof": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/mac-records.json",
+          "sha256": "a1f20918639af79bd491c4d8b5a7f6b9012b1f5ce39ff304cc452a2136612d81"
+        },
+        "report": {
+          "path": "assets-source/blog-image-validation/captures/guides-1643/mac-records.json",
+          "sha256": "a1f20918639af79bd491c4d8b5a7f6b9012b1f5ce39ff304cc452a2136612d81"
+        },
+        "fingerprint": {
+          "baseCommit": "a56383508bbcf5ae1ddb12c0f3a945fb4e470fc7",
+          "workingTreeProductDiffSha256": "eb2174b8c3f0c1a2ab51fd7973d322d43547da70be3664ab1435a333af92319c"
+        }
+      },
+      "assertions": {
+        "theme": "dark",
+        "nativeMaximized": true,
+        "viewportEmulation": false,
+        "styleToolbarStateValidated": true,
+        "pageOnlyCrop": false
+      },
+      "outputs": [
+        {
+          "path": "src/assets/screenshots/guide-mac-records-1643.png",
+          "sha256": "5e9242916d23b4e4b5c04db7fc0df9078ecc4a0d64e467be77a11733a4fe1f2b",
+          "width": 1920,
+          "height": 1050,
+          "derivedFrom": "assets-source/blog-image-validation/captures/guides-1643/mac-records.png",
           "transform": "byte-identical"
         }
       ]

@@ -63,165 +63,175 @@
     "imageWidth": 1233,
     "imageHeight": 768
   },
+  "/blog/how-to-read-blueprints": {
+    "title": "How to Read Blueprints with Free PDF Plans | PolyPDF",
+    "description": "Practice reading construction blueprints with free PDF plans. Decode room tags, find details, check scale and catch a revision using the answer key.",
+    "robots": "index, follow, max-image-preview:large",
+    "type": "article",
+    "image": "/guides/how-to-read-blueprints.png?v=guides-20261221",
+    "imageAlt": "PolyPDF showing Willow Creek sheet A101, the first-floor plan, beside the architectural page thumbnails",
+    "imageWidth": 1920,
+    "imageHeight": 1050
+  },
   "/blog/quantity-takeoff": {
     "title": "Quantity Takeoff: Process, Examples & Checks | PolyPDF",
     "description": "Learn how quantity takeoff turns drawings into checked areas, lengths, and counts. Separate waste and pricing, and practice with downloadable PDFs.",
     "robots": "index, follow, max-image-preview:large",
     "type": "article",
-    "image": "/guides/quantity-takeoff.png?v=1.4.3-20",
-    "imageAlt": "PolyPDF dark-mode takeoff with a 540 square foot area, 30 foot length, 12 count markers, Records panel, and Markup Table",
-    "imageWidth": 1710,
-    "imageHeight": 1073
+    "image": "/guides/quantity-takeoff.png?v=guides-20261221",
+    "imageAlt": "PolyPDF Records worksheet showing the two floor areas on F-101 and a total of 408 square feet",
+    "imageWidth": 1920,
+    "imageHeight": 1050
   },
   "/blog/create-interactive-pdf-stamps": {
     "title": "Create Interactive PDF Review Stamps | PolyPDF",
-    "description": "Build interactive PDF stamps in PolyPDF 1.5.1. Arrange fields, prompt for a reviewer, add an automatic date, and save reusable stamps on Mac or Windows.",
+    "description": "Build interactive PDF stamps in PolyPDF. Arrange fields, prompt for a reviewer, add an automatic date, and save reusable stamps on Mac or Windows.",
     "robots": "index, follow, max-image-preview:large",
     "type": "article",
-    "image": "/guides/create-interactive-pdf-stamps.png?v=1.5.1-23",
-    "imageAlt": "PolyPDF 1.5.1 interactive stamp builder showing a REVIEWED heading, Morgan Lee reviewer, automatic date, and checked Add to toolset option",
-    "imageWidth": 1233,
-    "imageHeight": 768
+    "image": "/guides/create-interactive-pdf-stamps.png?v=guides-20261221",
+    "imageAlt": "PolyPDF interactive stamp builder showing a REVIEWED heading, Morgan Lee reviewer, automatic date, and checked Add to toolset option",
+    "imageWidth": 1920,
+    "imageHeight": 1050
   },
   "/blog/calibrate-pdf-drawing-scale": {
     "title": "How to Calibrate a PDF Drawing Scale | PolyPDF",
     "description": "Calibrate PDF drawing scale from a known dimension. Download a practice plan, check two reference spans, and try a net-area measurement in PolyPDF.",
     "robots": "index, follow, max-image-preview:large",
     "type": "article",
-    "image": "/guides/calibrate-pdf-drawing-scale.png?v=1.4.3-20",
+    "image": "/guides/calibrate-pdf-drawing-scale.png?v=guides-20261221",
     "imageAlt": "PolyPDF dark-mode window showing an 18 PDF point per foot calibration and selected 12-foot verification measurement",
-    "imageWidth": 1710,
-    "imageHeight": 1073
+    "imageWidth": 1920,
+    "imageHeight": 1050
   },
   "/blog/why-pdf-measurements-are-wrong": {
     "title": "Why PDF Measurements Are Wrong | PolyPDF Guide",
     "description": "Find the cause of wrong PDF measurements: page scale, units, endpoints, mixed-scale details, or scan distortion. Includes a practical diagnostic order.",
     "robots": "index, follow, max-image-preview:large",
     "type": "article",
-    "image": "/guides/why-pdf-measurements-are-wrong.png?v=1.4.3-20",
+    "image": "/guides/why-pdf-measurements-are-wrong.png?v=guides-20261221",
     "imageAlt": "PolyPDF dark mode showing Scale Not set and a 360.00 PDF-point line over a printed 20-foot reference",
-    "imageWidth": 1710,
-    "imageHeight": 1073
+    "imageWidth": 1920,
+    "imageHeight": 1050
   },
   "/blog/measure-pdf-area-cutouts-depth": {
     "title": "Measure PDF Area, Cutouts, and Volume | PolyPDF",
     "description": "Measure net PDF area, distinguish interior cutouts from edge exclusions, and check a 408 sq ft practice result against saved PDF and CSV outputs.",
     "robots": "index, follow, max-image-preview:large",
     "type": "article",
-    "image": "/guides/measure-pdf-area-cutouts-depth.png?v=1.4.3-20",
-    "imageAlt": "PolyPDF dark mode showing a turquoise curved and crosshatched demonstration area with two cutouts, 28,793.49 square feet net, and 1 foot 6 inch depth",
-    "imageWidth": 1710,
-    "imageHeight": 1073
+    "image": "/guides/measure-pdf-area-cutouts-depth.png?v=guides-20261221",
+    "imageAlt": "PolyPDF dark mode showing a turquoise curved and crosshatched demonstration area with two cutouts, 28,801.67 square feet net, and 1 foot 6 inch depth",
+    "imageWidth": 1920,
+    "imageHeight": 1050
   },
   "/blog/pdf-takeoff-worked-example": {
     "title": "PDF Takeoff Worked Example | PolyPDF Guide",
     "description": "Follow a practical PDF takeoff example: calibrate the plan, measure area and lengths, auto-count symbols, review records, and export CSV or PDF.",
     "robots": "index, follow, max-image-preview:large",
     "type": "article",
-    "image": "/guides/pdf-takeoff-worked-example.png?v=1.4.3-20",
+    "image": "/guides/pdf-takeoff-worked-example.png?v=guides-20261221",
     "imageAlt": "PolyPDF dark-mode takeoff with a 540 square foot area, 30 foot length, 12 count markers, Records panel, and Markup Table",
-    "imageWidth": 1710,
-    "imageHeight": 1073
+    "imageWidth": 1920,
+    "imageHeight": 1050
   },
   "/blog/count-pdf-symbols": {
     "title": "How to Count Symbols in a PDF Drawing | PolyPDF",
     "description": "Count repeated symbols with PolyPDF Pro Symbol Search, including setup, candidate review, false-positive checks, and takeoff QA.",
     "robots": "index, follow, max-image-preview:large",
     "type": "article",
-    "image": "/guides/count-pdf-symbols.png?v=1.4.3-20",
-    "imageAlt": "PolyPDF dark-mode Symbol Search review showing five matched symbols, five selected candidates, and a Count 5 action",
-    "imageWidth": 1710,
-    "imageHeight": 1073
+    "image": "/guides/count-pdf-symbols.png?v=guides-20261221",
+    "imageAlt": "M-201 in Symbol Search with 13 matches, 12 selected, the legend excluded and Count 12 ready",
+    "imageWidth": 1920,
+    "imageHeight": 1050
   },
   "/blog/pdf-markup-table-rfi-punch-list": {
     "title": "PDF Markup Table for RFI and Punch Lists | PolyPDF",
     "description": "Organize PDF comments for RFI and punch-list review with PolyPDF Markup Table filters, statuses, clear issue labels, and CSV or PDF exports.",
     "robots": "index, follow, max-image-preview:large",
     "type": "article",
-    "image": "/guides/pdf-markup-table-rfi-punch-list.png?v=1.4.3-20",
+    "image": "/guides/pdf-markup-table-rfi-punch-list.png?v=guides-20261221",
     "imageAlt": "A PolyPDF drawing review with an RFI callout, a revision cloud, a completed-work rectangle, and three matching Markup Table rows",
-    "imageWidth": 1710,
-    "imageHeight": 1073
+    "imageWidth": 1920,
+    "imageHeight": 1050
   },
   "/blog/compare-pdf-drawing-revisions": {
     "title": "How to Compare PDF Drawing Revisions | PolyPDF",
     "description": "Compare two PDF drawing revisions in PolyPDF, prepare aligned source files, review detected change clouds, and verify the saved comparison record.",
     "robots": "index, follow, max-image-preview:large",
     "type": "article",
-    "image": "/guides/compare-pdf-drawing-revisions.png?v=1.4.3-20",
+    "image": "/guides/compare-pdf-drawing-revisions.png?v=guides-20261221",
     "imageAlt": "Dark-mode PolyPDF comparison result with four violet revision clouds, one selected cloud, full cloud style controls, and four visible Markup Table rows",
-    "imageWidth": 1710,
-    "imageHeight": 1073
+    "imageWidth": 1920,
+    "imageHeight": 1050
   },
   "/blog/create-fillable-pdf-form": {
     "title": "How to Create a Fillable PDF Form | PolyPDF",
     "description": "Create a fillable PDF form in PolyPDF. Download English and French practice forms, add AcroForm fields, and check saved values before sharing.",
     "robots": "index, follow, max-image-preview:large",
     "type": "article",
-    "image": "/guides/create-fillable-pdf-form.png?v=1.4.3-20",
+    "image": "/guides/create-fillable-pdf-form.png?v=guides-20261221",
     "imageAlt": "The PolyPDF Forms panel showing six field types beside a ten-field site inspection checklist",
-    "imageWidth": 1710,
-    "imageHeight": 1073
+    "imageWidth": 1920,
+    "imageHeight": 1050
   },
   "/blog/ocr-scanned-pdf-drawings": {
     "title": "OCR Scanned PDF Drawings: Practical Guide | PolyPDF",
     "description": "Run local AEC OCR on scanned PDF drawings, verify searchable text, and export best-effort schedules and tables to an Excel workbook.",
     "robots": "index, follow, max-image-preview:large",
     "type": "article",
-    "image": "/guides/ocr-scanned-pdf-drawings.png?v=1.4.3-20",
-    "imageAlt": "PolyPDF search panel showing three SURFACE results and a selected highlight on the U.S.S. Akron engineering scan after OCR",
-    "imageWidth": 1710,
-    "imageHeight": 1073
+    "image": "/guides/ocr-scanned-pdf-drawings.png?v=guides-20261221",
+    "imageAlt": "PolyPDF search panel showing five SURFACE results and a selected highlight on the U.S.S. Akron engineering scan after OCR",
+    "imageWidth": 1920,
+    "imageHeight": 1050
   },
   "/blog/digital-signature-vs-visual-signature-vs-seal": {
     "title": "Digital vs Visual PDF Signatures and Seals | PolyPDF",
     "description": "Compare certificate-backed PDF signatures, visual marks, and professional seal artwork, including integrity, trust, limits, and a safe issue order.",
     "robots": "index, follow, max-image-preview:large",
     "type": "article",
-    "image": "/guides/digital-signature-vs-visual-signature-vs-seal.png?v=1.4.3-20",
-    "imageAlt": "PolyPDF Signatures panel showing a reopened signed drawing reported as Valid With Changes with level 3 permissions",
-    "imageWidth": 1710,
-    "imageHeight": 1073
+    "image": "/guides/digital-signature-vs-visual-signature-vs-seal.png?v=guides-20261221",
+    "imageAlt": "Signatures lists Alex Example as Visual on S-001, with test seal artwork on the right and the certificate box still empty",
+    "imageWidth": 1920,
+    "imageHeight": 1050
   },
   "/blog/redact-and-sanitize-pdf": {
     "title": "Redact and Sanitize a PDF: PolyPDF Limits",
     "description": "Learn what PolyPDF redaction and sanitation can remove, what can survive, and how to verify a saved PDF before deciding whether it is safe to share.",
     "robots": "index, follow, max-image-preview:large",
     "type": "article",
-    "image": "/guides/redact-and-sanitize-pdf.png?v=1.4.3-20",
+    "image": "/guides/redact-and-sanitize-pdf.png?v=guides-20261221",
     "imageAlt": "PolyPDF showing a reopened redaction result with a black region and Search reporting no matches for CASE-ORCHID-742",
-    "imageWidth": 1710,
-    "imageHeight": 1073
+    "imageWidth": 1920,
+    "imageHeight": 1050
   },
   "/blog/prepare-issued-pdf-set": {
     "title": "How to Prepare an Issued PDF Set | PolyPDF",
     "description": "Prepare an issued PDF set with page labels, Bates numbering, headers, footers, watermarks, preflight, and final-viewer verification in PolyPDF.",
     "robots": "index, follow, max-image-preview:large",
     "type": "article",
-    "image": "/guides/prepare-issued-pdf-set.png?v=1.4.3-20",
+    "image": "/guides/prepare-issued-pdf-set.png?v=guides-20261221",
     "imageAlt": "PolyPDF showing a five-sheet issue set with the Bates identifier ISSUED-IFC-0101 printed on sheet G-001",
-    "imageWidth": 1710,
-    "imageHeight": 1073
+    "imageWidth": 1920,
+    "imageHeight": 1050
   },
   "/blog/how-to-use-polypdf-collaboration-beta": {
     "title": "How to Use PolyPDF Collaboration Beta",
     "description": "Set up PolyPDF Collaboration Beta on a company file share, approve Mac and Windows users, sync markups, resolve conflicts, and restore signed history.",
     "robots": "index, follow, max-image-preview:large",
     "type": "article",
-    "image": "/guides/how-to-use-polypdf-collaboration-beta.png?v=1.4.3-20",
-    "imageAlt": "PolyPDF Collaboration Beta settings over a sample drawing, with company connection, mounted share, signed history, and conflict center sections",
-    "imageWidth": 1224,
-    "imageHeight": 768
+    "image": "/guides/how-to-use-polypdf-collaboration-beta.png?v=guides-20261221",
+    "imageAlt": "Settings open to Collaboration with Choose .polypdfinvite and Device settings before joining a company",
+    "imageWidth": 1920,
+    "imageHeight": 1050
   },
   "/blog/introducing-polypdf-plugins": {
     "title": "PolyPDF Plugins: How They Work",
     "description": "How PolyPDF Pro plugins handle declarative packages, permissions, sideload consent, and the steel-section, seal, and map generators included with the app.",
     "robots": "index, follow, max-image-preview:large",
     "type": "article",
-    "image": "/guides/introducing-polypdf-plugins.png?v=1.4.3-20",
+    "image": "/guides/introducing-polypdf-plugins.png?v=guides-20261221",
     "imageAlt": "The PolyPDF Plugins sidebar listing AISC Steel Sections, PDF Maps, and Professional Seal Maker beside a blank sample sheet",
-    "imageWidth": 1710,
-    "imageHeight": 1073
+    "imageWidth": 1920,
+    "imageHeight": 1050
   },
   "/privacy": {
     "title": "Privacy Policy | PolyPDF",
