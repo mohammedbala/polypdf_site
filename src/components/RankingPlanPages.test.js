@@ -35,23 +35,28 @@ test('the takeoff page answers the Mac question with routes by category and no v
   expect(node.textContent).toContain('It does not come with labor units, material prices, or assemblies');
 });
 
-test('the Mac page gives five steps, each with a screen from the public build that exists on disk', () => {
+test('the Mac walkthrough uses the five A101 captures in order at both responsive sizes', () => {
   const node = render(<WorkflowLanding page={landingPages.measurePdfOnMac} />);
   const steps = [...node.querySelectorAll('.workflow-step-list--illustrated > li')];
   expect(steps).toHaveLength(5);
-  steps.forEach((step) => {
+  const stages = ['scale', 'calibrate', 'dimensions', 'area', 'records'];
+  steps.forEach((step, index) => {
     const image = step.querySelector('img.workflow-step-image');
     expect(image.getAttribute('alt').length).toBeGreaterThan(20);
-    image.getAttribute('srcset').split(', ').map((entry) => entry.split(' ')[0]).forEach((src) => {
-      expect(src).toContain('/samples/evaluation/public-mac-1.6.27-99/guide/');
-      expect(fs.existsSync(path.join(process.cwd(), 'public', src))).toBe(true);
-    });
+    const base = 'guide-mac-' + stages[index] + '-1643-';
+    expect(image.getAttribute('src')).toBe(base + '1536.webp');
+    expect(image.getAttribute('srcset')).toBe(base + '768.webp 768w, ' + base + '1536.webp 1536w');
+    for (const width of [768, 1536]) {
+      const file = path.join(process.cwd(), 'src/assets/screenshots', base + width + '.webp');
+      expect(fs.statSync(file).size).toBeGreaterThan(0);
+    }
   });
   const text = steps.map((step) => step.textContent).join(' ');
-  ['File > Open', 'Scale not set', 'View > Snap to Content', 'Calibrate by Drawing Line', 'Known Distance', 'Linear Dimension', 'Shift-L', 'Shift-A', 'Records tab', 'Takeoff Worksheet', 'File > Save As'].forEach((name) => expect(text).toContain(name));
+  ['File > Open', 'Scale not set', 'Enable snapping in the footer', '360 PDF points between snapped endpoints', 'Calibrate by Drawing Line', 'Known Distance', 'Linear Dimension', 'Shift-L', 'Shift-A', 'Records tab', 'Takeoff Worksheet', 'File > Save As'].forEach((name) => expect(text).toContain(name));
   expect(text).toContain('5,760 sq ft gross, which includes the walls');
-  expect(text).toContain('sum of the two lengths, not a perimeter');
-  expect(node.textContent).toContain('PolyPDF for Mac 1.6.27 build 99');
+  expect(text).toContain('156 ft total adds the width and depth');
+  expect(text).toContain('312 ft perimeter');
+  expect(node.querySelector('.workflow-step-note').textContent).toContain('PolyPDF 1.6.43 for Mac');
 });
 
 test('product facts and the spreadsheet page lead with the public record and drop the older wording', () => {
