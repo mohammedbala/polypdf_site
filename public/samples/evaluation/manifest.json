@@ -394,10 +394,10 @@
     }
   ],
   "sourceReleaseReference": {
-    "version": "1.6.43",
-    "build": "128",
-    "releaseDate": "2026-12-16",
-    "summary": "Snap measurements to linework on detailed drawings, even when the PDF includes a particularly complex sheet.",
+    "version": "1.7.0",
+    "build": "129",
+    "releaseDate": "2026-12-23",
+    "summary": "Text boxes and callouts grow as you type and keep their line breaks when you zoom.",
     "screenshotVersion": "1.4.3",
     "screenshotBuild": "20",
     "screenshotCacheToken": "1.4.3-20",
