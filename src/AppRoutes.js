@@ -35,6 +35,7 @@ import { GrowthLanding, SamplesPage, CalculatorPage } from './components/GrowthP
 import { PdfToolsHub, PdfToolPage, PdfAutomationPage } from './components/PdfTools';
 import ScaleCheckPage from './components/ScaleCheckPage';
 import TakeoffSpreadsheetPage from './components/TakeoffSpreadsheetPage';
+import { ToolsetLibraryPage, ToolsetPackPage } from './components/ToolsetLibrary';
 import { landingPages } from './lib/landingPages';
 import './App.css';
 import './Monochrome.css';
@@ -85,6 +86,8 @@ const AppRoutes = ({toolkitStrings, toolkitCollect, toolkitMissing} = {}) => {
             <Route path="/flooring-takeoff-software" element={<GrowthLanding kind="flooring" />} />
             <Route path="/bluebeam-alternative" element={<GrowthLanding kind="comparison" />} />
             <Route path="/samples" element={<SamplesPage />} />
+            <Route path="/toolsets" element={<ToolsetLibraryPage />} />
+            <Route path="/toolsets/:slug" element={<ToolsetPackPage />} />
             <Route path="/product-facts" element={<ProductFacts />} />
             <Route path="/tools" element={<PdfToolsHub />} />
             <Route path="/tools/automation" element={<PdfAutomationPage />} />

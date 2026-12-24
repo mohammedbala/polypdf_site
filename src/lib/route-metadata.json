@@ -768,5 +768,347 @@
     "imageAlt": "Compare PDF text — free browser PDF tool",
     "imageWidth": 1200,
     "imageHeight": 630
+  },
+  "/toolsets": {
+    "title": "Free Construction & Engineering Symbol Library | PolyPDF",
+    "description": "Download 3,394 free construction and engineering symbols in 56 packs. Import them into PolyPDF as editable toolsets or use the SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/plumbing-piping": {
+    "title": "Plumbing & Piping Symbols: Free SVG Set | PolyPDF",
+    "description": "67 free symbols: fixtures, valves, fittings, drains and piping riser symbols. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/hvac-ductwork": {
+    "title": "HVAC & Ductwork Symbols: Free SVG Set | PolyPDF",
+    "description": "64 free symbols: air devices, dampers, ductwork, equipment and hydronic symbols. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/electrical-power-lighting": {
+    "title": "Electrical Power & Lighting Plans Symbols | PolyPDF",
+    "description": "66 free symbols: receptacles, switches, luminaires, panels and equipment for power and lighting plans. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/landscape-irrigation": {
+    "title": "Landscaping & Irrigation Symbols: Free SVG Set | PolyPDF",
+    "description": "Download 757 free Landscaping & Irrigation symbols as a PolyPDF toolset and SVG files. Preview every symbol before you download.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/carpentry-framing": {
+    "title": "Carpentry & Framing Symbols: Free SVG Set | PolyPDF",
+    "description": "48 free symbols: studs, joists, headers, trusses, connectors, shear walls and framing tags. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/site-prep-excavation": {
+    "title": "Site Prep, Excavation & Earthwork Symbols | PolyPDF",
+    "description": "54 free symbols: cut and fill, trenching, shoring, stockpiles, compaction and earthmoving equipment. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/site-logistics": {
+    "title": "Site Logistics, Cranes & Scaffolding Symbols | PolyPDF",
+    "description": "58 free symbols: cranes, hoists, laydown, gates, fencing, trailers, scaffolds and temporary services. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/traffic-highway": {
+    "title": "Traffic & Highway Construction Symbols | PolyPDF",
+    "description": "46 free symbols: work zone devices, signals, barriers, lane arrows and roadway plan symbols. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/civil-site": {
+    "title": "Civil & Site Engineering Symbols: Free SVG Set | PolyPDF",
+    "description": "46 free symbols: grading, drainage, storm structures, slopes, contours and site plan symbols. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/structural": {
+    "title": "Structural Engineering Symbols: Free SVG Set | PolyPDF",
+    "description": "45 free symbols: loads, supports, member sections, connections, section marks and structural tags. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/industrial-manufacturing": {
+    "title": "Industrial & Manufacturing Engineering Symbols | PolyPDF",
+    "description": "48 free symbols: process charts, value stream maps, plant layout and material handling symbols. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/mechanical-gdt": {
+    "title": "Mechanical Design & GD&T Symbols: Free SVG Set | PolyPDF",
+    "description": "67 free symbols: geometric tolerances, datums, surface texture, threads, holes and mechanisms. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/electrical-one-line": {
+    "title": "Electrical One-Line & Schematic Symbols | PolyPDF",
+    "description": "54 free symbols: power distribution, protection, switchgear, motors and control schematic symbols. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/concrete-rebar": {
+    "title": "Concrete & Rebar Symbols: Free SVG Set | PolyPDF",
+    "description": "47 free symbols: bar bends, ties, joints, footings, slabs, post-tensioning and formwork. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/drywall-insulation": {
+    "title": "Drywall, Ceilings & Insulation Symbols | PolyPDF",
+    "description": "46 free symbols: partition types, board layers, ceiling grid, trims, insulation and firestopping. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/roofing-waterproofing": {
+    "title": "Roofing & Waterproofing Symbols: Free SVG Set | PolyPDF",
+    "description": "51 free symbols: drains, slopes, flashings, penetrations, membranes, tapered insulation and defects. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/general-contractor-punch": {
+    "title": "General Contractor Punch & Inspection Symbols | PolyPDF",
+    "description": "59 free symbols: punch list, inspection status, RFI, field verification and trade responsibility marks. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/fire-sprinkler": {
+    "title": "Fire Sprinkler & Suppression Symbols: Free SVG Set | PolyPDF",
+    "description": "57 free symbols: sprinkler heads, valves, risers, hydrants, hose stations and special suppression. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/fire-alarm-life-safety": {
+    "title": "Fire Alarm & Life Safety Symbols: Free SVG Set | PolyPDF",
+    "description": "55 free symbols: detectors, pull stations, notification, panels, egress and rated assembly marks. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/low-voltage-security-av": {
+    "title": "Low Voltage, Security & AV Symbols: Free SVG Set | PolyPDF",
+    "description": "48 free symbols: cameras, access control, intrusion, intercom, speakers, displays and AV devices. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/demolition-abatement": {
+    "title": "Demolition & Abatement Symbols: Free SVG Set | PolyPDF",
+    "description": "50 free symbols: removal, salvage, saw cuts, protection, containment and hazardous material marks. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/underground-utilities": {
+    "title": "Underground Utilities Symbols: Free SVG Set | PolyPDF",
+    "description": "48 free symbols: water, sewer, storm, gas, electric and telecom structures, lines and locates. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/paving-striping-parking": {
+    "title": "Paving, Striping & Parking Symbols: Free SVG Set | PolyPDF",
+    "description": "43 free symbols: stalls, accessible parking, arrows, wheel stops, curbs, joints and pavement repair. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/electronics": {
+    "title": "Electronics & Circuit Design Symbols: Free SVG Set | PolyPDF",
+    "description": "59 free symbols: resistors, capacitors, diodes, transistors, op amps, logic gates and connectors. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/painting-wallcovering": {
+    "title": "Painting & Wall Finishes Symbols: Free SVG Set | PolyPDF",
+    "description": "36 free symbols: finish tags, sheen, coats, surface prep, wallcovering, accent walls and touch-up. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/elevators-conveying": {
+    "title": "Elevators, Escalators & Conveying Symbols | PolyPDF",
+    "description": "43 free symbols: elevator cars, hoistways, escalators, lifts, dumbwaiters, chutes and machine-room items. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/millwork-finish-carpentry": {
+    "title": "Millwork, Cabinets & Finish Carpentry Symbols | PolyPDF",
+    "description": "36 free symbols: cabinet elevations, drawers, countertops, trim profiles, joinery and hardware. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/doors-frames-hardware": {
+    "title": "Doors, Frames & Hardware Symbols: Free SVG Set | PolyPDF",
+    "description": "53 free symbols: door types, swings, frames, hinges, locks, closers, exit devices and door tags. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/masonry": {
+    "title": "Masonry, Brick & Stone Symbols: Free SVG Set | PolyPDF",
+    "description": "43 free symbols: CMU units, brick bonds, ties, lintels, joints, reinforcement and stone patterns. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/flooring-tile": {
+    "title": "Flooring & Tile Symbols: Free SVG Set | PolyPDF",
+    "description": "35 free symbols: tile patterns, plank layout, transitions, start points, bases and floor finish tags. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/architectural-plans": {
+    "title": "Architectural Plans & Details Symbols | PolyPDF",
+    "description": "42 free symbols: section, elevation and detail marks, tags, north arrows, stairs and accessibility. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/steel-erection-welding": {
+    "title": "Steel Erection & Welding Symbols: Free SVG Set | PolyPDF",
+    "description": "47 free symbols: weld callouts, bolts, shapes, connections, bracing, decking and erection marks. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/network-telecom": {
+    "title": "Network, Data Center & Telecom Symbols | PolyPDF",
+    "description": "47 free symbols: outlets, racks, access points, switches, fiber, cable pathways and grounding. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/aerospace": {
+    "title": "Aerospace & Airfield Symbols: Free SVG Set | PolyPDF",
+    "description": "47 free symbols: aircraft reference marks, fasteners, loads, airfield markings, lighting and navaids. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/glazing-curtain-wall": {
+    "title": "Glazing, Windows & Curtain Wall Symbols | PolyPDF",
+    "description": "37 free symbols: glass types, window operation, mullions, anchors, sealants and curtain wall marks. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/surveying": {
+    "title": "Land Surveying & Mapping Symbols: Free SVG Set | PolyPDF",
+    "description": "48 free symbols: monuments, control points, benchmarks, boundary marks, topographic and utility features. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/instrumentation-pid": {
+    "title": "Instrumentation, Controls & P&ID Symbols | PolyPDF",
+    "description": "61 free symbols: instrument bubbles, control valves, actuators, primary elements and signal lines. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/solar-storage": {
+    "title": "Solar, EV Charging & Energy Storage Symbols | PolyPDF",
+    "description": "36 free symbols: modules, inverters, disconnects, combiners, batteries, EV chargers and array layout. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/fencing-gates": {
+    "title": "Fencing, Gates & Railings Symbols: Free SVG Set | PolyPDF",
+    "description": "36 free symbols: fence types, posts, gates, operators, guardrail, railings and access barriers. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/railway": {
+    "title": "Railway & Transit Symbols: Free SVG Set | PolyPDF",
+    "description": "34 free symbols: track, turnouts, crossings, signals, stations, catenary and wayside equipment. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/hydraulics-pneumatics": {
+    "title": "Hydraulics & Pneumatics Symbols: Free SVG Set | PolyPDF",
+    "description": "61 free symbols: pumps, cylinders, directional valves, pressure controls, conditioning and accessories. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/building-automation": {
+    "title": "Building Automation & HVAC Controls Symbols | PolyPDF",
+    "description": "35 free symbols: sensors, actuators, controllers, thermostats, VFDs, networks and control points. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/foodservice-equipment": {
+    "title": "Commercial Kitchen & Foodservice Symbols | PolyPDF",
+    "description": "34 free symbols: cooking lines, refrigeration, sinks, prep, exhaust hoods and utility rough-ins. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/siding-exterior": {
+    "title": "Siding, Cladding & Exterior Finishes Symbols | PolyPDF",
+    "description": "32 free symbols: lap siding, panels, stucco, EIFS, trims, flashings, vents and weather barrier. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/environmental-erosion": {
+    "title": "Environmental & Erosion Control Symbols | PolyPDF",
+    "description": "53 free symbols: erosion controls, sediment basins, monitoring wells, wetlands, sampling and remediation. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/water-wastewater": {
+    "title": "Water & Wastewater Treatment Symbols: Free SVG Set | PolyPDF",
+    "description": "47 free symbols: pumps, clarifiers, basins, filters, gates, blowers and treatment process units. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/safety-engineering": {
+    "title": "Safety Engineering & Hazard Marks Symbols | PolyPDF",
+    "description": "54 free symbols: hazard warnings, required PPE, prohibitions, first aid, lockout and egress marks. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/materials-ndt": {
+    "title": "Materials & Nondestructive Testing Symbols | PolyPDF",
+    "description": "37 free symbols: NDT callouts, section hatches, test specimens, defects, heat treatment and coatings. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/healthcare-biomedical": {
+    "title": "Healthcare & Biomedical Facilities Symbols | PolyPDF",
+    "description": "40 free symbols: medical gas outlets, headwalls, imaging, exam, surgical and laboratory equipment. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/chemical-process": {
+    "title": "Chemical Process Equipment Symbols: Free SVG Set | PolyPDF",
+    "description": "51 free symbols: vessels, columns, reactors, exchangers, pumps, compressors, dryers and separators. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/oil-gas": {
+    "title": "Petroleum, Oil & Gas Symbols: Free SVG Set | PolyPDF",
+    "description": "47 free symbols: well status, wellheads, pipelines, tanks, separators, flares and pigging. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/nuclear-radiation": {
+    "title": "Nuclear & Radiation Protection Symbols | PolyPDF",
+    "description": "52 free symbols: radiation areas, shielding, monitors, reactor systems, casks and containment. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/marine-waterfront": {
+    "title": "Marine & Waterfront Symbols: Free SVG Set | PolyPDF",
+    "description": "46 free symbols: navigation aids, moorings, piers, ship drawing marks, dredging and shore structures. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/foundations-geotechnical": {
+    "title": "Foundations & Geotechnical Symbols: Free SVG Set | PolyPDF",
+    "description": "41 free symbols: borings, soil classes, piles, piers, retaining systems, tiebacks and monitoring. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/mining-geology": {
+    "title": "Mining & Geology Symbols: Free SVG Set | PolyPDF",
+    "description": "49 free symbols: strike and dip, faults, folds, drill holes, shafts, adits, ventilation and blast marks. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
+  },
+  "/toolsets/agricultural": {
+    "title": "Agricultural Engineering Symbols: Free SVG Set | PolyPDF",
+    "description": "51 free symbols: drainage, irrigation, grain storage, livestock buildings, machinery and conservation. PolyPDF toolset and SVG files.",
+    "robots": "index, follow, max-image-preview:large",
+    "dateModified": "2026-12-24"
   }
 }

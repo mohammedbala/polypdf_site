@@ -77,6 +77,66 @@ Publisher tests of the public Mac 1.6.27 build 99 app on synthetic drawings, wit
 - [PDF Scale Accuracy Checker: Free Reference Check](https://www.polypdf.com/tools/pdf-scale-checker/): Check horizontal and vertical PDF measurement errors against your project tolerance. Compare known dimensions and download a CSV record. Free, no upload.
 - [Flooring Waste Calculator: Area, Packs & Cost](https://www.polypdf.com/tools/flooring-waste-calculator/): Calculate flooring area with waste, round to whole packs, and estimate material cost. Add multiple rooms, switch units, and export your worksheet.
 
+## Toolset library
+
+- [PolyPDF toolset library](https://www.polypdf.com/toolsets/): 3,394 symbols in 56 free packs for construction trades and engineering disciplines, as importable PolyPDF toolsets and SVG files. Placing toolset symbols in the app requires Pro. The drawings have not been reviewed by a licensed professional or a standards body.
+- [Plumbing & Piping](https://www.polypdf.com/toolsets/plumbing-piping/): 67 symbols. Fixtures, valves, fittings, drains and piping riser symbols.
+- [HVAC & Ductwork](https://www.polypdf.com/toolsets/hvac-ductwork/): 64 symbols. Air devices, dampers, ductwork, equipment and hydronic symbols.
+- [Electrical Power & Lighting Plans](https://www.polypdf.com/toolsets/electrical-power-lighting/): 66 symbols. Receptacles, switches, luminaires, panels and equipment for power and lighting plans.
+- [Landscaping & Irrigation](https://www.polypdf.com/toolsets/landscape-irrigation/): 757 symbols. Trees, shrubs, perennials, planting details, paving, walls, irrigation, drainage, lighting, water features, furnishings and maintenance.
+- [Carpentry & Framing](https://www.polypdf.com/toolsets/carpentry-framing/): 48 symbols. Studs, joists, headers, trusses, connectors, shear walls and framing tags.
+- [Site Prep, Excavation & Earthwork](https://www.polypdf.com/toolsets/site-prep-excavation/): 54 symbols. Cut and fill, trenching, shoring, stockpiles, compaction and earthmoving equipment.
+- [Site Logistics, Cranes & Scaffolding](https://www.polypdf.com/toolsets/site-logistics/): 58 symbols. Cranes, hoists, laydown, gates, fencing, trailers, scaffolds and temporary services.
+- [Traffic & Highway Construction](https://www.polypdf.com/toolsets/traffic-highway/): 46 symbols. Work zone devices, signals, barriers, lane arrows and roadway plan symbols.
+- [Civil & Site Engineering](https://www.polypdf.com/toolsets/civil-site/): 46 symbols. Grading, drainage, storm structures, slopes, contours and site plan symbols.
+- [Structural Engineering](https://www.polypdf.com/toolsets/structural/): 45 symbols. Loads, supports, member sections, connections, section marks and structural tags.
+- [Industrial & Manufacturing Engineering](https://www.polypdf.com/toolsets/industrial-manufacturing/): 48 symbols. Process charts, value stream maps, plant layout and material handling symbols.
+- [Mechanical Design & GD&T](https://www.polypdf.com/toolsets/mechanical-gdt/): 67 symbols. Geometric tolerances, datums, surface texture, threads, holes and mechanisms.
+- [Electrical One-Line & Schematic](https://www.polypdf.com/toolsets/electrical-one-line/): 54 symbols. Power distribution, protection, switchgear, motors and control schematic symbols.
+- [Concrete & Rebar](https://www.polypdf.com/toolsets/concrete-rebar/): 47 symbols. Bar bends, ties, joints, footings, slabs, post-tensioning and formwork.
+- [Drywall, Ceilings & Insulation](https://www.polypdf.com/toolsets/drywall-insulation/): 46 symbols. Partition types, board layers, ceiling grid, trims, insulation and firestopping.
+- [Roofing & Waterproofing](https://www.polypdf.com/toolsets/roofing-waterproofing/): 51 symbols. Drains, slopes, flashings, penetrations, membranes, tapered insulation and defects.
+- [General Contractor Punch & Inspection](https://www.polypdf.com/toolsets/general-contractor-punch/): 59 symbols. Punch list, inspection status, RFI, field verification and trade responsibility marks.
+- [Fire Sprinkler & Suppression](https://www.polypdf.com/toolsets/fire-sprinkler/): 57 symbols. Sprinkler heads, valves, risers, hydrants, hose stations and special suppression.
+- [Fire Alarm & Life Safety](https://www.polypdf.com/toolsets/fire-alarm-life-safety/): 55 symbols. Detectors, pull stations, notification, panels, egress and rated assembly marks.
+- [Low Voltage, Security & AV](https://www.polypdf.com/toolsets/low-voltage-security-av/): 48 symbols. Cameras, access control, intrusion, intercom, speakers, displays and AV devices.
+- [Demolition & Abatement](https://www.polypdf.com/toolsets/demolition-abatement/): 50 symbols. Removal, salvage, saw cuts, protection, containment and hazardous material marks.
+- [Underground Utilities](https://www.polypdf.com/toolsets/underground-utilities/): 48 symbols. Water, sewer, storm, gas, electric and telecom structures, lines and locates.
+- [Paving, Striping & Parking](https://www.polypdf.com/toolsets/paving-striping-parking/): 43 symbols. Stalls, accessible parking, arrows, wheel stops, curbs, joints and pavement repair.
+- [Electronics & Circuit Design](https://www.polypdf.com/toolsets/electronics/): 59 symbols. Resistors, capacitors, diodes, transistors, op amps, logic gates and connectors.
+- [Painting & Wall Finishes](https://www.polypdf.com/toolsets/painting-wallcovering/): 36 symbols. Finish tags, sheen, coats, surface prep, wallcovering, accent walls and touch-up.
+- [Elevators, Escalators & Conveying](https://www.polypdf.com/toolsets/elevators-conveying/): 43 symbols. Elevator cars, hoistways, escalators, lifts, dumbwaiters, chutes and machine-room items.
+- [Millwork, Cabinets & Finish Carpentry](https://www.polypdf.com/toolsets/millwork-finish-carpentry/): 36 symbols. Cabinet elevations, drawers, countertops, trim profiles, joinery and hardware.
+- [Doors, Frames & Hardware](https://www.polypdf.com/toolsets/doors-frames-hardware/): 53 symbols. Door types, swings, frames, hinges, locks, closers, exit devices and door tags.
+- [Masonry, Brick & Stone](https://www.polypdf.com/toolsets/masonry/): 43 symbols. CMU units, brick bonds, ties, lintels, joints, reinforcement and stone patterns.
+- [Flooring & Tile](https://www.polypdf.com/toolsets/flooring-tile/): 35 symbols. Tile patterns, plank layout, transitions, start points, bases and floor finish tags.
+- [Architectural Plans & Details](https://www.polypdf.com/toolsets/architectural-plans/): 42 symbols. Section, elevation and detail marks, tags, north arrows, stairs and accessibility.
+- [Steel Erection & Welding](https://www.polypdf.com/toolsets/steel-erection-welding/): 47 symbols. Weld callouts, bolts, shapes, connections, bracing, decking and erection marks.
+- [Network, Data Center & Telecom](https://www.polypdf.com/toolsets/network-telecom/): 47 symbols. Outlets, racks, access points, switches, fiber, cable pathways and grounding.
+- [Aerospace & Airfield](https://www.polypdf.com/toolsets/aerospace/): 47 symbols. Aircraft reference marks, fasteners, loads, airfield markings, lighting and navaids.
+- [Glazing, Windows & Curtain Wall](https://www.polypdf.com/toolsets/glazing-curtain-wall/): 37 symbols. Glass types, window operation, mullions, anchors, sealants and curtain wall marks.
+- [Land Surveying & Mapping](https://www.polypdf.com/toolsets/surveying/): 48 symbols. Monuments, control points, benchmarks, boundary marks, topographic and utility features.
+- [Instrumentation, Controls & P&ID](https://www.polypdf.com/toolsets/instrumentation-pid/): 61 symbols. Instrument bubbles, control valves, actuators, primary elements and signal lines.
+- [Solar, EV Charging & Energy Storage](https://www.polypdf.com/toolsets/solar-storage/): 36 symbols. Modules, inverters, disconnects, combiners, batteries, EV chargers and array layout.
+- [Fencing, Gates & Railings](https://www.polypdf.com/toolsets/fencing-gates/): 36 symbols. Fence types, posts, gates, operators, guardrail, railings and access barriers.
+- [Railway & Transit](https://www.polypdf.com/toolsets/railway/): 34 symbols. Track, turnouts, crossings, signals, stations, catenary and wayside equipment.
+- [Hydraulics & Pneumatics](https://www.polypdf.com/toolsets/hydraulics-pneumatics/): 61 symbols. Pumps, cylinders, directional valves, pressure controls, conditioning and accessories.
+- [Building Automation & HVAC Controls](https://www.polypdf.com/toolsets/building-automation/): 35 symbols. Sensors, actuators, controllers, thermostats, VFDs, networks and control points.
+- [Commercial Kitchen & Foodservice](https://www.polypdf.com/toolsets/foodservice-equipment/): 34 symbols. Cooking lines, refrigeration, sinks, prep, exhaust hoods and utility rough-ins.
+- [Siding, Cladding & Exterior Finishes](https://www.polypdf.com/toolsets/siding-exterior/): 32 symbols. Lap siding, panels, stucco, EIFS, trims, flashings, vents and weather barrier.
+- [Environmental & Erosion Control](https://www.polypdf.com/toolsets/environmental-erosion/): 53 symbols. Erosion controls, sediment basins, monitoring wells, wetlands, sampling and remediation.
+- [Water & Wastewater Treatment](https://www.polypdf.com/toolsets/water-wastewater/): 47 symbols. Pumps, clarifiers, basins, filters, gates, blowers and treatment process units.
+- [Safety Engineering & Hazard Marks](https://www.polypdf.com/toolsets/safety-engineering/): 54 symbols. Hazard warnings, required PPE, prohibitions, first aid, lockout and egress marks.
+- [Materials & Nondestructive Testing](https://www.polypdf.com/toolsets/materials-ndt/): 37 symbols. NDT callouts, section hatches, test specimens, defects, heat treatment and coatings.
+- [Healthcare & Biomedical Facilities](https://www.polypdf.com/toolsets/healthcare-biomedical/): 40 symbols. Medical gas outlets, headwalls, imaging, exam, surgical and laboratory equipment.
+- [Chemical Process Equipment](https://www.polypdf.com/toolsets/chemical-process/): 51 symbols. Vessels, columns, reactors, exchangers, pumps, compressors, dryers and separators.
+- [Petroleum, Oil & Gas](https://www.polypdf.com/toolsets/oil-gas/): 47 symbols. Well status, wellheads, pipelines, tanks, separators, flares and pigging.
+- [Nuclear & Radiation Protection](https://www.polypdf.com/toolsets/nuclear-radiation/): 52 symbols. Radiation areas, shielding, monitors, reactor systems, casks and containment.
+- [Marine & Waterfront](https://www.polypdf.com/toolsets/marine-waterfront/): 46 symbols. Navigation aids, moorings, piers, ship drawing marks, dredging and shore structures.
+- [Foundations & Geotechnical](https://www.polypdf.com/toolsets/foundations-geotechnical/): 41 symbols. Borings, soil classes, piles, piers, retaining systems, tiebacks and monitoring.
+- [Mining & Geology](https://www.polypdf.com/toolsets/mining-geology/): 49 symbols. Strike and dip, faults, folds, drill holes, shafts, adits, ventilation and blast marks.
+- [Agricultural Engineering](https://www.polypdf.com/toolsets/agricultural/): 51 symbols. Drainage, irrigation, grain storage, livestock buildings, machinery and conservation.
+
 ## Free browser PDF tools
 
 - Choose by task: use the 36 free browser tools to prepare PDF files without an account or Pro license. Calibrated drawing measurement and quantity takeoff require the Mac or Windows desktop app; browser tools do not measure drawing quantities.

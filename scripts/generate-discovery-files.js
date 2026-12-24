@@ -60,6 +60,8 @@ const { blogPosts, blogPostPath } = require(path.join(srcDirectory, 'lib', 'blog
 const { growthMetadata } = require(path.join(srcDirectory, 'lib', 'growthPages.js'));
 const { workflowAnswers } = require(path.join(srcDirectory, 'lib', 'workflowAnswers.js'));
 const { commercialOffer } = require(path.join(srcDirectory, 'lib', 'commercialOffer.js'));
+const { toolsetMetadata } = require(path.join(srcDirectory, 'lib', 'toolsetMetadata.js'));
+const toolsetLibrary = require(path.join(srcDirectory, 'lib', 'toolsets.json'));
 const handoffChecklist = require(path.join(srcDirectory, 'lib', 'handoffChecklist.json'));
 
 const assert = (condition, message) => {
@@ -141,7 +143,7 @@ const buildRouteMetadata = () => {
   const next = {};
 
   for (const [route, entry] of Object.entries(existing)) {
-    if (route.startsWith('/blog/')) continue;
+    if (route.startsWith('/blog/') || /^\/toolsets(?:\/|$)/.test(route)) continue;
     next[route] = entry;
     if (route === '/blog') {
       for (const post of blogPosts) {
@@ -170,6 +172,7 @@ const buildRouteMetadata = () => {
   next['/tools'] = {title: '36 Free Online PDF Tools — No Upload | PolyPDF', description: 'Merge, split, convert, fill, number, and prepare PDFs in your browser. 36 free tools with local processing, previews, downloads, and MCP automation.', robots: 'index, follow', dateModified: '2026-10-18'};
   next['/tools/automation'] = {title: 'PDF Tools for AI Agents & MCP | PolyPDF', description: 'Connect 36 local PDF tools to your AI assistant. Download the MCP server with bounded file access, structured inputs, repeat-safe requests, and checksums.', robots: 'index, follow', dateModified: '2026-10-18'};
   for (const t of pdfTools) next['/tools/' + t.id] = {title: toolContent[t.id].title, description: toolContent[t.id].description, robots:'index, follow', dateModified:'2026-11-12', image:'/tools/social/'+t.id+'.png', imageAlt:t.name+' — free browser PDF tool', imageWidth:1200, imageHeight:630};
+  Object.assign(next, toolsetMetadata);
   assert(next['/blog'], 'route-metadata.json must define the /blog index before generation');
   for (const post of blogPosts) {
     assert(next[blogPostPath(post.slug)], `Missing generated route for ${post.slug}`);
@@ -384,6 +387,11 @@ const buildLlmsText = () => {
     `${markdownLink('Compare PDF drawings', '/compare-pdf-drawings')}: inspect revision differences and create review markups`,
     '',
     ...Object.entries(growthMetadata).map(([route, [title, description]]) => `${markdownLink(title.replace(' | PolyPDF', ''), route)}: ${description}`),
+    '',
+    '## Toolset library',
+    '',
+    `${markdownLink('PolyPDF toolset library', '/toolsets')}: ${toolsetLibrary.symbolCount.toLocaleString('en-US')} symbols in ${toolsetLibrary.packCount} free packs for construction trades and engineering disciplines, as importable PolyPDF toolsets and SVG files. Placing toolset symbols in the app requires Pro. The drawings have not been reviewed by a licensed professional or a standards body.`,
+    ...toolsetLibrary.packs.map((pack) => `${markdownLink(pack.title, `/toolsets/${pack.slug}`)}: ${pack.count} symbols. ${pack.summary}.`),
     '',
     '## Free browser PDF tools',
     '',

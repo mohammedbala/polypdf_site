@@ -1,0 +1,2041 @@
+{
+ "version": "1.2.0",
+ "releaseDate": "2026-12-24",
+ "minimumAppVersion": "1.5.7",
+ "packCount": 56,
+ "symbolCount": 3394,
+ "complete": {
+  "file": "/toolsets/polypdf-complete-toolset-library.zip",
+  "bytes": 4836673
+ },
+ "packs": [
+  {
+   "slug": "plumbing-piping",
+   "title": "Plumbing & Piping",
+   "group": "trade",
+   "summary": "Fixtures, valves, fittings, drains and piping riser symbols",
+   "count": 67,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/plumbing-piping-thumb.webp?v=b0d82a51",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Plumbing & Piping",
+     "count": 67,
+     "preview": {
+      "file": "/toolsets/previews/plumbing-piping.png?v=5511cc79",
+      "width": 1800,
+      "height": 4520
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/plumbing-piping.polypdftools",
+    "bytes": 16290
+   },
+   "zip": {
+    "file": "/toolsets/plumbing-piping.zip",
+    "bytes": 167487
+   }
+  },
+  {
+   "slug": "hvac-ductwork",
+   "title": "HVAC & Ductwork",
+   "group": "trade",
+   "summary": "Air devices, dampers, ductwork, equipment and hydronic symbols",
+   "count": 64,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/hvac-ductwork-thumb.webp?v=ab1673f8",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "HVAC & Ductwork",
+     "count": 64,
+     "preview": {
+      "file": "/toolsets/previews/hvac-ductwork.png?v=a2e5d6c1",
+      "width": 1800,
+      "height": 4152
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/hvac-ductwork.polypdftools",
+    "bytes": 17952
+   },
+   "zip": {
+    "file": "/toolsets/hvac-ductwork.zip",
+    "bytes": 179122
+   }
+  },
+  {
+   "slug": "electrical-power-lighting",
+   "title": "Electrical Power & Lighting Plans",
+   "group": "trade",
+   "summary": "Receptacles, switches, luminaires, panels and equipment for power and lighting plans",
+   "count": 66,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/electrical-power-lighting-thumb.webp?v=c87b761a",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Electrical Power & Lighting Plans",
+     "count": 66,
+     "preview": {
+      "file": "/toolsets/previews/electrical-power-lighting.png?v=af95c205",
+      "width": 1800,
+      "height": 4152
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/electrical-power-lighting.polypdftools",
+    "bytes": 11293
+   },
+   "zip": {
+    "file": "/toolsets/electrical-power-lighting.zip",
+    "bytes": 166290
+   }
+  },
+  {
+   "slug": "landscape-irrigation",
+   "title": "Landscaping & Irrigation",
+   "group": "trade",
+   "summary": "Trees, shrubs, perennials, planting details, paving, walls, irrigation, drainage, lighting, water features, furnishings and maintenance",
+   "count": 757,
+   "toolsetCount": 19,
+   "thumbnail": {
+    "file": "/toolsets/previews/landscape-irrigation-thumb.webp?v=8ef56c9e",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "deciduous-trees",
+     "title": "Deciduous Trees",
+     "count": 42,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-deciduous-trees.png?v=e8c763e0",
+      "width": 1800,
+      "height": 2680
+     }
+    },
+    {
+     "id": "evergreens-conifers-and-palms",
+     "title": "Evergreens, Conifers & Palms",
+     "count": 32,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-evergreens-conifers-and-palms.png?v=5bda5bdb",
+      "width": 1800,
+      "height": 2312
+     }
+    },
+    {
+     "id": "shrubs-and-hedges",
+     "title": "Shrubs & Hedges",
+     "count": 36,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-shrubs-and-hedges.png?v=eed974c4",
+      "width": 1800,
+      "height": 2312
+     }
+    },
+    {
+     "id": "perennials-grasses-and-groundcovers",
+     "title": "Perennials, Grasses & Groundcovers",
+     "count": 35,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-perennials-grasses-and-groundcovers.png?v=40982718",
+      "width": 1800,
+      "height": 2312
+     }
+    },
+    {
+     "id": "planting-elevations",
+     "title": "Planting Elevations",
+     "count": 33,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-planting-elevations.png?v=ecdcac51",
+      "width": 1800,
+      "height": 2312
+     }
+    },
+    {
+     "id": "planting-details-and-tree-care",
+     "title": "Planting Details & Tree Care",
+     "count": 37,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-planting-details-and-tree-care.png?v=6c5155c6",
+      "width": 1800,
+      "height": 2680
+     }
+    },
+    {
+     "id": "plan-tags-notes-and-grading",
+     "title": "Plan Tags, Notes & Grading",
+     "count": 46,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-plan-tags-notes-and-grading.png?v=491b1e22",
+      "width": 1800,
+      "height": 3048
+     }
+    },
+    {
+     "id": "lawn-mulch-and-planting-beds",
+     "title": "Lawn, Mulch & Planting Beds",
+     "count": 36,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-lawn-mulch-and-planting-beds.png?v=efc17a6a",
+      "width": 1800,
+      "height": 2312
+     }
+    },
+    {
+     "id": "paving-and-hardscape",
+     "title": "Paving & Hardscape",
+     "count": 36,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-paving-and-hardscape.png?v=f0855b3e",
+      "width": 1800,
+      "height": 2312
+     }
+    },
+    {
+     "id": "walls-steps-edging-and-boulders",
+     "title": "Walls, Steps, Edging & Boulders",
+     "count": 42,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-walls-steps-edging-and-boulders.png?v=dcdd20dc",
+      "width": 1800,
+      "height": 2680
+     }
+    },
+    {
+     "id": "sprinkler-heads",
+     "title": "Sprinkler Heads",
+     "count": 37,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-sprinkler-heads.png?v=e365d01a",
+      "width": 1800,
+      "height": 2680
+     }
+    },
+    {
+     "id": "drip-and-micro-irrigation",
+     "title": "Drip & Micro-Irrigation",
+     "count": 22,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-drip-and-micro-irrigation.png?v=6827881a",
+      "width": 1800,
+      "height": 1576
+     }
+    },
+    {
+     "id": "irrigation-valves-pipe-and-controls",
+     "title": "Irrigation Valves, Pipe & Controls",
+     "count": 48,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-irrigation-valves-pipe-and-controls.png?v=df8dcaa4",
+      "width": 1800,
+      "height": 3048
+     }
+    },
+    {
+     "id": "pools-ponds-and-water-features",
+     "title": "Pools, Ponds & Water Features",
+     "count": 41,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-pools-ponds-and-water-features.png?v=19a7c3a9",
+      "width": 1800,
+      "height": 2680
+     }
+    },
+    {
+     "id": "outdoor-living-and-garden-structures",
+     "title": "Outdoor Living & Garden Structures",
+     "count": 46,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-outdoor-living-and-garden-structures.png?v=a43feaa6",
+      "width": 1800,
+      "height": 3048
+     }
+    },
+    {
+     "id": "site-furnishings-and-play",
+     "title": "Site Furnishings & Play",
+     "count": 55,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-site-furnishings-and-play.png?v=a95e6353",
+      "width": 1800,
+      "height": 3784
+     }
+    },
+    {
+     "id": "landscape-lighting",
+     "title": "Landscape Lighting",
+     "count": 40,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-landscape-lighting.png?v=2f4d9874",
+      "width": 1800,
+      "height": 2680
+     }
+    },
+    {
+     "id": "drainage-and-green-infrastructure",
+     "title": "Drainage & Green Infrastructure",
+     "count": 48,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-drainage-and-green-infrastructure.png?v=2a599794",
+      "width": 1800,
+      "height": 3048
+     }
+    },
+    {
+     "id": "maintenance-and-equipment",
+     "title": "Maintenance & Equipment",
+     "count": 45,
+     "preview": {
+      "file": "/toolsets/previews/landscape-irrigation-maintenance-and-equipment.png?v=c63b1753",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/landscape-irrigation.polypdftools",
+    "bytes": 884233
+   },
+   "zip": {
+    "file": "/toolsets/landscape-irrigation.zip",
+    "bytes": 2829082
+   }
+  },
+  {
+   "slug": "carpentry-framing",
+   "title": "Carpentry & Framing",
+   "group": "trade",
+   "summary": "Studs, joists, headers, trusses, connectors, shear walls and framing tags",
+   "count": 48,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/carpentry-framing-thumb.webp?v=9c639d15",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Carpentry & Framing",
+     "count": 48,
+     "preview": {
+      "file": "/toolsets/previews/carpentry-framing.png?v=ec3497eb",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/carpentry-framing.polypdftools",
+    "bytes": 17603
+   },
+   "zip": {
+    "file": "/toolsets/carpentry-framing.zip",
+    "bytes": 148643
+   }
+  },
+  {
+   "slug": "site-prep-excavation",
+   "title": "Site Prep, Excavation & Earthwork",
+   "group": "trade",
+   "summary": "Cut and fill, trenching, shoring, stockpiles, compaction and earthmoving equipment",
+   "count": 54,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/site-prep-excavation-thumb.webp?v=80c9ef0c",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Site Prep, Excavation & Earthwork",
+     "count": 54,
+     "preview": {
+      "file": "/toolsets/previews/site-prep-excavation.png?v=1d62d1b9",
+      "width": 1800,
+      "height": 3416
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/site-prep-excavation.polypdftools",
+    "bytes": 31208
+   },
+   "zip": {
+    "file": "/toolsets/site-prep-excavation.zip",
+    "bytes": 207734
+   }
+  },
+  {
+   "slug": "site-logistics",
+   "title": "Site Logistics, Cranes & Scaffolding",
+   "group": "trade",
+   "summary": "Cranes, hoists, laydown, gates, fencing, trailers, scaffolds and temporary services",
+   "count": 58,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/site-logistics-thumb.webp?v=46c8e4e2",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Site Logistics, Cranes & Scaffolding",
+     "count": 58,
+     "preview": {
+      "file": "/toolsets/previews/site-logistics.png?v=dfc203b1",
+      "width": 1800,
+      "height": 3784
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/site-logistics.polypdftools",
+    "bytes": 26365
+   },
+   "zip": {
+    "file": "/toolsets/site-logistics.zip",
+    "bytes": 196415
+   }
+  },
+  {
+   "slug": "traffic-highway",
+   "title": "Traffic & Highway Construction",
+   "group": "engineering",
+   "summary": "Work zone devices, signals, barriers, lane arrows and roadway plan symbols",
+   "count": 46,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/traffic-highway-thumb.webp?v=be03684c",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Traffic & Highway Construction",
+     "count": 46,
+     "preview": {
+      "file": "/toolsets/previews/traffic-highway.png?v=ee6d97cc",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/traffic-highway.polypdftools",
+    "bytes": 19038
+   },
+   "zip": {
+    "file": "/toolsets/traffic-highway.zip",
+    "bytes": 156760
+   }
+  },
+  {
+   "slug": "civil-site",
+   "title": "Civil & Site Engineering",
+   "group": "engineering",
+   "summary": "Grading, drainage, storm structures, slopes, contours and site plan symbols",
+   "count": 46,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/civil-site-thumb.webp?v=7441a95f",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Civil & Site Engineering",
+     "count": 46,
+     "preview": {
+      "file": "/toolsets/previews/civil-site.png?v=5f19dfb8",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/civil-site.polypdftools",
+    "bytes": 32112
+   },
+   "zip": {
+    "file": "/toolsets/civil-site.zip",
+    "bytes": 192162
+   }
+  },
+  {
+   "slug": "structural",
+   "title": "Structural Engineering",
+   "group": "engineering",
+   "summary": "Loads, supports, member sections, connections, section marks and structural tags",
+   "count": 45,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/structural-thumb.webp?v=03310a55",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Structural Engineering",
+     "count": 45,
+     "preview": {
+      "file": "/toolsets/previews/structural.png?v=ac038b2e",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/structural.polypdftools",
+    "bytes": 12544
+   },
+   "zip": {
+    "file": "/toolsets/structural.zip",
+    "bytes": 120641
+   }
+  },
+  {
+   "slug": "industrial-manufacturing",
+   "title": "Industrial & Manufacturing Engineering",
+   "group": "engineering",
+   "summary": "Process charts, value stream maps, plant layout and material handling symbols",
+   "count": 48,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/industrial-manufacturing-thumb.webp?v=e5ce39ae",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Industrial & Manufacturing Engineering",
+     "count": 48,
+     "preview": {
+      "file": "/toolsets/previews/industrial-manufacturing.png?v=3e37696f",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/industrial-manufacturing.polypdftools",
+    "bytes": 12749
+   },
+   "zip": {
+    "file": "/toolsets/industrial-manufacturing.zip",
+    "bytes": 143677
+   }
+  },
+  {
+   "slug": "mechanical-gdt",
+   "title": "Mechanical Design & GD&T",
+   "group": "engineering",
+   "summary": "Geometric tolerances, datums, surface texture, threads, holes and mechanisms",
+   "count": 67,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/mechanical-gdt-thumb.webp?v=a4fd042e",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Mechanical Design & GD&T",
+     "count": 67,
+     "preview": {
+      "file": "/toolsets/previews/mechanical-gdt.png?v=60dad490",
+      "width": 1800,
+      "height": 4520
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/mechanical-gdt.polypdftools",
+    "bytes": 13428
+   },
+   "zip": {
+    "file": "/toolsets/mechanical-gdt.zip",
+    "bytes": 180820
+   }
+  },
+  {
+   "slug": "electrical-one-line",
+   "title": "Electrical One-Line & Schematic",
+   "group": "engineering",
+   "summary": "Power distribution, protection, switchgear, motors and control schematic symbols",
+   "count": 54,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/electrical-one-line-thumb.webp?v=8073cb41",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Electrical One-Line & Schematic",
+     "count": 54,
+     "preview": {
+      "file": "/toolsets/previews/electrical-one-line.png?v=8c064b31",
+      "width": 1800,
+      "height": 3416
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/electrical-one-line.polypdftools",
+    "bytes": 11670
+   },
+   "zip": {
+    "file": "/toolsets/electrical-one-line.zip",
+    "bytes": 150214
+   }
+  },
+  {
+   "slug": "concrete-rebar",
+   "title": "Concrete & Rebar",
+   "group": "trade",
+   "summary": "Bar bends, ties, joints, footings, slabs, post-tensioning and formwork",
+   "count": 47,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/concrete-rebar-thumb.webp?v=c75c979e",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Concrete & Rebar",
+     "count": 47,
+     "preview": {
+      "file": "/toolsets/previews/concrete-rebar.png?v=24ef21cf",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/concrete-rebar.polypdftools",
+    "bytes": 24122
+   },
+   "zip": {
+    "file": "/toolsets/concrete-rebar.zip",
+    "bytes": 153827
+   }
+  },
+  {
+   "slug": "drywall-insulation",
+   "title": "Drywall, Ceilings & Insulation",
+   "group": "trade",
+   "summary": "Partition types, board layers, ceiling grid, trims, insulation and firestopping",
+   "count": 46,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/drywall-insulation-thumb.webp?v=49327f85",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Drywall, Ceilings & Insulation",
+     "count": 46,
+     "preview": {
+      "file": "/toolsets/previews/drywall-insulation.png?v=e9cae06a",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/drywall-insulation.polypdftools",
+    "bytes": 29227
+   },
+   "zip": {
+    "file": "/toolsets/drywall-insulation.zip",
+    "bytes": 155344
+   }
+  },
+  {
+   "slug": "roofing-waterproofing",
+   "title": "Roofing & Waterproofing",
+   "group": "trade",
+   "summary": "Drains, slopes, flashings, penetrations, membranes, tapered insulation and defects",
+   "count": 51,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/roofing-waterproofing-thumb.webp?v=2c800172",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Roofing & Waterproofing",
+     "count": 51,
+     "preview": {
+      "file": "/toolsets/previews/roofing-waterproofing.png?v=d2de7c04",
+      "width": 1800,
+      "height": 3416
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/roofing-waterproofing.polypdftools",
+    "bytes": 30634
+   },
+   "zip": {
+    "file": "/toolsets/roofing-waterproofing.zip",
+    "bytes": 204126
+   }
+  },
+  {
+   "slug": "general-contractor-punch",
+   "title": "General Contractor Punch & Inspection",
+   "group": "trade",
+   "summary": "Punch list, inspection status, RFI, field verification and trade responsibility marks",
+   "count": 59,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/general-contractor-punch-thumb.webp?v=aa3e5fc8",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "General Contractor Punch & Inspection",
+     "count": 59,
+     "preview": {
+      "file": "/toolsets/previews/general-contractor-punch.png?v=1820275b",
+      "width": 1800,
+      "height": 3784
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/general-contractor-punch.polypdftools",
+    "bytes": 20084
+   },
+   "zip": {
+    "file": "/toolsets/general-contractor-punch.zip",
+    "bytes": 194303
+   }
+  },
+  {
+   "slug": "fire-sprinkler",
+   "title": "Fire Sprinkler & Suppression",
+   "group": "trade",
+   "summary": "Sprinkler heads, valves, risers, hydrants, hose stations and special suppression",
+   "count": 57,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/fire-sprinkler-thumb.webp?v=71aff47a",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Fire Sprinkler & Suppression",
+     "count": 57,
+     "preview": {
+      "file": "/toolsets/previews/fire-sprinkler.png?v=365d3e07",
+      "width": 1800,
+      "height": 3784
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/fire-sprinkler.polypdftools",
+    "bytes": 11985
+   },
+   "zip": {
+    "file": "/toolsets/fire-sprinkler.zip",
+    "bytes": 151677
+   }
+  },
+  {
+   "slug": "fire-alarm-life-safety",
+   "title": "Fire Alarm & Life Safety",
+   "group": "trade",
+   "summary": "Detectors, pull stations, notification, panels, egress and rated assembly marks",
+   "count": 55,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/fire-alarm-life-safety-thumb.webp?v=e7853882",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Fire Alarm & Life Safety",
+     "count": 55,
+     "preview": {
+      "file": "/toolsets/previews/fire-alarm-life-safety.png?v=af9afaa5",
+      "width": 1800,
+      "height": 3784
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/fire-alarm-life-safety.polypdftools",
+    "bytes": 10127
+   },
+   "zip": {
+    "file": "/toolsets/fire-alarm-life-safety.zip",
+    "bytes": 141733
+   }
+  },
+  {
+   "slug": "low-voltage-security-av",
+   "title": "Low Voltage, Security & AV",
+   "group": "trade",
+   "summary": "Cameras, access control, intrusion, intercom, speakers, displays and AV devices",
+   "count": 48,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/low-voltage-security-av-thumb.webp?v=ee1644e0",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Low Voltage, Security & AV",
+     "count": 48,
+     "preview": {
+      "file": "/toolsets/previews/low-voltage-security-av.png?v=fb65fc88",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/low-voltage-security-av.polypdftools",
+    "bytes": 11480
+   },
+   "zip": {
+    "file": "/toolsets/low-voltage-security-av.zip",
+    "bytes": 137307
+   }
+  },
+  {
+   "slug": "demolition-abatement",
+   "title": "Demolition & Abatement",
+   "group": "trade",
+   "summary": "Removal, salvage, saw cuts, protection, containment and hazardous material marks",
+   "count": 50,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/demolition-abatement-thumb.webp?v=9d098c37",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Demolition & Abatement",
+     "count": 50,
+     "preview": {
+      "file": "/toolsets/previews/demolition-abatement.png?v=03a3b080",
+      "width": 1800,
+      "height": 3416
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/demolition-abatement.polypdftools",
+    "bytes": 21319
+   },
+   "zip": {
+    "file": "/toolsets/demolition-abatement.zip",
+    "bytes": 192423
+   }
+  },
+  {
+   "slug": "underground-utilities",
+   "title": "Underground Utilities",
+   "group": "trade",
+   "summary": "Water, sewer, storm, gas, electric and telecom structures, lines and locates",
+   "count": 48,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/underground-utilities-thumb.webp?v=2c8adbcf",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Underground Utilities",
+     "count": 48,
+     "preview": {
+      "file": "/toolsets/previews/underground-utilities.png?v=efd774cb",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/underground-utilities.polypdftools",
+    "bytes": 14278
+   },
+   "zip": {
+    "file": "/toolsets/underground-utilities.zip",
+    "bytes": 129437
+   }
+  },
+  {
+   "slug": "paving-striping-parking",
+   "title": "Paving, Striping & Parking",
+   "group": "trade",
+   "summary": "Stalls, accessible parking, arrows, wheel stops, curbs, joints and pavement repair",
+   "count": 43,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/paving-striping-parking-thumb.webp?v=ab42fb42",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Paving, Striping & Parking",
+     "count": 43,
+     "preview": {
+      "file": "/toolsets/previews/paving-striping-parking.png?v=16db3458",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/paving-striping-parking.polypdftools",
+    "bytes": 41530
+   },
+   "zip": {
+    "file": "/toolsets/paving-striping-parking.zip",
+    "bytes": 188179
+   }
+  },
+  {
+   "slug": "electronics",
+   "title": "Electronics & Circuit Design",
+   "group": "engineering",
+   "summary": "Resistors, capacitors, diodes, transistors, op amps, logic gates and connectors",
+   "count": 59,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/electronics-thumb.webp?v=83f23745",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Electronics & Circuit Design",
+     "count": 59,
+     "preview": {
+      "file": "/toolsets/previews/electronics.png?v=d9ecb27a",
+      "width": 1800,
+      "height": 3784
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/electronics.polypdftools",
+    "bytes": 12365
+   },
+   "zip": {
+    "file": "/toolsets/electronics.zip",
+    "bytes": 138217
+   }
+  },
+  {
+   "slug": "painting-wallcovering",
+   "title": "Painting & Wall Finishes",
+   "group": "trade",
+   "summary": "Finish tags, sheen, coats, surface prep, wallcovering, accent walls and touch-up",
+   "count": 36,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/painting-wallcovering-thumb.webp?v=7efa2e97",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Painting & Wall Finishes",
+     "count": 36,
+     "preview": {
+      "file": "/toolsets/previews/painting-wallcovering.png?v=aa916233",
+      "width": 1800,
+      "height": 2312
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/painting-wallcovering.polypdftools",
+    "bytes": 23783
+   },
+   "zip": {
+    "file": "/toolsets/painting-wallcovering.zip",
+    "bytes": 150239
+   }
+  },
+  {
+   "slug": "elevators-conveying",
+   "title": "Elevators, Escalators & Conveying",
+   "group": "trade",
+   "summary": "Elevator cars, hoistways, escalators, lifts, dumbwaiters, chutes and machine-room items",
+   "count": 43,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/elevators-conveying-thumb.webp?v=ca348fef",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Elevators, Escalators & Conveying",
+     "count": 43,
+     "preview": {
+      "file": "/toolsets/previews/elevators-conveying.png?v=312f1ead",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/elevators-conveying.polypdftools",
+    "bytes": 16185
+   },
+   "zip": {
+    "file": "/toolsets/elevators-conveying.zip",
+    "bytes": 142682
+   }
+  },
+  {
+   "slug": "millwork-finish-carpentry",
+   "title": "Millwork, Cabinets & Finish Carpentry",
+   "group": "trade",
+   "summary": "Cabinet elevations, drawers, countertops, trim profiles, joinery and hardware",
+   "count": 36,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/millwork-finish-carpentry-thumb.webp?v=ecf41bed",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Millwork, Cabinets & Finish Carpentry",
+     "count": 36,
+     "preview": {
+      "file": "/toolsets/previews/millwork-finish-carpentry.png?v=1960cd93",
+      "width": 1800,
+      "height": 2312
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/millwork-finish-carpentry.polypdftools",
+    "bytes": 20391
+   },
+   "zip": {
+    "file": "/toolsets/millwork-finish-carpentry.zip",
+    "bytes": 123560
+   }
+  },
+  {
+   "slug": "doors-frames-hardware",
+   "title": "Doors, Frames & Hardware",
+   "group": "trade",
+   "summary": "Door types, swings, frames, hinges, locks, closers, exit devices and door tags",
+   "count": 53,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/doors-frames-hardware-thumb.webp?v=d0a8be94",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Doors, Frames & Hardware",
+     "count": 53,
+     "preview": {
+      "file": "/toolsets/previews/doors-frames-hardware.png?v=a352ddd2",
+      "width": 1800,
+      "height": 3416
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/doors-frames-hardware.polypdftools",
+    "bytes": 14548
+   },
+   "zip": {
+    "file": "/toolsets/doors-frames-hardware.zip",
+    "bytes": 139132
+   }
+  },
+  {
+   "slug": "masonry",
+   "title": "Masonry, Brick & Stone",
+   "group": "trade",
+   "summary": "CMU units, brick bonds, ties, lintels, joints, reinforcement and stone patterns",
+   "count": 43,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/masonry-thumb.webp?v=26bc8b9c",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Masonry, Brick & Stone",
+     "count": 43,
+     "preview": {
+      "file": "/toolsets/previews/masonry.png?v=7fb9e6f3",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/masonry.polypdftools",
+    "bytes": 46794
+   },
+   "zip": {
+    "file": "/toolsets/masonry.zip",
+    "bytes": 188832
+   }
+  },
+  {
+   "slug": "flooring-tile",
+   "title": "Flooring & Tile",
+   "group": "trade",
+   "summary": "Tile patterns, plank layout, transitions, start points, bases and floor finish tags",
+   "count": 35,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/flooring-tile-thumb.webp?v=7057645e",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Flooring & Tile",
+     "count": 35,
+     "preview": {
+      "file": "/toolsets/previews/flooring-tile.png?v=0aee38cd",
+      "width": 1800,
+      "height": 2312
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/flooring-tile.polypdftools",
+    "bytes": 27961
+   },
+   "zip": {
+    "file": "/toolsets/flooring-tile.zip",
+    "bytes": 144068
+   }
+  },
+  {
+   "slug": "architectural-plans",
+   "title": "Architectural Plans & Details",
+   "group": "engineering",
+   "summary": "Section, elevation and detail marks, tags, north arrows, stairs and accessibility",
+   "count": 42,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/architectural-plans-thumb.webp?v=1b98e3e5",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Architectural Plans & Details",
+     "count": 42,
+     "preview": {
+      "file": "/toolsets/previews/architectural-plans.png?v=7952f6ef",
+      "width": 1800,
+      "height": 2680
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/architectural-plans.polypdftools",
+    "bytes": 17474
+   },
+   "zip": {
+    "file": "/toolsets/architectural-plans.zip",
+    "bytes": 170044
+   }
+  },
+  {
+   "slug": "steel-erection-welding",
+   "title": "Steel Erection & Welding",
+   "group": "trade",
+   "summary": "Weld callouts, bolts, shapes, connections, bracing, decking and erection marks",
+   "count": 47,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/steel-erection-welding-thumb.webp?v=5d6ffa8a",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Steel Erection & Welding",
+     "count": 47,
+     "preview": {
+      "file": "/toolsets/previews/steel-erection-welding.png?v=3c083d1c",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/steel-erection-welding.polypdftools",
+    "bytes": 15187
+   },
+   "zip": {
+    "file": "/toolsets/steel-erection-welding.zip",
+    "bytes": 140072
+   }
+  },
+  {
+   "slug": "network-telecom",
+   "title": "Network, Data Center & Telecom",
+   "group": "engineering",
+   "summary": "Outlets, racks, access points, switches, fiber, cable pathways and grounding",
+   "count": 47,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/network-telecom-thumb.webp?v=a65cd19b",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Network, Data Center & Telecom",
+     "count": 47,
+     "preview": {
+      "file": "/toolsets/previews/network-telecom.png?v=0d654b94",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/network-telecom.polypdftools",
+    "bytes": 13364
+   },
+   "zip": {
+    "file": "/toolsets/network-telecom.zip",
+    "bytes": 130786
+   }
+  },
+  {
+   "slug": "aerospace",
+   "title": "Aerospace & Airfield",
+   "group": "engineering",
+   "summary": "Aircraft reference marks, fasteners, loads, airfield markings, lighting and navaids",
+   "count": 47,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/aerospace-thumb.webp?v=bfb9f7f9",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Aerospace & Airfield",
+     "count": 47,
+     "preview": {
+      "file": "/toolsets/previews/aerospace.png?v=55dddeea",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/aerospace.polypdftools",
+    "bytes": 20835
+   },
+   "zip": {
+    "file": "/toolsets/aerospace.zip",
+    "bytes": 159626
+   }
+  },
+  {
+   "slug": "glazing-curtain-wall",
+   "title": "Glazing, Windows & Curtain Wall",
+   "group": "trade",
+   "summary": "Glass types, window operation, mullions, anchors, sealants and curtain wall marks",
+   "count": 37,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/glazing-curtain-wall-thumb.webp?v=e6f85572",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Glazing, Windows & Curtain Wall",
+     "count": 37,
+     "preview": {
+      "file": "/toolsets/previews/glazing-curtain-wall.png?v=4d999bba",
+      "width": 1800,
+      "height": 2680
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/glazing-curtain-wall.polypdftools",
+    "bytes": 14219
+   },
+   "zip": {
+    "file": "/toolsets/glazing-curtain-wall.zip",
+    "bytes": 119485
+   }
+  },
+  {
+   "slug": "surveying",
+   "title": "Land Surveying & Mapping",
+   "group": "engineering",
+   "summary": "Monuments, control points, benchmarks, boundary marks, topographic and utility features",
+   "count": 48,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/surveying-thumb.webp?v=374a5dca",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Land Surveying & Mapping",
+     "count": 48,
+     "preview": {
+      "file": "/toolsets/previews/surveying.png?v=55abe890",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/surveying.polypdftools",
+    "bytes": 13194
+   },
+   "zip": {
+    "file": "/toolsets/surveying.zip",
+    "bytes": 139064
+   }
+  },
+  {
+   "slug": "instrumentation-pid",
+   "title": "Instrumentation, Controls & P&ID",
+   "group": "engineering",
+   "summary": "Instrument bubbles, control valves, actuators, primary elements and signal lines",
+   "count": 61,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/instrumentation-pid-thumb.webp?v=eac3b0ed",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Instrumentation, Controls & P&ID",
+     "count": 61,
+     "preview": {
+      "file": "/toolsets/previews/instrumentation-pid.png?v=12ece48c",
+      "width": 1800,
+      "height": 4152
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/instrumentation-pid.polypdftools",
+    "bytes": 10233
+   },
+   "zip": {
+    "file": "/toolsets/instrumentation-pid.zip",
+    "bytes": 147836
+   }
+  },
+  {
+   "slug": "solar-storage",
+   "title": "Solar, EV Charging & Energy Storage",
+   "group": "trade",
+   "summary": "Modules, inverters, disconnects, combiners, batteries, EV chargers and array layout",
+   "count": 36,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/solar-storage-thumb.webp?v=a3e64f9e",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Solar, EV Charging & Energy Storage",
+     "count": 36,
+     "preview": {
+      "file": "/toolsets/previews/solar-storage.png?v=bbc9134a",
+      "width": 1800,
+      "height": 2312
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/solar-storage.polypdftools",
+    "bytes": 11215
+   },
+   "zip": {
+    "file": "/toolsets/solar-storage.zip",
+    "bytes": 108385
+   }
+  },
+  {
+   "slug": "fencing-gates",
+   "title": "Fencing, Gates & Railings",
+   "group": "trade",
+   "summary": "Fence types, posts, gates, operators, guardrail, railings and access barriers",
+   "count": 36,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/fencing-gates-thumb.webp?v=2a429709",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Fencing, Gates & Railings",
+     "count": 36,
+     "preview": {
+      "file": "/toolsets/previews/fencing-gates.png?v=96742bac",
+      "width": 1800,
+      "height": 2312
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/fencing-gates.polypdftools",
+    "bytes": 23739
+   },
+   "zip": {
+    "file": "/toolsets/fencing-gates.zip",
+    "bytes": 127071
+   }
+  },
+  {
+   "slug": "railway",
+   "title": "Railway & Transit",
+   "group": "engineering",
+   "summary": "Track, turnouts, crossings, signals, stations, catenary and wayside equipment",
+   "count": 34,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/railway-thumb.webp?v=15e2e37d",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Railway & Transit",
+     "count": 34,
+     "preview": {
+      "file": "/toolsets/previews/railway.png?v=66d3ad02",
+      "width": 1800,
+      "height": 2312
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/railway.polypdftools",
+    "bytes": 17332
+   },
+   "zip": {
+    "file": "/toolsets/railway.zip",
+    "bytes": 105723
+   }
+  },
+  {
+   "slug": "hydraulics-pneumatics",
+   "title": "Hydraulics & Pneumatics",
+   "group": "engineering",
+   "summary": "Pumps, cylinders, directional valves, pressure controls, conditioning and accessories",
+   "count": 61,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/hydraulics-pneumatics-thumb.webp?v=b08d77db",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Hydraulics & Pneumatics",
+     "count": 61,
+     "preview": {
+      "file": "/toolsets/previews/hydraulics-pneumatics.png?v=d50cfc2e",
+      "width": 1800,
+      "height": 4152
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/hydraulics-pneumatics.polypdftools",
+    "bytes": 17073
+   },
+   "zip": {
+    "file": "/toolsets/hydraulics-pneumatics.zip",
+    "bytes": 171875
+   }
+  },
+  {
+   "slug": "building-automation",
+   "title": "Building Automation & HVAC Controls",
+   "group": "engineering",
+   "summary": "Sensors, actuators, controllers, thermostats, VFDs, networks and control points",
+   "count": 35,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/building-automation-thumb.webp?v=daf55b09",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Building Automation & HVAC Controls",
+     "count": 35,
+     "preview": {
+      "file": "/toolsets/previews/building-automation.png?v=df8b8172",
+      "width": 1800,
+      "height": 2312
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/building-automation.polypdftools",
+    "bytes": 9576
+   },
+   "zip": {
+    "file": "/toolsets/building-automation.zip",
+    "bytes": 112316
+   }
+  },
+  {
+   "slug": "foodservice-equipment",
+   "title": "Commercial Kitchen & Foodservice",
+   "group": "trade",
+   "summary": "Cooking lines, refrigeration, sinks, prep, exhaust hoods and utility rough-ins",
+   "count": 34,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/foodservice-equipment-thumb.webp?v=cdec2d49",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Commercial Kitchen & Foodservice",
+     "count": 34,
+     "preview": {
+      "file": "/toolsets/previews/foodservice-equipment.png?v=d81bac9e",
+      "width": 1800,
+      "height": 2312
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/foodservice-equipment.polypdftools",
+    "bytes": 13514
+   },
+   "zip": {
+    "file": "/toolsets/foodservice-equipment.zip",
+    "bytes": 119984
+   }
+  },
+  {
+   "slug": "siding-exterior",
+   "title": "Siding, Cladding & Exterior Finishes",
+   "group": "trade",
+   "summary": "Lap siding, panels, stucco, EIFS, trims, flashings, vents and weather barrier",
+   "count": 32,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/siding-exterior-thumb.webp?v=3dd98ee8",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Siding, Cladding & Exterior Finishes",
+     "count": 32,
+     "preview": {
+      "file": "/toolsets/previews/siding-exterior.png?v=c1e3c4fd",
+      "width": 1800,
+      "height": 2312
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/siding-exterior.polypdftools",
+    "bytes": 20551
+   },
+   "zip": {
+    "file": "/toolsets/siding-exterior.zip",
+    "bytes": 126466
+   }
+  },
+  {
+   "slug": "environmental-erosion",
+   "title": "Environmental & Erosion Control",
+   "group": "engineering",
+   "summary": "Erosion controls, sediment basins, monitoring wells, wetlands, sampling and remediation",
+   "count": 53,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/environmental-erosion-thumb.webp?v=265d3858",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Environmental & Erosion Control",
+     "count": 53,
+     "preview": {
+      "file": "/toolsets/previews/environmental-erosion.png?v=fdc515f8",
+      "width": 1800,
+      "height": 3416
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/environmental-erosion.polypdftools",
+    "bytes": 31090
+   },
+   "zip": {
+    "file": "/toolsets/environmental-erosion.zip",
+    "bytes": 204418
+   }
+  },
+  {
+   "slug": "water-wastewater",
+   "title": "Water & Wastewater Treatment",
+   "group": "engineering",
+   "summary": "Pumps, clarifiers, basins, filters, gates, blowers and treatment process units",
+   "count": 47,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/water-wastewater-thumb.webp?v=aaed974e",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Water & Wastewater Treatment",
+     "count": 47,
+     "preview": {
+      "file": "/toolsets/previews/water-wastewater.png?v=66cb91fa",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/water-wastewater.polypdftools",
+    "bytes": 24282
+   },
+   "zip": {
+    "file": "/toolsets/water-wastewater.zip",
+    "bytes": 159776
+   }
+  },
+  {
+   "slug": "safety-engineering",
+   "title": "Safety Engineering & Hazard Marks",
+   "group": "engineering",
+   "summary": "Hazard warnings, required PPE, prohibitions, first aid, lockout and egress marks",
+   "count": 54,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/safety-engineering-thumb.webp?v=f8ad0fb1",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Safety Engineering & Hazard Marks",
+     "count": 54,
+     "preview": {
+      "file": "/toolsets/previews/safety-engineering.png?v=c967b921",
+      "width": 1800,
+      "height": 3416
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/safety-engineering.polypdftools",
+    "bytes": 24947
+   },
+   "zip": {
+    "file": "/toolsets/safety-engineering.zip",
+    "bytes": 208748
+   }
+  },
+  {
+   "slug": "materials-ndt",
+   "title": "Materials & Nondestructive Testing",
+   "group": "engineering",
+   "summary": "NDT callouts, section hatches, test specimens, defects, heat treatment and coatings",
+   "count": 37,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/materials-ndt-thumb.webp?v=3b1e7546",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Materials & Nondestructive Testing",
+     "count": 37,
+     "preview": {
+      "file": "/toolsets/previews/materials-ndt.png?v=0632ef0b",
+      "width": 1800,
+      "height": 2680
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/materials-ndt.polypdftools",
+    "bytes": 14227
+   },
+   "zip": {
+    "file": "/toolsets/materials-ndt.zip",
+    "bytes": 119520
+   }
+  },
+  {
+   "slug": "healthcare-biomedical",
+   "title": "Healthcare & Biomedical Facilities",
+   "group": "engineering",
+   "summary": "Medical gas outlets, headwalls, imaging, exam, surgical and laboratory equipment",
+   "count": 40,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/healthcare-biomedical-thumb.webp?v=0804b26a",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Healthcare & Biomedical Facilities",
+     "count": 40,
+     "preview": {
+      "file": "/toolsets/previews/healthcare-biomedical.png?v=0fedc72f",
+      "width": 1800,
+      "height": 2680
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/healthcare-biomedical.polypdftools",
+    "bytes": 20075
+   },
+   "zip": {
+    "file": "/toolsets/healthcare-biomedical.zip",
+    "bytes": 145299
+   }
+  },
+  {
+   "slug": "chemical-process",
+   "title": "Chemical Process Equipment",
+   "group": "engineering",
+   "summary": "Vessels, columns, reactors, exchangers, pumps, compressors, dryers and separators",
+   "count": 51,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/chemical-process-thumb.webp?v=13c6a599",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Chemical Process Equipment",
+     "count": 51,
+     "preview": {
+      "file": "/toolsets/previews/chemical-process.png?v=944691bf",
+      "width": 1800,
+      "height": 3416
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/chemical-process.polypdftools",
+    "bytes": 21318
+   },
+   "zip": {
+    "file": "/toolsets/chemical-process.zip",
+    "bytes": 157237
+   }
+  },
+  {
+   "slug": "oil-gas",
+   "title": "Petroleum, Oil & Gas",
+   "group": "engineering",
+   "summary": "Well status, wellheads, pipelines, tanks, separators, flares and pigging",
+   "count": 47,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/oil-gas-thumb.webp?v=f8e4e78c",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Petroleum, Oil & Gas",
+     "count": 47,
+     "preview": {
+      "file": "/toolsets/previews/oil-gas.png?v=c4ad2308",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/oil-gas.polypdftools",
+    "bytes": 19939
+   },
+   "zip": {
+    "file": "/toolsets/oil-gas.zip",
+    "bytes": 142713
+   }
+  },
+  {
+   "slug": "nuclear-radiation",
+   "title": "Nuclear & Radiation Protection",
+   "group": "engineering",
+   "summary": "Radiation areas, shielding, monitors, reactor systems, casks and containment",
+   "count": 52,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/nuclear-radiation-thumb.webp?v=0c806045",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Nuclear & Radiation Protection",
+     "count": 52,
+     "preview": {
+      "file": "/toolsets/previews/nuclear-radiation.png?v=2083516f",
+      "width": 1800,
+      "height": 3416
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/nuclear-radiation.polypdftools",
+    "bytes": 28387
+   },
+   "zip": {
+    "file": "/toolsets/nuclear-radiation.zip",
+    "bytes": 201532
+   }
+  },
+  {
+   "slug": "marine-waterfront",
+   "title": "Marine & Waterfront",
+   "group": "engineering",
+   "summary": "Navigation aids, moorings, piers, ship drawing marks, dredging and shore structures",
+   "count": 46,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/marine-waterfront-thumb.webp?v=d5549c22",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Marine & Waterfront",
+     "count": 46,
+     "preview": {
+      "file": "/toolsets/previews/marine-waterfront.png?v=70e2ec57",
+      "width": 1800,
+      "height": 3048
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/marine-waterfront.polypdftools",
+    "bytes": 19489
+   },
+   "zip": {
+    "file": "/toolsets/marine-waterfront.zip",
+    "bytes": 154170
+   }
+  },
+  {
+   "slug": "foundations-geotechnical",
+   "title": "Foundations & Geotechnical",
+   "group": "engineering",
+   "summary": "Borings, soil classes, piles, piers, retaining systems, tiebacks and monitoring",
+   "count": 41,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/foundations-geotechnical-thumb.webp?v=2abf9add",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Foundations & Geotechnical",
+     "count": 41,
+     "preview": {
+      "file": "/toolsets/previews/foundations-geotechnical.png?v=e1c16cb5",
+      "width": 1800,
+      "height": 2680
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/foundations-geotechnical.polypdftools",
+    "bytes": 23966
+   },
+   "zip": {
+    "file": "/toolsets/foundations-geotechnical.zip",
+    "bytes": 154620
+   }
+  },
+  {
+   "slug": "mining-geology",
+   "title": "Mining & Geology",
+   "group": "engineering",
+   "summary": "Strike and dip, faults, folds, drill holes, shafts, adits, ventilation and blast marks",
+   "count": 49,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/mining-geology-thumb.webp?v=ffac3503",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Mining & Geology",
+     "count": 49,
+     "preview": {
+      "file": "/toolsets/previews/mining-geology.png?v=779523ca",
+      "width": 1800,
+      "height": 3416
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/mining-geology.polypdftools",
+    "bytes": 18449
+   },
+   "zip": {
+    "file": "/toolsets/mining-geology.zip",
+    "bytes": 144069
+   }
+  },
+  {
+   "slug": "agricultural",
+   "title": "Agricultural Engineering",
+   "group": "engineering",
+   "summary": "Drainage, irrigation, grain storage, livestock buildings, machinery and conservation",
+   "count": 51,
+   "toolsetCount": 1,
+   "thumbnail": {
+    "file": "/toolsets/previews/agricultural-thumb.webp?v=d1ff1cc8",
+    "width": 720,
+    "height": 440
+   },
+   "sheets": [
+    {
+     "id": "preview",
+     "title": "Agricultural Engineering",
+     "count": 51,
+     "preview": {
+      "file": "/toolsets/previews/agricultural.png?v=347bb1bd",
+      "width": 1800,
+      "height": 3416
+     }
+    }
+   ],
+   "toolset": {
+    "file": "/toolsets/agricultural.polypdftools",
+    "bytes": 32865
+   },
+   "zip": {
+    "file": "/toolsets/agricultural.zip",
+    "bytes": 200285
+   }
+  }
+ ]
+}

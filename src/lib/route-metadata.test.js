@@ -3,6 +3,7 @@ import { blogPosts, blogPostPath } from './blogPosts';
 import { normalizeRoutePath, resolveRouteMetadata } from '../components/RouteMetadata';
 import pdfTools from '../toolkit/catalog.json';
 import siteRelease from './siteRelease.json';
+import toolsetLibrary from './toolsets.json';
 
 const expectedRoutes = [
   '/',
@@ -35,6 +36,8 @@ const expectedRoutes = [
   '/tools/construction-takeoff-spreadsheet',
   '/tools/automation',
   ...pdfTools.map(t => '/tools/' + t.id),
+  '/toolsets',
+  ...toolsetLibrary.packs.map(pack => '/toolsets/' + pack.slug),
   '/bluebeam-alternative', '/pdf-measuring-tool', '/electrical-takeoff-software', '/flooring-takeoff-software', '/samples', '/tools', '/tools/flooring-waste-calculator', '/tools/pdf-scale-checker'
 ];
 

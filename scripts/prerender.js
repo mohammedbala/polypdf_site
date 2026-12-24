@@ -152,6 +152,8 @@ const { StaticRouter } = require('react-router');
 const AppRoutes = require(path.join(srcDirectory, 'AppRoutes.js')).default;
 const routeMetadata = require(path.join(srcDirectory, 'lib', 'route-metadata.json'));
 const { buildStructuredData } = require('./structured-data.js');
+// Toolset pages embed their own symbol names, so the lists are not in the JavaScript bundle.
+globalThis.__POLYPDF_TOOLSET_SYMBOLS__ = JSON.parse(fs.readFileSync(path.join(root, 'public/toolsets/symbols.json'), 'utf8'));
 if (process.env.TOOLKIT_ONLY === '1') { require('./toolkit/international.cjs')({React,renderToString,StaticRouter,AppRoutes,build:buildDirectory}); return; }
 
 const routeHtmlPath = (route) =>
