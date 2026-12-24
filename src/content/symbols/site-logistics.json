@@ -1,0 +1,408 @@
+{
+"tower-crane-with-swing-radius-plan": {
+"answer": "A tower crane with swing radius on a plan marks the crane's mast position and the full circle its jib can sweep. The circle shows which buildings, streets and laydown areas the hook can reach, and which ones the jib passes over.",
+"drawn": "A small crossed square for the mast, a lattice jib running right to a large dashed circle, and a solid black counterweight on the short side.",
+"use": "Place it on the site logistics plan with the circle drawn to scale from the center of the mast. Note jib length, hook height and maximum load at the tip. Check the circle against property lines, overhead power and any second crane whose radius overlaps.",
+"aka": ["Tower crane plan symbol", "Crane swing circle", "Hammerhead crane plan"],
+"similar": [["mobile-crane-plan", "A mobile crane is drawn as a truck with outriggers and has no fixed mast or full swing circle."], ["crane-radius-and-capacity-callout", "The callout is only a dimension arrow with a load value, while this one draws the crane and its complete circle."]]
+},
+"tower-crane-elevation": {
+"answer": "Seen from the side, this is a tower crane: a fixed mast carrying a horizontal jib, with a trolley and hook that lift loads across the site. An elevation shows the heights that a plan cannot.",
+"drawn": "A tall lattice mast on a thick base line, a lattice jib to the right with a hanging hook, a black counterweight on the left, and tie lines from the peak.",
+"use": "Use it on a site section or crane elevation. Dimension the height under the hook, the top of the crane, and the gap to the finished roof. Show wall ties and the foundation, and compare its height with neighboring cranes and airspace limits.",
+"aka": ["Hammerhead crane elevation", "Tower crane side view"],
+"similar": [["tower-crane-with-swing-radius-plan", "The plan version looks down on the crane and adds a dashed swing circle, with no mast height or hook visible."], ["mast-climbing-platform-elevation", "A mast climber also has a lattice mast, but it carries work platforms on both sides and no jib or hook."]]
+},
+"mobile-crane-plan": {
+"answer": "This plan view shows a truck-mounted mobile crane set up on its outriggers, ready to lift. It reserves the space the machine needs, which is much wider with the outriggers out than when it drives in.",
+"drawn": "A long truck body with a cab on the right, four black outrigger pads on short arms, a round turntable, and a telescoping boom angled up and to the right.",
+"use": "Draw it at each pick location on the lift plan. Give the crane model, outrigger spread, boom length and pick radius. Check ground bearing under all four pads, including buried utilities and basement walls, and keep the tail swing clear of traffic.",
+"aka": ["Truck crane", "Hydraulic crane plan", "Telescopic crane plan"],
+"similar": [["crawler-crane-plan", "A crawler crane sits on two tracks with a lattice boom, while this one has a truck cab and four outrigger pads."], ["concrete-pump-truck-plan", "The pump truck also has outriggers, but its thin jointed boom ends in a hose and there is a hopper at the rear."]]
+},
+"crawler-crane-plan": {
+"answer": "A crawler crane in plan is a lattice-boom crane that moves on steel tracks instead of tires. It can often travel short distances with a load on firm, level ground, so its path matters as much as its position.",
+"drawn": "A rectangular body with a small center circle, a ribbed track along the top and bottom edges, a black counterweight at left, and a tapering lattice boom at right.",
+"use": "Show it on the logistics plan at its working position and mark the travel path, crane mats and assembly area. Boom assembly needs a long clear strip that is easy to forget. Note the pick radius and the counterweight swing at the rear.",
+"aka": ["Lattice boom crawler", "Track crane"],
+"similar": [["mobile-crane-plan", "The mobile crane drawing has a truck cab and outriggers in place of tracks, and a telescoping boom in place of lattice."]]
+},
+"crane-radius-and-capacity-callout": {
+"answer": "A crane radius and capacity callout states how far the hook is from the crane's center of rotation and how much it can lift at that distance. Capacity falls as the radius grows, so the two values only mean something together.",
+"drawn": "A dot at left, an arrow running right to a short dashed arc, and the example values R = 85' above the line and 12,500 LB below it.",
+"use": "Add one for each critical pick on a crane plan. Take the value from the load chart for the actual boom length, counterweight and setup. State whether the figure is gross or net of the block and rigging, because that is a common mix-up.",
+"aka": ["Crane pick radius note", "Load radius callout", "Lift capacity callout"],
+"similar": [["tower-crane-with-swing-radius-plan", "That symbol draws the machine and its whole swing circle, while this one is a single arrow with radius and load text."]]
+},
+"crane-load-landing-zone": {
+"answer": "The crane load landing zone marks the area where a crane sets down its loads. Crews keep it clear so the signal person has a known target and nobody works under the hook.",
+"drawn": "A heavy dashed rectangle with a circle and crosshair in the upper middle and the word LANDING below.",
+"use": "Place it on the logistics plan inside the crane's reach, or on a floor plan for a loading deck. Note the allowable floor or ground load beside it. Check that forklifts or carts can move material out without crossing the pick path.",
+"aka": ["Crane drop zone", "Load landing area", "Crane set-down area"],
+"similar": [["unloading-zone", "An unloading zone is hatched and lettered UNLOADING for trucks, while the landing zone has a crosshair target for the hook."], ["laydown-area", "Laydown is where material is stored for days, and its drawing shows stacks of material inside a dash-dot border."]]
+},
+"personnel-hoist-plan": {
+"answer": "On a plan, this symbol locates a personnel hoist, the temporary rack and pinion elevator that carries workers up the outside of a building under construction. This version has two cars sharing one mast.",
+"drawn": "Two squares lettered CAR on either side of a small crossed mast square, with a heavy line below for the building face.",
+"use": "Locate it on the logistics plan and on every floor plan it serves. Coordinate landings, hoistway gates and the facade that must be left open and closed in later. Note car size, tie-in floors and the base pad, and keep the ground entrance under overhead protection.",
+"aka": ["Construction hoist", "Buck hoist", "Construction elevator", "Man lift"],
+"similar": [["material-hoist-elevation", "The material hoist is a side view with one crossed carriage and is for goods, while this plan shows two cars labeled CAR."]]
+},
+"material-hoist-elevation": {
+"answer": "A material hoist elevation shows a mast fixed to a building with a platform that raises materials between floors. Hoists built only for material are not for riders, so workers need a separate way up.",
+"drawn": "A heavy vertical wall line, a lattice mast tied to it by three horizontal ties, a crossed square carriage on the right, and a ground line.",
+"use": "Use it on exterior elevations and hoist drawings. Dimension the mast height above the top landing and show each tie level against real floor structure. Label platform capacity, and note gates at every landing where the edge is open.",
+"aka": ["Material lift", "Goods hoist"],
+"similar": [["personnel-hoist-plan", "The personnel hoist carries workers and is drawn from above as two boxes lettered CAR beside a mast."], ["mast-climbing-platform-elevation", "A mast climber is a work platform for crews, drawn with long railed decks on both sides of the mast."]]
+},
+"telehandler-side-view": {
+"answer": "This side view shows a telehandler, a wheeled forklift with a telescoping boom that places pallets at height and at reach. It moves material around most mid-size sites when no crane is available.",
+"drawn": "A low chassis on two large wheels, a cab behind a long boom that rises to the right, and L-shaped forks hanging from the boom tip.",
+"use": "Place it on logistics elevations or equipment plans to show how material reaches an upper floor. Compare lift height and forward reach with the load chart, since capacity drops fast as the boom extends. Mark a firm, level travel route.",
+"aka": ["Telescopic handler", "Reach forklift", "Telescopic forklift"],
+"similar": [["boom-lift-side-view", "A boom lift ends in a railed basket for people, while the telehandler ends in forks for pallets."]]
+},
+"boom-lift-side-view": {
+"answer": "A boom lift is a mobile elevating work platform with a basket on the end of a long arm, shown here from the side. It reaches up and over obstacles where a scissor lift can only go straight up.",
+"drawn": "A small wheeled base with a turret box, a straight boom angled up to the right, and a railed basket at its tip.",
+"use": "Use it on access plans, facade work sequences and reach studies. Note platform height, horizontal reach and basket capacity, and check overhead lines along the full swing. Slab loads matter indoors because wheel loads are concentrated.",
+"aka": ["Aerial work platform", "Telescopic boom lift", "Man lift", "Cherry picker"],
+"similar": [["scissor-lift-side-view", "The scissor lift has crossed arms under a wide deck and rises vertically, with no outreach beyond the base."], ["telehandler-side-view", "The telehandler carries material on forks, while the boom lift carries people in a basket."]]
+},
+"scissor-lift-side-view": {
+"answer": "Crossed folding arms under a railed deck identify a scissor lift, a mobile platform that rises straight up. It gives crews a wide, stable working deck for ceilings, ductwork, sprinkler pipe and lighting.",
+"drawn": "A railed platform at the top, three tiers of crossed arms in the middle, and a flat base on two wheels.",
+"use": "Show it on interior access plans and in sections where working height is tight. Check door width, floor flatness and slab capacity before choosing a model. Overhead crush points under beams are often missed when the deck is raised near structure.",
+"aka": ["Scissor platform", "Mobile elevating work platform", "Slab scissor"],
+"similar": [["boom-lift-side-view", "A boom lift has one angled arm with a small basket and can reach outward past its wheels."], ["rolling-scaffold-tower-elevation", "The rolling tower also has a railed deck on wheels, but its crossed braces are fixed frames and it does not raise itself."]]
+},
+"concrete-pump-truck-plan": {
+"answer": "This plan symbol shows a concrete pump truck set up with its outriggers out and its placing boom unfolded. The pump takes concrete from mixer trucks at the rear hopper and delivers it through the boom to the pour.",
+"drawn": "A truck with its cab at right, four black outrigger pads, a small hopper at the left end, and a thin jointed boom ending in a short dashed hose.",
+"use": "Show the setup spot, boom reach and room for two mixers to back up to the hopper. Check outrigger loads near excavations and look for overhead power inside the boom circle. Add the washout location, which is often left off the pour plan.",
+"aka": ["Boom pump", "Concrete boom truck"],
+"similar": [["concrete-mixer-truck-plan", "The mixer has a tapered drum on its bed and no outriggers or boom."], ["mobile-crane-plan", "The mobile crane has a thick telescoping boom and a counterweight, and no hopper at the back."]]
+},
+"double-swing-vehicle-gate": {
+"answer": "A double swing vehicle gate is an opening in the site fence closed by two leaves that swing apart. It suits truck entrances where there is room for the leaves to open.",
+"drawn": "Two gate leaves drawn open and pointing up from post dots, two dashed quarter arcs meeting near the center, and fence stubs with an x on each side.",
+"use": "Place it where the haul road crosses the fence. Note clear width, swing direction and gate number. Keep the arcs free of parked trucks, grade changes and snow storage, and check that a truck waiting to enter does not block the street.",
+"aka": ["Double leaf gate", "Double swing gate", "Construction vehicle gate"],
+"similar": [["rolling-slide-gate", "The slide gate is a single bar with a straight arrow and needs side room instead of swing room."], ["pedestrian-gate", "The pedestrian gate has one short leaf and one arc and is too narrow for vehicles."]]
+},
+"rolling-slide-gate": {
+"answer": "The rolling slide gate symbol marks a fence opening closed by a single panel that moves sideways along the fence. It works where a swinging leaf would hit traffic, a slope or parked equipment.",
+"drawn": "A thick bar just below two post dots, a dashed arrow under it pointing right, and a fence line with x marks on both sides.",
+"use": "Show the panel's travel direction and leave a clear stretch of fence at least as long as the panel for it to open into. Note clear width, manual or powered operation, and any track or cantilever support. Fence bracing and stored material often block the path.",
+"aka": ["Sliding gate", "Rolling gate", "Slide gate"],
+"similar": [["double-swing-vehicle-gate", "Swing gates show two leaves with arcs, while the slide gate shows a straight bar and a travel arrow."]]
+},
+"pedestrian-gate": {
+"answer": "This is a pedestrian gate, a single small gate that lets workers and visitors through the site fence on foot. Keeping it separate from the truck gate reduces the chance of a person meeting a reversing vehicle.",
+"drawn": "One heavy leaf standing open from a post dot, a dashed quarter arc down to a second post dot, and fence stubs with x marks.",
+"use": "Position it near worker parking, the site office and the sign-in point. Label the lock or turnstile arrangement and the swing direction. If the gate is also an emergency way out, coordinate that with the evacuation plan.",
+"aka": ["Man gate", "Personnel gate", "Walk gate"],
+"similar": [["double-swing-vehicle-gate", "The vehicle gate has two leaves and a much wider opening."], ["fencing-gates/single-swing-gate-plan", "That fencing symbol describes any one-leaf swing gate, while this one is specifically for people entering a jobsite."]]
+},
+"truck-route-arrow": {
+"answer": "A truck route arrow shows the path and direction that delivery and haul trucks should follow through or around a jobsite. A run of them turns a logistics plan into directions a driver can read.",
+"drawn": "A long horizontal outlined arrow, not filled, with its head pointing right.",
+"use": "String them from the public street to the gate, unloading point and exit. Keep the flow one way where possible so trucks do not back up. Check turns against the longest vehicle, and look for low wires, weight limits and streets where trucks are restricted.",
+"aka": ["Haul route arrow", "Delivery route arrow"],
+"similar": [["pedestrian-path", "The walking route is two dashed lines with footprints, while the truck route is a single outlined arrow."], ["truck-turnaround", "The turnaround is a curved arrow in a circle and marks one place, not a direction of travel."]]
+},
+"truck-turnaround": {
+"answer": "The truck turnaround symbol reserves a clear area where trucks can turn and leave the site facing forward. Without one, drivers must reverse out, which often means extra flaggers and a blocked street.",
+"drawn": "A large dashed circle containing a thick curved arrow that runs counterclockwise and is open at the upper left.",
+"use": "Size the circle to the turning path of the largest truck expected, not to the space left over. Note the surface, such as compacted stone, and keep materials and parking out of it. Update the plan when an excavation or crane pad moves into the area.",
+"aka": ["Truck turning area", "Turnaround area"],
+"similar": [["tower-crane-with-swing-radius-plan", "A crane swing circle is also dashed, but it has a mast and jib inside and describes overhead reach."], ["truck-route-arrow", "The route arrow is straight and shows travel direction, while the turnaround is circular and marks a reserved spot."]]
+},
+"tractor-trailer-plan": {
+"answer": "A tractor trailer in plan is a scaled outline of a semi truck, used to test whether deliveries fit the site. The long trailer cuts inside its tractor on turns, so this vehicle often controls gate width and road layout.",
+"drawn": "A long plain rectangle with two pairs of small wheel marks near the left end, a kingpin dot at right, and a separate rounded cab.",
+"use": "Drop it at gates, staging spots and unloading zones to check length and door clearance. Use a real truck size for steel, precast or truss loads, which can be longer than a standard trailer. Show where the next truck waits.",
+"aka": ["Semi truck plan", "18-wheeler", "Delivery truck plan"],
+"similar": [["concrete-mixer-truck-plan", "The mixer is a shorter single-unit truck with a drum drawn on its bed."], ["storage-container-plan", "A storage container is a ribbed box with end doors and no cab or wheels."]]
+},
+"concrete-mixer-truck-plan": {
+"answer": "This plan symbol is a concrete mixer truck, the ready-mix truck that delivers concrete to a pour or a pump. It helps planners lay out queueing, discharge and washout around the placement.",
+"drawn": "A rectangular truck bed holding a tapered drum with curved bands, a small chute box at the left end, and a rounded cab at the right.",
+"use": "Place it at the pump hopper or chute position, then add outlines for the trucks waiting behind. Allow for the rear of the truck to face the pour. Wet mixers are heavy, so check the route over trenches, vaults and structural slabs.",
+"aka": ["Ready-mix truck", "Cement truck", "Transit mixer"],
+"similar": [["concrete-pump-truck-plan", "The pump truck has outriggers and a jointed boom, while the mixer has a drum and a rear chute."]]
+},
+"unloading-zone": {
+"answer": "An unloading zone is a marked space where delivery vehicles stop while a crane, forklift or crew removes the load. Setting it aside on the plan keeps deliveries from blocking the haul road or a public lane.",
+"drawn": "A dashed rectangle filled with diagonal hatch lines, with a clear center lettered UNLOADING.",
+"use": "Place it within reach of the crane or telehandler and off the main truck route. Note time limits or booking rules if several trades share it. If the zone uses a public curb lane, show the traffic control and flaggers that go with it.",
+"aka": ["Loading zone", "Delivery zone", "Truck unloading area"],
+"similar": [["crane-load-landing-zone", "The landing zone has a crosshair target for crane loads, not hatching for a parked truck."], ["laydown-area", "Trucks stop briefly in an unloading zone, while a laydown area stores material and shows stacks inside its border."]]
+},
+"flagger-station": {
+"answer": "The flagger station symbol marks where a trained person stands to stop and release traffic with a paddle. It shows up wherever trucks enter a road or a lane closes beside the work.",
+"drawn": "A standing figure in a hard hat, filled black, holding a pole with a solid black octagonal paddle.",
+"use": "Show the exact standing position, which should face traffic and have an escape path. Add advance warning signs and lighting for night work. On two-flagger setups, note how they communicate. The flagger should not be placed in the open travel lane.",
+"aka": ["Traffic flagger", "Flagman station", "Stop/slow paddle position"],
+"similar": [["channelizing-drum", "A drum only guides vehicles along a line, while a flagger actively stops and releases them."]]
+},
+"stabilized-construction-entrance": {
+"answer": "A stabilized construction entrance is a pad of coarse stone where site traffic meets the paved road. The rough stone knocks mud off tires so less sediment is tracked onto the street and into storm drains.",
+"drawn": "A rectangle filled with dots for stone, flaring with curved lines at the right end toward a dashed line for the road edge.",
+"use": "Place it at every vehicle exit on erosion control and logistics plans. Note stone size, pad length, thickness and filter fabric from the detail. The common failure is upkeep, so plan for topping up stone once the voids fill with mud.",
+"aka": ["Stabilized construction exit", "Rock construction entrance", "Tracking pad", "SCE"],
+"similar": [["wheel-wash", "A wheel wash uses water and is drawn with droplets on a slatted pad, while this entrance is dry stone."]]
+},
+"wheel-wash": {
+"answer": "Wheel wash marks a station where water cleans mud from truck tires before they leave the site. It is used when a stone exit pad alone does not keep the road clean.",
+"drawn": "A long rectangle divided by vertical grate lines, with three water droplets spaced across it.",
+"use": "Locate it on the exit route ahead of the public road, with room for a queue. Show the water supply, the sump or settling tank, and where dirty water goes. Runoff that drains straight to an inlet defeats the purpose. Plan for freezing weather.",
+"aka": ["Tire wash", "Wheel washing station", "Truck wash rack"],
+"similar": [["stabilized-construction-entrance", "The construction entrance is a dotted stone pad with a flared road end and uses no water."], ["concrete-washout-area", "Concrete washout is a lined pit for chutes and pumps, not for tires, and it is labeled in words."]]
+},
+"pedestrian-path": {
+"answer": "Footprints between two dashed lines show a pedestrian path, the route people on foot should use through or past the work. Separating it from trucks and lifting areas is the main reason to draw it.",
+"drawn": "Two parallel dashed lines with four small footprints between them, staggered left and right.",
+"use": "Trace it from the worker entrance to the building, and separately for the public along the street. Note width, surface, lighting and barriers. Check every place it crosses the truck route, and keep it out from under the crane's pick path.",
+"aka": ["Pedestrian walkway", "Site walking route", "Pedestrian detour"],
+"similar": [["covered-walkway-section", "A covered walkway adds an overhead deck on posts, while this plan symbol shows only the route."], ["truck-route-arrow", "Trucks follow the outlined arrow, while people on foot follow the dashed lane with footprints."]]
+},
+"chain-link-fence-line": {
+"answer": "A thin line with evenly spaced x marks is a chain link fence seen in plan. On a logistics plan it usually marks the site perimeter that keeps the public out.",
+"drawn": "A straight horizontal line crossed by four small x marks at equal spacing.",
+"use": "Run it along the limit of work and note fence height, new or existing, and post-driven or panel type. Measure it in linear feet and deduct gates. Confirm it does not cut off hydrants, fire access or sight lines at driveways.",
+"aka": ["Site perimeter fence", "Construction fence"],
+"similar": [["fence-with-windscreen-line", "The windscreen version adds a dashed line beside the fence, while plain chain link has only the x marks."], ["temporary-overhead-power-line", "The overhead line has short diagonal slashes and the letters OHP-T instead of x marks."]]
+},
+"fence-with-windscreen-line": {
+"answer": "This line type is a chain link fence with windscreen fabric attached. The fabric hides the work and cuts dust, but it also catches wind, so the fence needs heavier bracing than bare mesh.",
+"drawn": "A solid line with four x marks and a thinner dashed line running just below it.",
+"use": "Use it where the plan calls for screening along streets, schools or neighbors. Note fabric color, height and which side it goes on. Price the fabric separately from the fence, and check visibility at gates and corners where drivers need to see out.",
+"aka": ["Privacy screen fence", "Screened construction fence", "Dust screen fence"],
+"similar": [["chain-link-fence-line", "Without the parallel dashed line, the symbol is bare chain link with no screen fabric."]]
+},
+"fence-panel-elevation": {
+"answer": "A fence panel elevation shows one temporary fence panel standing on portable feet rather than set posts. Crews can move these panels as the work changes, and they suit pavement where digging is not wanted.",
+"drawn": "A rounded rectangular frame filled with diagonal mesh, standing on two short legs with solid black feet.",
+"use": "Use it in a detail or beside the logistics plan to show the fence type being rented. Note panel length, height, clamps and ballast on the feet. Panels with fabric can tip in wind, so say how they are braced. Count panels from the perimeter length.",
+"aka": ["Temporary fence panel", "Portable fence panel", "Rental fence panel"],
+"similar": [["chain-link-fence-line", "The line symbol shows the fence route on a plan, while this shows the front of a single panel."], ["guardrail-system-elevation", "A guardrail has open rails and a toe board for fall protection, with no mesh infill."]]
+},
+"concrete-barrier-plan": {
+"answer": "Concrete barrier in plan shows a run of precast barrier segments placed end to end. They protect a work zone from vehicles, or hold back material and define a truck lane.",
+"drawn": "Three long narrow rectangles in a row with small gaps between them, each with a thin line along its center.",
+"use": "Draw it along the edge of the protected area and count segments from the total length. Note how segments connect and what end treatment is used where traffic approaches. Allow for the crane or loader that has to place them, and for drainage under or between units.",
+"aka": ["Jersey barrier", "K-rail", "Precast barrier"],
+"similar": [["concrete-barrier-section", "The section cuts through one unit and shows its flared profile, while the plan shows the row from above."]]
+},
+"concrete-barrier-section": {
+"answer": "Cut across its length, a concrete barrier shows a narrow top and a wide sloped base. That shape helps redirect a vehicle that strikes at a shallow angle and gives the unit a stable footing.",
+"drawn": "A tapered outline with a flared foot, filled with small triangles and dots for concrete.",
+"use": "Use it in a detail beside the plan. Dimension height and base width from the supplier's unit, and show the surface it rests on. Note pins or anchors if the barrier sits close to a drop-off, because an unanchored unit can slide when hit.",
+"aka": ["Jersey barrier section", "K-rail section", "Barrier profile"],
+"similar": [["concrete-barrier-plan", "The plan symbol is a row of slim rectangles, while this one is the cut end profile."]]
+},
+"traffic-cone": {
+"answer": "This symbol is a traffic cone, a light, movable marker for guiding vehicles or people around a short-term hazard. Cones suit brief daytime work because wind and passing trucks can shift them.",
+"drawn": "A tapered cone with one solid black band and a wide solid black base.",
+"use": "Place one at each cone position on a small traffic control sketch, or use a few with a spacing note. State cone height and whether reflective bands are needed for night use. For longer closures, compare with drums, which hold position better.",
+"aka": ["Safety cone", "Pylon", "Road cone"],
+"similar": [["channelizing-drum", "The drum is a wide barrel with several bands and a flat top, while the cone narrows to a small tip."]]
+},
+"channelizing-drum": {
+"answer": "A channelizing drum is a large striped plastic barrel that guides traffic past a work zone. It is easier for drivers to see than a cone and is weighted at the base to stay put.",
+"drawn": "A wide barrel, slightly narrower at the top, with two solid black horizontal bands, a small top handle and a solid black base ring.",
+"use": "Show drums along tapers and lane edges on traffic control plans. Give the count and spacing in a note, and mark any with warning lights. Spacing on the taper usually differs from spacing alongside the work, so quantity takeoffs should treat them separately.",
+"aka": ["Traffic drum", "Traffic barrel", "Construction barrel"],
+"similar": [["traffic-cone", "A cone is slimmer with a pointed top and one band, and it is used for shorter tasks."], ["type-iii-barricade-elevation", "The barricade is three striped boards that close a road, while drums form a line that guides traffic past."]]
+},
+"type-iii-barricade-elevation": {
+"answer": "A Type III barricade is a tall road closure barrier with three striped rails. It tells drivers that the road ahead is closed, where drums and cones only guide them past.",
+"drawn": "Three horizontal boards with black diagonal stripes, stacked on two posts with flat feet.",
+"use": "Place it across the closed lane or road and add the closure sign mounted on or above it. Note its width, lights and ballast. Stripe direction tells drivers which side to pass, so check it against the traffic control detail before ordering.",
+"aka": ["Type 3 barricade", "Road closure barricade"],
+"similar": [["guardrail-system-elevation", "Guardrail has plain thin rails for fall protection, while the barricade has striped boards for drivers."], ["channelizing-drum", "Drums are single barrels set in a line and do not close the road by themselves."]]
+},
+"covered-walkway-section": {
+"answer": "Covered walkway in section shows a pedestrian route under a protective deck beside or below construction. The deck guards people on the sidewalk against falling tools and debris.",
+"drawn": "Two posts with diagonal braces holding a thick black roof slab with a short upstand at its left edge, and a walking figure inside on a ground line.",
+"use": "Use it in the sidewalk protection detail. Give the clear height and width, the deck design load, lighting, and how posts are braced. Check that posts miss utility covers, curb ramps, hydrants and building exits along the whole run.",
+"aka": ["Sidewalk shed", "Overhead protection", "Pedestrian canopy", "Sidewalk bridge"],
+"similar": [["pedestrian-path", "The path symbol is a plan route with footprints and implies no overhead cover."]]
+},
+"office-trailer-plan": {
+"answer": "An office trailer plan symbol shows the footprint of a temporary jobsite office. It is where drawings, meetings and visitors are handled, so its location affects parking, gates and utility hookups.",
+"drawn": "A long rectangle with two end rooms lettered OFC, a central space, entry steps on the bottom edge and a triangular hitch at the right.",
+"use": "Position it near the main gate with a view of arrivals. Note trailer size, stairs or ramp, power, data, water and sewer or holding tank. Leave room to haul it away, since later paving and landscaping often box a trailer in.",
+"aka": ["Site office", "Job trailer", "Construction trailer"],
+"similar": [["storage-container-plan", "A storage container has ribbed walls and end doors with no rooms, steps or hitch."]]
+},
+"storage-container-plan": {
+"answer": "This is a storage container in plan, a steel box used to lock up tools and materials on site. It arrives by truck and is usually set on the ground without a foundation.",
+"drawn": "A rectangle lettered STORAGE with short rib marks along both long sides and two door leaves flaring open at the right end.",
+"use": "Show it with the door end facing open ground, because the doors need swing room and forklift access. Note size, owner and contents, especially flammable material. Add delivery space, since the truck needs a long straight run to set the box down.",
+"aka": ["Shipping container", "Conex box", "Storage box"],
+"similar": [["roll-off-dumpster-plan", "The dumpster has a double wall line and is lettered DUMPSTER, with no doors drawn open."], ["office-trailer-plan", "The office trailer is divided into rooms and has a hitch and entry steps."]]
+},
+"portable-toilet-plan": {
+"answer": "A portable toilet on a site plan marks a self-contained restroom unit with its own holding tank. It needs no plumbing, but a service truck has to reach it regularly.",
+"drawn": "A small heavy-walled square with a toilet at the back wall and a door swinging out at the bottom.",
+"use": "Place units close to the work and on level ground, away from edges and crane paths. Count them against peak crew size and note any accessible unit. Keep a clear lane for the pump truck, and pair them with hand washing.",
+"aka": ["Porta potty", "Portable restroom", "Job site toilet"],
+"similar": [["portable-hand-wash-station", "The hand wash station is a box with an oval basin and faucet and has no door."]]
+},
+"portable-hand-wash-station": {
+"answer": "Portable hand wash station marks a freestanding sink with its own clean and waste water tanks. Sites place it by toilets, eating areas and work with wet concrete, lead or other irritants.",
+"drawn": "A rectangle with an oval basin and drain dot in the middle, a short faucet bar above it, and a small circle in each upper corner.",
+"use": "Show it beside the portable toilets and break area. Note soap, towels, waste collection and refill schedule. Check freeze protection in winter. It does not replace an emergency eyewash, which needs its own symbol and location.",
+"aka": ["Portable sink", "Hand washing station"],
+"similar": [["portable-toilet-plan", "The toilet unit is an enclosed square with a door swing and a toilet bowl."], ["temporary-water-connection", "The water connection is a circle with a droplet lettered TW and is a supply point, not a sink."]]
+},
+"roll-off-dumpster-plan": {
+"answer": "A roll-off dumpster in plan is a large open-top waste box that a truck drops off, collects and replaces. The symbol reserves both the box footprint and the reason to keep a truck path to it.",
+"drawn": "A long rectangle with an inner rectangle, short rib ticks along both sides, two small hinges at the right end, and the word DUMPSTER.",
+"use": "Place it near the debris source with straight truck access at one end and clear overhead space for the hoist. Note box volume and the waste stream if recycling is separated. Protect pavement under the rollers, and keep it away from building openings.",
+"aka": ["Roll-off container", "Waste container"],
+"similar": [["storage-container-plan", "The storage box is closed and lettered STORAGE, with its doors shown open at one end."], ["debris-chute-elevation", "The chute drops debris from upper floors into a container, while this symbol is the container."]]
+},
+"concrete-washout-area": {
+"answer": "Concrete washout area marks a set place where trucks, pumps and tools can be rinsed of concrete. Wash water is highly alkaline, so it is held in a lined pit or container and kept away from soil and drains.",
+"drawn": "A solid rectangle with a dashed rectangle inside it and the words CONCRETE WASHOUT on two lines.",
+"use": "Show it on logistics and erosion control plans near the pour but away from inlets and waterways. Note the lining, capacity and who removes hardened waste. Add a sign on site, and plan a replacement before the first one fills.",
+"aka": ["Washout pit", "Concrete washout pit", "CWA"],
+"similar": [["wheel-wash", "A wheel wash cleans truck tires at the exit and is drawn with water droplets."], ["laydown-area", "The laydown symbol has a dash-dot border with stacks of material, not a double-lined box."]]
+},
+"laydown-area": {
+"answer": "A laydown area is ground set aside to store materials and prefabricated parts until they are installed. A good one is firm, drained and inside crane or forklift reach, so pieces are handled only once.",
+"drawn": "A dash-dot rectangle lettered LAYDOWN, with two groups of thick parallel lines above the word and two divided boxes below.",
+"use": "Label each area by trade and by phase, since ownership changes as the job moves. Check soil bearing, drainage and distance from the building. Keep it off future utility trenches, and do not count the same space twice for parking or stockpiles.",
+"aka": ["Staging area", "Material storage area", "Laydown yard"],
+"similar": [["unloading-zone", "Trucks clear an unloading zone within minutes, and it is hatched rather than filled with material stacks."], ["crane-load-landing-zone", "The landing zone is a small crosshair target for crane picks, not long-term storage."]]
+},
+"parking-stalls": {
+"answer": "Parking stalls on a logistics plan show where crew and visitor vehicles go. Giving them a set area keeps cars out of truck routes, fire lanes and nearby streets.",
+"drawn": "Five open-ended bays along a top line, with a letter P in the first bay and a small car outline in the second.",
+"use": "Count stalls against peak workforce, not average. Label visitor, crew and accessible spaces and show the walking route to the gate. Note the surface, and list off-site parking or a shuttle if the count falls short. Recheck when each phase takes land away.",
+"aka": ["Worker parking", "Construction parking area"],
+"similar": [["laydown-area", "Laydown is a bordered storage area lettered LAYDOWN, while parking is a row of open-ended bays."]]
+},
+"fuel-storage-tank-plan": {
+"answer": "This plan symbol locates a fuel storage tank for refueling equipment on site. The dashed box around it stands for secondary containment, which catches a leak or overfill before it reaches soil or drains.",
+"drawn": "A horizontal tank with rounded ends and two band lines, lettered FUEL, inside a dashed rectangle.",
+"use": "Place it away from buildings, ignition sources, drains and property lines as the local fire authority allows. Note fuel type, tank capacity, containment volume, extinguisher and vehicle protection. Give the delivery truck a clear approach that does not cross a lifting area.",
+"aka": ["Above-ground fuel tank", "Site fuel tank", "Diesel tank"],
+"similar": [["portable-generator-plan", "The generator is a louvered box with a circled G and a tow hitch, while the tank has rounded ends."]]
+},
+"debris-chute-elevation": {
+"answer": "A debris chute is a string of tapered tubes that carries waste from upper floors down to a container. It keeps falling material enclosed and cuts trips on the hoist.",
+"drawn": "A heavy wall line at left with ties to a stack of five tapered buckets, emptying into an open-top bin at the bottom.",
+"use": "Show the opening at each floor, the support points and the container below. Fence off the drop area and note dust control and a cover over the bin. Confirm the structure or scaffold can carry the chute, and close it before the bin is swapped.",
+"aka": ["Trash chute", "Rubbish chute", "Construction chute"],
+"similar": [["roll-off-dumpster-plan", "The dumpster is only the waste box seen from above, while the chute is the vertical drop that feeds it."]]
+},
+"temporary-power-panel": {
+"answer": "Temporary power panel marks a distribution panel that supplies construction power until the permanent electrical system is live. It feeds tools, lighting, trailers and the smaller boxes on each floor.",
+"drawn": "A heavy-lined rectangle with a solid lightning bolt inside and the letters TP to the right.",
+"use": "Locate it on the logistics plan and on each floor it serves. Note voltage, amperage, feeder source and panel number. Keep the front clear and the enclosure weatherproof, and update the drawing when panels move up with the building.",
+"aka": ["Temp power", "Temporary distribution panel", "TP"],
+"similar": [["spider-box-plan", "A spider box is a small square lettered SB with leads on all sides, fed from a larger panel like this one."], ["portable-generator-plan", "The generator makes the power, while the panel only distributes it."]]
+},
+"spider-box-plan": {
+"answer": "Spider box is the trade name for a portable power box that splits one heavy feed into many outlets for tools. It is moved around the floor as crews move.",
+"drawn": "A heavy square lettered SB with eight short leads, two on each side, each ending in a black dot.",
+"use": "Spread them across the temporary power plan so cords stay short. Note the feeding panel and circuit for each box. Check that outlets have ground-fault protection, and route supply cables where carts and lifts will not run over them.",
+"aka": ["Portable power distribution box", "Temporary power box"],
+"similar": [["temporary-power-panel", "The temporary panel is a tall box with a lightning bolt lettered TP, and it feeds spider boxes."]]
+},
+"portable-generator-plan": {
+"answer": "A portable generator on a plan marks a towable engine-driven unit that supplies power where utility service is missing or not enough. Exhaust and noise make its position matter as much as its size.",
+"drawn": "A rectangle with a circled G at left, five louver lines at right, and a triangular tow hitch on the right end.",
+"use": "Note output, voltage, fuel type and the loads it serves. Set it outdoors, away from air intakes, doors and windows, because engine exhaust contains carbon monoxide. Show fuel delivery access, grounding details and any noise limits for night work.",
+"aka": ["Towable generator", "Genset", "Temporary generator"],
+"similar": [["light-tower-elevation", "A light tower may carry its own generator, but it is drawn from the side with a mast and lamps."], ["fuel-storage-tank-plan", "The fuel tank is a rounded cylinder lettered FUEL inside a dashed containment box."]]
+},
+"light-tower-elevation": {
+"answer": "Lamps on a tall mast above a small trailer make this a light tower, a towable unit for lighting night work. One tower can replace many small lights on roadwork, pours and security areas.",
+"drawn": "Two divided lamp boxes on a crossbar at the top of a straight mast, on a trailer with one wheel, stabilizer legs and a tow bar.",
+"use": "Position towers so beams overlap and shadows do not fall on edges or excavations. Aim lamps away from drivers and neighbors. Note mast height, power source and stabilizer setup, and check overhead lines before the mast goes up.",
+"aka": ["Portable light tower", "Mobile lighting tower", "Light plant"],
+"similar": [["portable-generator-plan", "The generator symbol is a plan view box with a circled G and has no mast or lamps."]]
+},
+"temporary-water-connection": {
+"answer": "This symbol marks a temporary water connection, the point where construction water is drawn before permanent plumbing is running. Crews use it for dust control, masonry, curing and cleaning.",
+"drawn": "A heavy circle containing a solid water droplet, with a short line to the letters TW.",
+"use": "Show the source, meter, backflow protection and hose points on the utility or logistics plan. Note pipe size and freeze protection. Mark any outlet that is not suitable for drinking, and do not assume a hydrant can be used without approval from its owner.",
+"aka": ["Construction water", "Temp water", "TW"],
+"similar": [["portable-hand-wash-station", "The hand wash station has a drawn basin and carries its own water, while this is a piped supply point."]]
+},
+"temporary-overhead-power-line": {
+"answer": "A line broken by the letters OHP-T is a temporary overhead power line serving the site. Treat it as energized: cranes, dump beds, lifts and ladders near it are a serious electrocution hazard.",
+"drawn": "A straight line with the letters OHP-T in a central gap and a short diagonal slash on each side.",
+"use": "Trace the route from the utility pole to the temporary service. Add voltage and wire height, and mark any keep-out zone set by the utility or safety plan. Overlay crane swing, truck routes and concrete pump setups before anyone mobilizes.",
+"aka": ["Temporary overhead electric", "OHP-T", "Temp overhead line"],
+"similar": [["chain-link-fence-line", "The fence line uses x marks and no letters, while this line has single slashes and OHP-T."], ["temporary-power-panel", "The panel is a box at the end of the supply, while this line shows the wires that reach it."]]
+},
+"security-camera": {
+"answer": "A security camera symbol on a logistics plan shows where a camera watches gates, storage or the street frontage. Site cameras record deliveries and discourage theft after hours.",
+"drawn": "A tilted rectangular camera body with a flared black lens hood, on an arm from a vertical wall plate at the left.",
+"use": "Place it at gates, tool storage and fuel. Draw the direction it faces, since this pictorial view does not show coverage. Note mounting height, power and data link, and review the view again after trailers, scaffolds or walls go up.",
+"aka": ["CCTV camera", "Surveillance camera", "Jobsite camera"],
+"similar": [["low-voltage-security-av/camera-fixed", "The low voltage version is a small plan symbol for a permanent building system, while this is a picture of a wall-mounted camera."]]
+},
+"fire-extinguisher-location": {
+"answer": "This picture of an extinguisher marks where a portable fire extinguisher is kept on the jobsite. Workers need to find one fast near hot work, fuel and temporary heaters.",
+"drawn": "A solid black cylinder with a white label panel, a squeeze handle on top and a hose curving down the left side.",
+"use": "Place one at each real location on logistics and floor plans, including stairs, fuel storage and hot work areas. Note type and size. Keep the plan current as floors open, and check that stacked material has not hidden the unit.",
+"aka": ["Fire extinguisher symbol", "Portable extinguisher location", "FE"],
+"similar": [["fire-sprinkler/fire-extinguisher-wall-bracket", "The sprinkler pack symbol is a drafting mark for a unit on a permanent wall bracket, while this is a pictogram for a site plan."]]
+},
+"frame-scaffold-elevation": {
+"answer": "Frame scaffold in elevation shows welded end frames joined by cross braces and stacked to reach the work. It is the common choice for masonry, stucco and siding on straight walls.",
+"drawn": "Two bays and three braced lifts between vertical posts, a thick deck line above each lift, thin rails at the top and small base plates at the bottom.",
+"use": "Show overall height, bay length and lifts. Add ties to the building, mudsills, access and full guardrails on working decks. Note the duty rating and any screening, because fabric adds wind load. Have a competent person review it before use.",
+"aka": ["Welded frame scaffold", "Fabricated frame scaffold", "Pipe staging"],
+"similar": [["rolling-scaffold-tower-elevation", "The rolling tower is one bay wide on casters, while this scaffold has several bays on fixed base plates."], ["frame-scaffold-plan", "The plan shows post positions and planks from above and gives no height."]]
+},
+"frame-scaffold-plan": {
+"answer": "A frame scaffold in plan shows the scaffold's footprint along a wall, with a dot at each leg. It tells you how much ground the scaffold takes and where each leg load lands.",
+"drawn": "Two long narrow bays side by side, with six black dots at the leg positions and thin lines running lengthwise for planks.",
+"use": "Lay it along the building face and check leg positions against window wells, areaways, soft backfill and exits. Dimension the gap to the wall. Count bays from the wall length, then multiply by lifts for a rental quantity.",
+"aka": ["Scaffold footprint", "Scaffold bay plan"],
+"similar": [["frame-scaffold-elevation", "The elevation shows lifts, cross braces and rails, while the plan shows only bays, legs and planks."]]
+},
+"rolling-scaffold-tower-elevation": {
+"answer": "A rolling scaffold tower is a single scaffold bay on casters that crews can push from place to place. It suits ceilings and short tasks on a smooth, level floor.",
+"drawn": "A tall narrow frame with two crossed-brace panels, a thick deck near the top, open rails above it, and a wheel under each leg.",
+"use": "Note platform height, base width and whether outriggers are needed for stability. Casters must be locked before anyone climbs. Check the floor for ramps, holes and cords along the route, and nobody should ride while it moves unless the setup and rules allow it.",
+"aka": ["Mobile scaffold", "Rolling tower"],
+"similar": [["frame-scaffold-elevation", "Standard frame scaffold sits on base plates over several bays and stays where it is built."], ["scissor-lift-side-view", "A scissor lift raises its deck by power, while the tower's height is set when it is assembled."]]
+},
+"scaffold-stair-tower-elevation": {
+"answer": "Stairs zigzagging inside a scaffold frame show a stair tower, the temporary stair that gives workers safe access between levels. It carries far more foot traffic than ladders can.",
+"drawn": "Two tall posts with four stacked levels, each holding a stepped flight that alternates direction, on a heavy base line.",
+"use": "Place it at the main access point and match landings to the floor elevations. Note ties, base support, handrails and lighting. If it is also an emergency exit route, size and position it with the site's evacuation plan in mind.",
+"aka": ["Stair tower", "Temporary stair tower", "Scaffold stairs"],
+"similar": [["frame-scaffold-elevation", "Frame scaffold has cross braces and work decks, while the stair tower has a stepped flight at each level."]]
+},
+"suspended-swing-stage-elevation": {
+"answer": "A suspended swing stage is a work platform hung by ropes from the roof and raised or lowered by hoists. It serves window, sealant, painting and facade repair work on tall walls.",
+"drawn": "A heavy roof line with two black blocks on it, two vertical ropes, and a railed platform below with a black hoist box at each rope.",
+"use": "Show the roof support points, counterweights or tiebacks, and the drop width. Confirm the roof structure can carry the reactions. Independent lifelines are not drawn here, so note them separately, along with the protected area on the ground below.",
+"aka": ["Swing stage", "Two-point suspension scaffold", "Suspended scaffold"],
+"similar": [["mast-climbing-platform-elevation", "A mast climber is supported from the ground on a lattice mast, while the swing stage hangs from the roof on ropes."]]
+},
+"mast-climbing-platform-elevation": {
+"answer": "This elevation shows a mast climbing platform, a powered deck that rides up and down a lattice mast standing on the ground. It carries crews and materials together and replaces many lifts of scaffold on tall walls.",
+"drawn": "A central lattice mast on a braced base, with a railed work deck on each side at the same height.",
+"use": "Dimension platform length, mast height and tie spacing from the supplier's design. Show the base bearing area and check it over basements and soft fill. Load distribution between the two sides matters, so post the capacity chart on the platform.",
+"aka": ["Mast climber", "Mast climbing work platform", "MCWP"],
+"similar": [["suspended-swing-stage-elevation", "The swing stage has no mast and hangs on two ropes from roof supports."], ["material-hoist-elevation", "A material hoist has a small crossed carriage beside a wall and is not a work platform."]]
+},
+"guardrail-system-elevation": {
+"answer": "Guardrail system elevation shows a temporary edge barrier with a top rail, midrail and toe board. It keeps people from falling at open edges and stops tools from being kicked off.",
+"drawn": "Three posts crossed by two horizontal rails, with a shallow toe board box along a thick floor line.",
+"use": "Use it in fall protection details for slab edges, shafts and roof work. Note rail heights, post spacing, attachment and design load from the safety plan. Look for gaps at corners and hoist landings, and show how removed sections are replaced.",
+"aka": ["Temporary guardrail", "Safety railing", "Edge protection"],
+"similar": [["type-iii-barricade-elevation", "The barricade has three striped boards facing traffic, while the guardrail has plain rails and a toe board."], ["fence-panel-elevation", "A fence panel is filled with mesh and stands on portable feet for site security."]]
+}
+}

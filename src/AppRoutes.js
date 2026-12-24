@@ -36,6 +36,7 @@ import { PdfToolsHub, PdfToolPage, PdfAutomationPage } from './components/PdfToo
 import ScaleCheckPage from './components/ScaleCheckPage';
 import TakeoffSpreadsheetPage from './components/TakeoffSpreadsheetPage';
 import { ToolsetLibraryPage, ToolsetPackPage } from './components/ToolsetLibrary';
+import ToolsetSymbolPage from './components/ToolsetSymbol';
 import { landingPages } from './lib/landingPages';
 import './App.css';
 import './Monochrome.css';
@@ -88,6 +89,7 @@ const AppRoutes = ({toolkitStrings, toolkitCollect, toolkitMissing} = {}) => {
             <Route path="/samples" element={<SamplesPage />} />
             <Route path="/toolsets" element={<ToolsetLibraryPage />} />
             <Route path="/toolsets/:slug" element={<ToolsetPackPage />} />
+            <Route path="/toolsets/:slug/:symbol" element={<ToolsetSymbolPage />} />
             <Route path="/product-facts" element={<ProductFacts />} />
             <Route path="/tools" element={<PdfToolsHub />} />
             <Route path="/tools/automation" element={<PdfAutomationPage />} />

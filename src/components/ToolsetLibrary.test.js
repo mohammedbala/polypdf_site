@@ -37,7 +37,7 @@ test('every download matches its published checksum and every image exists', () 
   });
   library.packs.forEach((pack) => {
     [pack.thumbnail, ...pack.sheets.map((sheet) => sheet.preview)].forEach(({ file }) => expect(fs.existsSync(publicFile(file))).toBe(true));
-    expect(symbols[pack.slug].flatMap(([, names]) => names)).toHaveLength(pack.count);
+    expect(symbols[pack.slug].flatMap(([, items]) => items)).toHaveLength(pack.count);
     expect(pack.sheets.reduce((total, sheet) => total + sheet.count, 0)).toBe(pack.count);
   });
 });
@@ -68,5 +68,6 @@ test('a pack page offers both downloads and names every symbol', async () => {
   expect([...container.querySelectorAll('.toolset-download')].map((link) => link.getAttribute('href'))).toEqual([pack.toolset.file, pack.zip.file]);
   expect(container.querySelectorAll('.toolset-sheet')).toHaveLength(19);
   expect(container.querySelectorAll('.toolset-names li')).toHaveLength(pack.count);
+  expect(container.querySelector('.toolset-names a').getAttribute('href')).toMatch(/^\/toolsets\/landscape-irrigation\/[a-z0-9-]+\/$/);
   expect(container.textContent).toContain('No licensed professional or standards body has reviewed');
 });

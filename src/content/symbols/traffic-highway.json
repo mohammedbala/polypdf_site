@@ -1,0 +1,324 @@
+{
+"traffic-cone": {
+"answer": "A traffic cone is a light, portable marker used to guide drivers around short-term work. It moves easily and is quick to place, so crews use it for jobs that last hours, not weeks.",
+"drawn": "Side view of a tapered cone on a flat base, with two black bands around the body.",
+"use": "On traffic control plans, show the line of cones and state the size and spacing. Note reflective collars for night work. Cones blow over and get knocked down, so plan for someone to reset them, and switch to drums when the closure is longer.",
+"aka": ["safety cone", "pylon", "road cone"],
+"similar": [["traffic-drum", "A drum is taller and wider with several bands and stays up better on longer jobs."], ["channelizing-device-taper-plan", "The taper is a top view of a whole row of devices, drawn as small squares."]]
+},
+"traffic-drum": {
+"answer": "A traffic drum is a large plastic barrel that marks lane edges, tapers and closures in work zones. It looks more solid than a cone, so drivers tend to give it more room.",
+"drawn": "Upright barrel with a handle on top, three black bands and a wide base ring.",
+"use": "Use it on traffic control plans for closures that stay overnight or longer. Note spacing for the taper and for the straight section, which are usually different. The ballast goes at the base only. Weight set on top can become a flying object in a crash.",
+"aka": ["channelizing drum", "construction barrel", "traffic barrel"],
+"similar": [["traffic-cone", "A cone is narrow, tapered and meant for shorter work."], ["sand-barrel-array-plan", "Sand barrels are a crash cushion made to be hit, shown in plan as grouped circles."]]
+},
+"channelizing-device-taper-plan": {
+"answer": "This plan view shows a taper, an angled row of cones or drums that moves traffic out of a lane before the work area. Its length depends on speed and lane width.",
+"drawn": "Two solid road edge lines with a dashed lane line. A row of small black squares climbs from the lower edge toward the lane line.",
+"use": "Dimension the taper length and device spacing, and show the direction of travel, since traffic must meet the end at the road edge first. In this drawing, drivers come from the left. Put the arrow board near the start of the taper and leave a clear buffer after it.",
+"aka": ["merging taper", "lane closure taper", "cone taper"],
+"similar": [["direction-of-traffic-arrow", "The large open arrow shows travel direction and is needed beside a taper to make it readable."], ["lane-reduction-arrow", "The lane-reduction arrow is a painted marking for a permanent lane drop."]]
+},
+"type-3-barricade": {
+"answer": "A Type 3 barricade is a tall barricade with three striped rails, used to close a road or lane. It is the strongest visual message among portable barricades, though it is not meant to stop a vehicle.",
+"drawn": "Front view of three horizontal boards with diagonal black and white stripes, stacked on two posts with flat feet.",
+"use": "Show it at full closures, usually with a road closed sign attached. The stripes should slope down toward the side where traffic is to pass, so check the detail when a detour is involved. Note lights, ballast and how emergency vehicles get through.",
+"aka": ["Type III barricade", "road closed barricade", "three-rail barricade"],
+"similar": [["type-3-barricade-plan", "The plan version shows a single striped bar as seen from above."], ["temporary-concrete-barrier-plan", "Concrete barrier can redirect vehicles, which a barricade cannot do."]]
+},
+"type-3-barricade-plan": {
+"answer": "This is a Type 3 barricade seen from above, for use on traffic control and road closure plans. It shows where the closure sits across the roadway.",
+"drawn": "Long narrow bar with diagonal black and white stripes, crossed by two short vertical lines for the support feet.",
+"use": "Draw it to scale so you can count how many units span the closed width. Leave staggered gaps where work vehicles must enter. Place the sign symbol with it, and turn the bar square to the traffic that has to stop.",
+"aka": ["Type III barricade plan view", "barricade symbol"],
+"similar": [["type-3-barricade", "The front view shows all three rails and suits details and sign sheets."], ["safety-engineering/barricade-tape-line", "Barricade tape is also striped but has no feet and is only a flexible strip."]]
+},
+"arrow-board": {
+"answer": "An arrow board is a trailer with lights that form an arrow, telling drivers to move over. It is used ahead of a closed lane on a road with more than one lane in the same direction.",
+"drawn": "Round-cornered panel on a small trailer with one wheel. Black dots make an arrow pointing right.",
+"use": "Flip it so the arrow points to the open lane. Locate it at the start of the merging taper, on the shoulder if there is room. On two-way roads with one lane each way, an arrow would send drivers into oncoming traffic, so a different mode is used.",
+"aka": ["arrow panel", "flashing arrow board", "arrow trailer"],
+"similar": [["portable-changeable-message-sign", "A message sign spells out words such as LANE CLOSED instead of an arrow."]]
+},
+"portable-changeable-message-sign": {
+"answer": "A portable changeable message sign is a trailer-mounted electronic board that shows words to drivers. It gives advance notice of closures, delays, detours and dates.",
+"drawn": "Rectangular panel with LANE CLOSED on two lines, set on a post and a small one-wheel trailer frame.",
+"use": "Write the exact message for each phase in the plan notes, and keep it short enough to read at speed. Place it well before the decision point. Turn or remove it when nothing is happening, because an old message teaches drivers to ignore the next one.",
+"aka": ["PCMS", "message board", "variable message sign", "VMS trailer"],
+"similar": [["arrow-board", "An arrow board shows only a lighted arrow and sits at the taper."], ["overhead-sign-structure-elevation", "The overhead sign is permanent and spans the roadway on two posts."]]
+},
+"flagger-with-stop-paddle": {
+"answer": "This symbol shows a trained flagger who controls traffic with a STOP/SLOW paddle. Flaggers are common where one lane has to serve both directions in turn.",
+"drawn": "Solid black standing figure holding a pole with a black octagon at the top lettered STOP.",
+"use": "Place the station where drivers can see it in time and the flagger has an escape path. Show one at each end, and note how they communicate if they cannot see each other. Add lighting at night, and put advance warning signs before the station.",
+"aka": ["flag person", "traffic flagger", "stop slow paddle", "flagman"],
+"similar": [["stop-sign", "The stop sign is a fixed regulatory sign, with no person holding it."], ["site-logistics/flagger-station", "The logistics symbol marks a flagger position at a site gate or truck crossing."]]
+},
+"impact-attenuator-plan": {
+"answer": "An impact attenuator is a crash cushion in front of a hard object such as a barrier end or bridge pier. It crushes in a controlled way to slow a vehicle that hits it.",
+"drawn": "Long narrow unit with a rounded nose at the left and four boxes, each with an X. A short hatched block for the object sits at the right.",
+"use": "Point the rounded nose toward approaching traffic. Note the model, test level and foundation pad on the plan. Leave space so the unit can shift during a crash, and check drainage and curbs, which can lift a car before it makes contact.",
+"aka": ["crash cushion", "crash attenuator", "impact cushion"],
+"similar": [["sand-barrel-array-plan", "Sand barrels do the same work with separate round containers of sand."], ["truck-mounted-attenuator-plan", "A truck-mounted unit travels on the back of a vehicle for moving work."]]
+},
+"sand-barrel-array-plan": {
+"answer": "A sand barrel array is a group of plastic barrels holding measured amounts of sand, set in front of a fixed object. A vehicle that hits it loses speed a little with each barrel.",
+"drawn": "Three single circles in a line, then three pairs of circles, ending at a hatched upright rectangle for the object.",
+"use": "Label each circle with its sand weight, because lighter barrels go at the front. The single row faces traffic. Never mix up barrels when replacing them after a hit. Note salt or treatment for freezing climates, where frozen sand becomes a solid block.",
+"aka": ["sand barrels", "sand barrel crash cushion", "sand-filled attenuator"],
+"similar": [["impact-attenuator-plan", "The attenuator is one long framed unit with X-marked bays."], ["traffic-drum", "A traffic drum only marks a path and holds no sand for stopping cars."]]
+},
+"truck-mounted-attenuator-plan": {
+"answer": "A truck-mounted attenuator is a crash cushion on the back of a work truck that shields the crew ahead. It is used for moving operations such as striping, sweeping and pothole repair.",
+"drawn": "Top view of a truck facing right with its cab at the right end and a hatched square cushion attached to the rear at left.",
+"use": "Place the truck between approaching traffic and the crew, with the cushion toward traffic. Give the gap to the workers, since the truck will roll forward when hit. Note truck weight, arrow board and whether the driver may stay inside.",
+"aka": ["TMA", "shadow vehicle", "crash truck"],
+"similar": [["impact-attenuator-plan", "The fixed attenuator has a rounded nose and protects a permanent object."]]
+},
+"work-space": {
+"answer": "The hatched area marked WORK AREA is the part of a road closed to traffic for workers, equipment and materials. All the tapers, buffers and devices around it exist to keep vehicles out.",
+"drawn": "Rectangle filled with diagonal lines, with the words WORK AREA in a clear strip across the middle.",
+"use": "Draw it to the true limits of the operation and note how it moves by phase. Keep the buffer space next to it empty, with no parked trucks. Show how work vehicles enter and leave, since that is a frequent weak point.",
+"aka": ["work area", "work zone hatch"],
+"similar": [["gore-area-chevrons", "Gore chevrons are painted markings between a road and a ramp, not a closed work area."]]
+},
+"stop-sign": {
+"answer": "A stop sign tells drivers to come to a full stop, then go when the way is clear. The octagon shape is used for this sign alone, so drivers know it even from the back.",
+"drawn": "Solid black octagon with a thin white border line inside the edge and STOP in large white letters.",
+"use": "Place it on signing plans at each controlled approach, with the size and post type. Add an all-way plaque where every leg stops. Check that trees, parked vehicles and other signs do not hide it, and draw the stop bar with it.",
+"aka": ["octagon sign"],
+"similar": [["yield-sign", "The yield sign is a downward triangle and lets drivers continue without stopping if the road is clear."], ["flagger-with-stop-paddle", "The paddle is held by a person during temporary work."]]
+},
+"yield-sign": {
+"answer": "A yield sign tells drivers to slow down and give way to other traffic or people, stopping only if needed. Roundabouts, ramps and channelized right turns are typical places.",
+"drawn": "Triangle pointing down with a very thick black border, an open center and YIELD lettered near the top.",
+"use": "Show one at each entry that has to give way, facing the driver. On roundabout plans, check both sides of a wide entry. Pair it with the row of triangle pavement markings, and confirm that sight distance really allows a rolling entry.",
+"aka": ["give way sign"],
+"similar": [["yield-line", "The yield line is the painted row of small triangles on the pavement."], ["stop-sign", "A stop sign is an octagon and requires a full stop every time."]]
+},
+"speed-limit-sign": {
+"answer": "A speed limit sign gives the legal maximum speed for that stretch of road in good conditions. The 45 shown is a sample value, read as miles per hour in the United States.",
+"drawn": "Upright rectangle with rounded corners reading SPEED LIMIT on two lines over a large 45.",
+"use": "Change the number to the approved value and place one after each major intersection or change of limit. In work zones, a reduced limit normally needs approval first. Remember to cover or remove conflicting signs, a step often missed at the start of a phase.",
+"aka": ["speed sign", "posted speed sign"],
+"similar": [["road-work-ahead-sign", "The diamond is a warning about conditions ahead, not a legal limit."]]
+},
+"road-work-ahead-sign": {
+"answer": "ROAD WORK AHEAD is the first warning drivers get that a work zone is coming. It tells them to expect workers, narrow lanes and changes in the road.",
+"drawn": "Diamond outline standing on a corner, with ROAD, WORK and AHEAD on three lines.",
+"use": "Place it before any other work zone sign, at a distance suited to the road speed. Include every approach, side streets as well. Orange is the usual temporary color in the US. Cover it when no work is under way.",
+"aka": ["construction ahead sign", "road construction ahead", "advance warning sign"],
+"similar": [["portable-changeable-message-sign", "An electronic board can show the same warning along with dates and other details."], ["speed-limit-sign", "A rectangular speed sign is a rule, while the diamond is a warning."]]
+},
+"do-not-enter-sign": {
+"answer": "A DO NOT ENTER sign tells drivers they are about to go the wrong way into a ramp, one-way street or divided road. It faces only the traffic that must not come in.",
+"drawn": "Square sign holding a large black disc. DO NOT is above a white bar and ENTER is below it.",
+"use": "Turn it toward the wrong-way driver, not the legal traffic. Exit ramps often use a pair, one on each side. Consider what a driver sees at night and when turning left. Coordinate with one way and wrong way signs along the same ramp.",
+"aka": ["no entry sign"],
+"similar": [["one-way-sign", "ONE WAY shows the direction you may go, while this sign shows where you may not."], ["safety-engineering/do-not-enter", "The safety version is a bare disc with a bar and bans entry to an area for people as well."]]
+},
+"one-way-sign": {
+"answer": "A one way sign says traffic on this street moves only in the direction of the arrow. It is placed where drivers on a cross street decide which way to turn.",
+"drawn": "Black horizontal rectangle with a white arrow pointing right and ONE WAY lettered in the arrow shaft.",
+"use": "Mirror the drawing to point the arrow correctly for each corner. Check it against the signal and pavement arrows on the same plan. At divided roads, drivers need to see it on the near side and in the median, or they may turn into the first lanes.",
+"aka": ["one-way street sign", "one way arrow sign"],
+"similar": [["direction-of-traffic-arrow", "The open arrow is a plan note showing flow, and no sign is installed."], ["do-not-enter-sign", "DO NOT ENTER blocks the wrong direction with a disc and bar."]]
+},
+"post-mounted-sign-plan": {
+"answer": "This is a roadside sign on a post, seen from above. It marks the location and facing on a signing plan, while a sign code or picture beside it tells which sign it is.",
+"drawn": "Short thick horizontal bar with a black dot at the center and a small arrow pointing up from it.",
+"use": "Rotate the bar to match the sign face, and confirm in the legend what the arrow means, since offices use it either for the way the sign faces or for traffic direction. Label station, offset and code. Look for underground utilities at the post.",
+"aka": ["sign symbol plan", "ground-mounted sign", "roadside sign"],
+"similar": [["overhead-sign-structure-elevation", "The overhead type spans the road on two posts and is shown from the front."], ["signal-head-with-backplate-plan", "A signal head has a solid triangle in front of its bar and no post dot."]]
+},
+"overhead-sign-structure-elevation": {
+"answer": "An overhead sign structure holds large guide signs above the roadway on a truss between two posts. It is used where many lanes or heavy traffic would hide a sign at the roadside.",
+"drawn": "Two posts with base plates carry a thin trussed beam. A sign panel at the center reads EXIT 12, 1 MILE.",
+"use": "Give the clear height from the highest pavement point to the bottom of the sign or truss. Show foundations, guardrail and lighting. The lettering here is a sample, so replace it with the sign design. Check the span against future lanes.",
+"aka": ["sign gantry", "sign bridge", "overhead guide sign"],
+"similar": [["post-mounted-sign-plan", "The post-mounted mark is a small roadside sign seen from above."], ["traffic-signal-mast-arm-plan", "A mast arm has a pole on one side only and usually holds signals."]]
+},
+"vehicle-signal-head": {
+"answer": "A vehicle signal head is the housing with red, yellow and green lights that controls traffic at an intersection. This front view shows which lights are present and in what order.",
+"drawn": "Tall rectangle with rounded corners and three circles lettered R, Y and G from top to bottom.",
+"use": "Use it in signal details and head schedules, matched by number to the heads on the plan. Add lens size and arrows if a head controls a turn. Check the letters on black and white prints, where color cannot help.",
+"aka": ["traffic light", "traffic signal", "three-section head", "stoplight"],
+"similar": [["signal-head-with-backplate-plan", "The plan symbol is a triangle with a bar and shows only location and direction."], ["pedestrian-signal-head", "The pedestrian head shows a hand and countdown for people crossing."]]
+},
+"signal-head-with-backplate-plan": {
+"answer": "This plan symbol locates a traffic signal head fitted with a backplate. The backplate is a dark panel around the lights that makes them easier to see against bright sky.",
+"drawn": "Solid black triangle pointing right, with a vertical bar across its wide side for the backplate and a short line behind it.",
+"use": "Rotate one for every head and number it to match the signal schedule. Agencies differ on whether the point shows the way the lights face or the way traffic moves, so follow the legend. Backplates add wind load, which matters for poles and arms.",
+"aka": ["signal head plan symbol", "signal with backplate"],
+"similar": [["vehicle-signal-head", "The front view shows the red, yellow and green lenses."], ["traffic-signal-mast-arm-plan", "The mast arm symbol shows several heads together with the pole that holds them."]]
+},
+"traffic-signal-mast-arm-plan": {
+"answer": "A traffic signal mast arm is a pole with a long horizontal arm that holds signal heads over the lanes. The plan shows where the pole stands and which lane each head serves.",
+"drawn": "Circle with a dot for the pole at left, a long line for the arm, and three small solid triangles with bars along its underside.",
+"use": "Dimension the pole from the curb and give the arm length. Check the foundation against utilities and overhead lines before settling on a location. Line up each head with its lane, and add signs, cameras and luminaires to the arm loading table.",
+"aka": ["mast arm pole", "signal pole and arm", "traffic signal arm"],
+"similar": [["signal-head-with-backplate-plan", "That symbol is a single head without a pole or arm."], ["roadway-light-pole-double-arm", "The light pole has two arms on opposite sides that end in luminaires."]]
+},
+"pedestrian-signal-head": {
+"answer": "A pedestrian signal head tells people on foot when they may cross and how much time is left. The raised hand means do not start crossing, and the number counts down the seconds.",
+"drawn": "Horizontal rectangle with rounded corners, a solid black raised hand on the left and the number 12 on the right.",
+"use": "Show one at each end of every signalized crosswalk, aimed along the crossing. Two heads are needed on many corner poles, one per crosswalk. Make sure the push button beside it matches the same crossing, and note audible features where provided.",
+"aka": ["ped head", "countdown signal", "walk signal", "crosswalk signal"],
+"similar": [["pedestrian-push-button", "The button is what people press to ask for the walk phase."], ["vehicle-signal-head", "Vehicle heads have three round lenses stacked in a column."]]
+},
+"pedestrian-push-button": {
+"answer": "A pedestrian push button lets a person ask the signal for time to cross the street. Without a press, some signals never give a walk indication at that crossing.",
+"drawn": "Upright rounded rectangle with a walking figure above a round button drawn as a ring with a black center.",
+"use": "Locate each button next to the curb ramp it serves, within reach from a level spot. On a corner with two crossings, keep the buttons apart so it is clear which is which. Snow, landscaping and signal cabinets often end up in the way.",
+"aka": ["ped button", "crosswalk button", "PPB"],
+"similar": [["pedestrian-signal-head", "The signal head displays the hand and countdown across the street."], ["rectangular-rapid-flashing-beacon", "The flashing beacon also starts with a button but warns drivers and has no red light."]]
+},
+"inductive-loop-detector": {
+"answer": "An inductive loop detector is a coil of wire set in the pavement that senses vehicles stopped or passing above it. The controller uses it to call a green light or to count traffic.",
+"drawn": "Rectangle with clipped corners in a lane, between a dashed line and a solid edge line. A pair of lead wires runs to a box with an X at the roadside.",
+"use": "Dimension the loop from the stop bar and label it by lane and phase. Show the lead-in route and pull box. Saw cuts through old pavement break easily, so note loops before milling or trenching, and splice only in the box.",
+"aka": ["loop detector", "traffic loop", "vehicle detection loop"],
+"similar": [["video-detection-camera", "A camera covers the lane from above and needs no cuts in the pavement."]]
+},
+"traffic-signal-controller-cabinet": {
+"answer": "This cabinet holds the controller, detectors and power equipment that run a traffic signal. If it is hit or loses power, the whole intersection goes dark or flashes.",
+"drawn": "Black rectangle lettered CC inside a dashed rectangle for the pad. A quarter-circle door swing is shown at the lower left.",
+"use": "Place it where a technician can see the signals while working, out of the path of turning trucks. Keep the door swing and sidewalk width clear. Show the pad, conduits, power service and drainage, since standing water shortens the life of the equipment.",
+"aka": ["signal cabinet", "controller cabinet", "traffic control cabinet"],
+"similar": [["inductive-loop-detector", "The small box with an X at a loop is a pull box for wires, not the controller."]]
+},
+"video-detection-camera": {
+"answer": "A video detection camera watches the lanes and tells the signal controller when a vehicle is waiting. It replaces loops cut into the pavement, so zones can be redrawn in software.",
+"drawn": "Black camera body with a flared lens facing right. Two dashed lines spread from it with an arc between them.",
+"use": "Aim the dashed cone at the approach it covers and note mounting height and lens. Check sun glare, tall trucks and trees that may block the view. Show the cable to the cabinet. The purpose is detection, not recording, unless notes say so.",
+"aka": ["video detector", "vehicle detection camera"],
+"similar": [["inductive-loop-detector", "The loop is buried in the lane and drawn as a clipped rectangle."], ["site-logistics/security-camera", "A security camera watches a job site and has no link to a signal controller."]]
+},
+"rectangular-rapid-flashing-beacon": {
+"answer": "An RRFB is a pair of fast-flashing rectangular lights on a crosswalk sign that alerts drivers when someone wants to cross. A pedestrian starts it with a button or sensor.",
+"drawn": "Diamond sign with a walking figure on a post. Below it, a bar holds two black rectangles, and a short base line is at the bottom.",
+"use": "Used at crossings without a signal, often on multilane roads. Show one on each side and in the median if there is a refuge island. Note solar or wired power, button location and the yield markings ahead of the crosswalk.",
+"aka": ["RRFB", "rapid flashing beacon", "crosswalk flasher"],
+"similar": [["pedestrian-signal-head", "A pedestrian signal works with traffic lights that stop vehicles, while the RRFB only warns them."]]
+},
+"through-lane-arrow": {
+"answer": "A straight arrow painted in a lane means drivers in it continue straight ahead. It is often used beside turn lanes so nobody picks the wrong one.",
+"drawn": "Tall solid black arrow pointing straight up, with a long narrow shaft and a broad head.",
+"use": "Place it on pavement marking plans and rotate it to the direction of travel. Repeat it along the queue so drivers see it when cars cover the first one. Note the material, since thermoplastic and paint are measured and priced differently.",
+"aka": ["straight arrow marking", "thru arrow", "lane use arrow"],
+"similar": [["through-and-left-turn-arrow", "The combined arrow has a side branch that also permits a left turn."], ["direction-of-traffic-arrow", "The open outline arrow is a drafting note and is not painted on the road."]]
+},
+"left-turn-lane-arrow": {
+"answer": "This painted arrow marks a lane for left turns. With the word ONLY after it, everyone in the lane has to turn.",
+"drawn": "Solid black arrow whose shaft rises, curves left and ends in a large head pointing left.",
+"use": "Show the first arrow near the start of the full-width lane and another close to the stop bar. Mirror it for right turn lanes. Check it with the lane control sign and signal head, because all three have to give the same message.",
+"aka": ["left turn arrow", "turn arrow marking", "left arrow pavement marking"],
+"similar": [["through-and-left-turn-arrow", "The shared lane arrow has a straight head as well as the left branch."], ["two-way-left-turn-lane", "A center turn lane has facing arrows for drivers coming from both directions."]]
+},
+"through-and-left-turn-arrow": {
+"answer": "This double arrow marks a lane where drivers may go straight or turn left. It is used when there is no separate lane for the turn.",
+"drawn": "Tall arrow pointing up with a shorter curved branch on its left side ending in a second arrowhead.",
+"use": "Check that the receiving side has a lane for each movement. A shared lane can back up when one driver waits to turn, so compare it with the traffic study. When a turn lane is added, make sure the old marking is fully removed.",
+"aka": ["combination arrow", "shared left and through arrow", "optional lane arrow"],
+"similar": [["left-turn-lane-arrow", "The plain left arrow has no straight head and marks a turning lane."], ["through-lane-arrow", "The straight arrow alone does not show a left turn."]]
+},
+"only-pavement-legend": {
+"answer": "The word ONLY painted in a lane means drivers must make the movement shown by the arrow with it. It turns a suggested use into a mandatory one.",
+"drawn": "The word ONLY in tall, narrow block letters, stretched lengthwise.",
+"use": "The letters look too tall on paper because drivers see them at a low angle, so do not squash them to fit. Place the word after the arrow in the direction of travel. Count each legend by area or by the piece, as the bid form asks.",
+"aka": ["ONLY marking", "pavement word legend", "lane ONLY text"],
+"similar": [["left-turn-lane-arrow", "The arrow shows the movement, and ONLY makes it the one choice."]]
+},
+"lane-reduction-arrow": {
+"answer": "A lane-reduction arrow warns drivers that their lane is ending and they should merge in the direction shown. It is painted before the taper begins.",
+"drawn": "Solid black slanted arrow leaning up and to the left, with a lopsided head and an angled lower end.",
+"use": "Usually set as a series in the ending lane. Mirror it if the lane drops on the other side, because the arrow must lean toward the lane that continues. Coordinate with the merge signs and stop the dashed lane line where the plan shows.",
+"aka": ["lane drop arrow", "merge arrow", "lane ends arrow"],
+"similar": [["left-turn-lane-arrow", "A turn arrow has a smooth curved shaft and a symmetrical head."], ["channelizing-device-taper-plan", "The taper uses cones or drums for a temporary closure."]]
+},
+"two-way-left-turn-lane": {
+"answer": "A two-way left turn lane is a center lane that drivers from either direction use to wait for a left turn. It is not for passing or for long distance travel.",
+"drawn": "Lane bounded on each side by a solid outer line and a dashed inner line. Two turn arrows face each other, one curving up and one curving down.",
+"use": "Show it on striping plans along roads with many driveways. Start and stop it where a dedicated turn lane begins at a signal. Check that the dashed line is on the inside, since swapping the two lines reverses who may cross.",
+"aka": ["TWLTL", "center turn lane", "continuous left turn lane"],
+"similar": [["left-turn-lane-arrow", "A regular left turn lane is used from only one direction."]]
+},
+"crosswalk-continental": {
+"answer": "A continental crosswalk uses thick bars set side by side across the road, parallel to vehicle travel. Drivers see it from farther away than two thin lines.",
+"drawn": "Row of nine solid black upright bars with even gaps, with no lines joining their ends.",
+"use": "Turn the row so it reaches from curb to curb and the bars run parallel to traffic. Space the bars to miss the wheel paths, so the marking lasts longer. Line both ends up with curb ramps and set the stop bar back.",
+"aka": ["continental crossing", "zebra crossing", "high visibility crosswalk", "piano key crosswalk"],
+"similar": [["yield-line", "The yield line is a row of small triangles placed before a crossing."], ["paving-striping-parking/crosswalk-ladder", "A ladder crosswalk adds a line along each end of the bars."]]
+},
+"yield-line": {
+"answer": "A yield line is a row of painted triangles showing where to wait when giving way. Drivers call them shark's teeth, and they point at the approaching vehicle.",
+"drawn": "Six small solid black triangles in a row, all pointing down.",
+"use": "Rotate the row so the points face oncoming drivers. It is used at roundabout entries, yield signs and ahead of some crosswalks. Leave it out where a stop sign controls the approach, because that location gets a solid stop bar.",
+"aka": ["shark's teeth", "sharks teeth marking", "give way line"],
+"similar": [["yield-sign", "The yield sign is the triangle on a post that goes with this marking."], ["crosswalk-continental", "Crosswalk bars are rectangles and mark where people walk."]]
+},
+"bike-lane-symbol": {
+"answer": "A bicycle painted in a lane marks it as space for people riding bikes. Drivers should not travel or park in it, though they may cross it to turn where markings allow.",
+"drawn": "Side view of a bicycle in heavy black line, with two wheels, a frame, a seat and handlebars. No rider or arrow is shown.",
+"use": "Place it after each intersection and at intervals along the lane. Add a direction arrow, since the picture does not give one. Keep the lane clear of drain grates with slots along the wheel direction and of car door swings beside parking.",
+"aka": ["bicycle lane marking", "bike symbol", "cycle lane symbol"],
+"similar": [["paving-striping-parking/shared-lane-marking", "A shared lane marking adds chevrons and means bikes and cars use the same lane."]]
+},
+"gore-area-chevrons": {
+"answer": "Gore chevrons mark the wedge of pavement between a highway and a ramp where nobody should drive. They make the split easier to see and discourage last-second lane changes.",
+"drawn": "Two lines spread from a point at the left, with three thick V shapes between them, points facing left.",
+"use": "Draw the outline to the geometric layout, then place chevrons at the spacing the agency uses. Note where the physical gore and any crash cushion begin. Measure striping by area or length to match the pay item, since the angled bars add up quickly.",
+"aka": ["gore striping", "chevron markings", "gore point marking"],
+"similar": [["work-space", "The work area hatch is an outlined rectangle for closed pavement on a traffic control plan."], ["paving-striping-parking/painted-median-diagonal-hatching", "A painted median uses diagonal lines between two directions of traffic."]]
+},
+"guardrail-plan": {
+"answer": "This line shows guardrail in plan, a steel rail on posts that keeps vehicles from leaving the road. The posts are drawn on the side away from traffic.",
+"drawn": "Heavy horizontal line with seven small black squares evenly spaced along its lower side.",
+"use": "Put the posts on the correct side, because the rail faces the road. Give start and end stations and the type of end treatment, which is priced on its own. Leave room behind it to bend in a crash, clear of poles and drop-offs.",
+"aka": ["guide rail", "W-beam guardrail", "beam guardrail"],
+"similar": [["temporary-concrete-barrier-plan", "Concrete barrier appears as end-to-end rectangles without posts."], ["site-logistics/guardrail-system-elevation", "A jobsite guardrail protects workers from falls and has nothing to do with vehicles."]]
+},
+"temporary-concrete-barrier-plan": {
+"answer": "Temporary concrete barrier is a row of precast sections linked end to end to separate traffic from a work zone. It redirects vehicles, which cones and drums cannot do.",
+"drawn": "Three long thin rectangles in a line, joined by small black connectors, with narrow lines along each to show the sloped faces.",
+"use": "Show start and end points, total length and whether sections are pinned to the pavement. The first section needs a flare or crash cushion. Allow space for sideways movement, and check that drainage slots line up with low points.",
+"aka": ["K-rail", "Jersey barrier", "TCB", "precast concrete barrier"],
+"similar": [["guardrail-plan", "Guardrail is a single line with separate posts on one side."], ["concrete-median-barrier-section", "The section view shows the barrier's sloped profile."]]
+},
+"concrete-median-barrier-section": {
+"answer": "This is a concrete barrier cut across, showing the sloped profile that guides a tire up and back toward the road. It separates opposing traffic where there is little space.",
+"drawn": "Speckled concrete shape with a wide base, short vertical toes, slopes that change angle partway up and a narrow flat top. It stands on a thick ground line.",
+"use": "Dimension height from finished pavement, because later overlays reduce it. Show reinforcing, foundation and joints. Name the profile, since several shapes look alike at small scale. Note light pole or sign mounts where the top must be widened.",
+"aka": ["Jersey barrier section", "median barrier", "F-shape barrier", "safety shape barrier"],
+"similar": [["temporary-concrete-barrier-plan", "The plan view shows movable sections joined in a row."], ["site-logistics/concrete-barrier-section", "The logistics version is for jobsite perimeter and truck control."]]
+},
+"roundabout": {
+"answer": "A roundabout is a circular intersection where entering drivers yield and traffic keeps moving around a center island. There are no signals or stop signs in the usual design.",
+"drawn": "Four road legs meet a ring. Inside are an open center circle and a dashed circle around it, with black arrows running counterclockwise and open wedge-shaped islands on each leg.",
+"use": "Use it on concept and traffic plans. The arrows suit driving on the right, so mirror them for left-hand traffic. Check truck turning paths, the mountable apron around the island, and crosswalks set back from the circle.",
+"aka": ["modern roundabout"],
+"similar": [["yield-line", "The row of triangles is the marking placed at each entry to a roundabout."]]
+},
+"centerline-with-stationing": {
+"answer": "This is a road centerline marked with stations, a running distance used to locate everything along a project. On US plans, 10+00 means 1,000 feet from the start point.",
+"drawn": "Dash-dot horizontal line with tall ticks labeled 10+00 and 11+00 and shorter ticks between them.",
+"use": "Read locations as a station plus an offset left or right, facing up-station. Check whether the project uses more than one alignment, since each has its own numbers. Look for station equations where an alignment was revised and distances jump.",
+"aka": ["baseline stationing", "station line", "alignment stationing", "CL stationing"],
+"similar": [["direction-of-traffic-arrow", "The traffic arrow shows how cars travel, which may be opposite to increasing stations."]]
+},
+"direction-of-traffic-arrow": {
+"answer": "An open arrow on a plan shows which way traffic moves in that lane or roadway. It is a note for the reader and is not painted on the road.",
+"drawn": "Long outlined arrow pointing right, empty inside, with a rectangular shaft and a wide head.",
+"use": "Place one in every lane or roadway on traffic control and staging plans. Reviewers need it to check tapers, attenuators and sign facing. Update it for each phase, because lanes that switch direction are easily left with the old arrow.",
+"aka": ["traffic flow arrow", "travel direction arrow"],
+"similar": [["through-lane-arrow", "The solid arrow is a real pavement marking to be installed."], ["one-way-sign", "ONE WAY is a sign with words that drivers see."]]
+},
+"roadway-light-pole-double-arm": {
+"answer": "A double arm roadway light pole carries two lights on opposite sides of one pole. It is normally set in a median to light both directions of a divided road.",
+"drawn": "Circle with a center dot and a line to each side. Each arm ends in a small lamp shape with a curved outer end.",
+"use": "Turn the arms square to the road. Give mounting height, arm length and circuit, and check the foundation against median drainage and barrier width. Count one pole and two luminaires, a split that is easy to get wrong in takeoffs.",
+"aka": ["twin arm street light", "median light pole", "double mast arm luminaire"],
+"similar": [["traffic-signal-mast-arm-plan", "A signal mast arm extends to one side and holds signal heads."], ["electrical-power-lighting/site-light-pole-twin-head", "The site lighting version is for parking lots and grounds."]]
+}
+}

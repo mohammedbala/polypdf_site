@@ -4,13 +4,13 @@ import { ResourceLayout } from './GrowthPages';
 import NotFound from './NotFound';
 import SampleLink from './SampleLink';
 import library from '../lib/toolsets.json';
-import { SYMBOLS_ELEMENT_ID, initialSymbols, loadSymbols, searchPacks } from '../lib/toolsetSymbols';
+import { SYMBOLS_ELEMENT_ID, initialSymbols, loadSymbols, searchPacks, symbolPath } from '../lib/toolsetSymbols';
 import './ToolsetLibrary.css';
 
 const number = (value) => value.toLocaleString('en-US');
 const size = (bytes) => (bytes >= 1e6 ? `${(bytes / 1e6).toFixed(1)} MB` : `${Math.max(1, Math.round(bytes / 1e3))} KB`);
 const groups = [['trade', 'Construction trades'], ['engineering', 'Engineering disciplines']];
-const ToolsetDownload = ({ file, bytes, feature, children }) => (
+export const ToolsetDownload = ({ file, bytes, feature, children }) => (
   <SampleLink className="toolset-download" href={file} source="toolset_library" feature={feature}>
     <span>{children}</span> <small>{size(bytes)}</small>
   </SampleLink>
@@ -26,7 +26,7 @@ function Instructions({ toolsetCount = 1 }) {
     </ol>
     <p>You need PolyPDF {library.minimumAppVersion} or newer. Placing symbols from a toolset requires <Link to="/buy/?source=toolset_library">PolyPDF Pro</Link>. Each placed symbol is a group of ordinary markups, so you can recolor it, resize it, or ungroup it and edit one line.</p>
     <h2>Use the SVG files elsewhere</h2>
-    <p>The ZIP also holds every symbol as a black SVG with a transparent background. You can open those files in other software that reads SVG. They do not need PolyPDF.</p>
+    <p>The ZIP also holds every symbol as a black SVG with a transparent background. You can open those files in other software that reads SVG. They do not need PolyPDF. For one symbol as DXF, PDF, EPS, EMF, PNG or another format, open its own page from a pack page or the library search.</p>
     <h2>Check the symbols before you issue a drawing</h2>
     <p>Symbols vary by standard, region, and office. These are original drawings of common conventions. No licensed professional or standards body has reviewed or endorsed them, and they are not drawn to scale. Compare each one with your project standards and include a legend.</p>
   </section>;
@@ -40,7 +40,10 @@ function PackCard({ pack, matches }) {
     </Link>
     <p className="toolset-count">{number(pack.count)} symbols</p>
     {matches.length > 0
-      ? <p>Includes {matches.slice(0, 4).join('; ')}{matches.length > 4 ? `; and ${matches.length - 4} more` : ''}</p>
+      ? <ul className="toolset-matches">
+        {matches.slice(0, 5).map(([name, slug]) => <li key={slug}><a href={symbolPath(pack.slug, slug)}>{name}</a></li>)}
+        {matches.length > 5 && <li><Link to={`/toolsets/${pack.slug}/`}>{matches.length - 5} more in this pack</Link></li>}
+      </ul>
       : <p>{pack.summary}.</p>}
   </li>;
 }
@@ -102,7 +105,8 @@ function Pack({ pack }) {
     return () => { current = false; };
   }, [pack.slug, symbols]);
   const sectioned = pack.sheets.length > 1;
-  const names = (title) => symbols?.find(([category]) => category === title)?.[1] || [];
+  const list = (items) => <ul className="toolset-names">{items.map(([name, slug]) => <li key={slug}><a href={symbolPath(pack.slug, slug)}>{name}</a></li>)}</ul>;
+  const inSheet = (title) => symbols?.find(([category]) => category === title)?.[1] || [];
   return <ResourceLayout eyebrow={<Link to="/toolsets/">Toolset library</Link>} title={`${pack.title} symbols`}
     intro={`${pack.summary}. ${number(pack.count)} symbols${sectioned ? ` in ${pack.toolsetCount} toolsets` : ''}, as a PolyPDF toolset and SVG files.`}>
     <div className="toolset-downloads">
@@ -117,11 +121,9 @@ function Pack({ pack }) {
       <img src={sheet.preview.file} width={sheet.preview.width} height={sheet.preview.height} loading={index ? 'lazy' : undefined}
         alt={`Preview of all ${sheet.count} ${sheet.title} symbols. The names are listed below.`} />
       {symbols && <details>
-        <summary>{sectioned ? `Symbol names in ${sheet.title}` : 'Symbol names'}</summary>
-        {sectioned ? <ul className="toolset-names">{names(sheet.title).map((name) => <li key={name}>{name}</li>)}</ul>
-          : symbols.map(([category, list]) => <React.Fragment key={category}>
-            <h3>{category}</h3><ul className="toolset-names">{list.map((name) => <li key={name}>{name}</li>)}</ul>
-          </React.Fragment>)}
+        <summary>{sectioned ? `Download one symbol from ${sheet.title}` : 'Download one symbol'}</summary>
+        {sectioned ? list(inSheet(sheet.title))
+          : symbols.map(([category, items]) => <React.Fragment key={category}><h3>{category}</h3>{list(items)}</React.Fragment>)}
       </details>}
       {failed && !symbols && <p>The list of symbol names could not load. The preview above shows every symbol with its name.</p>}
     </section>)}

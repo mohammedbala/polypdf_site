@@ -148,3 +148,4 @@ User-agent: MJ12bot
 Disallow: /
 
 Sitemap: https://www.polypdf.com/sitemap.xml
+Sitemap: https://www.polypdf.com/sitemap-symbols.xml

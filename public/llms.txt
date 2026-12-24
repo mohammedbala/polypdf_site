@@ -79,7 +79,7 @@ Publisher tests of the public Mac 1.6.27 build 99 app on synthetic drawings, wit
 
 ## Toolset library
 
-- [PolyPDF toolset library](https://www.polypdf.com/toolsets/): 3,394 symbols in 56 free packs for construction trades and engineering disciplines, as importable PolyPDF toolsets and SVG files. Placing toolset symbols in the app requires Pro. The drawings have not been reviewed by a licensed professional or a standards body.
+- [PolyPDF toolset library](https://www.polypdf.com/toolsets/): 3,394 symbols in 56 free packs for construction trades and engineering disciplines, as importable PolyPDF toolsets and SVG files. Every symbol also has its own page that says what it means, how it is drawn and how it is used, with SVG, DXF, PDF, EPS, EMF, PNG, JPG, WebP and TIFF downloads, listed in https://www.polypdf.com/sitemap-symbols.xml. Placing toolset symbols in the app requires Pro. The drawings have not been reviewed by a licensed professional or a standards body.
 - [Plumbing & Piping](https://www.polypdf.com/toolsets/plumbing-piping/): 67 symbols. Fixtures, valves, fittings, drains and piping riser symbols.
 - [HVAC & Ductwork](https://www.polypdf.com/toolsets/hvac-ductwork/): 64 symbols. Air devices, dampers, ductwork, equipment and hydronic symbols.
 - [Electrical Power & Lighting Plans](https://www.polypdf.com/toolsets/electrical-power-lighting/): 66 symbols. Receptacles, switches, luminaires, panels and equipment for power and lighting plans.

@@ -13,7 +13,9 @@ const supplemental = fs.readdirSync(build, { recursive: true })
   .filter(file => file.endsWith('.html'))
   .map(file => '/' + file.split(path.sep).join('/'))
   .filter(route => !registeredFiles.has(route));
-const routes = [...registered, ...supplemental];
+// NAV_SHARD=1/4 checks the first of four equal parts, so parts can run side by side.
+const [shard, shards] = (process.env.NAV_SHARD || '1/1').split('/').map(Number);
+const routes = [...registered, ...supplemental].filter((_, index) => index % shards === shard - 1);
 const origin = 'https://www.polypdf.com';
 const documents = new Map();
 const targetIds = new Map();
@@ -66,9 +68,9 @@ function idsFor(file) {
     for (const cached of documents.values()) cached.defaultView.close();
     documents.clear();
   }
-  const report = { scope: 'All English and localized internal links and section targets; static accessibility on every English route and supplemental HTML guide, excluding color contrast.', pages: routes.length, checkedLinks, checkedFragments, accessibilityPages, issues };
+  const report = { scope: 'All English and localized internal links and section targets; static accessibility on every English route and supplemental HTML guide, excluding color contrast.', shard: `${shard}/${shards}`, pages: routes.length, checkedLinks, checkedFragments, accessibilityPages, issues };
   fs.mkdirSync(path.resolve('.tmp/sitewide-validation'), { recursive: true });
-  fs.writeFileSync(path.resolve('.tmp/sitewide-validation/navigation.json'), JSON.stringify(report, null, 2) + '\n');
+  fs.writeFileSync(path.resolve(`.tmp/sitewide-validation/navigation${shards > 1 ? `-${shard}` : ''}.json`), JSON.stringify(report, null, 2) + '\n');
   console.log(JSON.stringify(report, null, 2));
   for (const document of documents.values()) document.defaultView.close();
   if (issues.length) process.exitCode = 1;

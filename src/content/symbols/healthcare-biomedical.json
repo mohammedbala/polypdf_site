@@ -1,0 +1,282 @@
+{
+"medical-gas-outlet-oxygen": {
+"answer": "This symbol marks a medical oxygen outlet, a wall or ceiling connection where staff plug in equipment that delivers oxygen to a patient. The connector is specific to oxygen, which helps prevent a hookup to the wrong gas.",
+"drawn": "A circle containing O with a small 2, hung by a short stem from a thick horizontal line.",
+"use": "Set the thick line on the wall or headwall face. Count outlets per bed and compare with the equipment plan and the medical gas riser. Piping has to be oxygen-clean and verified by qualified people before patient use.",
+"aka": ["O2 outlet", "Oxygen station outlet"],
+"similar": [["medical-gas-outlet-medical-air", "Medical air is marked MA and is clean compressed air, not concentrated oxygen."], ["medical-gas-outlet-nitrous-oxide", "N2O also has an O in it but is an anesthetic gas."]]
+},
+"medical-gas-outlet-medical-air": {
+"answer": "MA in a circle marks a medical air outlet, which supplies clean, dry compressed air for breathing uses such as ventilators and nebulizers. It is separate from air used to run tools or controls.",
+"drawn": "A circle lettered MA on a short stem below a thick horizontal wall line.",
+"use": "Locate it with the oxygen and vacuum connections at the bed. On the piping plan trace it to the medical air source, and never connect it to shop or instrument air. Some offices letter this gas differently, so check the legend.",
+"aka": ["Med air outlet", "Medical compressed air"],
+"similar": [["medical-gas-outlet-oxygen", "Oxygen is marked O2 and has its own connector type."], ["medical-gas-outlet-nitrogen", "N2 is used to drive surgical tools and is not breathing air."]]
+},
+"medical-gas-inlet-vacuum": {
+"answer": "VAC marks a medical vacuum inlet, where suction is connected to remove fluids from a patient. It is called an inlet because flow goes into the wall, opposite to the gas outlets beside it.",
+"drawn": "A circle with the letters VAC hanging on a short stem from a thick horizontal bar.",
+"use": "Count these separately from pressure gases, as larger piping serves them. Leave wall space next to each for a regulator and collection canister, a detail that often conflicts with receptacles or shelving on the headwall.",
+"aka": ["Med vac", "Medical suction", "MV inlet"],
+"similar": [["medical-gas-inlet-wagd", "WAGD removes waste anesthetic gas and is not for suctioning fluids."], ["medical-gas-outlet-medical-air", "Medical air flows out of the wall under pressure."]]
+},
+"medical-gas-outlet-nitrous-oxide": {
+"answer": "N2O in a circle marks a nitrous oxide outlet, which feeds an anesthetic gas to the anesthesia machine or dental sedation unit. It appears mostly in operating and procedure rooms.",
+"drawn": "A circle containing N2O with a small lowered 2, on a stem beneath a thick horizontal line.",
+"use": "Check that rooms with this outlet also have waste gas removal and suitable ventilation. Read the letters closely against N2 when counting. Many facilities have cut back piped nitrous oxide, so confirm the need with the owner.",
+"aka": ["N2O outlet", "Laughing gas outlet"],
+"similar": [["medical-gas-outlet-nitrogen", "N2 without the O is nitrogen for powering tools and has no anesthetic effect."], ["medical-gas-inlet-wagd", "The WAGD inlet carries used anesthetic gas away."]]
+},
+"medical-gas-outlet-nitrogen": {
+"answer": "N2 marks a nitrogen outlet, used in operating rooms to power pneumatic surgical tools. It is a driving gas and is not given to patients to breathe.",
+"drawn": "A circle containing the letter N with a small lowered 2, attached by a stem to a thick bar.",
+"use": "Look for a pressure control panel nearby, since tools need higher and adjustable pressure. Some hospitals use instrument air instead. Verify which one before pricing, because the outlets, piping and source are different.",
+"aka": ["N2 outlet", "Surgical tool gas"],
+"similar": [["medical-gas-outlet-nitrous-oxide", "N2O is an anesthetic gas, and the extra O is easily missed on a small print."], ["medical-gas-outlet-carbon-dioxide", "CO2 is commonly used to inflate the body cavity in keyhole surgery."]]
+},
+"medical-gas-outlet-carbon-dioxide": {
+"answer": "CO2 in this circle marks a medical carbon dioxide outlet. The gas is commonly used to expand the abdomen during laparoscopic surgery so the surgeon can see and work.",
+"drawn": "A circle containing CO2 with a small lowered 2, on a short stem under a thick horizontal wall bar.",
+"use": "Expect it in operating and procedure rooms, not at ordinary beds. Trace it to its own manifold or cylinders. Ask whether the surgical boom carries the outlet, as the ceiling connection then belongs on the reflected ceiling plan.",
+"aka": ["CO2 outlet", "Insufflation gas outlet"],
+"similar": [["medical-gas-outlet-oxygen", "O2 has no C in the lettering and supports breathing."], ["medical-gas-outlet-nitrogen", "N2 powers tools and is not used for insufflation here."]]
+},
+"medical-gas-inlet-wagd": {
+"answer": "WAGD stands for waste anesthetic gas disposal, an inlet that draws off excess anesthetic gas so staff do not breathe it. It connects to the scavenging hose of the anesthesia machine.",
+"drawn": "A circle with the letters WAGD hanging by a stem from a thick horizontal line.",
+"use": "Show it wherever inhaled anesthetics are given, close to the machine's position. Check how it is served, either by its own producer or by the vacuum system, and where the gas leaves the building.",
+"aka": ["Waste anesthetic gas disposal", "Scavenging inlet", "EVAC inlet"],
+"similar": [["medical-gas-inlet-vacuum", "VAC is patient suction and has a different connector."], ["medical-gas-outlet-nitrous-oxide", "Nitrous oxide is supplied out of the wall, while WAGD takes used gas in."]]
+},
+"zone-valve-box": {
+"answer": "A zone valve box holds the shutoff valves for medical gas piping that serves one area. In a fire or line failure, staff can turn off that zone without cutting the whole building.",
+"drawn": "A wide rectangle containing three bowtie valve shapes in a row, with ZVB lettered below.",
+"use": "Place it where it is visible and reachable from outside the rooms it serves, never behind a door swing or cart parking. Label the gases and rooms controlled. Closing a valve affects patients, so work on it needs clinical approval.",
+"aka": ["ZVB", "Medical gas shutoff box"],
+"similar": [["medical-gas-area-alarm-panel", "The alarm panel watches pressure and sounds a warning but cannot stop the flow."], ["surveying/water-valve", "A single bowtie on a site plan is a water shutoff."]]
+},
+"medical-gas-area-alarm-panel": {
+"answer": "An area alarm panel monitors medical gas pressure and vacuum for one part of a hospital and alerts the staff there when a reading goes wrong. It is meant to give staff time to act before patients are affected.",
+"drawn": "A rectangle with four small display windows above four round indicators, and the words AREA ALARM below.",
+"use": "Put it where staff are normally present, such as the nurse station. Coordinate sensor location relative to the zone valves, power and wiring. The number of gases displayed should match the outlets in the area.",
+"aka": ["Med gas alarm", "Area alarm"],
+"similar": [["zone-valve-box", "A zone valve box is the manual shutoff, drawn with bowtie valves and ZVB."]]
+},
+"medical-gas-cylinder-manifold-plan": {
+"answer": "A cylinder manifold connects banks of medical gas cylinders to a control unit that supplies the building. Two banks allow one to be in use while the other waits in reserve.",
+"drawn": "A header with a box marked M in the middle and three cylinders on each side, drawn as circles with center dots on drop lines behind a thin restraint line.",
+"use": "Show it in a dedicated room with doors, ventilation and delivery access. State the gas, bank size and changeover type. Allow space for moving carts, and show chains or racks that keep each cylinder from falling.",
+"aka": ["Gas manifold", "Cylinder bank"],
+"similar": [["zone-valve-box", "The zone valve box controls one area downstream and stores no gas."]]
+},
+"hospital-bed-plan": {
+"answer": "This plan symbol shows a hospital bed from above, with its headboard and side rails. It is used to test room size, clearances and the reach to outlets on the headwall.",
+"drawn": "A long rounded rectangle with a pillow, a solid black headboard across the top and two black rails on each side.",
+"use": "Set the headboard toward the headwall, then check space on both sides and at the foot for staff, lifts and equipment. Test that the bed can pass the door and turn. Real beds extend longer than the mattress.",
+"aka": ["Patient bed", "Inpatient bed"],
+"similar": [["stretcher-plan", "A stretcher is narrower, has one thin rail on each side and no headboard."], ["exam-table-plan", "An exam table has a pull-out foot step and no rails."]]
+},
+"patient-headwall-elevation": {
+"answer": "A patient headwall is the panel behind a bed that gathers gas outlets, power, nurse call and lighting. The elevation shows where each item sits so the trades install them at the right position.",
+"drawn": "A wide panel with a light strip across the top, three round outlets, a small device and three receptacles, with a bed end centered below.",
+"use": "Dimension each device from the floor and bed centerline. Identify every gas by letters, since the circles here are blank. Check that vacuum canisters, monitors and the raised bed do not cover receptacles or the call station.",
+"aka": ["Headwall unit", "Bed head unit", "Medical headwall"],
+"similar": [["ceiling-service-boom-plan", "A boom brings the same services from the ceiling on moving arms."]]
+},
+"stretcher-plan": {
+"answer": "A stretcher is a narrow wheeled bed used to move or briefly treat patients. This top view shows the space it takes in an emergency bay, recovery area or corridor.",
+"drawn": "A narrow rounded rectangle with a pillow at the top and one thin straight rail along the middle of each long side.",
+"use": "Use it to count bays and to check turning at doors and elevators. Leave room for staff at the head and both sides. Draw parked stretchers too, or they will end up stored in the corridor.",
+"aka": ["Gurney", "Transport cart", "Trolley"],
+"similar": [["hospital-bed-plan", "The bed is wider, with a black headboard and two rails on each side."], ["operating-table-plan", "The operating table is drawn in separate head, arm and leg sections and is used for surgery, not transport."]]
+},
+"ceiling-service-boom-plan": {
+"answer": "A ceiling service boom is a jointed arm that brings power, data and medical gases to the patient from overhead. It keeps hoses and cords off the floor and can swing out of the way.",
+"drawn": "A circular ceiling mount with a black center, an arm to a round joint and a second arm to a box with four outlets.",
+"use": "Draw the full reach of both arms, not just one position. Coordinate the structural mount with lights, diffusers and sprinklers. Compare its sweep with surgical lights so that the two do not collide.",
+"aka": ["Equipment boom", "Ceiling pendant", "Surgical boom"],
+"similar": [["surgical-light-dual-head", "The light has two round heads filled with small lamps."], ["patient-headwall-elevation", "A headwall is fixed on the wall behind the bed."]]
+},
+"cubicle-curtain-track": {
+"answer": "A cubicle curtain track is a ceiling rail carrying the curtain that screens a patient bed. The dashed loop shows the curtain's path when it is closed.",
+"drawn": "A thick wall line with a dash-dot U-shaped track around a bed outline.",
+"use": "Draw it on the reflected ceiling plan and check for conflicts with lights, lifts and sprinklers. Curtains can block spray, so mesh tops or spacing may be needed. Measure the track length including the curves.",
+"aka": ["Privacy curtain track", "Hospital curtain rail"],
+"similar": [["patient-lift-ceiling-track", "The lift track is a solid double rail with a box marked LIFT and carries a person's weight."], ["mri-five-gauss-line", "The five gauss line is a closed dash-dot oval marked 5 G."]]
+},
+"patient-lift-ceiling-track": {
+"answer": "This symbol shows a ceiling rail with a motorized lift that moves a patient between bed, chair and bathroom. It helps protect staff from back injuries and patients from falls.",
+"drawn": "A double line with end stops, a box marked LIFT in the middle and an arrow pointing each way below.",
+"use": "Run the track over the bed and out to every transfer point. The ceiling structure has to be designed for the load. Watch where it crosses curtain tracks and door heads, and show the charging location.",
+"aka": ["Ceiling lift", "Overhead patient hoist"],
+"similar": [["cubicle-curtain-track", "A curtain rail is a light dash-dot line around the bed and supports only fabric."]]
+},
+"infant-warmer-plan": {
+"answer": "An infant warmer is an open bed with an overhead radiant heater that keeps a newborn warm while staff work. It is found in delivery rooms and newborn care areas.",
+"drawn": "A rounded rectangle with a mattress inside, a solid black box at the top and an arm reaching to a dashed oval above the bed.",
+"use": "Keep it away from drafts, supply diffusers and doors. Provide oxygen, air, suction and power within reach, and floor space on three sides. The dashed oval is the heater overhead, not an item on the mattress.",
+"aka": ["Radiant warmer", "Baby warmer", "Neonatal resuscitation bed"],
+"similar": [["hospital-bed-plan", "An adult bed is much longer and has side rails."]]
+},
+"iv-pole-plan": {
+"answer": "An IV pole is a rolling stand that holds fluid bags and pumps. The plan view shows its five-legged base, which takes up more floor than the thin pole suggests.",
+"drawn": "Five legs radiating from a solid black center, each ending in a small open circle for a caster.",
+"use": "Place it beside beds, chairs and operating tables when checking clearance. It is loose equipment, so confirm who supplies it. Provide a nearby receptacle for pumps and a storage spot out of the corridor.",
+"aka": ["Infusion stand", "Drip stand"],
+"similar": [["surgical-light-dual-head", "The surgical light has two large heads and hangs from the ceiling."]]
+},
+"negative-pressure-isolation-room-tag": {
+"answer": "This tag identifies an airborne infection isolation room, kept at lower pressure than the spaces around it. Air flows into the room, which helps keep airborne germs from escaping to the corridor.",
+"drawn": "A rectangle split in two, AII on the left, a circled minus sign and two arrows pointing left on the right.",
+"use": "Tag the room on life safety and mechanical plans. Match it with exhaust, self-closing doors, sealed ceilings and a pressure monitor. Never confuse it with a protective room, where pressure is positive.",
+"aka": ["AII room", "AIIR", "Negative pressure room"],
+"similar": [["biohazard-waste-location", "The biohazard triangle marks where contaminated waste is kept, not a pressure relationship."]]
+},
+"exam-table-plan": {
+"answer": "An exam table is the padded table in a clinic room where a patient sits or lies for examination. The plan checks that staff can reach the patient and that there is room for a transfer.",
+"drawn": "A tall rectangle with a pillow at the top, two lines along the lower body and a small step rectangle at the foot.",
+"use": "Angle or offset it so the provider's working side is clear, and keep the foot from facing the open door. Where a height-adjustable table is used, provide a power outlet and floor space beside it.",
+"aka": ["Examination table", "Exam couch"],
+"similar": [["stretcher-plan", "A stretcher rolls and has a rail on each side."], ["operating-table-plan", "The operating table has separate arm boards and jointed sections."]]
+},
+"dental-chair-with-delivery-unit": {
+"answer": "This plan shows a dental chair with its delivery unit, the tray of handpieces and controls, and a cuspidor or small round fixture. It represents the whole treatment station, not only the seat.",
+"drawn": "A patient-shaped reclining chair with armrests, a slotted instrument tray on a bent arm at the left and a round fixture on an arm at the right.",
+"use": "Position it with room at the head for dentist and assistant. Locate the floor utility box for air, water, suction, drain and power from the manufacturer's template before the slab is poured. Note left or right handed setup.",
+"aka": ["Dental operatory chair", "Dental unit"],
+"similar": [["exam-table-plan", "An exam table is a plain rectangle with a step and needs no plumbing."]]
+},
+"operating-table-plan": {
+"answer": "The operating table is the surgical table at the center of an operating room. This plan shows its head, body, leg and arm sections, which move separately to position the patient.",
+"drawn": "A padded body in sections: a small head piece, a torso, two outstretched arm boards and a longer leg section with side rails.",
+"use": "Use it as the reference point for lights, booms, air supply and equipment. Test the table in more than one direction, since surgeons may turn it. Mark floor power if the base needs it.",
+"aka": ["OR table", "Surgical table"],
+"similar": [["stretcher-plan", "A stretcher is one plain piece without arm boards."], ["exam-table-plan", "Clinic tables have a foot step and no arm sections."]]
+},
+"surgical-light-dual-head": {
+"answer": "This symbol shows a ceiling-mounted surgical light with two adjustable heads. Two heads let staff aim light from different angles so that hands and heads cast less shadow.",
+"drawn": "Two large circles, each filled with seven small lamp circles, on arms that meet at a black center point.",
+"use": "Place the black point at the ceiling mount near the operating table. Show the arm sweep and structural support plate. Keep the heads from blocking the clean air supply and from hitting booms or monitors.",
+"aka": ["OR light", "Operating room light", "Surgical luminaire"],
+"similar": [["ceiling-service-boom-plan", "A boom ends in a square box of outlets instead of lamps."], ["iv-pole-plan", "The IV pole has five short legs with casters and stands on the floor."]]
+},
+"anesthesia-machine-plan": {
+"answer": "An anesthesia machine mixes and delivers anesthetic gases and oxygen to the patient during surgery. On the plan it reserves space near the head of the operating table.",
+"drawn": "A boxy cabinet with three round dials, a smaller block on top, a lower drawer line and two curved hoses leaving the right side.",
+"use": "Place it where hoses reach the patient without crossing a staff path. Provide oxygen, medical air, vacuum and WAGD connections within hose length, plus power. Add nitrous oxide only if the facility pipes it.",
+"aka": ["Anesthesia workstation", "Anaesthetic machine"],
+"similar": [["infant-warmer-plan", "The warmer is a small bed with a heater overhead, not a gas delivery machine."]]
+},
+"scrub-sink-two-station": {
+"answer": "A two-station scrub sink is a deep sink where two surgical staff can wash hands and arms at the same time. It is placed just outside the operating room.",
+"drawn": "A wide basin with rounded front corners against a wall line, a short divider in the middle, and a faucet and drain on each side.",
+"use": "Show it close to the OR door but where splashing does not wet the traffic path. Call out hands-free controls, water temperature control and wall support. Count it as two faucets, with drains as shown by the product.",
+"aka": ["Surgical scrub sink", "Double scrub station"],
+"similar": [["lab-bench-with-sink-and-turrets", "The lab bench has one small sink in a long counter with gas or air turrets."]]
+},
+"sharps-container": {
+"answer": "This symbol locates a puncture-resistant container for used needles, blades and other sharps. Having one close to where sharps are used reduces injuries from carrying them around.",
+"drawn": "A tapered bin with a wide lid and handle, a down arrow and the word SHARPS across it.",
+"use": "Show one at each point of care, at a height where the opening can be seen but children cannot reach it. Note bracket type. Leave clearance above for dropping items in and swapping the container.",
+"aka": ["Needle disposal box", "Sharps bin"],
+"similar": [["biohazard-waste-location", "The BIO triangle covers red bag and other infectious waste, not needles specifically."]]
+},
+"mri-scanner-plan": {
+"answer": "This plan shows an MRI scanner with its patient table. The machine uses a very strong magnet that is always on in most systems, so metal objects and some implants are dangerous near it.",
+"drawn": "A wide rounded gantry marked MRI, split into three by vertical lines, with a dashed bore and a long narrow table extending down.",
+"use": "Lay out the room from the manufacturer's site drawings, including shielding, vent pipe, delivery route and controlled zones. Show the five gauss line with it, and keep steel, elevators and vehicles at the distances given.",
+"aka": ["Magnetic resonance imaging", "MR scanner"],
+"similar": [["ct-scanner-plan", "CT has a thinner gantry marked CT and uses X-rays, so it needs radiation shielding and not magnetic zoning."], ["mri-five-gauss-line", "The dashed oval shows the field boundary around the magnet."]]
+},
+"ct-scanner-plan": {
+"answer": "This is a CT scanner in plan, a ring-shaped X-ray machine that takes cross-section images as the table slides through. The room needs radiation shielding designed by a qualified expert.",
+"drawn": "A shallow pill-shaped gantry lettered CT, with a short dashed opening through it and a long table below.",
+"use": "Allow for table travel through the bore and a view of the patient from the control room. Check floor loading, cooling and power against the supplier's data. Show which walls carry shielding.",
+"aka": ["CAT scanner", "Computed tomography scanner"],
+"similar": [["mri-scanner-plan", "The MRI gantry is much deeper, marked MRI, and involves a strong magnetic field."], ["x-ray-table-with-ceiling-tube", "A general X-ray table has a tube on ceiling rails and no ring."]]
+},
+"x-ray-table-with-ceiling-tube": {
+"answer": "This plan shows a general X-ray room setup: a patient table with a tube that hangs from ceiling rails and moves over it. The crossed box is the tube, and the lines beyond the table are its rails.",
+"drawn": "A long horizontal table with a dash-dot centerline, two vertical rail lines crossing it and a small crossed box with a black center.",
+"use": "Extend the rails to their full travel and coordinate the ceiling support. Mark the beam directions so the shielding designer can treat those walls. Pair it with a wall stand where chest images are taken.",
+"aka": ["Radiography table", "Overhead tube crane", "Rad room table"],
+"similar": [["wall-bucky-stand-plan", "The wall stand holds the image detector upright for standing patients."], ["mobile-c-arm-plan", "A C-arm is a wheeled unit with source and detector on one curved arm."]]
+},
+"wall-bucky-stand-plan": {
+"answer": "A wall bucky is an upright holder for the X-ray detector and grid, used for images of standing patients such as chest X-rays. The plan shows it projecting from the wall.",
+"drawn": "A hatched wall with a black bracket holding a flat rectangular panel, and a dashed line in front of the panel.",
+"use": "Line it up with the ceiling tube's travel and give the source distance. The wall behind it is hit by the direct beam, so point it out to the shielding designer. Leave standing room and a wheelchair approach.",
+"aka": ["Upright bucky", "Chest stand", "Wall stand"],
+"similar": [["x-ray-table-with-ceiling-tube", "The table arrangement is for patients lying down."], ["lead-shielded-wall", "A hatched wall with a heavy dashed line and Pb shows lead in the wall itself."]]
+},
+"mobile-c-arm-plan": {
+"answer": "A mobile C-arm is a wheeled X-ray unit that gives live images during surgery and procedures. Its curved arm holds the X-ray source on one side of the patient and the detector on the other.",
+"drawn": "A wheeled base with four black casters at left, a horizontal arm with a black block and a circle with a plus sign at the right end.",
+"use": "Test its position at the operating table and its parking spot. Seen from above, the C shape looks like a straight bar. Allow for the separate monitor cart, power, and radiation protection for staff.",
+"aka": ["C-arm", "Mobile fluoroscopy unit", "Image intensifier"],
+"similar": [["x-ray-table-with-ceiling-tube", "That setup is fixed to the ceiling and stays in one room."]]
+},
+"lead-shielded-wall": {
+"answer": "This wall symbol shows a partition with lead shielding to limit radiation passing to the next room. Pb is the chemical symbol for lead.",
+"drawn": "A hatched wall strip with a thick black dashed line along its lower side and the letters Pb beneath.",
+"use": "State the lead thickness and the height it reaches, taken from the shielding report. Draw the dashed line on the side where lead is installed. Boxes, pipes and door frames in the wall need backing so there is no gap.",
+"aka": ["Pb lined wall", "Leaded drywall", "Radiation shielding wall"],
+"similar": [["mri-five-gauss-line", "The five gauss line deals with a magnetic field, which lead does not block."], ["wall-bucky-stand-plan", "The bucky stand has a panel bracketed off the wall, with a thin dashed line in front."]]
+},
+"mri-five-gauss-line": {
+"answer": "The five gauss line marks where the magnetic field around an MRI drops to 5 gauss. It has long been used as a warning boundary for people with pacemakers and other sensitive devices.",
+"drawn": "A dash-dot oval around a small divided square for the magnet, with 5 G lettered on the line at the bottom.",
+"use": "Plot it from the manufacturer's field map, in plan and in section, since it passes through walls, floors and roofs. Show access control wherever it reaches occupied space. Newer documents may use another limit, so confirm with the MR safety officer.",
+"aka": ["5 gauss line", "MRI fringe field boundary", "0.5 mT line"],
+"similar": [["mri-scanner-plan", "The scanner plan shows the machine and table, not the field."], ["cubicle-curtain-track", "The curtain track is an open U-shaped dash-dot line around a bed."]]
+},
+"biological-safety-cabinet-plan": {
+"answer": "A biological safety cabinet, or BSC, is an enclosed workspace with filtered airflow that protects staff and the room from biological agents. Most types also protect the sample. It is not a substitute for a chemical fume hood.",
+"drawn": "A double-line rectangle with BSC in the inner panel and a dashed line near the front edge.",
+"use": "Keep it away from doors, diffusers and busy aisles, because drafts upset the air curtain. State class and type, and whether it recirculates or connects to exhaust. Leave access above for filter testing.",
+"aka": ["BSC", "Biosafety cabinet", "Tissue culture hood"],
+"similar": [["laboratory-fume-hood-plan", "A fume hood has a circled X for the exhaust collar and protects against chemical vapors, without filtering the work area."]]
+},
+"laboratory-fume-hood-plan": {
+"answer": "A laboratory fume hood is a ventilated enclosure that pulls chemical vapors away from the user and sends them out through an exhaust system. The circled X marks the duct connection on top.",
+"drawn": "A rectangle with an inner work area, angled front corners, a dashed line near the back and a circle containing an X.",
+"use": "Place it away from exits, cross traffic and supply air. Note width, face opening and services such as gas, water and vacuum. Tie each hood to its fan on the mechanical plan, as added hoods change the room's air balance.",
+"aka": ["Chemical hood", "Fume cupboard"],
+"similar": [["biological-safety-cabinet-plan", "A BSC is lettered BSC and filters its air for work with biological material."]]
+},
+"steam-sterilizer-plan": {
+"answer": "A steam sterilizer uses pressurized steam to kill microorganisms on instruments and supplies. The plan shows its chamber and the door that staff load it through.",
+"drawn": "A square cabinet with a rounded chamber containing three wavy steam lines, and a black door with a handle at the bottom.",
+"use": "Point the door to the loading side, and use a pass-through unit where dirty and clean rooms must stay apart. Provide steam, water, drain and exhaust, plus service space. Allow for cart parking in front.",
+"aka": ["Autoclave", "Instrument sterilizer"],
+"similar": [["benchtop-centrifuge-plan", "A centrifuge spins samples and has a round rotor under its lid."]]
+},
+"benchtop-centrifuge-plan": {
+"answer": "A benchtop centrifuge spins tubes at high speed to separate samples, such as blood into cells and plasma. The plan shows its footprint on the lab counter.",
+"drawn": "A rounded square with a large circle holding six tube slots around a black hub, and a control strip with a display and knob below.",
+"use": "Set it on a rigid, level bench away from balances and microscopes, which pick up vibration. Leave space above for the lid to open and at the back for airflow. Note the power needed, as larger models may want their own circuit.",
+"aka": ["Lab centrifuge", "Tabletop centrifuge"],
+"similar": [["steam-sterilizer-plan", "The sterilizer is floor equipment with wavy steam lines and a door."]]
+},
+"emergency-shower-and-eyewash": {
+"answer": "This symbol locates a combined emergency shower and eyewash, used to flush chemicals from the skin and eyes at once. It has to be reachable quickly, with nothing stored in the way.",
+"drawn": "A large circle with crossed lines and a black center for the shower, linked to an oval below with two ringed eyewash nozzles.",
+"use": "Mark a clear path from each hazard and keep electrical devices out of the spray. Coordinate tempered water, floor drainage and any flow alarm. Record the unit number for routine testing.",
+"aka": ["Safety shower and eyewash", "Drench shower and eyewash", "Combination shower and eyewash"],
+"similar": [["scrub-sink-two-station", "A scrub sink is for washing hands before surgery and has a wide basin."]]
+},
+"lab-bench-with-sink-and-turrets": {
+"answer": "This plan shows a lab bench with a sink and three service turrets, the small bench fittings that supply gas, air, vacuum or water. The turrets are not labeled by service here.",
+"drawn": "A long counter with a line for the backsplash, three small circles on stems at the left and a sink with faucet and drain at right.",
+"use": "Letter each turret with its service and match it to the plumbing plan. Check the reach from bench edge and the location of shutoffs. Dimension the turrets early, since holes in epoxy tops are cut at the shop.",
+"aka": ["Laboratory casework", "Wet bench", "Lab counter"],
+"similar": [["scrub-sink-two-station", "The scrub sink is one wide two-faucet basin with no counter or turrets."]]
+},
+"biohazard-waste-location": {
+"answer": "This symbol marks where biohazard waste is collected or stored. It warns that materials there may carry infectious agents and need separate handling from ordinary trash.",
+"drawn": "A large outlined triangle, point up, with a solid biohazard emblem inside and the letters BIO below.",
+"use": "Show soiled utility rooms, collection bins and the holding area used before pickup. Plan a removal route that avoids food and clean supply paths. Check hand washing, ventilation and lockable storage at each point.",
+"aka": ["Red bag waste", "Regulated medical waste", "Infectious waste"],
+"similar": [["sharps-container", "A sharps container is a rigid bin only for needles and blades."], ["negative-pressure-isolation-room-tag", "The AII tag identifies a room by its air pressure."]]
+}
+}

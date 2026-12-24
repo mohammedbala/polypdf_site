@@ -390,7 +390,7 @@ const buildLlmsText = () => {
     '',
     '## Toolset library',
     '',
-    `${markdownLink('PolyPDF toolset library', '/toolsets')}: ${toolsetLibrary.symbolCount.toLocaleString('en-US')} symbols in ${toolsetLibrary.packCount} free packs for construction trades and engineering disciplines, as importable PolyPDF toolsets and SVG files. Placing toolset symbols in the app requires Pro. The drawings have not been reviewed by a licensed professional or a standards body.`,
+    `${markdownLink('PolyPDF toolset library', '/toolsets')}: ${toolsetLibrary.symbolCount.toLocaleString('en-US')} symbols in ${toolsetLibrary.packCount} free packs for construction trades and engineering disciplines, as importable PolyPDF toolsets and SVG files. Every symbol also has its own page that says what it means, how it is drawn and how it is used, with SVG, DXF, PDF, EPS, EMF, PNG, JPG, WebP and TIFF downloads, listed in https://www.polypdf.com/sitemap-symbols.xml. Placing toolset symbols in the app requires Pro. The drawings have not been reviewed by a licensed professional or a standards body.`,
     ...toolsetLibrary.packs.map((pack) => `${markdownLink(pack.title, `/toolsets/${pack.slug}`)}: ${pack.count} symbols. ${pack.summary}.`),
     '',
     '## Free browser PDF tools',

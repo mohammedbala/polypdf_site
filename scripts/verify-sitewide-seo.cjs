@@ -8,10 +8,13 @@ const { JSDOM } = require('jsdom');
 const build = path.resolve(process.env.BUILD_PATH || 'build');
 const origin = 'https://www.polypdf.com';
 const metadata = require('../src/lib/route-metadata.json');
-const xml = new JSDOM(fs.readFileSync(path.join(build, 'sitemap.xml'), 'utf8'), {contentType: 'text/xml'});
-const urls = [...xml.window.document.querySelectorAll('url > loc')].map(n => n.textContent);
+const urls = ['sitemap.xml', 'sitemap-symbols.xml'].flatMap(file => {
+  const xml = new JSDOM(fs.readFileSync(path.join(build, file), 'utf8'), {contentType: 'text/xml'});
+  const found = [...xml.window.document.querySelectorAll('url > loc')].map(n => n.textContent);
+  xml.window.close();
+  return found;
+});
 assert.equal(new Set(urls).size, urls.length, 'Sitemap URLs are unique');
-xml.window.close();
 const pages = new Map();
 const fileFor = url => {
   const pathname = decodeURIComponent(new URL(url).pathname);

@@ -1,0 +1,401 @@
+{
+"upright-sprinkler": {
+"answer": "An upright sprinkler is a head installed on top of its pipe so water sprays up against a deflector and falls in an umbrella pattern. It is common in warehouses, garages and other rooms without a finished ceiling.",
+"drawn": "A plain open circle with a heavy outline and nothing inside.",
+"use": "Place it at each head on the sprinkler plan, on the branch line it serves. Check deflector distance below the deck and clearance from joists, ducts and lights. Count uprights separately from pendents because the two heads are not interchangeable.",
+"aka": ["Upright head", "SSU", "Upright fire sprinkler"],
+"similar": [["pendent-sprinkler", "The pendent head is a filled circle and hangs below the pipe, while the upright is an open circle and stands above it."], ["upright-sprinkler-on-sprig", "A second ring inside the circle means the upright is raised on a short vertical pipe called a sprig."]]
+},
+"pendent-sprinkler": {
+"answer": "Pendent sprinkler heads hang down from the pipe and spray water downward and outward off a flat deflector. A filled circle on the plan marks one, usually in a room with a finished ceiling.",
+"drawn": "A solid black circle with no letters or lines around it.",
+"use": "Show one at every head and align it with the reflected ceiling plan, since heads compete with lights and diffusers for tile centers. The legend should list finish, temperature rating and K-factor. Check soffits and bulkheads that would block the spray.",
+"aka": ["Pendant sprinkler", "Pendent head", "SSP"],
+"similar": [["upright-sprinkler", "An upright head is the same circle left open, and it sits on top of the pipe."], ["pendent-sprinkler-on-drop-nipple", "A small dot inside an open ring shows a pendent fed by a drop, not one set directly on the branch line."]]
+},
+"upright-sprinkler-on-sprig": {
+"answer": "This symbol is an upright sprinkler raised above the branch line on a short vertical pipe, called a sprig. The sprig lifts the head closer to the deck while the main pipe stays lower.",
+"drawn": "Two concentric open circles, a smaller ring centered inside a larger one.",
+"use": "Use it where joists, beams or pipe elevations force the head above the line. Note sprig size and length so they reach the hydraulic calculation and the fabrication list. Long sprigs may need restraint against earthquake movement.",
+"aka": ["Sprig-up sprinkler", "Upright on sprig-up"],
+"similar": [["upright-sprinkler", "A single ring means the upright head sits directly on the branch line fitting."], ["pendent-sprinkler-on-drop-nipple", "The drop version has a solid center dot and feeds a head below the pipe, not above it."]]
+},
+"pendent-sprinkler-on-drop-nipple": {
+"answer": "A pendent sprinkler on drop nipple is a downward head fed by a vertical pipe that drops from the branch line. The drop brings the head from the pipe above the ceiling to the ceiling surface.",
+"drawn": "An open ring with a small solid black dot at its center.",
+"use": "Use it on plans where pipe runs in the ceiling space above a finished ceiling. Note drop size, and whether it is rigid pipe, an armover or a flexible hose. Confirm the ceiling height before cutting drops, because late ceiling changes cause much of the rework.",
+"aka": ["Drop sprinkler", "Pendent on drop"],
+"similar": [["pendent-sprinkler", "A fully solid circle is a pendent with no separate drop indicated."], ["upright-sprinkler-on-sprig", "The sprig symbol has an open inner ring and rises to an upright head."]]
+},
+"horizontal-sidewall-sprinkler": {
+"answer": "A horizontal sidewall sprinkler comes out of a wall near the ceiling and throws water across the room. It protects hotel rooms, corridors and similar spaces where pipe cannot run overhead.",
+"drawn": "An open triangle, not filled, with its flat side at the top and one point facing down.",
+"use": "Place the flat side on the wall and point the triangle in the direction of the spray. Note throw and width from the head's listing. Check for beams, light fixtures, curtains and door swings in front of it, since the spray leaves close to the ceiling.",
+"aka": ["HSW", "Sidewall head", "Horizontal sidewall"],
+"similar": [["vertical-sidewall-sprinkler", "The vertical type is a circle with a solid triangle beside it, and its body stands or hangs vertically near the wall."], ["dry-horizontal-sidewall-sprinkler", "A letter D beside the open triangle marks the dry type used through walls into cold spaces."]]
+},
+"vertical-sidewall-sprinkler": {
+"answer": "Vertical sidewall sprinklers are mounted near a wall with the head's axis vertical, and their deflector pushes most of the water away from that wall. They suit exposed pipe run along a wall.",
+"drawn": "An open circle overlapped on its right side by a solid black triangle that points left into the circle.",
+"use": "Rotate the symbol to suit the wall and keep its direction consistent with your legend. Note whether the head is listed upright, pendent or both. Check the deflector orientation on site, because a head turned toward the wall wets the wrong area.",
+"aka": ["VSW", "Vertical sidewall head"],
+"similar": [["horizontal-sidewall-sprinkler", "The horizontal type is a lone open triangle and its head projects straight out of the wall."]]
+},
+"pendent-sprinkler-extended-coverage": {
+"answer": "This is an extended coverage pendent sprinkler, a downward head listed to protect a larger area than a standard one. Fewer heads are needed, but each one demands more water and pressure.",
+"drawn": "A solid black circle with four short diagonal lines sticking out at the corners.",
+"use": "Label the coverage area used for each head, because the flow depends on it. Keep the ceiling flat and unobstructed within the listing limits. Do not swap a standard head into this position, since the spacing would leave dry gaps.",
+"aka": ["EC pendent", "Extended coverage sprinkler"],
+"similar": [["pendent-sprinkler", "A standard pendent is the same solid circle with no diagonal ticks, and heads sit closer together."], ["upright-sprinkler-on-sprig-extended-coverage", "The upright version has the same four ticks around two open rings."]]
+},
+"upright-sprinkler-on-sprig-extended-coverage": {
+"answer": "Four diagonal ticks around a double ring mean an extended coverage upright sprinkler mounted on a sprig. It combines wider head spacing with a head raised above the branch line.",
+"drawn": "Two concentric open circles with four short diagonal lines radiating from the outer one.",
+"use": "Record the spacing, minimum flow and sprig length together, since all three feed the hydraulic calculation. Use it on open structure where the listing allows the joist or beam arrangement. Check that ducts installed later do not sit inside the wide spray pattern.",
+"aka": ["EC upright on sprig", "Extended coverage upright"],
+"similar": [["upright-sprinkler-on-sprig", "The standard version has the same two rings but no diagonal ticks."], ["pendent-sprinkler-extended-coverage", "The pendent version has a solid circle in the middle and sprays from below the pipe."]]
+},
+"dry-pendent-sprinkler": {
+"answer": "A dry pendent sprinkler has a sealed barrel that keeps water out until the head opens, so it can hang into a freezing space from pipe in a heated one. Walk-in coolers and loading canopies are typical locations.",
+"drawn": "A thick black ring with a small open center and the letter D to its right.",
+"use": "Note the exact barrel length, because dry heads are ordered to size and cannot be cut in the field. Show the seal where the barrel passes through the ceiling or cooler panel. Allow lead time and list spares separately on the schedule.",
+"aka": ["Dry barrel sprinkler", "Dry pendant sprinkler", "Dry pendent head"],
+"similar": [["dry-horizontal-sidewall-sprinkler", "The dry sidewall is an open triangle with a D and passes through a wall, not a ceiling."], ["dry-pipe-riser", "A dry pipe riser controls a whole system filled with air, while a dry pendent is one head that can serve a wet system."]]
+},
+"dry-horizontal-sidewall-sprinkler": {
+"answer": "The dry horizontal sidewall sprinkler protects a cold area through a wall, with its supply pipe staying in the heated space behind. Balconies, porches and freezers are common uses.",
+"drawn": "An open triangle pointing left with the letter D on its right side.",
+"use": "Point the triangle away from the warm wall and into the protected space. Give the barrel length and wall thickness, and detail the seal so cold air does not reach the fitting. Measure after insulation is set, because extra layers change the length needed.",
+"aka": ["Dry sidewall", "Dry HSW"],
+"similar": [["horizontal-sidewall-sprinkler", "Without the letter D, the triangle is an ordinary sidewall with water right at the head."], ["dry-pendent-sprinkler", "The dry pendent is a thick ring with a D and drops through a ceiling."]]
+},
+"pendent-sprinkler-with-guard": {
+"answer": "A solid circle with the letter G is a pendent sprinkler fitted with a wire guard. The guard protects the head from balls, forklifts, ladders and moving stock.",
+"drawn": "A solid black circle with a capital G beside it on the right.",
+"use": "Use it in gyms, storage aisles, stair undersides and mechanical rooms where heads hang low. Specify a guard made for that exact head model, since a mismatched one can upset the spray. Count guards as their own line in the takeoff.",
+"aka": ["Sprinkler head guard", "Caged sprinkler head"],
+"similar": [["pendent-sprinkler", "The same circle without the G has no guard."], ["dry-pendent-sprinkler", "The dry pendent has a D and a hollow center, and the letter refers to the barrel, not to a cage."]]
+},
+"concealed-space-sprinkler": {
+"answer": "This symbol marks a sprinkler inside a concealed space, such as an attic or the cavity between a ceiling and floor above. It is not visible from the room below, so the plan is often the only place it is noticed.",
+"drawn": "An open circle with four solid black points around it at top, bottom, left and right.",
+"use": "Draw it on the plan for the hidden level or key it apart from the room heads so the two layers are not confused. Check insulation depth, access and freezing risk. Confirm the combustible construction that led to it still applies after design changes.",
+"aka": ["Interstitial sprinkler", "Concealed area sprinkler"],
+"similar": [["upright-sprinkler", "A plain open circle with no points is an upright head in the occupied or exposed area."], ["pendent-sprinkler-extended-coverage", "Extended coverage uses thin diagonal ticks on a solid circle, not black points on an open one."]]
+},
+"open-upright-sprinkler": {
+"answer": "An open upright sprinkler is an upright head with no heat-sensitive element, so its orifice is always open. All open heads on a deluge system discharge together when the valve trips.",
+"drawn": "An outlined diamond standing on one point, with a heavy border and nothing inside.",
+"use": "Use it on deluge system plans and confirm that the feeding valve is a deluge valve. A normal closed head put here by mistake would not flow with the others. Allow drainage for full system discharge, which is far larger than one or two fused heads.",
+"aka": ["Deluge head, upright", "Open sprinkler"],
+"similar": [["open-pendent-sprinkler", "The pendent version is the same diamond filled solid black, and its head hangs below the pipe."], ["upright-sprinkler", "A closed upright head is a circle and opens only when heat releases its element."]]
+},
+"open-pendent-sprinkler": {
+"answer": "A filled diamond on a sprinkler plan is an open pendent sprinkler, a hanging head without a bulb or fusible link. It is used on deluge systems that must wet a whole area at once.",
+"drawn": "A solid black diamond standing on one point, with no letters.",
+"use": "Show it with the detection that trips the deluge valve, because these heads cannot sense a fire themselves. Size the supply for every head on the valve. Dust caps or plugs may be used in dirty spaces, so note them for maintenance crews.",
+"aka": ["Deluge head, pendent", "Open pendent head"],
+"similar": [["open-upright-sprinkler", "The unfilled diamond is the open head mounted upright above the pipe."], ["pendent-sprinkler", "A solid circle is a normal closed pendent that opens one head at a time."]]
+},
+"water-spray-nozzle": {
+"answer": "Water spray nozzles direct water in a set pattern onto specific equipment, such as transformers, tanks and conveyors. They cool or control fire on that surface instead of covering a floor area.",
+"drawn": "An open triangle pointing up, joined by a short stem to a horizontal pipe line.",
+"use": "Label nozzle type, spray angle and aim point for each one. Check distance from energized parts and from the protected surface. Include drains or containment for the runoff, particularly where it will carry oil.",
+"aka": ["Spray nozzle", "Fixed water spray nozzle", "Directional spray nozzle"],
+"similar": [["horizontal-sidewall-sprinkler", "The sidewall triangle has no stem or pipe line and points down on the sheet."], ["kitchen-hood-suppression-nozzle", "The hood nozzle is a solid black tip above dashed spray lines and discharges a kitchen agent."]]
+},
+"branch-line-with-pendent-sprinklers": {
+"answer": "This symbol shows a sprinkler branch line, the small pipe that feeds the heads directly, with three pendent sprinklers on it. The text gives pipe size and the distance between heads.",
+"drawn": "A horizontal line through three solid circles, with example sizes 1-1/4\" and 1\" above it and 10'-0\" spacing below each section.",
+"use": "Replace the example text with the real size and center-to-center spacing on every segment. Pipe usually gets smaller toward the last head, so check the flow direction. The fabricator cuts from these numbers, and a dimension measured to the wrong point spoils the piece.",
+"aka": ["Sprinkler branch line", "Range pipe"],
+"similar": [["pendent-sprinkler", "A single solid circle is one head, while this symbol adds the pipe, sizes and spacing."], ["riser-nipple", "The riser nipple shows the vertical piece that joins a main to a branch line."]]
+},
+"riser-nipple": {
+"answer": "A riser nipple is the short vertical pipe that connects a cross main up to a branch line. On the plan it sits where the two lines cross, showing that they join and are not just passing.",
+"drawn": "An open circle at the crossing of a horizontal line and a heavier vertical line, with the vertical one passing through the circle.",
+"use": "Mark one wherever a branch leaves the main at a different height. Note its size and length for fabrication. Compare both pipe elevations, and look for places where lines cross without connecting so they are not read as joints.",
+"aka": ["RN", "Riser nipple connection"],
+"similar": [["riser", "A riser is a circle with an X and carries supply between floors, while the nipple is a short link between main and branch."], ["pipe-hanger", "The hanger is a small slanted tick on the pipe and carries weight, not water."]]
+},
+"pipe-hanger": {
+"answer": "A slanted tick across a sprinkler pipe marks a pipe hanger, the support that carries the pipe's weight from the structure. Hangers hold vertical load only and do little against earthquake sway.",
+"drawn": "A horizontal pipe line crossed by a short slanted stroke, with a small dot where they meet.",
+"use": "Place it at the actual support point and note the hanger type if several are used. Check that each one lands on structure able to carry a water-filled pipe. Look near the end of every branch line, where a missing hanger is easy to overlook.",
+"aka": ["Hanger symbol", "Sprinkler pipe support"],
+"similar": [["lateral-sway-brace", "The lateral brace is a perpendicular leg lettered L and resists side movement, not gravity."]]
+},
+"lateral-sway-brace": {
+"answer": "Lateral sway brace marks a rigid brace that stops a sprinkler main from swinging side to side in an earthquake. The brace runs at right angles to the pipe and is fixed to the building structure.",
+"drawn": "A thick horizontal pipe with a leg dropping from it to a dot and short plate line, lettered L.",
+"use": "Show it square to the pipe and note brace type, length, angle and fastener. Check the zone of pipe it supports, and confirm that the structure, not a ceiling or duct hanger, takes the load. A lateral brace does not stop movement along the pipe.",
+"aka": ["Transverse brace", "Lateral seismic brace"],
+"similar": [["longitudinal-sway-brace", "The longitudinal brace runs beside the pipe, is lettered LG, and stops movement along its length."], ["four-way-sway-brace", "The four-way brace is a circle with four arms and holds a pipe in both horizontal directions."]]
+},
+"longitudinal-sway-brace": {
+"answer": "A longitudinal sway brace keeps a sprinkler main from shifting along its own length during an earthquake. It lies in line with the pipe, unlike a lateral brace that is set across it.",
+"drawn": "A thick pipe line with a thinner offset line running parallel just below it, ending at a dot and short tick, lettered LG.",
+"use": "Place it on mains between the lateral braces and label the assigned length of pipe. Check that the clamp type is rated for load along the pipe, since some clamps only work sideways. Follow changes of direction, where a brace may serve two runs.",
+"aka": ["Longitudinal seismic brace", "LG brace"],
+"similar": [["lateral-sway-brace", "The lateral brace points away from the pipe at a right angle and is lettered L."], ["four-way-sway-brace", "Four arms around a circle show restraint in both directions at one point, normally on vertical pipe."]]
+},
+"four-way-sway-brace": {
+"answer": "Four-way sway bracing restrains a sprinkler pipe in both horizontal directions at a single point. It is normally placed near the top of a riser, where the vertical pipe would otherwise whip.",
+"drawn": "An open circle for the pipe with four short arms at right angles, each ending in a solid black dot.",
+"use": "Show it at the riser and refer to the brace detail, since two or more brace members make up the assembly. Confirm structure is available on both axes. Coordinate with the flexible couplings, which allow movement where the brace does not hold.",
+"aka": ["4-way brace", "Riser brace"],
+"similar": [["lateral-sway-brace", "The lateral brace is a single leg lettered L that acts in one direction."], ["clean-agent-nozzle-360-degree", "The nozzle has eight arrows pointing outward for discharge, not four arms with dots."]]
+},
+"inspector-s-test-connection": {
+"answer": "The inspector's test connection is a valve and small outlet that flows about as much water as one open sprinkler. Opening it proves that the waterflow alarm works.",
+"drawn": "A bow tie valve lettered ITC on a horizontal pipe that turns down into a small tapered drain cup.",
+"use": "Show the location, the valve height and where the water discharges. The outlet needs somewhere safe to drain, which is often missing on interior layouts. Label the valve and keep it reachable without a tall ladder, because it is used at regular tests.",
+"aka": ["ITC", "Inspector's test valve", "Inspector's test and drain"],
+"similar": [["auxiliary-drain-drum-drip", "The drum drip has two valves with a chamber between them and removes trapped water from a dry system."], ["fire-pump-test-header-wall-mounted", "The pump test header has several hose valves on a wall and proves pump output, not an alarm switch."]]
+},
+"auxiliary-drain-drum-drip": {
+"answer": "An auxiliary drain, or drum drip, collects water at a low point of a dry or preaction sprinkler system. Two valves let staff drain the chamber without losing air pressure and tripping the system.",
+"drawn": "A vertical pipe with a bow tie valve, a rounded chamber, and a second bow tie valve below it.",
+"use": "Mark one at each trapped low point and number them so the maintenance list matches the drawing. Post the total on a sign at the riser. Drain them before freezing weather, because a missed drip is a common cause of burst pipe.",
+"aka": ["Drum drip", "Low point drain"],
+"similar": [["inspector-s-test-connection", "The test connection has one valve lettered ITC on a horizontal line that ends at a drain cup."]]
+},
+"hydraulic-node-tag": {
+"answer": "A numbered hexagon on a sprinkler plan is a hydraulic node tag. It names a point in the pipe network so a reviewer can match the drawing to the same number in the hydraulic calculations.",
+"drawn": "A six-sided outline with flat top and bottom edges and the example number 12 inside.",
+"use": "Place a tag at flowing heads, pipe size changes, tees and the supply, and use each number once. Compare the drawing and calculation printout node by node for elevation and pipe length. Reissue the tags when the layout is revised.",
+"aka": ["Node number", "Hydraulic reference point", "Node point"],
+"similar": [["hydraulic-design-area", "The design area is a large dashed rectangle around the flowing heads, while a node is a single numbered point."]]
+},
+"hydraulic-design-area": {
+"answer": "The hydraulic design area outlines the group of sprinklers assumed to open at the same time in the calculations. It is usually the most demanding part of the system, and the water supply must satisfy it.",
+"drawn": "A dashed rectangle with three centered lines of example text: DESIGN AREA 1, 0.10 GPM / SF and 1,500 SF.",
+"use": "Draw it around the actual heads counted and state density, area, hazard class and hose allowance. If a system has several hazards, number each area. Recheck it when storage height or use changes, because the original density may no longer fit.",
+"aka": ["Remote area", "Design area", "Area of operation"],
+"similar": [["hydraulic-node-tag", "Node tags are small numbered hexagons at points inside this area."]]
+},
+"riser": {
+"answer": "A riser symbol shows a vertical sprinkler supply pipe seen from above. The plain circle with an X does not say which system type it feeds, so a note or a more specific riser symbol is needed.",
+"drawn": "An open circle containing a thin X from edge to edge.",
+"use": "Show it at the same grid location on every floor it passes through. Tag it with a riser number, pipe size and the levels served. Check the shaft size with room for couplings and insulation, and see that sleeves are set before the slab is poured.",
+"aka": ["Sprinkler riser", "Fire riser", "Vertical supply pipe"],
+"similar": [["wet-pipe-riser", "Filling the top and bottom quarters of the crossed circle marks a wet pipe system."], ["dry-pipe-riser", "A solid triangle around the crossed circle marks a dry pipe system."]]
+},
+"wet-pipe-riser": {
+"answer": "Wet pipe riser marks the supply point of a sprinkler system whose pipes stay full of water. When heat opens a head, water flows at once, which makes this the simplest and most common system type.",
+"drawn": "A circle divided by an X, with the top and bottom quarters filled black and the side quarters open.",
+"use": "Place it in the riser room and list system number, area served, valve size and design data. Every part of the pipe must stay above freezing, so look closely at vestibules, attics and docks. Allow wall space for the drain, gauges and flow switch.",
+"aka": ["Wet system riser", "Wet pipe sprinkler riser"],
+"similar": [["dry-pipe-riser", "The dry riser puts the crossed circle in a solid triangle and holds air in the pipes until a head opens."], ["preaction-riser", "The preaction riser uses a solid diamond and normally waits for a detection signal before water enters the pipe."]]
+},
+"dry-pipe-riser": {
+"answer": "A dry pipe riser feeds a sprinkler system filled with air or nitrogen under pressure. When a head opens, the pressure drops, the dry pipe valve trips and water follows, which protects areas that freeze.",
+"drawn": "A solid black triangle, point up, with a white circle containing an X in its middle.",
+"use": "Locate the valve in a heated room and show the air compressor, its power and the low point drains. All pipe on the system must pitch to drain. Note system volume, because it affects how long water takes to reach the farthest head.",
+"aka": ["Dry system riser", "Dry pipe valve", "DPV"],
+"similar": [["preaction-riser", "The preaction symbol is a solid diamond, and that valve opens on detection, not only on lost air pressure."], ["wet-pipe-riser", "The wet riser has no triangle and its pipes hold water at all times."]]
+},
+"preaction-riser": {
+"answer": "Preaction riser is the symbol for a sprinkler system that normally keeps water out of the pipes until a separate detection system signals a fire. It protects data rooms, archives and other spaces where accidental discharge would be costly.",
+"drawn": "A tall solid black diamond with a white circle containing an X at its center.",
+"use": "State the interlock type, because some systems also need a head to open before water enters, and others let water in on either event. Show the releasing panel, detectors and manual release on the related sheets. Coordinate power and supervision with the fire alarm contractor early, since both trades share this valve.",
+"aka": ["Pre-action riser", "Preaction valve", "Preaction system"],
+"similar": [["dry-pipe-riser", "The dry pipe symbol uses a triangle, and its valve trips on air loss with no detection system."], ["wet-pipe-riser", "Two filled quarters in a circle mark a wet system, which flows as soon as a head opens."]]
+},
+"fire-department-connection-siamese": {
+"answer": "A fire department connection, often called a siamese, is a two-inlet fitting where firefighters pump water into the building's sprinkler or standpipe system. A fire engine uses it to add water and pressure to the system.",
+"drawn": "A Y shape with an open circle at the end of each arm, on a short stem and flat base line.",
+"use": "Show it on the exterior wall facing the approach and label which system and area it serves. Note inlet size and thread. Keep planting, parking and gas meters clear of it, and check the distance to the nearest hydrant with the fire department.",
+"aka": ["FDC", "Siamese connection", "Fire department inlet"],
+"similar": [["fire-department-connection-freestanding", "The freestanding type has a third, larger circle at the bottom for a pedestal instead of a wall line."], ["standpipe-with-hose-valve", "Firefighters take water from a standpipe hose valve, while they push water into this connection."]]
+},
+"fire-department-connection-freestanding": {
+"answer": "This symbol locates a freestanding fire department connection, a pedestal in the yard with two inlets for pumping into the building's fire protection system. It is used where a wall unit would be hard to reach or too close to the building.",
+"drawn": "A large open circle with two arms rising to smaller open circles, forming a V.",
+"use": "Place it on the site utility and fire protection plans with the underground pipe back to the building. Protect it from vehicles, and keep it visible above snow and shrubs. Add the check valve and drain, which are commonly left off the site drawing.",
+"aka": ["Yard FDC", "Pedestal FDC", "Remote FDC"],
+"similar": [["fire-department-connection-siamese", "The siamese symbol sits on a flat base line for a wall, with no large circle below."], ["private-fire-hydrant", "A hydrant supplies water out to hoses and is one circle on a pipe line, without the two arms."]]
+},
+"private-fire-hydrant": {
+"answer": "An open circle on a pipe line marks a private fire hydrant, one fed by the owner's own fire main. The owner, not the water utility, is normally responsible for testing and repairing it.",
+"drawn": "An open circle with a short line on each side.",
+"use": "Show it on the site fire protection plan with its isolation valve and main size. Confirm hose reach to all sides of the building, access for the engine and a clear space around it. Mark it as private so nobody assumes the city maintains it.",
+"aka": ["Private hydrant", "Private yard fire hydrant"],
+"similar": [["public-fire-hydrant-two-outlets", "The public hydrant is a solid circle with three lines, while the private one is open."]]
+},
+"public-fire-hydrant-two-outlets": {
+"answer": "Solid black with two outlet ticks, this is a public fire hydrant with two hose outlets on the street main. It has no large pumper outlet, which limits how an engine can connect.",
+"drawn": "A solid black circle with short lines at the top, bottom and right.",
+"use": "Plot surveyed positions on the site plan and label the flow test data and date nearest the project. Record main size and hydrant elevation for the supply calculation. Verify outlet type in the field, since old utility maps are often wrong.",
+"aka": ["Municipal hydrant", "City hydrant", "FH"],
+"similar": [["public-fire-hydrant-with-pumper-connection", "The version with a solid triangle on the left also has a large pumper outlet."], ["private-fire-hydrant", "An open circle marks a hydrant on the owner's private main."]]
+},
+"public-fire-hydrant-with-pumper-connection": {
+"answer": "This is a public fire hydrant that has a large pumper outlet as well as two hose outlets. The big outlet lets an engine draw the main's flow through one short, large hose.",
+"drawn": "A solid black circle with lines at the top, bottom and right, and a solid triangle attached on the left side.",
+"use": "Turn the pumper side toward the street, since that is where the engine stops. Label size, thread and flow test result. Check the curb, parking and bollards in front of the large outlet. Record whether it is new, existing or relocated.",
+"aka": ["Pumper hydrant", "Steamer hydrant", "Three-way hydrant"],
+"similar": [["public-fire-hydrant-two-outlets", "Without the solid triangle, the hydrant has hose outlets only and no pumper connection."]]
+},
+"fire-pump-with-driver": {
+"answer": "Fire pump with driver shows the pump that raises water pressure for sprinklers and standpipes, joined to the motor or engine that turns it. It is needed when the street supply cannot meet the demand.",
+"drawn": "A solid black rounded rectangle joined by a short thick shaft to a solid black circle.",
+"use": "Label rated flow, pressure and driver type, electric or diesel. Show the controller, jockey pump, relief and test piping separately. Reserve space to service and remove the pump, and note power source or fuel tank, exhaust and room heat.",
+"aka": ["Fire pump", "Fire pump and motor", "Booster fire pump"],
+"similar": [["fire-pump-test-header-wall-mounted", "The test header is the outside row of hose valves used to test the pump, not the pump itself."]]
+},
+"fire-pump-test-header-wall-mounted": {
+"answer": "A fire pump test header is a manifold of hose valves on an outside wall, used to flow the pump at full output during tests. The hoses discharge to a safe area outdoors.",
+"drawn": "A double wall line with a half circle on it and three bow tie valves fanned out at left, top and right.",
+"use": "Show it near the pump room with a paved or stable discharge area. Match the number of outlets to the pump's rated flow. Slope or drain the pipe through the wall against freezing, and label it so the fire department does not mistake it for an inlet.",
+"aka": ["Pump test header", "Test manifold", "Hose valve header"],
+"similar": [["fire-department-connection-siamese", "The siamese is a two-arm inlet for pumping water in, while the test header lets water out through valves."], ["inspector-s-test-connection", "That connection is a single small valve lettered ITC that checks the flow alarm."]]
+},
+"os-and-y-gate-valve": {
+"answer": "OS&Y stands for outside screw and yoke, a gate valve whose threaded stem rises as it opens. Anyone can see from a distance whether water to the fire system is on or off.",
+"drawn": "A bow tie valve on a horizontal line, with a vertical stem through the center and a short crossbar near the top.",
+"use": "Use it on riser diagrams, backflow assemblies and pump piping. Label size and normal position, and leave room above for the stem at full height. Most control valves on fire systems are also supervised, so check whether the tamper switch version is the right symbol.",
+"aka": ["Outside screw and yoke valve", "Rising stem gate valve", "OSY valve"],
+"similar": [["os-and-y-gate-valve-with-tamper-switch", "A diamond lettered TS above the same valve means its position is electrically supervised."], ["post-indicator-valve", "The post indicator valve ends in a solid ball on the stem and controls a buried valve from above ground."]]
+},
+"os-and-y-gate-valve-with-tamper-switch": {
+"answer": "This symbol is an OS&Y gate valve with a tamper switch that reports to the fire alarm panel when the valve begins to close. A shut valve is a leading reason sprinklers fail, so its position is watched.",
+"drawn": "A bow tie valve with a stem and crossbar, topped by an outlined diamond lettered TS.",
+"use": "Match each one to a supervisory point on the fire alarm drawings, because the two trades often count differently. Note who wires it. Test that the signal appears within the first turns of the wheel and reads as supervisory, not as a fire alarm.",
+"aka": ["Supervised OS&Y valve", "Valve supervisory switch"],
+"similar": [["os-and-y-gate-valve", "The plain version has no TS diamond and sends no signal if someone closes it."], ["waterflow-switch", "The waterflow switch diamond is lettered FS and reports moving water, not a valve being closed."]]
+},
+"indicating-butterfly-valve": {
+"answer": "An indicating butterfly valve controls water to a fire system with a rotating disc and shows open or closed on a visible flag or pointer. It is shorter and lighter than a gate valve of the same size.",
+"drawn": "A bow tie valve on a line, with a stem rising from the center to a solid black square flag on its right side.",
+"use": "Use it at floor control assemblies and risers where space is tight. Check that the disc has room to swing inside adjoining fittings and backflow units. Many models have a built-in supervisory switch, so state that in the valve schedule and on the alarm plans.",
+"aka": ["BFV", "Supervised butterfly valve", "Butterfly control valve"],
+"similar": [["os-and-y-gate-valve", "The OS&Y symbol has a crossbar on the stem, and its position is read from the height of the stem."], ["post-indicator-valve", "The post indicator has a solid round ball on the stem, not a square flag."]]
+},
+"post-indicator-valve": {
+"answer": "A post indicator valve, or PIV, is a buried fire main valve operated from a post above ground. A window in the post reads open or shut, so responders can check the supply from outside.",
+"drawn": "A bow tie valve on a horizontal line, with a stem ending in a solid black ball.",
+"use": "Place it on the site utility plan where the fire service heads for the building. Keep it clear of collapse zones, planting and traffic, and add bollards if needed. Note bury depth so the post is ordered to the right length, and show its tamper switch.",
+"aka": ["PIV", "Post indicating valve"],
+"similar": [["os-and-y-gate-valve", "An OS&Y valve is exposed pipework with a crossbar on the stem, not a buried valve with a post."], ["indicating-butterfly-valve", "The butterfly valve carries a square flag and is normally mounted on exposed pipe."]]
+},
+"check-valve": {
+"answer": "A check valve lets water move one way only and closes if it tries to go back. Fire systems use it to keep a department connection, pump or second supply from draining into another.",
+"drawn": "An N shape on a horizontal pipe, made of two vertical bars and a diagonal, with a small arrow pointing right underneath.",
+"use": "Point the arrow in the real flow direction and check it on every branch of the riser diagram. Show one on the department connection line. Allow access to open the cover, and confirm the model can be installed vertically if the pipe rises.",
+"aka": ["Non-return valve", "One-way valve", "Swing check"],
+"similar": [["alarm-check-valve", "A circled A above the same shape marks an alarm check valve that also sounds an alarm on flow."], ["double-check-backflow-preventer", "The backflow preventer has two checks in a row between two shutoff valves."]]
+},
+"alarm-check-valve": {
+"answer": "An alarm check valve sits at the base of a wet sprinkler riser and sends water to an alarm line when flow lifts its clapper. It also stops system water from flowing back into the supply.",
+"drawn": "An N-shaped check valve on a pipe with a flow arrow below, and a stem rising to a circle lettered A.",
+"use": "Show it with its trim, main drain and gauges on the riser detail. Note whether it drives a water motor gong, a pressure switch or both. A retard chamber may be needed where pressure surges cause false alarms.",
+"aka": ["Alarm valve", "Wet alarm valve", "Wet pipe alarm check"],
+"similar": [["check-valve", "The plain check has no circled A and gives no signal when water moves."], ["waterflow-switch", "The flow switch is a diamond lettered FS on the pipe and signals electrically without acting as a check."]]
+},
+"double-check-backflow-preventer": {
+"answer": "Double check backflow preventer marks an assembly of two check valves between two shutoffs. It keeps stagnant sprinkler water from flowing back into the drinking water main.",
+"drawn": "Two N-shaped checks side by side with a bow tie valve and stem at each end, and a small arrow pointing right below.",
+"use": "Show it on the fire service entry with size, orientation and drain. Its pressure loss belongs in the hydraulic calculation, and a later retrofit can break an old design. Leave test cock access, and check the water utility's choice of device, since some hazards need a different type.",
+"aka": ["DCVA", "Double check valve assembly"],
+"similar": [["check-valve", "A single N shape is one check valve with no shutoffs or test arrangement."]]
+},
+"pressure-reducing-valve": {
+"answer": "This is a pressure reducing valve, which lowers high incoming pressure to a safe set level downstream. In tall buildings it protects sprinklers and hose valves on lower floors, where pressure is greatest.",
+"drawn": "A bow tie valve with an arrow pointing down into its center from a solid black half circle above, flat side up.",
+"use": "Label inlet pressure, outlet pressure and flow for each valve, because settings vary by floor. A swapped or wrongly set valve can starve a system. Show gauges on both sides and the drain or test riser that lets the valve be flowed.",
+"aka": ["PRV", "Pressure regulating valve", "Pressure control valve"],
+"similar": [["pressure-relief-valve", "The relief valve has a discharge pipe turning out at the bottom and opens to dump excess pressure."]]
+},
+"pressure-relief-valve": {
+"answer": "A pressure relief valve opens when pressure passes its set point and discharges water until the pressure falls. On fire systems it protects pipe from pump overpressure or water expanding with heat.",
+"drawn": "A bow tie valve with an arrow entering from above and a line leaving below that turns to the right.",
+"use": "Label the set pressure and valve size, and show where the discharge goes. Pipe it to a drain or outside so flow is visible and harmless. Do not draw a shutoff valve between the relief valve and what it protects.",
+"aka": ["Relief valve", "Overpressure relief valve"],
+"similar": [["pressure-reducing-valve", "The reducing valve has a solid half circle on top and passes water downstream at lower pressure without discharging it."]]
+},
+"waterflow-switch": {
+"answer": "A waterflow switch senses moving water in a sprinkler pipe and sends an alarm signal to the fire panel. One per floor or zone tells responders where a head has opened.",
+"drawn": "An outlined diamond lettered FS on a short stem from a horizontal pipe line.",
+"use": "Place it after the zone control valve and match it to an alarm point on the fire alarm riser. Note any time delay used to ride out pressure surges. Vane types suit wet pipe, while dry systems normally rely on a pressure switch.",
+"aka": ["Flow switch", "Water flow detector", "WF"],
+"similar": [["os-and-y-gate-valve-with-tamper-switch", "The TS diamond sits on a valve and reports that the valve is being shut, not that water is flowing."], ["pressure-gauge", "The gauge is a circle with a needle that someone reads by eye and sends no signal."]]
+},
+"pressure-gauge": {
+"answer": "Pressure gauge is a dial that shows water or air pressure at one point in the fire system. Reading gauges above and below a valve is the quickest check that a riser is healthy.",
+"drawn": "An open circle with a slanted arrow needle inside, on a stem from a horizontal pipe line.",
+"use": "Show gauges at risers, pump suction and discharge, and both sides of a pressure reducing valve. Note the range so the normal reading sits well within the dial. Include the small isolation valve that lets the gauge be replaced.",
+"aka": ["Gauge", "Pressure indicator", "PI"],
+"similar": [["waterflow-switch", "The flow switch is a diamond lettered FS and is wired to the alarm system."]]
+},
+"standpipe-with-hose-valve": {
+"answer": "This symbol shows a standpipe, a vertical fire main in the building, with a hose valve on it. Firefighters connect hose here instead of dragging it up from the street.",
+"drawn": "A circle lettered SP joined by a short line to a triangle with a vertical bar at its tip.",
+"use": "Show one at each stair landing or other outlet location and note valve size and any cap or pressure device. Check that the valve can turn and take hose with the stair door open. Tag the standpipe number consistently on each floor.",
+"aka": ["Fire hose valve", "FHV", "Class I standpipe outlet"],
+"similar": [["fire-hose-cabinet-recessed", "The hose cabinet is a box in the wall with a door swing and a hose inside."], ["riser", "A plain riser is a crossed circle with no SP letters and no hose outlet."]]
+},
+"fire-hose-cabinet-recessed": {
+"answer": "A fire hose cabinet, recessed, is a box set into the wall that holds a hose and its valve behind a door. The plan symbol shows both the wall opening and the space the door needs.",
+"drawn": "A box set into the wall line with a hose reel shape inside, a door standing open at left and a dashed quarter arc for its swing.",
+"use": "Check wall thickness and studs, since a deep cabinet can cut through a fire-rated wall or meet pipe behind. Keep the swing clear of doors and furniture. Note hose length, valve size and whether an extinguisher shares the cabinet.",
+"aka": ["FHC", "Hose cabinet", "Hose station"],
+"similar": [["fire-extinguisher-cabinet-recessed", "The extinguisher cabinet is a smaller box lettered FEC with a solid dot and no door swing drawn."], ["standpipe-with-hose-valve", "The standpipe symbol shows an exposed riser and valve without a cabinet or hose."]]
+},
+"fire-extinguisher-cabinet-recessed": {
+"answer": "Lettered FEC, this symbol is a recessed fire extinguisher cabinet built into the wall. It protects the unit and keeps it from projecting into a corridor.",
+"drawn": "A shallow box set below a broken wall line, holding a solid black dot, with the letters FEC underneath.",
+"use": "Coordinate the rough opening with framing, and call for a rated cabinet where the wall is fire rated. Note extinguisher type and size separately from the box. Count both items, because the cabinet and the extinguisher are often bought by different trades.",
+"aka": ["FEC", "Extinguisher cabinet"],
+"similar": [["fire-extinguisher-wall-bracket", "The bracket type is lettered FE and sits on the face of an unbroken wall."], ["fire-hose-cabinet-recessed", "The hose cabinet is larger, shows a reel inside and has a dashed door swing."]]
+},
+"fire-extinguisher-wall-bracket": {
+"answer": "A fire extinguisher on a wall bracket is a portable unit hung on the wall surface with no cabinet. It suits mechanical rooms, warehouses and back-of-house areas where appearance matters less.",
+"drawn": "A solid black circle held in a small bracket against a thick wall line, with the letters FE below.",
+"use": "Place it on the wall face along the normal exit path and note class, size and handle height. The unit projects from the wall, so check corridor widths. Look at the travel route to it, not the straight line distance through walls.",
+"aka": ["FE", "Wall mounted extinguisher", "Surface mounted extinguisher"],
+"similar": [["fire-extinguisher-cabinet-recessed", "The cabinet version sits inside a break in the wall and is lettered FEC."], ["site-logistics/fire-extinguisher-location", "The jobsite symbol is a picture of an extinguisher, while this one is a plan mark against a wall."]]
+},
+"clean-agent-nozzle-360-degree": {
+"answer": "This nozzle discharges a gaseous fire suppression agent in all directions, so it is placed out in the room, away from walls. Clean agents leave no residue on electronics or records.",
+"drawn": "A ring with a solid center dot and eight arrows pointing outward all around it.",
+"use": "Show it on the room layout with its pipe size and nozzle number from the flow calculation. Keep the discharge clear of lights, cable tray and ceiling tiles that could be blown loose. Note separate nozzles for the space under a raised floor.",
+"aka": ["360 nozzle", "Radial discharge nozzle", "Total flooding nozzle"],
+"similar": [["clean-agent-nozzle-180-degree", "The 180 degree nozzle is a half circle on a wall line with three arrows to one side."], ["pendent-sprinkler-on-drop-nipple", "The sprinkler has the same ring and dot but no arrows, and it discharges water."]]
+},
+"clean-agent-nozzle-180-degree": {
+"answer": "A half circle on a wall with arrows to one side is a 180 degree clean agent nozzle. It sits near a wall and sends the gas into the room, not back at the wall behind it.",
+"drawn": "A short wall line with a half circle below it and three arrows pointing down-left, down and down-right.",
+"use": "Rotate it so the arrows face the protected space. Check the distance to the wall and to the far corner against the nozzle listing. Doors and dampers must close on discharge, so confirm room leakage before accepting the nozzle layout.",
+"aka": ["180 nozzle", "Sidewall clean agent nozzle"],
+"similar": [["clean-agent-nozzle-360-degree", "The 360 degree nozzle is a full ring with arrows all around and is placed away from walls."], ["horizontal-sidewall-sprinkler", "The sidewall sprinkler is an open triangle and sprays water."]]
+},
+"clean-agent-cylinder": {
+"answer": "Clean agent cylinder marks the pressurized container that stores gaseous extinguishing agent. A release panel opens its valve, and the gas flows through pipe to nozzles in the protected room.",
+"drawn": "A tall tank with a rounded shoulder lettered CA, a valve bar at the neck and an outlet pipe turning to the right.",
+"use": "Show each cylinder with agent type, fill weight and wall restraint. Check floor load, service clearance and the temperature limits of the storage spot. Leave a route to remove cylinders for weighing or refill, and note any reserve bank.",
+"aka": ["Agent storage container", "Suppression cylinder", "Clean agent tank"],
+"similar": [["fire-extinguisher-wall-bracket", "An extinguisher is a small portable unit lettered FE, while this cylinder is fixed and piped to nozzles."]]
+},
+"kitchen-hood-suppression-nozzle": {
+"answer": "A kitchen hood suppression nozzle sprays wet chemical agent onto cooking equipment, into the hood plenum or up the duct. The agent smothers a grease fire and helps cool the fuel.",
+"drawn": "A horizontal pipe line with a stem down to a solid black tapered nozzle and three dashed spray lines fanning below.",
+"use": "Locate each nozzle over the exact appliance it protects and note its type and aim. Moving a fryer or range later can leave it uncovered, so tie nozzles to the equipment plan. Show the pull station, fuel shutoff and detection line too.",
+"aka": ["Hood nozzle", "Wet chemical nozzle", "Appliance nozzle"],
+"similar": [["water-spray-nozzle", "The water spray nozzle is an open triangle on top of a pipe and discharges water, not a cooking fire agent."]]
+},
+"manual-release-station": {
+"answer": "The manual release station lets a person discharge a special suppression system by hand, without waiting for detectors. It is separate from the ordinary fire alarm pull station and should be labeled that way.",
+"drawn": "A plain outlined square with the capital letters MR centered inside and nothing attached to it.",
+"use": "Place it at the exit from the protected room so people release the agent on their way out. Show it on both the suppression and fire alarm plans. Note the wording of the sign, and a cover if accidental operation is likely.",
+"aka": ["Manual release", "Agent release pull station", "MR"],
+"similar": [["abort-switch", "The abort switch is lettered AB with a push bar on top, and it delays discharge instead of starting it."]]
+},
+"abort-switch": {
+"answer": "An abort switch delays the discharge of a clean agent or preaction system while someone holds it. It buys time to check a false alarm, and releasing it normally lets the sequence continue.",
+"drawn": "An outlined square lettered AB with a short stem and flat push bar on top.",
+"use": "Locate it inside the protected room near the exit so the person holding it can see the space and leave quickly. Note how the timer responds when it is pressed and released, because panels differ. Keep it visibly apart from the manual release.",
+"aka": ["Abort station", "Hold switch", "Dead-man abort"],
+"similar": [["manual-release-station", "The manual release is a plain square lettered MR and starts the discharge."]]
+}
+}

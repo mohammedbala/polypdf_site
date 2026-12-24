@@ -6,7 +6,7 @@
 To publish a new library version, build and verify it there, then run from this repository:
 
 ```sh
-node scripts/sync-toolsets.mjs /path/to/polypdfmac/Website/toolset-library/downloads
+node scripts/toolsets/sync.mjs /path/to/polypdfmac/Website/toolset-library/downloads
 ```
 
 The script checks each file against the library's `catalog.json` and rewrites:
@@ -21,8 +21,43 @@ library's release date.
 Symbol names stay out of the JavaScript bundle. Prerendering embeds each pack's names in its own page,
 and search loads `symbols.json` when someone uses it.
 
+## Symbol pages
+
+Every symbol has a page at `/toolsets/<pack>/<symbol>/`. The text is in `src/content/symbols/`, one JSON
+file per pack or pack section. After a library update, write text for new symbols and check it:
+
+```sh
+node scripts/toolsets/lint-copy.mjs
+```
+
+The build stops if a symbol has no text, or if two pages share a title or description. Write each entry
+from the drawing. Do not generate it from a template: thousands of near-identical pages can hurt how
+search engines treat the whole site.
+
+`scripts/toolsets/symbol-pages.cjs` builds the page data. `generate-route-metadata.mjs` writes each page's
+HTML head, SVG and preview PNG plus `sitemap-symbols.xml`, all in `build/` only. `prerender.js` fills in the
+body. The pages are not in `route-metadata.json`, because that file is part of the JavaScript bundle.
+
+The SVG is a stored file. The visitor's browser makes the other formats from it:
+
+- `src/lib/symbolExport.js`: DXF, PDF, EPS, EMF and TIFF
+- `src/lib/symbolDownloads.js`: PNG, JPG, WebP, the one-symbol PolyPDF toolset and the ZIP of everything
+
+The converter reads only the SVG features the library uses and refuses anything else. Its tests convert
+every symbol.
+
 Pages say that no licensed professional has reviewed the drawings. Change that text only after a
 review has happened. The questions for a reviewer are in `REVIEW-NOTES.md` beside the library.
+
+## Release size
+
+The symbol pages add about 10,200 files to a release. Check the server's free space before staging one.
+`deploy-static.py` accepts a manifest of up to 16 MiB for this reason. `verify:navigation` takes much longer
+with these pages, and memory use grows with every page. Run it in small parts, a few at a time:
+
+```sh
+seq 1 12 | xargs -P 3 -I{} env NAV_SHARD={}/12 node scripts/verify-site-navigation.cjs
+```
 
 ## Merging this change into a newer release
 

@@ -1,0 +1,254 @@
+{
+"shrub-plan": {
+"answer": "Shrub, plan is a general symbol for any woody bush seen from above. It shows position and spread without saying whether the plant is evergreen, deciduous or flowering.",
+"drawn": "A small outline of eight equal rounded lobes with a plus sign in the center.",
+"use": "Set the plus sign at the planting point and add a plant key and quantity with one leader. Draw spread at mature or near-mature size so beds are not overplanted. Use it early in design, then swap to keyed types if the drawing needs more detail.",
+"aka": ["Bush symbol", "Generic shrub", "Shrub plan symbol"],
+"similar": [["deciduous-shrub-plan", "The deciduous shrub has branch lines inside the outline instead of a plus sign."], ["simple-canopy-with-center-mark-plan", "The tree symbol is a larger smooth circle, while the shrub outline is lobed."]]
+},
+"deciduous-shrub-plan": {
+"answer": "Branch lines inside a lobed outline mark a deciduous shrub, one that loses its leaves for winter. It can carry a bed through the growing season but will not screen a view all year.",
+"drawn": "An uneven scalloped outline with five forked branches meeting at the center.",
+"use": "Use it where seasonal change is welcome, and place evergreens behind for winter structure. Tag species, container size and spacing. Check what the bed looks like when bare, especially at main entrances.",
+"aka": ["Leaf-losing shrub", "Deciduous bush"],
+"similar": [["evergreen-shrub-plan", "The evergreen shrub is a true circle with lines pointing in from its edge."], ["red-twig-dogwood-plan", "Red-twig dogwood has much heavier branch lines that stand for its colored stems."]]
+},
+"evergreen-shrub-plan": {
+"answer": "An evergreen shrub symbol marks a bush that keeps its leaves or needles all year. Designers rely on it for screening, foundation planting and winter shape.",
+"drawn": "A smooth circle with a small center dot and many short lines of two lengths running inward from the edge.",
+"use": "Tag the species, since this mark covers both needle and broadleaf kinds. Keep mature width clear of windows, meters and walks. In cold regions, winter wind and road salt burn foliage, so check exposure before settling the location.",
+"aka": ["Evergreen bush", "Evergreen shrub symbol"],
+"similar": [["dwarf-conifer-plan", "The dwarf conifer has nested zigzag rings instead of a smooth circle."], ["deciduous-shrub-plan", "The deciduous shrub has a lobed outline and forked branches."]]
+},
+"flowering-shrub-plan": {
+"answer": "Six small blossoms in a lobed outline mark a flowering shrub, chosen mainly for its bloom. The symbol does not name the species or season, so the plant key must.",
+"drawn": "A scalloped outline holding six five-petaled flowers, one near the center and five around it.",
+"use": "Tag species and bloom time so color is spread through the year. Note pruning time in the maintenance plan, because cutting spring bloomers in late winter removes the flowers. Check sun, since most bloom poorly in deep shade.",
+"aka": ["Blooming shrub", "Flowering bush"],
+"similar": [["shrub-plan", "The general shrub has only a plus sign inside."], ["azalea-plan", "The azalea has six flowers clustered tightly with leaves poking out and no outline."]]
+},
+"dwarf-conifer-plan": {
+"answer": "Dwarf conifer marks a slow-growing needle evergreen such as a compact spruce or pine. It gives year-round form in small beds and rock gardens.",
+"drawn": "Three nested star-shaped zigzag rings, heaviest outside, around a small center dot.",
+"use": "Name the cultivar and expected size after ten years, since dwarf only means slower and some grow large in time. Give it sun and drainage. Avoid shearing, which spoils the shape, and keep dog and salt exposure low.",
+"aka": ["Miniature conifer", "Dwarf evergreen"],
+"similar": [["evergreen-shrub-plan", "The evergreen shrub is a plain circle with inward lines."], ["columnar-shrub-row-plan", "The columnar row repeats five smaller zigzag shapes in a line."]]
+},
+"boxwood-plan": {
+"answer": "Boxwood is a dense small-leaved evergreen used for hedges, edging and clipped shapes. The clean circle in this symbol suggests a plant that is kept trimmed.",
+"drawn": "A smooth heavy circle with a ring of small three-leaf groups inside and four leaves at the center.",
+"use": "State cultivar, size and whether plants are to touch as a hedge or stand alone. Watch for boxwood blight and choose resistant kinds where it is present. It dislikes wet soil, so check downspouts and irrigation next to foundation beds.",
+"aka": ["Buxus", "Box shrub", "Boxwood ball"],
+"similar": [["evergreen-shrub-plan", "The general evergreen has straight lines inside the circle and no leaves."], ["privet-plan", "The privet symbol is a rounded square with four leafy sprigs."]]
+},
+"holly-plan": {
+"answer": "Spiny leaves and three berries mark a holly, an evergreen shrub valued for winter fruit and glossy foliage. Berries form only on female plants, and most need a male nearby.",
+"drawn": "Six spiny-edged leaves radiating like a star, with three solid black berries in the middle.",
+"use": "List male and female cultivars with separate counts, and show the male within pollinating range. Keep the sharp-leaved kinds back from walks and play areas. Some hollies have smooth leaves or drop them in winter, so name the species.",
+"aka": ["Ilex", "Holly bush"],
+"similar": [["nandina-plan", "Nandina has berries too, but its leaflets are smooth and sit on five separate stems."], ["laurel-plan", "Laurel leaves are smooth-edged with no berries."]]
+},
+"rhododendron-plan": {
+"answer": "Rhododendron is a broadleaf evergreen shrub with large rounded flower clusters in spring. The symbol copies the way long leaves ring each bloom.",
+"drawn": "A ring of long rounded leaves, each with a midrib line, around a dotted, bumpy flower head.",
+"use": "Plant it high in acidic, drained soil with light shade and shelter from winter wind. The shallow roots dry out quickly, so show mulch and irrigation. Do not place it against a lime-rich foundation wall or near a black walnut.",
+"aka": ["Rhodie", "Rosebay"],
+"similar": [["azalea-plan", "The azalea symbol shows six small open flowers with short leaves, and the plant is usually smaller."], ["viburnum-plan", "The viburnum has six broad veined leaves around a ring of tiny flowers."]]
+},
+"azalea-plan": {
+"answer": "Massed small flowers mark an azalea, a spring-blooming shrub that can cover itself in color. Some azaleas are evergreen and others drop their leaves.",
+"drawn": "Six five-petaled flowers with center dots packed into a cluster, with single small leaves pointing out all around.",
+"use": "State evergreen or deciduous, flower color and cultivar. Group odd numbers under high tree shade in acidic soil. Prune just after bloom if at all. Lace bugs are worse in full sun, so check exposure.",
+"aka": ["Azalea shrub", "Azalea bush"],
+"similar": [["rhododendron-plan", "The rhododendron has one dotted flower head inside a ring of long leaves."], ["potentilla-plan", "Potentilla has seven rounder flowers and leaves in small groups, and it wants full sun."]]
+},
+"camellia-plan": {
+"answer": "A layered bloom with pointed leaves marks a camellia, an evergreen shrub that flowers in fall, winter or early spring. It is a mild-climate plant for sheltered, partly shaded spots.",
+"drawn": "Eight pointed leaves behind a flower made of three nested lobed rings.",
+"use": "Name the species or cultivar, since bloom season depends on it. Avoid east walls where morning sun hits frozen buds. Give acidic, drained soil, set the root ball slightly high, and note that dropped flowers should be cleared to limit petal blight.",
+"aka": ["Camellia japonica", "Camellia sasanqua"],
+"similar": [["gardenia-plan", "The gardenia flower has petals turning like a pinwheel inside two sizes of leaves."], ["peony-plan", "The peony flower has a spiral center and leaves in threes, and the plant dies back each winter."]]
+},
+"gardenia-plan": {
+"answer": "Gardenia is an evergreen shrub with glossy leaves and very fragrant white flowers. It is planted near doors, patios and windows in warm climates so the scent is noticed.",
+"drawn": "Twelve pointed leaves, alternating large and small, behind a flower with petals swirling around the center.",
+"use": "Check winter low temperatures before listing it, and offer a container option in cooler places. It needs acidic soil and steady moisture, and yellow leaves are a common sign of high pH. Whiteflies are frequent, so allow air movement.",
+"aka": ["Cape jasmine", "Gardenia jasminoides"],
+"similar": [["camellia-plan", "The camellia has nested rings in its flower and only eight leaves."], ["laurel-plan", "The laurel is leaves only, with no flower in the middle."]]
+},
+"laurel-plan": {
+"answer": "Plain glossy leaves with no flower mark a laurel, a broadleaf evergreen used for screens and bulk. Several unrelated shrubs share the common name, so the species must be stated.",
+"drawn": "Seven smooth pointed leaves with midrib lines radiating outward, and smaller overlapping leaves at the center.",
+"use": "Write cherry laurel, mountain laurel or bay laurel by botanical name, since they differ in size, hardiness and care. Allow width for hedging. Some are toxic to animals, so check before planting next to pasture or kennels.",
+"aka": ["Cherry laurel", "Prunus laurocerasus", "Laurel hedge plant"],
+"similar": [["holly-plan", "Holly leaves have spiny edges and there are three berries at the center."], ["gardenia-plan", "The gardenia has a swirled flower in front of its leaves."]]
+},
+"viburnum-plan": {
+"answer": "Broad veined leaves around a ring of small blooms mark a viburnum. This large group of shrubs offers spring flowers, berries for birds and often good fall color.",
+"drawn": "Six wide pointed leaves with vein lines behind a circle of eight small flowers and a dotted center.",
+"use": "Name the species exactly, because heights, fragrance and leaf habit vary greatly. Plant two compatible kinds for berries. Check local reports of viburnum leaf beetle. Use the larger types at the back of a border.",
+"aka": ["Arrowwood", "Snowball bush", "Cranberry bush"],
+"similar": [["hydrangea-plan", "The hydrangea has four large round flower heads that cover most of the leaves."], ["rhododendron-plan", "The rhododendron has many long narrow leaves around one flower head."]]
+},
+"nandina-plan": {
+"answer": "Nandina is an upright evergreen shrub with lacy leaves, red berries and bronze winter color. It has escaped into the wild in parts of the South, and the berries can poison birds.",
+"drawn": "Five stems radiating from a cluster of solid berry dots, each ending in a spray of small pointed leaflets.",
+"use": "Check whether it is listed as invasive in your state before using it. Choose a sterile, fruitless cultivar if it is allowed. It suits narrow spaces and tolerates shade. On old sites, mark existing plants for removal or berry clipping.",
+"aka": ["Heavenly bamboo", "Nandina domestica"],
+"similar": [["bamboo-clump-plan", "True bamboo is a giant grass, drawn with open circles for canes and leaf tufts around them."], ["sumac-plan", "Sumac has six long arms with many leaflets and small dark tufts at the center."]]
+},
+"loropetalum-plan": {
+"answer": "Loropetalum is an evergreen shrub with ribbon-like flowers and, in many cultivars, purple leaves. It gives strong foliage color in warm-climate beds all year.",
+"drawn": "A scalloped outline containing six small pinwheels of thin curved strokes that suggest the stringy flowers.",
+"use": "Pick the cultivar by mature height, since some stay low and others become small trees. Poor drainage and high pH cause decline. Use it as a mass or an informal hedge, and avoid tight shearing that removes bloom.",
+"aka": ["Chinese fringe flower", "Fringe flower"],
+"similar": [["yew-plan", "The yew also has a scalloped outline, but inside it are seven needle sprigs."], ["flowering-shrub-plan", "The general flowering shrub has five-petaled blossoms with centers."]]
+},
+"yew-plan": {
+"answer": "Needled sprigs inside a rounded outline mark a yew, a dark evergreen that takes shade and hard pruning. Its seeds and foliage are poisonous to people, pets and livestock.",
+"drawn": "A lobed outline with seven comb-like needle sprigs meeting at the center.",
+"use": "Use it for clipped hedges and foundation planting in drained soil. Avoid play areas and livestock fences because of the toxicity. Deer eat it heavily in winter. Extend downspouts away from the bed, as wet roots kill it.",
+"aka": ["Taxus", "Yew bush"],
+"similar": [["spreading-juniper-plan", "The juniper has ten long open sprigs with no outline and needs full sun."], ["fern-plan", "The fern has broader fronds with no outline and dies back or stays low."]]
+},
+"spreading-juniper-plan": {
+"answer": "Spreading juniper is a wide, low needle evergreen that covers banks and hot, dry beds. It takes sun, poor soil and some salt, but it thins out in shade.",
+"drawn": "Ten slender needle-covered branches of uneven length radiating from a small open center, with no outline.",
+"use": "Space it by mature width and mulch until it closes, since crowding leads to dead centers. Keep it back from walks, because cutting into old wood leaves bare stubs. It hosts rust that affects apples and hawthorns.",
+"aka": ["Pfitzer juniper", "Juniperus"],
+"similar": [["creeping-juniper-plan", "Creeping juniper is drawn as one trailing branch and stays close to the ground."], ["yew-plan", "The yew is enclosed by a lobed outline and tolerates shade."]]
+},
+"hydrangea-plan": {
+"answer": "Big round flower heads mark a hydrangea, a summer-blooming shrub for part shade. The different types flower on old or new wood, so pruning at the wrong time can cost a year of bloom.",
+"drawn": "Four large scalloped flower heads filled with tiny blossoms, overlapping, with pointed leaves showing behind them.",
+"use": "State species and cultivar and note the pruning time in the maintenance schedule. Provide steady water, since leaves wilt in afternoon sun. Flower color in some types changes with soil acidity, so do not promise blue or pink.",
+"aka": ["Mophead hydrangea", "Hortensia"],
+"similar": [["viburnum-plan", "The viburnum has one ring of small flowers with six full leaves clearly visible."], ["lilac-plan", "The lilac has three cone-shaped flower clusters."]]
+},
+"lilac-plan": {
+"answer": "Three cone-shaped blooms mark a lilac, a tall deciduous shrub with fragrant spring flowers. It does best where winters are cold and summers are not too humid.",
+"drawn": "Three pointed flower clusters with tiny blossoms inside, alternating with three veined leaves to form a six-part star.",
+"use": "Plant it in full sun with air around it, since mildew is common in tight corners. Allow for suckers and leggy stems at the base by placing lower plants in front. Prune right after flowering, and name the cultivar for height.",
+"aka": ["Syringa", "Common lilac"],
+"similar": [["butterfly-bush-plan", "The butterfly bush has many thin flower spikes and blooms in summer."], ["hydrangea-plan", "Hydrangea flower heads are round and larger."]]
+},
+"spirea-plan": {
+"answer": "Round flower clusters at the ends of fine stems mark a spirea, a tough small shrub for sunny beds. It is a common choice for parking lots and mass planting because it needs little care.",
+"drawn": "Eight small lobed flowers with center dots, each at the end of a stem with tiny leaf strokes, meeting at the center.",
+"use": "Separate spring-blooming arching types from summer-blooming mounded types on the schedule, because they are pruned at different times. Mass it at even spacing. Japanese spirea seeds itself in some regions, so check local plant lists.",
+"aka": ["Spiraea", "Bridal wreath"],
+"similar": [["forsythia-plan", "Forsythia has four-petaled flowers scattered along curved branches."], ["ninebark-plan", "Ninebark has seven lobed leaves with small flowers between them."]]
+},
+"forsythia-plan": {
+"answer": "Arching stems dotted with flowers mark a forsythia, one of the first shrubs to bloom in spring. The yellow show is brief, and the plant is plain green for the rest of the season.",
+"drawn": "Long curved branches spreading from one center, each carrying a few small four-petaled flowers, with no outline.",
+"use": "Give it full room to arch, because clipping into a ball ruins it. It suits banks and distant views. Thin old stems at the base after bloom. Do not use it as a year-round screen, since it is bare in winter.",
+"aka": ["Golden bells"],
+"similar": [["spirea-plan", "Spirea has one round flower cluster at the tip of each straight stem."], ["butterfly-bush-plan", "The butterfly bush carries long narrow spikes at its branch ends."]]
+},
+"rose-plan": {
+"answer": "Spiral blooms with leaf sprays mark a rose. The mark covers shrub, hedge and bedding roses, which differ a lot in care, so the plant list must say which type.",
+"drawn": "Three round flowers with spiral centers grouped in the middle, and six stems with paired leaflets radiating out.",
+"use": "Name the class, color and disease resistance. Place in full sun with drip irrigation, not overhead spray that wets leaves. Keep thorny types away from narrow walks and play areas, and leave access for pruning and deadheading.",
+"aka": ["Shrub rose", "Rosa", "Rose bush"],
+"similar": [["peony-plan", "The peony is one large bloom with six leaf groups and dies to the ground in winter."], ["camellia-plan", "The camellia is one flower on eight broad evergreen leaves."]]
+},
+"potentilla-plan": {
+"answer": "Potentilla is a small, hardy shrub that carries simple, often yellow flowers from early summer into fall. It copes with cold, wind and poor soil in open sunny sites.",
+"drawn": "Seven rounded five-petaled flowers with center dots packed together, with small groups of leaves around the edge.",
+"use": "Use it in masses, low hedges and parking islands in cool climates. It fades in hot, humid summers. Space for full width so the plants knit together, and thin old stems every few years to keep bloom up.",
+"aka": ["Shrubby cinquefoil", "Bush cinquefoil"],
+"similar": [["azalea-plan", "The azalea has six pointed-petal flowers with single leaves and prefers part shade."]]
+},
+"butterfly-bush-plan": {
+"answer": "Long narrow flower spikes mark a butterfly bush, a fast summer bloomer that draws butterflies. It spreads by seed in some regions, where planting it is discouraged or restricted.",
+"drawn": "Eight slightly curved stems from one center, each with small leaves and a long wavy-edged flower spike at the tip.",
+"use": "Check the local invasive list, then choose a sterile cultivar if permitted. Give it full sun and drained soil. Note hard pruning in early spring. For wildlife goals, add native host plants, because it feeds adult butterflies but not caterpillars.",
+"aka": ["Buddleia", "Buddleja davidii", "Summer lilac"],
+"similar": [["lilac-plan", "The lilac has three wide flower cones with large leaves between them."], ["salvia-plan", "Salvia is a smaller perennial with solid comb-like spikes."]]
+},
+"ninebark-plan": {
+"answer": "Ninebark is a hardy native shrub with peeling bark, clustered spring flowers and lobed leaves, often in dark purple or gold cultivars. It handles wet and dry sites alike.",
+"drawn": "Seven lobed leaves on curved stems from one center, with a small five-petaled flower between each pair.",
+"use": "Use it in shrub borders, rain garden edges and banks. State the cultivar, because foliage color and height vary from knee-high to well overhead. Dark-leaved kinds color best in sun. Allow air movement to limit mildew.",
+"aka": ["Physocarpus opulifolius", "Common ninebark"],
+"similar": [["spirea-plan", "Spirea has flowers at its stem tips and tiny leaf strokes, not lobed leaves."], ["barberry-plan", "The barberry has rounded leaf trios, black berries and short thorn marks."]]
+},
+"barberry-plan": {
+"answer": "Barberry is a dense, thorny shrub with small rounded leaves and red berries. The Japanese type is invasive in many areas and its thickets shelter ticks.",
+"drawn": "Seven curved stems from one center with short thorn strokes, solid berry dots and three rounded leaves at each tip.",
+"use": "Check state restrictions first, and look for approved sterile cultivars. Thorns make it useful as a low barrier and unpleasant to maintain near walks. On existing plans, mark plants for removal with gloves and disposal noted.",
+"aka": ["Berberis", "Japanese barberry"],
+"similar": [["ninebark-plan", "Ninebark has lobed leaves and flowers, and no thorns or black berry dots."], ["burning-bush-plan", "Burning bush stems carry paired pointed leaves with no berries drawn."]]
+},
+"burning-bush-plan": {
+"answer": "Burning bush is a deciduous shrub planted for its vivid red fall leaves. It seeds into woodland in many eastern regions, so several states limit its sale.",
+"drawn": "Seven straight stems from one center, each with two pairs of pointed leaves and a leaf at the tip, with no outline.",
+"use": "Use the symbol mostly for existing plants, and check rules before specifying new ones. Highbush blueberry, chokeberry and fothergilla are common substitutes for red fall color. If it stays, allow far more width than the word compactus suggests.",
+"aka": ["Euonymus alatus", "Winged euonymus"],
+"similar": [["sumac-plan", "Sumac has six longer arms with many more leaflets and dark tufts at the center."], ["barberry-plan", "Barberry has thorn marks and solid black berries."]]
+},
+"red-twig-dogwood-plan": {
+"answer": "Bold branch lines inside a lobed outline mark a red-twig dogwood, a shrub grown for bright red winter stems. It likes damp soil and holds stream banks and rain gardens.",
+"drawn": "A thin scalloped outline with eight heavy forked branches meeting at the center.",
+"use": "Place it where low winter sun and snow or evergreens show off the stems. Note that a third of the oldest stems should be cut each year, since young wood has the best color. It suckers, so leave room.",
+"aka": ["Redosier dogwood", "Cornus sericea", "Red-stem dogwood"],
+"similar": [["deciduous-shrub-plan", "The general deciduous shrub has thin branch lines and a heavier outline."], ["flowering-dogwood-plan", "The flowering dogwood is a small tree shown with five four-petaled blooms."]]
+},
+"sumac-plan": {
+"answer": "Sumac is a spreading native shrub with long compound leaves, upright red fruit clusters and brilliant fall color. It forms colonies from its roots, which helps on banks and causes trouble in small beds.",
+"drawn": "Six feathered leaf arms with paired leaflets around a center marked by three small solid tufts.",
+"use": "Use it to hold slopes and highway cuts, or name a low fragrant type for beds. Add an edge or mowing strip to contain suckers. Do not confuse it with poison sumac, a different plant of wet ground that causes rashes.",
+"aka": ["Rhus", "Staghorn sumac"],
+"similar": [["nandina-plan", "Nandina has five stems, a cluster of round berry dots and fewer leaflets."], ["white-ash-plan", "White ash is a tree with larger leaflets and one center dot."]]
+},
+"privet-plan": {
+"answer": "Privet is a fast-growing hedge shrub that takes frequent clipping. The square outline hints at a trimmed plant, and several species are invasive, especially in the South.",
+"drawn": "A heavy rounded square with four leafy sprigs inside pointing to the corners.",
+"use": "Check local restrictions before specifying it. For hedges, give spacing, single or double row and finished height. Count how many cuts a year it needs in the maintenance budget. Its flowers bother some allergy sufferers near windows.",
+"aka": ["Ligustrum", "Privet hedge plant"],
+"similar": [["boxwood-plan", "Boxwood is drawn in a circle with a ring of leaves, and it grows far more slowly."], ["clipped-hedge-plan", "The clipped hedge is a long thin rectangle for a whole run of plants."]]
+},
+"shrub-mass-plan": {
+"answer": "Shrub mass shows a group of shrubs of one kind grown together into a single block. It gives a calm, bold effect and shades out weeds once the plants meet.",
+"drawn": "One continuous scalloped outline around five lobes, each with a small three-way branch mark in it.",
+"use": "Label it once with species, quantity and on-center spacing. Work out the count from area and spacing, because the five marks are only a picture. Give a bed line and mulch limit, and avoid mixing species inside one outline.",
+"aka": ["Mass planting", "Shrub grouping", "Massed shrubs"],
+"similar": [["loose-hedge-plan", "The loose hedge uses the same branch marks but in one narrow row."], ["tree-massing-merged-canopies-plan", "Tree massing shows overlapping canopies with trunk dots."]]
+},
+"hedge-row": {
+"answer": "A hedge row symbol shows shrubs planted in a line so they grow into one continuous barrier. The plus signs mark plant centers, which helps set out the spacing.",
+"drawn": "Six overlapping rounded shapes joined in one scalloped outline, with a plus sign at each plant.",
+"use": "Label species, spacing on center and finished height and width. Stretch the symbol to the actual run and recount the plants. Set the first plant half a space from the end wall or post, and keep the hedge inside the property line.",
+"aka": ["Hedge line", "Shrub row", "Hedge symbol"],
+"similar": [["clipped-hedge-plan", "The clipped hedge is a straight-edged rectangle with a leafy stem inside."], ["loose-hedge-plan", "The loose hedge has an irregular edge and branch marks instead of plus signs."]]
+},
+"clipped-hedge-plan": {
+"answer": "Straight edges mark a clipped hedge, one sheared to a flat, formal shape. It defines rooms, walks and property lines in a small width but needs regular trimming.",
+"drawn": "A long thin rectangle with a single leafy stem running down the middle and pointing right.",
+"use": "Dimension finished width and height, and choose plants that keep leaves to the ground. Leave access on both sides for trimming, including next to walls and fences. Specify a slightly wider base so light reaches the lower leaves.",
+"aka": ["Formal hedge", "Sheared hedge", "Trimmed hedge"],
+"similar": [["evergreen-hedge-plan", "The evergreen hedge has zigzag edges and a dashed center line."], ["loose-hedge-plan", "The loose hedge has a soft, uneven outline and is left mostly unpruned."]]
+},
+"loose-hedge-plan": {
+"answer": "Loose hedge marks an informal row of shrubs allowed to keep their natural shape. It takes more width than a clipped hedge but less labor, and it can flower and fruit.",
+"drawn": "Five staggered scalloped shapes merged into a wavy band, each holding a small three-way branch mark.",
+"use": "Allow the full mature spread on both sides of the center line. Mixed species are common, so key each plant or give a repeating order. Note light thinning instead of shearing, and check width against paths and mowing strips.",
+"aka": ["Informal hedge", "Natural hedge", "Hedgerow"],
+"similar": [["clipped-hedge-plan", "The clipped hedge has straight, hard edges."], ["shrub-mass-plan", "The shrub mass is a block several plants deep, not a single row."]]
+},
+"evergreen-hedge-plan": {
+"answer": "A band with sawtooth edges marks an evergreen hedge, a row that screens views in every season. It is typical along property lines, parking lots and service yards.",
+"drawn": "A long narrow band with zigzag edges and pointed notched ends, with a dashed line along the center.",
+"use": "Give species, height at planting, spacing and time to close. Draw it at mature width so it does not end up over a walk or fence. In deer country, choose carefully, since browsing leaves a bare lower half.",
+"aka": ["Evergreen screen", "Privacy hedge", "Conifer hedge"],
+"similar": [["clipped-hedge-plan", "The clipped hedge has smooth straight edges and a leafy stem inside."], ["columnar-shrub-row-plan", "The columnar row shows separate starry plants, not a continuous band."]]
+},
+"columnar-shrub-row-plan": {
+"answer": "This row shows narrow upright shrubs planted side by side, used as a tall screen in a tight strip. Each plant stays distinct in the drawing, so they can be counted.",
+"drawn": "Five small zigzag circles in a line, just touching, each with a star shape inside.",
+"use": "Label the cultivar with mature height and width, because the plan hides how tall the row gets. Set spacing for plants to just touch. Check roof overhangs, wires and windows, and plan ties where heavy snow splays the stems.",
+"aka": ["Upright shrub screen", "Fastigiate shrub row", "Narrow evergreen row"],
+"similar": [["evergreen-hedge-plan", "The evergreen hedge is one band with a dashed center line and no single plants shown."], ["columnar-tree-plan", "The columnar tree is one plant with twelve pointed lobes and branch lines."]]
+}
+}

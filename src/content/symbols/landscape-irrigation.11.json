@@ -1,0 +1,261 @@
+{
+"spray-head-quarter-circle": {
+"answer": "A quarter circle spray head is a fixed sprinkler that waters a 90 degree wedge. It belongs in corners, where it can cover the planting without throwing water on the walk or wall behind it.",
+"drawn": "A small circle with its upper right quarter filled black, and a dashed quarter-circle arc spreading up and to the right.",
+"use": "Rotate it so the black quarter faces the lawn and the two straight edges follow the borders. Count corners first when laying out heads. Its flow should be about a quarter of the full circle nozzle at the same radius.",
+"aka": ["90 degree spray", "Quarter head", "Q nozzle"],
+"similar": [["spray-head-half-circle", "The half head has its upper half black and goes along straight edges."], ["rotary-nozzle-quarter-circle", "The rotary version has a triangle in the head and separate streams drawn in the arc."]]
+},
+"spray-head-120-degree-arc": {
+"answer": "This is a fixed spray head that waters a third of a circle, or 120 degrees. It suits wide corners and angled beds where a quarter pattern is too narrow and a half pattern would overspray.",
+"drawn": "A small circle with a black wedge at the top and a dashed fan opening upward between two angled edges.",
+"use": "Aim the wedge into the planting and check both edges against paving. Write the arc on the head schedule as T or 120, because a third and a quarter look alike at small scale.",
+"aka": ["Third circle spray", "T nozzle", "1/3 head"],
+"similar": [["spray-head-quarter-circle", "A quarter pattern is a square-cornered 90 degree wedge."], ["spray-head-240-degree-arc", "The 240 degree head covers the other two thirds and leaves a 120 degree gap."]]
+},
+"spray-head-half-circle": {
+"answer": "A half circle spray head waters 180 degrees in front of it. It is the everyday choice along a sidewalk, fence or building where water should go one way only.",
+"drawn": "A small circle with the upper half filled black and a dashed half-circle arc above it.",
+"use": "Lay the flat edge along the border and space heads so each reaches the next. Offset the head slightly from pavement to protect it from edgers and tires. Halves are usually the largest count on a lawn plan.",
+"aka": ["180 degree spray", "H nozzle", "Half head"],
+"similar": [["side-strip-spray-head", "The side strip has the same half-black head but waters a long narrow rectangle."], ["spray-head-full-circle", "A full circle head is solid black and sits out in the open area."]]
+},
+"spray-head-240-degree-arc": {
+"answer": "This spray head covers two thirds of a circle, or 240 degrees, leaving a dry wedge of 120 degrees. It is handy where a corner of paving or a building juts into the lawn.",
+"drawn": "A mostly black circle with a white wedge at the bottom, and a dashed arc wrapping the top and sides down to two angled edges.",
+"use": "Turn the white wedge toward whatever must stay dry. Outside corners wider than a right angle are its normal position. Note TT or 240 in the schedule so the installer does not grab a three-quarter nozzle.",
+"aka": ["Two-thirds spray", "TT nozzle", "2/3 head"],
+"similar": [["spray-head-270-degree-arc", "The 270 degree pattern leaves out only a quarter, with a square notch."], ["spray-head-120-degree-arc", "The 120 degree head waters a third of the circle instead of two."]]
+},
+"spray-head-270-degree-arc": {
+"answer": "A 270 degree spray head waters three quarters of a circle. It fits an outside corner, such as the point where two walks meet at a right angle with lawn wrapping around them.",
+"drawn": "A circle filled black except for its lower left quarter, with a dashed three-quarter arc around it and two straight edges.",
+"use": "Point the open quarter at the building or paving corner. Expect about three times the flow of a matched quarter head, so watch the zone total. Few are used per plan, which makes them easy to miss in a count.",
+"aka": ["Three-quarter spray", "TQ nozzle", "3/4 head"],
+"similar": [["spray-head-240-degree-arc", "At 240 degrees the dry wedge is wider and its edges meet at 120 degrees."]]
+},
+"spray-head-full-circle": {
+"answer": "A full circle spray head waters all the way around itself. It is placed inside a lawn or bed, away from edges, where water in every direction lands on plants.",
+"drawn": "A solid black dot at the center of a dashed circle that marks its reach.",
+"use": "Space it so the dashed circle touches the neighboring heads. Full heads use the most water in a matched set, so give them attention in the zone flow total. Shift them clear of tree trunks that would block the spray.",
+"aka": ["360 degree spray", "F nozzle", "Full head"],
+"similar": [["center-strip-spray-head", "The center strip head is the same dot inside a long narrow rectangle."], ["throw-radius-circle", "The radius circle is a layout aid with an R, not a sprinkler."], ["rotor-head-full-circle", "Rotors have a dot in a ring with a rotation arrow and reach much farther."]]
+},
+"spray-head-adjustable-arc": {
+"answer": "An adjustable arc spray head has a nozzle whose pattern can be widened or narrowed on site. It solves odd angles that fixed quarter, half and third patterns do not fit.",
+"drawn": "A partly black circle with one solid edge and one dashed edge, a dashed arc between them and a curved double-headed arrow at the moving side.",
+"use": "Write the intended angle beside it so the installer has a target. The solid line is the fixed edge that must be lined up first. Flow changes with the setting, so confirm the figure used in the zone calculation.",
+"aka": ["Variable arc nozzle"],
+"similar": [["spray-head-half-circle", "A fixed half head has both edges dashed and no adjustment arrow."]]
+},
+"end-strip-spray-head": {
+"answer": "An end strip spray head sits at one end of a narrow bed and throws a long rectangular pattern away from itself. It is made for parkways and side yards that ordinary round patterns would overshoot.",
+"drawn": "A circle with its right half black, set on the left end of a long dashed rectangle.",
+"use": "Place one at each end of a strip and let the patterns overlap toward the middle. Check the nozzle's real width against the bed, since wind quickly pushes this thin pattern onto pavement.",
+"aka": ["ES nozzle", "End strip nozzle"],
+"similar": [["side-strip-spray-head", "The side strip sits in the middle of a long edge and sprays both ways."], ["corner-strip-spray-head", "The corner strip head stands at a corner of the rectangle, with only a quarter filled."]]
+},
+"side-strip-spray-head": {
+"answer": "A side strip spray head sits along the long edge of a narrow bed and sprays a rectangle to its left, right and front. It keeps water off the walk or curb it stands against.",
+"drawn": "A circle with its upper half black, centered on the bottom edge of a long dashed rectangle.",
+"use": "Set the white half against the paving. One head covers a strip on both sides of itself, so space by the full pattern length. Compare with drip, which often suits very narrow planting better.",
+"aka": ["SS nozzle", "Side strip nozzle"],
+"similar": [["center-strip-spray-head", "The center strip stands midway across the width and is solid black."], ["spray-head-half-circle", "The half circle head sprays a rounded area with greater depth."]]
+},
+"center-strip-spray-head": {
+"answer": "A center strip spray head stands in the middle of a narrow bed and sprays a long rectangle in two directions. It works where the head cannot be placed along the edge.",
+"drawn": "A solid black circle in the middle of a long dashed rectangle.",
+"use": "Use it in medians and parkways, and keep it out of the line of car doors and foot traffic. Leave space from tree trunks that split the pattern. Check that the strip is as narrow as the nozzle expects.",
+"aka": ["CS nozzle", "Center strip nozzle"],
+"similar": [["side-strip-spray-head", "A side strip head is half black and sits on the long edge."], ["spray-head-full-circle", "The full circle has a round dashed reach around the same solid dot."]]
+},
+"corner-strip-spray-head": {
+"answer": "A corner strip spray head is placed at the corner of a narrow bed and waters along its length from there. It protects both the end and the side of the strip from overspray.",
+"drawn": "A small circle with its upper right quarter black, on the lower left corner of a long dashed rectangle.",
+"use": "Left and right hand versions exist, so show the direction clearly. Mirror the symbol instead of rotating it for the opposite corner. Pair with another head at the far end if the strip is longer than the pattern.",
+"aka": ["RCS nozzle", "LCS nozzle", "Right or left corner strip"],
+"similar": [["end-strip-spray-head", "The end strip sits at the middle of the short side and has half its circle filled."], ["spray-head-quarter-circle", "The quarter head sprays a rounded 90 degree wedge."]]
+},
+"rotary-nozzle-quarter-circle": {
+"answer": "This symbol is a rotary nozzle set to water a 90 degree corner. It sends out several slow turning streams instead of a steady fan, which gives soil more time to absorb the water.",
+"drawn": "A circle containing a small black triangle, with five straight streams of mixed length inside a dashed quarter arc.",
+"use": "Use it for corners on slopes and clay. Keep rotary nozzles on their own zones, away from standard sprays, because they apply water more slowly and need longer run times.",
+"aka": ["Multi-stream rotating nozzle", "Rotator nozzle, 90 degree"],
+"similar": [["spray-head-quarter-circle", "The spray head has a black quarter and an empty arc, with no streams."], ["rotor-head-quarter-circle", "A rotor throws one main stream and is a larger, gear-driven head."]]
+},
+"rotary-nozzle-half-circle": {
+"answer": "A half circle rotary nozzle waters 180 degrees with slowly rotating fingers of water. It goes along edges, like a half spray, but reaches farther and applies water more gently.",
+"drawn": "A circle with a black triangle in it at the base of a dashed half circle, with nine straight streams fanning upward.",
+"use": "Line up the flat side with the walk. Check the operating pressure, since these work best with regulated heads. They often screw onto existing spray bodies, so note which bodies stay on a retrofit plan.",
+"aka": ["Rotator nozzle, 180 degree", "MSMT nozzle"],
+"similar": [["rotor-head-half-circle", "The rotor has a dot in a ring and a curved double arrow, not a fan of streams."], ["spray-head-half-circle", "A standard spray has a half-black head and no lines in its arc."]]
+},
+"rotary-nozzle-full-circle": {
+"answer": "This is a rotary nozzle watering a complete circle with many rotating streams. It is used inside a lawn or bed where a low application rate helps prevent runoff.",
+"drawn": "A circle with a small black triangle at the center of a dashed ring, with sixteen lines of alternating long and short length radiating out.",
+"use": "Space at the radius given for the pressure on site. Mix quarter, half and full versions from one matched family on a zone. Mark it apart from full circle sprays, as swapping them upsets even coverage.",
+"aka": ["Rotator nozzle, 360 degree", "Multi-trajectory nozzle"],
+"similar": [["rotor-head-full-circle", "The full circle rotor shows one arrow and a rotation mark instead of many streams."], ["spray-head-full-circle", "The spray version is only a black dot in a dashed ring."]]
+},
+"rotor-head-quarter-circle": {
+"answer": "A quarter circle rotor is a gear-driven sprinkler that sweeps back and forth across a 90 degree corner. It throws much farther than a spray head, so it suits large lawns and ball fields.",
+"drawn": "A ring with a black center dot, a dashed quarter arc, a curved double-headed arrow by the head and a straight arrow pointing out to the arc.",
+"use": "Fit a smaller nozzle than in the half and full heads on the same zone, because it covers its area more often. Note radius, nozzle number and flow. Aim both stops so the sweep ends at the edges.",
+"aka": ["90 degree rotor", "Gear drive rotor, quarter"],
+"similar": [["rotary-nozzle-quarter-circle", "The rotary nozzle shows several streams and fits on a small spray body."], ["rotor-head-half-circle", "The half rotor sweeps 180 degrees along a straight edge."]]
+},
+"rotor-head-half-circle": {
+"answer": "A half circle rotor sweeps a single stream back and forth through 180 degrees. It stands along the long sides of big turf areas and throws in toward the middle.",
+"drawn": "A ring with a black dot on the flat side of a dashed half circle, with a curved double arrow over it and a short arrow pointing up.",
+"use": "Space so the throw reaches the next head. Give it about half the flow of the full circle rotor beside it for even watering. On sports fields place it just outside the playing line.",
+"aka": ["180 degree rotor", "Part circle rotor"],
+"similar": [["rotor-head-full-circle", "The full rotor turns one way through the whole circle and has a single-headed rotation arrow."], ["rotary-nozzle-half-circle", "A rotary nozzle has a triangle in the head and many streams."]]
+},
+"rotor-head-full-circle": {
+"answer": "A full circle rotor turns continuously and waters all around itself with a far-reaching stream. It is used in the middle of large lawns, parks and athletic fields.",
+"drawn": "A ring with a black center dot in a dashed circle, a curved one-way arrow over the head and a long arrow pointing up to the edge.",
+"use": "Balance it with part circle heads by choosing nozzles, not run time, when they share a zone. Confirm pressure at the head after pipe losses. Low pressure leaves a dry ring because the stream does not break up.",
+"aka": ["360 degree rotor", "Gear-driven sprinkler"],
+"similar": [["impact-sprinkler-full-circle", "The impact head shows a swinging arm and is driven by the stream hitting it."], ["golf-rotor-valve-in-head", "The golf rotor has a valve bowtie in the head and three arrows."]]
+},
+"impact-sprinkler-full-circle": {
+"answer": "An impact sprinkler turns as its water jet strikes a spring-loaded arm, giving the familiar clicking sound. It tolerates dirty water well, so it is common on farms and older large lawns.",
+"drawn": "A tilted sprinkler outline with a nozzle, a curved arm, a counterweight and spray marks, inside a dashed circle.",
+"use": "Say if it is mounted on a riser, a stake or in a pop-up case. Give nozzle size and radius. On renovations compare its flow with new rotors, as they should not share a zone unless rates match.",
+"aka": ["Impact rotor", "Impulse sprinkler"],
+"similar": [["rotor-head-full-circle", "A gear-driven rotor has no exposed arm and is drawn as a dot in a ring."]]
+},
+"golf-rotor-valve-in-head": {
+"answer": "A valve-in-head golf rotor is a large sprinkler with its own control valve built into the body. Each head can be run alone, and the pipe feeding it stays under pressure all the time.",
+"drawn": "A circle containing a black bowtie valve shape, three arrows pointing outward, short curved lines between them and a large dashed circle.",
+"use": "Show control wire or a decoder to each head, since there is no separate zone valve. Size the pipe as constantly pressurized mainline. Add an isolation valve for groups of heads so one repair does not shut a hole.",
+"aka": ["VIH rotor", "Golf sprinkler"],
+"similar": [["rotor-head-full-circle", "An ordinary rotor has only a dot in the ring and depends on a remote valve."], ["remote-control-valve", "A remote valve serves a whole group of heads from a valve box."]]
+},
+"pop-up-spray-head-4-inch-elevation": {
+"answer": "This elevation shows a spray head whose riser pops up 4 inches when the water comes on, then drops back into the ground. It is a common size for mown lawns.",
+"drawn": "A sprinkler body below a hatched grade line, a short black-capped riser above it, dashed spray to the left and a 4\" dimension.",
+"use": "Set the cap flush with finished soil, after allowing for settlement and sod. Where turf is kept tall, step up to a 6 inch head. Note body, nozzle and swing pipe connection in the detail.",
+"aka": ["4 inch pop-up", "Lawn pop-up sprinkler"],
+"similar": [["pop-up-spray-head-6-inch-elevation", "The 6 inch model rises higher to clear taller grass."], ["low-angle-spray-head-elevation", "The low-angle drawing compares two spray paths and has no height dimension."]]
+},
+"pop-up-spray-head-6-inch-elevation": {
+"answer": "A 6 inch pop-up spray head lifts its nozzle 6 inches above grade while running. The extra height keeps grass or low ground cover from blocking the spray.",
+"drawn": "A buried body with a medium black-capped riser, two dashed spray arcs to the left and a 6\" height mark at right.",
+"use": "Choose it for turf that is mown high and for low planting. The body is deeper than a 4 inch one, so check trench depth. Keep the same nozzles across body heights so coverage stays matched.",
+"aka": ["6 inch pop-up", "Tall turf sprinkler"],
+"similar": [["pop-up-spray-head-4-inch-elevation", "The 4 inch riser suits closely mown lawns."], ["pop-up-spray-head-12-inch-elevation", "The 12 inch riser is for shrubs and tall ground cover."]]
+},
+"pop-up-spray-head-12-inch-elevation": {
+"answer": "This tall pop-up head raises its nozzle 12 inches so it can spray over shrubs and ground cover. It disappears when off, unlike a fixed riser that people can trip on.",
+"drawn": "A long buried body with an equally long thin riser, a black cap, dashed spray arcs at upper left and a 12\" dimension.",
+"use": "Think about how high plants will grow, not their size at planting. The deep body needs a deeper hole and often a side inlet. On many models the side inlet bypasses a check valve in the base, so use the bottom inlet where that valve is needed.",
+"aka": ["12 inch pop-up", "High-pop sprinkler", "Shrub pop-up"],
+"similar": [["shrub-spray-on-riser-elevation", "A riser-mounted head is fixed above ground all the time."], ["pop-up-spray-head-6-inch-elevation", "Six inches of rise is meant for higher turf and low cover."]]
+},
+"low-angle-spray-head-elevation": {
+"answer": "A low-angle spray head sends water out on a flat path so wind carries less of it away. The dashed high arc shows an ordinary spray path for comparison.",
+"drawn": "A buried head at left, a solid curved arrow with a low path to the ground at right and a taller dashed arc above it.",
+"use": "Specify it for windy sites, near walls and under low branches. Its reach is shorter, so close up the spacing. Check that nothing taller than the spray path stands in front of the nozzle.",
+"aka": ["Low trajectory nozzle", "Flat spray nozzle"],
+"similar": [["pop-up-spray-head-4-inch-elevation", "The pop-up elevations give riser height and show only the normal arc."]]
+},
+"spray-head-with-check-valve-section": {
+"answer": "This section shows a spray head with a built-in check valve that keeps pipe water from draining out of the lowest head after shutoff. It prevents puddles, wasted water and air in the line.",
+"drawn": "A cutaway body with a zigzag spring inside, a black ball seated in the tapered bottom and a riser standing above the hatched grade.",
+"use": "Call for it at the bottom of slopes and along walks where drainage would stain or freeze. The valve holds only up to a stated height of water, so compare that with the elevation change on the zone.",
+"aka": ["Anti-drain valve head", "Low head drainage control"],
+"similar": [["pop-up-spray-head-4-inch-elevation", "The plain pop-up drawing shows the outside only, with no spring or ball."], ["automatic-drain-valve-section", "A drain valve empties the pipe on purpose, the opposite of holding it full."]]
+},
+"shrub-spray-on-riser-elevation": {
+"answer": "This elevation shows a spray nozzle on a fixed pipe riser that stands above the shrubs. It is simple and inexpensive, but the pipe stays visible and can be bumped or broken.",
+"drawn": "A vertical pipe with a black nozzle at the top, dashed arcs to both sides, a shrub on each side and a hatched grade line.",
+"use": "Keep risers away from walks, drives and mowing. Stake tall ones, and set a flexible connection at the base. Where people pass by, a 12 inch pop-up is safer.",
+"aka": ["Shrub riser", "Fixed riser head"],
+"similar": [["pop-up-spray-head-12-inch-elevation", "The tall pop-up retracts below grade when the zone is off."], ["yard-hydrant-elevation", "A yard hydrant is a hand-operated hose outlet on a standpipe."]]
+},
+"rotor-on-swing-joint-section": {
+"answer": "This section shows a rotor connected to its lateral pipe through a swing joint, a short jointed arm. If a mower or vehicle presses on the head, the joint moves and the pipe is not cracked.",
+"drawn": "A rotor body set flush in a hatched grade line, its inlet bending down to an angled jointed pipe that meets a round pipe marked LATERAL.",
+"use": "Use the detail to set head height, joint length and gravel or soil backfill. The arm also lets the head be raised as turf builds up. Size the joint to the rotor inlet, not only to the lateral.",
+"aka": ["Swing arm", "Triple swing joint"],
+"similar": [["spray-head-with-check-valve-section", "That section looks inside the head, while this one shows how a head connects to pipe."]]
+},
+"bubbler": {
+"answer": "A bubbler is a small irrigation outlet that releases water at low height to soak the soil beside a plant. The B is a general mark, with the type and flow given in the legend.",
+"drawn": "A single circle with a capital B in the center and nothing around it.",
+"use": "Place it at trees, planters and shrub basins. Add flow per outlet, because bubblers vary widely. Put them on their own zone, since they deliver water far faster than sprays, and check that the soil can hold it.",
+"aka": ["Irrigation bubbler", "Tree bubbler"],
+"similar": [["stream-bubbler", "The stream type throws several short jets, drawn as arrows around a black dot."], ["flood-bubbler", "A flood bubbler spreads a sheet of water, drawn as broken rings."]]
+},
+"stream-bubbler": {
+"answer": "A stream bubbler sends out several small jets that land a short distance away. It is useful for reaching the root zones of a few plants from one outlet without making mist.",
+"drawn": "A black dot with six short arrows around it, all pointing outward.",
+"use": "Rotate the outlets to hit individual plants and not a trunk or wall. Note how many streams the nozzle has, since full, half and side patterns are sold. Check the reach in the catalog at the actual pressure.",
+"aka": ["Multi-stream bubbler"],
+"similar": [["flood-bubbler", "The flood type covers the soil next to it evenly and has rings instead of arrows."], ["bubbler", "The plain B circle does not say how the water comes out."]]
+},
+"flood-bubbler": {
+"answer": "A flood bubbler lets water spill out all around itself and pool in a basin. It suits level tree wells and planters with a raised edge that can hold the water while it soaks in.",
+"drawn": "A solid black dot with two complete rings around it and three broken arcs outside those.",
+"use": "Check that the bed is level and has a berm or curb, or the water will run off. Use short cycles with rests on heavy soil. Pressure compensating models keep the flow steady along the line.",
+"aka": ["Umbrella bubbler", "Basin bubbler"],
+"similar": [["stream-bubbler", "Stream bubblers have arrows showing separate jets thrown outward."]]
+},
+"tree-bubbler-pair-plan": {
+"answer": "This plan shows two bubblers on opposite sides of one tree. Splitting the water between them wets more of the root ball and keeps a tree going if one outlet clogs.",
+"drawn": "A tree with a small black trunk and branch lines in a dashed circle, with a circled B on the left and right edges.",
+"use": "Set them at the edge of the root ball, not against the trunk, and move or add outlets as the tree grows. Count two per tree in the takeoff. The dashed circle marks the basin or root area, not a spray pattern.",
+"aka": ["Dual tree bubblers", "Two-bubbler tree ring"],
+"similar": [["root-watering-bubbler-section", "The root watering unit puts the outlet inside a buried tube."], ["tree-ring-drip-loop", "A drip loop circles the tree with emitter tubing in place of two outlets."]]
+},
+"root-watering-bubbler-section": {
+"answer": "A root watering bubbler releases water inside a perforated tube set in the ground beside a tree. It sends water and air to deeper soil and reduces surface runoff.",
+"drawn": "A vertical slotted tube below a hatched grade line, with a black bubbler inside near the top, a bent supply pipe at left and arrows leaving both sides.",
+"use": "Install it at the outer edge of the root ball, with the grate flush to grade so it is not a trip hazard. Note tube length and number per tree. Wrap it in fabric where fine soil could fill it.",
+"aka": ["Deep root watering system", "Root zone waterer"],
+"similar": [["tree-bubbler-pair-plan", "Surface bubblers wet the soil from the top and are seen here in plan."], ["container-drip-section", "The container detail shows emitters feeding a pot from the surface."]]
+},
+"hose-bib-elevation": {
+"answer": "A hose bib is an outdoor faucet with a threaded spout for a garden hose, shown from the side on a wall. In cold regions it is a frost-resistant type or has an indoor shutoff.",
+"drawn": "A hatched wall at left, a flange and short pipe, a T-shaped handle on top and a spout curving down to a threaded end.",
+"use": "Locate it within hose reach of planting beds and on more than one side of the building. Note mounting height and backflow protection at the outlet. Coordinate with the plumbing drawings so it is not priced twice or left out.",
+"aka": ["HB", "Sillcock", "Spigot", "Hose faucet"],
+"similar": [["yard-hydrant-elevation", "A yard hydrant stands alone on a pipe out in the yard with a lever on top."], ["quick-coupling-valve", "A quick coupler is flush in the ground and needs a key to use."]]
+},
+"yard-hydrant-elevation": {
+"answer": "A yard hydrant is a freestanding hose outlet on a vertical pipe, worked by a lever on top. Freezeproof models shut off below frost depth and drain the standpipe through a hole at the bottom.",
+"drawn": "A double-line standpipe rising from a hatched grade line, with an angled spout head and a long lever handle on top.",
+"use": "Specify bury depth for the local frost line and put gravel at the drain hole. Brace the pipe with a post, as people lean on it. The buried drain raises contamination questions, so check what the water authority allows.",
+"aka": ["Frost-free hydrant", "Freezeproof hydrant", "Farm hydrant"],
+"similar": [["hose-bib-elevation", "A hose bib is mounted on a building wall."], ["surveying/fire-hydrant", "A fire hydrant is on the public main for fire crews and not for hoses in the garden."]]
+},
+"throw-radius-circle": {
+"answer": "A throw radius circle shows how far a sprinkler reaches from its position. Designers draw it around heads to see where coverage overlaps and where dry spots remain.",
+"drawn": "A dashed circle with a plus sign at the center and an arrow marked R running out to the edge.",
+"use": "Scale R to the published radius at the real pressure, then reduce it for wind if your office does so. Each circle should reach the neighboring head. Turn these lines off for the final sheet to keep it readable.",
+"aka": ["Wetted radius", "Coverage circle", "Sprinkler radius"],
+"similar": [["spray-head-full-circle", "The full circle head has a solid dot, meaning a real sprinkler to install."], ["head-to-head-spacing-square", "The spacing diagram uses the same radius to position four heads."]]
+},
+"head-to-head-spacing-square": {
+"answer": "Head-to-head spacing in a square means each sprinkler throws all the way to its neighbors on the grid. Overlap matters because a single head waters unevenly from center to edge.",
+"drawn": "Four quarter heads at the corners of a square, dashed arcs crossing inside it and dimension arrows marked S on two sides.",
+"use": "Use it for rectangular lawns, setting S no greater than the throw radius. The diagonal is the longest gap, so the center is the weak point. Tighten the spacing for windy sites.",
+"aka": ["Square spacing", "100 percent overlap"],
+"similar": [["head-to-head-spacing-triangular", "Triangular spacing staggers the rows, which avoids the long diagonal gap."]]
+},
+"head-to-head-spacing-triangular": {
+"answer": "Triangular spacing staggers sprinklers so that three neighbors form an equal-sided triangle. Every head still reaches the next one, and coverage is more even than on a square grid.",
+"drawn": "Three heads at the points of a triangle with dashed arcs between them, S along the base and L for the row height at right.",
+"use": "S is the distance between heads and L the distance between rows, which is shorter. It suits open areas with irregular edges. Straight borders still need a line of half heads, so expect to mix patterns there.",
+"aka": ["Staggered spacing", "Equilateral spacing"],
+"similar": [["head-to-head-spacing-square", "The square layout lines heads up in rows and columns."]]
+},
+"matched-precipitation-arcs-diagram": {
+"answer": "Matched precipitation means heads with different arcs apply water at the same rate over their areas. The diagram shows it with example flows of 1, 2 and 4 GPM for quarter, half and full circles.",
+"drawn": "Three heads side by side: a quarter arc marked 1 GPM, a half circle marked 2 GPM and a full circle marked 4 GPM.",
+"use": "Use it to check nozzles that share a valve. Flow should double when the area doubles, at equal radius. The numbers here are only for illustration, so take real ones from the nozzle chart.",
+"aka": ["MPR", "Matched precipitation rate"],
+"similar": [["throw-radius-circle", "The radius circle is about reach, while this diagram compares flow."], ["head-to-head-spacing-square", "The spacing diagram deals with distance between heads."]]
+}
+}

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Copies a built toolset library into the site and derives the data its pages use.
-//   node scripts/sync-toolsets.mjs /path/to/polypdfmac/Website/toolset-library/downloads
+//   node scripts/toolsets/sync.mjs /path/to/polypdfmac/Website/toolset-library/downloads
 // The app repository owns the packages. Every file is checked against catalog.json first.
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
@@ -9,7 +9,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createCanvas, loadImage } from '@napi-rs/canvas';
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const source = process.argv[2] && path.resolve(process.argv[2]);
 if (!source || !fs.existsSync(path.join(source, 'catalog.json'))) throw new Error('Pass the toolset library downloads directory.');
 const target = path.join(root, 'public/toolsets');
@@ -58,8 +58,8 @@ for (const pack of catalog.packs) {
   context.fillStyle = '#fff';
   context.fillRect(0, 0, THUMB.width, THUMB.height);
   context.drawImage(image, 0, HEADER, image.width, crop, 0, 0, THUMB.width, THUMB.height);
-  const groups = pack.categories.map((category) => [category, pack.symbols.filter((symbol) => symbol.category === category).map((symbol) => symbol.name)]);
-  assert.equal(groups.flatMap(([, names]) => names).length, pack.symbolCount, `${pack.slug}: symbol count`);
+  const groups = pack.categories.map((category) => [category, pack.symbols.filter((symbol) => symbol.category === category).map((symbol) => [symbol.name, symbol.file.replace(/\.svg$/, '')])]);
+  assert.equal(groups.flatMap(([, items]) => items).length, pack.symbolCount, `${pack.slug}: symbol count`);
   symbols[pack.slug] = groups;
   packs.push({
     slug: pack.slug, title: pack.title, group: pack.group, summary: pack.summary, count: pack.symbolCount,

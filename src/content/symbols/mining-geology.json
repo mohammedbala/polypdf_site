@@ -1,0 +1,345 @@
+{
+"strike-and-dip-of-bedding": {
+"answer": "The strike and dip symbol records how a rock layer is tilted at one spot on a map. The long line is the strike, the short tick points down the slope of the bed, and the number is the dip angle.",
+"drawn": "A long horizontal line with a short tick below its center and the example value 35 beside the tick.",
+"use": "Rotate the long line to the measured compass bearing and center it on the outcrop. Put the tick on the side the bed tilts down toward, which may differ from the ground slope. Check whether bearings use true or magnetic north, a common source of error when field notes are plotted.",
+"aka": ["Strike and dip symbol", "Bedding attitude", "Dip and strike"],
+"similar": [["foliation-strike-and-dip", "Foliation uses a solid triangle instead of a plain tick and measures metamorphic layering, not original beds."], ["overturned-bedding-strike-and-dip", "A hooked tick shows that the bed has been tipped past vertical."]]
+},
+"horizontal-bedding": {
+"answer": "Horizontal bedding is shown by a cross inside a circle, meaning the rock layers at that point lie flat. A flat bed has no strike direction, so there is no long line or angle to read.",
+"drawn": "An open circle crossed by a vertical and a horizontal line that extend past its edge.",
+"use": "Plot it where the measured dip is effectively zero. Several together suggest that a layer will keep the same elevation across the site, useful for excavation and drilling estimates. Do not use it for outcrops where the attitude simply was not measured.",
+"aka": ["Flat-lying beds", "Horizontal strata"],
+"similar": [["vertical-bedding-strike", "Vertical bedding has a long strike line with a short crossbar and the number 90, with no circle."], ["vertical-drill-hole", "The drill hole has a solid center and a hole number next to it."]]
+},
+"vertical-bedding-strike": {
+"answer": "This symbol means the rock beds stand on edge, with a dip of 90 degrees. The long line gives the direction in which the layers run across the ground.",
+"drawn": "A long horizontal line crossed at its center by a short vertical bar that extends both ways, with the value 90 at lower right.",
+"use": "Align the long line with the measured strike. If the direction of younger beds is known, add a note, because this drawing does not show it. In a cut or trench, check whether the face runs parallel to the beds, where slabs may peel off.",
+"aka": ["Vertical beds", "Strike of vertical strata"],
+"similar": [["strike-and-dip-of-bedding", "Inclined bedding has a tick on one side only and a dip value below 90."], ["horizontal-bedding", "Flat beds are marked with a circle around the cross and have no strike direction."]]
+},
+"overturned-bedding-strike-and-dip": {
+"answer": "Overturned bedding means folding has tipped the layers past vertical, so older rock now lies on top of younger rock. The number still gives the dip angle of the bed as it sits today.",
+"drawn": "A long strike line with a tick that drops below it and loops over the top in a small half circle, with the value 70.",
+"use": "Use it only where there is evidence of which way was originally up, such as graded beds or fossils. Rotate the line to strike and keep the tick on the dip side. Misreading it as normal bedding reverses the whole rock sequence in a section.",
+"aka": ["Overturned beds", "Inverted bedding"],
+"similar": [["strike-and-dip-of-bedding", "Normal bedding has a straight tick with no loop over the strike line."]]
+},
+"foliation-strike-and-dip": {
+"answer": "Foliation strike and dip records the tilt of the mineral layering in metamorphic rock such as schist or gneiss. This layering formed under heat and pressure and may not follow the original beds.",
+"drawn": "A long horizontal line with a solid black triangle pointing down from its center and the example angle 60.",
+"use": "Rotate the line to strike with the triangle on the downdip side. Plot it beside bedding where both can be measured. Slopes and tunnels often fail along foliation, so compare its angle with the planned face. Map legends vary, so define the triangle.",
+"aka": ["Schistosity symbol", "Metamorphic layering attitude"],
+"similar": [["joint-strike-and-dip", "The joint symbol has a solid rectangle on the strike line in place of a triangle."], ["thrust-fault-teeth-on-upper-plate", "A thrust fault has a row of triangles along a mapped trace, not one triangle with an angle."]]
+},
+"joint-strike-and-dip": {
+"answer": "A joint is a crack in rock with no visible movement along it, and this symbol gives its strike and dip. Joint sets control block size, water flow and how a rock face breaks.",
+"drawn": "A long horizontal line with a small solid rectangle hanging from its center and the example angle 80 at lower right.",
+"use": "Plot one symbol per joint set, with notes on spacing, opening and filling. Look for sets that cross and dip into an excavation, because they can release wedges. Keep measurements separate from bedding so stereonet plots are not mixed.",
+"aka": ["Joint attitude", "Joint set symbol", "Fracture orientation"],
+"similar": [["foliation-strike-and-dip", "Foliation is marked by a triangle and describes layering through the rock mass, not separate cracks."], ["strike-and-dip-of-bedding", "Bedding uses only a thin tick on the strike line."]]
+},
+"lineation-bearing-and-plunge": {
+"answer": "Lineation bearing and plunge is an arrow showing the direction and downward angle of a line in rock. Examples are scratches on a fault, stretched minerals and small fold axes.",
+"drawn": "A single thick arrow pointing right with the example plunge angle 25 beyond its tip.",
+"use": "Point the arrow down the plunge and write the angle at the head. State what was measured, since fault scratches and mineral lines mean different things. It is often combined with a planar symbol taken at the same outcrop.",
+"aka": ["Trend and plunge", "Linear feature symbol", "Plunge arrow"],
+"similar": [["plunging-anticline-axis", "The plunging fold has a pair of small arrows across a long axis line, while lineation is one plain arrow."], ["intake-air-course", "A mine air arrow looks alike but has no angle and shows ventilation direction."]]
+},
+"normal-fault-ball-and-bar-on-downthrown-side": {
+"answer": "A normal fault with ball and bar shows a break in the rock where one side has dropped. The balls sit on the downthrown side, so a reader can tell the movement at a glance.",
+"drawn": "A heavy horizontal line with two short bars hanging below it, each ending in a solid black ball.",
+"use": "Trace the fault as mapped and flip the bars if the other block dropped. Many maps use solid, dashed and dotted lines for known, approximate and buried faults, so follow the legend. Add the dip and displacement where measured.",
+"aka": ["Ball and bar fault", "Normal fault symbol", "Downthrown side marker"],
+"similar": [["thrust-fault-teeth-on-upper-plate", "Thrust faults carry solid triangles on the side that moved up and over."], ["strike-slip-fault-right-lateral", "Strike-slip faults have half arrows on both sides for sideways movement."]]
+},
+"thrust-fault-teeth-on-upper-plate": {
+"answer": "A line with triangular teeth marks a thrust fault, where one sheet of rock was pushed up and over another at a low angle. The teeth sit on the upper plate, the side that rode over.",
+"drawn": "A heavy horizontal line with four solid black triangles along its top edge, all pointing up.",
+"use": "Keep the teeth on the overriding side along the whole trace, including where the fault curves around hills. Older rock may lie over younger, so check the unit labels. In drilling, expect a layer to be repeated below the fault.",
+"aka": ["Thrust fault symbol", "Sawtooth fault line", "Overthrust symbol"],
+"similar": [["normal-fault-ball-and-bar-on-downthrown-side", "The normal fault uses balls on bars, and they mark the side that dropped."], ["foliation-strike-and-dip", "Foliation is one short line with one triangle and an angle, measured at a point."]]
+},
+"strike-slip-fault-right-lateral": {
+"answer": "On a right-lateral strike-slip fault, the ground on the far side has moved to the right, whichever side you stand on. The motion is mostly sideways, with little rise or drop.",
+"drawn": "A heavy horizontal line with a half-barbed arrow above pointing right and another below pointing left.",
+"use": "Place the arrow pair along the mapped trace and check the sense by standing on either side in your mind. Note offset amounts where streams, dikes or fences are displaced. For construction near an active fault, refer to the geologist's setback study.",
+"aka": ["Dextral fault", "Right-lateral fault", "Right-lateral strike-slip"],
+"similar": [["normal-fault-ball-and-bar-on-downthrown-side", "Ball and bar marks show one side dropping, not sliding past the other."], ["thrust-fault-teeth-on-upper-plate", "Teeth show one block pushed over the other, with no sideways arrows."]]
+},
+"anticline-axis": {
+"answer": "An anticline axis marks the crest line of an upward fold, where the rock layers dip away on both sides. The arrows point outward because the beds slope away from the line.",
+"drawn": "A long thin horizontal line crossed near the center by a short vertical line with an arrowhead at each end, both pointing outward.",
+"use": "Draw it along the trace of the fold's axial surface and confirm it with dip readings on both flanks. After erosion, the oldest rocks lie along the axis. Dash the line where the position is inferred.",
+"aka": ["Anticline symbol", "Upfold axis", "Anticlinal axis"],
+"similar": [["syncline-axis", "Syncline arrows point inward toward the line because the beds dip toward it."], ["plunging-anticline-axis", "An arrowhead on the end of the axis itself shows that the crest tilts downward."]]
+},
+"syncline-axis": {
+"answer": "Arrows pointing toward each other across a line mark a syncline axis, the trough of a downward fold. Beds on both sides dip in toward it.",
+"drawn": "A long thin horizontal line with one short arrow above pointing down to it and one below pointing up to it.",
+"use": "Plot it along the trough and check that dips on each limb point inward. Eroded synclines have the youngest rock at the center. Groundwater and coal seams may collect or thicken there, so note the axis on drilling and mine plans.",
+"aka": ["Syncline symbol", "Downfold axis", "Synclinal axis"],
+"similar": [["anticline-axis", "Anticline arrows point away from the axis because the beds dip outward."]]
+},
+"plunging-anticline-axis": {
+"answer": "A plunging anticline axis is an upward fold whose crest line tilts into the ground. The arrowhead on the axis shows the direction of tilt, and the number is the plunge angle.",
+"drawn": "A long horizontal axis with an arrowhead at the right end, a short double-headed arrow across it, and the example value 15 near the tip.",
+"use": "Point the axis arrow down the plunge. Rock units wrap around the nose of such a fold in a curved outcrop pattern, so check that the mapped contacts agree. Measure the plunge from a hinge or calculate it from limb dips.",
+"aka": ["Plunging fold", "Plunging anticline"],
+"similar": [["anticline-axis", "Without an arrowhead on the axis and an angle, the fold is not shown as plunging."], ["lineation-bearing-and-plunge", "Lineation is a single arrow with an angle and has no crossing arrows for fold limbs."]]
+},
+"geologic-section-line": {
+"answer": "A geologic section line shows where a vertical slice has been drawn through the map. The letters A and A' match the title of the cross section, and the arrows show the viewing direction.",
+"drawn": "A dash-dot horizontal line with a down arrow at each end, lettered A at left and A' at right.",
+"use": "Run it through the drill holes and outcrops that control the section, bending it if necessary. Keep A on the same side in both drawings. Note the vertical exaggeration on the section itself, because slopes and dips look steeper when it is applied.",
+"aka": ["Cross section line", "Section A-A'", "Profile line"],
+"similar": [["inclined-drill-hole-with-trace", "A drill hole trace starts at a collar circle with a hole number, not at lettered arrows."]]
+},
+"sandstone-pattern": {
+"answer": "Dots filling a rock unit stand for sandstone in a geologic section or drill log. Sandstone is sand grains cemented together, and it can hold water, oil or gas in its pores.",
+"drawn": "A bordered rectangle filled with evenly scattered small solid dots.",
+"use": "Fill the matching interval on logs and sections and keep the dot size constant between sheets. Add notes for cement strength, grain size and water. Loose sand uses a similar dotted fill on soil logs, so label rock clearly where both occur.",
+"aka": ["Sandstone hatch", "Sandstone lithology symbol", "Stipple pattern"],
+"similar": [["shale-pattern", "Shale is drawn with broken horizontal dashes, not dots."], ["limestone-pattern", "Limestone is drawn as a brick pattern."]]
+},
+"shale-pattern": {
+"answer": "Short horizontal dashes mean shale, a fine-grained rock made of compacted clay and silt that splits into thin sheets. Shale can weaken and swell when it is exposed to water and air.",
+"drawn": "A bordered rectangle with seven rows of broken horizontal dashes, offset from row to row.",
+"use": "Use it on boring logs and cross sections, and tilt the dashes to follow dipping beds if your office does so. Note weathering and slaking. A thin shale seam under a footing or slope can govern the design, so do not drop it for scale.",
+"aka": ["Shale hatch", "Shale lithology symbol", "Mudrock pattern"],
+"similar": [["sandstone-pattern", "Sandstone uses scattered dots, and the grains are large enough to see."], ["coal-seam-in-section", "The coal symbol has the same dashes above and below, but a solid black band between them."]]
+},
+"limestone-pattern": {
+"answer": "A brick pattern in a geologic section represents limestone. Water can dissolve this rock over time, so sinkholes and hidden cavities are part of the reason engineers look for it on logs.",
+"drawn": "A bordered rectangle divided into four rows of offset blocks, like a brick wall.",
+"use": "Fill limestone intervals on borings and sections, and note voids, core recovery and lost drilling water beside them. Dolomite is commonly drawn with slanted joints instead, so keep the verticals square. Do not reuse it for masonry on the same sheet.",
+"aka": ["Limestone hatch", "Limestone lithology symbol", "Carbonate rock pattern"],
+"similar": [["igneous-rock-pattern", "Igneous rock is drawn with separate plus signs, not joined blocks."], ["sandstone-pattern", "Sandstone is filled with dots."]]
+},
+"igneous-rock-pattern": {
+"answer": "Rows of plus signs show igneous rock, meaning rock that cooled from molten material, such as granite. It is usually hard and strong when fresh, which affects drilling and excavation cost.",
+"drawn": "A bordered rectangle with three staggered rows of small bold plus signs.",
+"use": "Label the actual rock name with the fill, since one pattern may cover several types. Volcanic and intrusive rocks often get different patterns, so check the legend. Mark the weathered zone on top, where the same rock may dig like soil.",
+"aka": ["Granite pattern", "Intrusive rock hatch", "Crystalline rock symbol"],
+"similar": [["limestone-pattern", "Limestone uses a continuous brick pattern with joined lines."], ["rock-outcrop", "The outcrop symbol has x marks inside a loose dashed outline and is used on maps, not sections."]]
+},
+"coal-seam-in-section": {
+"answer": "A solid black band in a cross section marks a coal seam between layers of other rock. Its thickness and depth decide whether it can be mined and how.",
+"drawn": "A thick solid black horizontal band with two rows of broken dashes above it and two below.",
+"use": "Draw the band to scale and label seam name, thickness and elevation at each drill hole. Show partings of rock inside the seam separately. On construction sections, flag old workings in the seam, since they can cause ground to settle.",
+"aka": ["Coal bed", "Coal seam symbol", "Coal band"],
+"similar": [["shale-pattern", "Shale alone is only dashes in a box, with no black band."]]
+},
+"vertical-drill-hole": {
+"answer": "This symbol marks a hole drilled straight down, plotted at its collar on the map. The number beside it links the location to a log of the rock and samples found.",
+"drawn": "An open circle with a solid center and four short crosshair ticks, followed by the example label DH-12.",
+"use": "Plot it at surveyed coordinates and label hole number, collar elevation and total depth. Hole names must match the logs exactly. Long holes wander from vertical, so refer to the downhole survey when the bottom position matters.",
+"aka": ["Drill hole collar", "Borehole symbol", "DDH"],
+"similar": [["inclined-drill-hole-with-trace", "The inclined hole has a dashed line running from the collar with an angle and length."], ["horizontal-bedding", "Horizontal bedding is an open crossed circle with no solid center or label."]]
+},
+"inclined-drill-hole-with-trace": {
+"answer": "An inclined drill hole with trace shows a hole drilled at an angle, with its path projected to the surface. The circle is where drilling started and the bar marks the end of the hole.",
+"drawn": "A circle with a center dot, a dashed line running right to a short end bar, and example text DDH-07 above and -60° 185 m below.",
+"use": "Turn the trace to the drilling azimuth. Its plan length is shorter than the drilled length because the hole goes down as well as out. Label dip, drilled length and hole number, and check that the trace does not cross a boundary at depth.",
+"aka": ["Angled drill hole", "Drill trace", "Inclined borehole"],
+"similar": [["vertical-drill-hole", "A vertical hole is a crosshair circle with no dashed trace."]]
+},
+"drill-core-interval": {
+"answer": "Drill core interval identifies a length of core between two depths, normally one that was sampled, assayed or tested. The hatched portion is the interval of interest.",
+"drawn": "A long narrow box divided by slanted break lines, with the middle piece filled with diagonal hatching.",
+"use": "Write the from and to depths, the sample number and the recovery beside it. Use the same depth datum as the log. Check that intervals neither overlap nor leave gaps, a frequent error when assay results are entered.",
+"aka": ["Core sample interval", "Assay interval"],
+"similar": [["rock-sample-location", "The rock sample triangle marks a surface sample on a map, not a depth range in core."]]
+},
+"rock-sample-location": {
+"answer": "A triangle with a dot marks the spot where a rock sample was collected. The number ties the map position to the lab results and field notes.",
+"drawn": "An open triangle with a solid dot inside and the example label RS-04 to its right.",
+"use": "Center the dot on the actual coordinates. Record sample type, whether it was in place or loose, and the coordinate system. Keep prefixes separate for rock, soil and water samples so results are not joined to the wrong list.",
+"aka": ["Sample point", "Rock chip sample", "Grab sample location"],
+"similar": [["vertical-drill-hole", "The drill hole is a circle with crosshairs and has a depth, while a sample point is at the surface."], ["prospect-pit", "The prospect pit is a plain X that marks digging, not a numbered sample."]]
+},
+"rock-outcrop": {
+"answer": "Rock outcrop marks an area where bedrock is exposed at the surface. Geologists take measurements there, and builders use it as a warning that digging may meet rock right away.",
+"drawn": "An irregular dashed outline, roughly oval, containing six scattered small x marks.",
+"use": "Trace the exposed limits from the field survey and add the rock type. On site plans, compare outcrops with basements, trenches and septic areas before pricing excavation. Loose boulders are not outcrop, so confirm that the rock is attached.",
+"aka": ["Bedrock exposure", "Rock exposure", "Ledge"],
+"similar": [["mine-dump-or-spoil-pile", "The dump has a solid outline with short lines pointing inward and is piled waste, not bedrock."], ["igneous-rock-pattern", "That fill has plus signs in a square box and names a rock type in section."]]
+},
+"open-pit-mine-or-quarry": {
+"answer": "Crossed picks on a map mark an open pit mine or quarry, where rock or ore is dug from the surface. The upright version is commonly read as a working site.",
+"drawn": "Two crossed pick tools with solid black curved heads at the top and plain handles below.",
+"use": "Place it at the pit center on small-scale maps, or beside the outline when the pit is large enough to draw. Add the name and commodity. Check permit records for current status, since maps lag behind closures.",
+"aka": ["Crossed hammers symbol", "Quarry symbol", "Mine symbol"],
+"similar": [["abandoned-open-pit-mine-or-quarry", "The abandoned symbol adds a horizontal bar through the crossed handles."], ["sand-or-gravel-pit", "Sand and gravel pits use crossed shovels with the blades at the bottom."]]
+},
+"abandoned-open-pit-mine-or-quarry": {
+"answer": "This symbol marks an abandoned open pit mine or quarry, one that is no longer worked. Old pits can hold steep unsupported walls, deep water and dumped waste.",
+"drawn": "Two crossed picks with a short horizontal bar through the point where the handles cross.",
+"use": "Use it on site assessments and geologic maps with the date of closure if known. Review the area for fill, unstable slopes and drainage before development. Some maps turn the picks upside down instead of adding a bar, so check the legend.",
+"aka": ["Disused quarry", "Inactive mine symbol", "Closed quarry"],
+"similar": [["open-pit-mine-or-quarry", "Crossed picks without the bar show an open pit that is not marked as abandoned."]]
+},
+"sand-or-gravel-pit": {
+"answer": "A sand or gravel pit is shown by crossed shovels, for loose material dug without breaking rock. Such pits supply fill, concrete aggregate and road base.",
+"drawn": "Two crossed shovels with solid black blades at the bottom and T handles at the top.",
+"use": "Mark it as a potential borrow source or a past land use on site studies. Note material, ownership and whether it is active. Old pits near a project may be backfilled with uncontrolled fill, so look for them on historic maps.",
+"aka": ["Gravel pit", "Borrow pit", "Crossed shovels symbol"],
+"similar": [["open-pit-mine-or-quarry", "Quarries and hard rock pits use crossed picks with curved heads at the top."]]
+},
+"vertical-mine-shaft": {
+"answer": "A square split diagonally into black and white marks a vertical mine shaft, a straight opening from the surface down to the workings. Even old shafts can be open or poorly capped.",
+"drawn": "An outlined square divided corner to corner, with the upper left half solid black and the lower right half white.",
+"use": "Plot it at surveyed coordinates with shaft name, collar elevation and depth. Note whether it is open, filled or capped. On development sites, do not trust a small-scale map for position, because a shaft can be well away from its plotted mark.",
+"aka": ["Mine shaft symbol", "Vertical shaft"],
+"similar": [["inclined-mine-shaft", "The inclined shaft has the same square plus a line from one side and an angle."], ["mine-adit-or-tunnel-portal", "An adit is a Y-shaped mark for a level entry into a hillside."]]
+},
+"inclined-mine-shaft": {
+"answer": "An inclined mine shaft slopes down from the surface at an angle instead of dropping straight. The tail on the symbol points in the direction it descends, and the number gives the slope.",
+"drawn": "A half black, half white square with a short line dropping from its lower edge and the example value -30 beside it.",
+"use": "Rotate the symbol so the tail follows the bearing of the shaft. Record the angle, slope length and collar elevation. Trace the projected path across the map, since an incline can pass beneath buildings some distance from its entrance.",
+"aka": ["Incline shaft", "Slope shaft"],
+"similar": [["vertical-mine-shaft", "A vertical shaft is the split square alone, without a tail or angle."], ["mine-adit-or-tunnel-portal", "An adit enters nearly level and is drawn as an open Y."]]
+},
+"mine-adit-or-tunnel-portal": {
+"answer": "This Y-shaped symbol marks a mine adit or tunnel portal, a near-level opening driven into a hillside. Adits serve for access, drainage and ventilation.",
+"drawn": "A horizontal line that splits at its right end into two short arms, like a Y on its side.",
+"use": "Put the open fork at the portal and run the stem in the direction of the tunnel. Note whether it is open, gated or collapsed, and any water draining out. Old portals can have bad air and weak roofs, so record access restrictions.",
+"aka": ["Adit symbol", "Mine tunnel entrance", "Portal"],
+"similar": [["vertical-mine-shaft", "A shaft goes straight down and is a half-filled square."], ["prospect-pit", "A prospect pit is an X that marks a shallow dig with no tunnel."]]
+},
+"prospect-pit": {
+"answer": "An X on a geologic map marks a prospect pit, a shallow hole dug to look for ore. Most never became mines, but clusters show where earlier prospectors found something of interest.",
+"drawn": "A bold X made from two short strokes of equal length.",
+"use": "Plot each one as mapped and note any mineral showing. Pits may be partly filled and hidden by brush, so flag them for people walking the site. Because a plain X has many uses, include this one in the legend.",
+"aka": ["Prospect", "Exploration pit"],
+"similar": [["mine-adit-or-tunnel-portal", "The adit is a Y shape and leads into an underground tunnel."], ["rock-sample-location", "A sample point is a triangle with a dot and a sample number."]]
+},
+"mine-dump-or-spoil-pile": {
+"answer": "Mine dump or spoil pile outlines waste rock or overburden heaped near a mine. These piles may be loose, steep or chemically reactive, so they matter to drainage and future building.",
+"drawn": "A solid irregular outline with short straight lines pointing inward from the edge toward an empty center.",
+"use": "Outline the surveyed toe and add height, volume and material. Show runoff controls and any seepage at the base. For building or road work, treat the material as uncontrolled fill until it has been tested.",
+"aka": ["Waste rock dump", "Spoil heap", "Overburden pile"],
+"similar": [["rock-outcrop", "An outcrop has a dashed outline and x marks and is natural bedrock in place."], ["open-pit-mine-or-quarry", "Crossed picks mark where material was dug out, while the dump is where waste was placed."]]
+},
+"pit-bench-crest-and-toe": {
+"answer": "A pit bench is one step in the wall of an open pit, and this line type shows its top edge and bottom edge in plan. The solid line is the crest and the dashed line is the toe.",
+"drawn": "A solid horizontal line above a dashed one, joined by alternating long and short slope ticks that start at the solid line.",
+"use": "Keep the ticks starting at the crest and pointing downhill. Label crest and toe elevations and bench number. The gap between the lines and the bench height together give the face angle, so check it against the slope design, and update it after each blast survey.",
+"aka": ["Bench crest line", "Highwall crest and toe", "Pit slope hachures"],
+"similar": [["mine-dump-or-spoil-pile", "A dump has a closed outline with ticks inside, while a bench is an open pair of lines."]]
+},
+"room-and-pillar-workings-plan": {
+"answer": "Room and pillar workings are underground areas where blocks of ore or coal are left to hold up the roof while the rooms around them are mined. The plan shows what was left and what is open.",
+"drawn": "A rectangular outline holding six hatched squares in two rows of three, with blank passages between them.",
+"use": "Label pillar size, room width, seam elevation and survey date. Where pillars were later removed, show it clearly, because the ground above may have settled. Compare the mine plan with surface buildings, allowing for errors in old coordinates.",
+"aka": ["Bord and pillar", "Pillar plan", "Room-and-pillar mining"],
+"similar": [["pit-bench-crest-and-toe", "A bench line belongs to a surface pit, while hatched pillars show an underground mine."]]
+},
+"intake-air-course": {
+"answer": "An intake air course carries fresh air from the surface to where people work underground. On a mine ventilation map, an arrow shows which way that air moves.",
+"drawn": "A single thick horizontal arrow with one solid head pointing right.",
+"use": "Draw arrows along every intake entry and add measured airflow where stations exist. Many mines also color intake and return, so match the legend. Review the arrows after any stopping or door changes, because flow can reverse.",
+"aka": ["Intake airway", "Fresh air course", "Intake air arrow"],
+"similar": [["return-air-course", "The return arrow has two heads in a row and carries used air away from the working areas."], ["lineation-bearing-and-plunge", "The geologic lineation arrow has an angle written at its tip."]]
+},
+"return-air-course": {
+"answer": "The return air course takes used air away from the working faces and back to the surface. It can contain dust, gas and blasting fumes, so mines keep it separate from intake air.",
+"drawn": "A thick horizontal arrow with two solid heads, one just behind the other, pointing right.",
+"use": "Follow the full path from the face to the exhaust fan and mark every stopping that divides it from intake. Record gas and airflow readings by date. Any gap in the separation can short-circuit the ventilation, so check doors and crosscuts.",
+"aka": ["Return airway", "Exhaust air course", "Return air arrow"],
+"similar": [["intake-air-course", "The intake arrow has one head and carries fresh air toward the workings."]]
+},
+"mine-fan": {
+"answer": "Mine fan marks the fan that drives air through underground workings. The arrow shows the direction of flow, which tells you whether it blows air in or exhausts it.",
+"drawn": "A circle with three solid black blades inside and a horizontal arrow passing through it to the right.",
+"use": "Label main, booster or auxiliary, with airflow, pressure and motor size. Turn the arrow to the actual flow. Show the power source and explosion relief for a main fan, and note the plan for withdrawing people if it stops.",
+"aka": ["Main ventilation fan", "Mine ventilation fan"],
+"similar": [["ventilation-regulator", "A regulator restricts airflow through a gap in a wall and has no blades or power."]]
+},
+"permanent-stopping": {
+"answer": "Two bars across a mine passage show a permanent stopping, a lasting wall that blocks air from taking a shortcut. It is built of solid materials such as block or steel to separate air courses.",
+"drawn": "Two horizontal passage walls joined by a pair of parallel vertical bars close together.",
+"use": "Place it at the surveyed crosscut and number it for inspection. Note material and any man door through it. Leakage adds up across many stoppings, so check that each one is sealed to the roof, floor and ribs.",
+"aka": ["Permanent ventilation stopping", "Mine stopping", "Masonry stopping"],
+"similar": [["temporary-stopping", "A temporary stopping is one bar across the passage and may be only a curtain or panel."], ["ventilation-door", "The ventilation door is lettered D and has a swinging leaf that opens."]]
+},
+"temporary-stopping": {
+"answer": "A temporary stopping is a short-term barrier across a mine passage, such as a brattice cloth or movable panel. It directs air near the advancing face until a permanent wall can be built.",
+"drawn": "Two horizontal passage walls joined by one single vertical bar.",
+"use": "Show it with a date, since its position changes as mining moves on. Note who is responsible for replacing it. If the plan still shows one well behind the face, ask whether the permanent stopping was built and the map not updated.",
+"aka": ["Brattice", "Temporary ventilation stopping", "Curtain stopping"],
+"similar": [["permanent-stopping", "The permanent type has two parallel bars and is built as a solid wall."]]
+},
+"ventilation-door": {
+"answer": "A ventilation door closes a mine passage to airflow but lets people and equipment through. Left open, it can rob working areas of fresh air, so many are installed in pairs as an airlock.",
+"drawn": "A passage with short stubs at top and bottom, an angled door leaf, a dashed swing arc and the letter D at left.",
+"use": "Draw the leaf swinging the way it really opens. Doors are commonly hung so air pressure pushes them shut. Note size, whether it is manual or automatic, and its partner door if the two form an airlock.",
+"aka": ["Mine door", "Air door", "Airlock door"],
+"similar": [["ventilation-regulator", "The regulator is lettered R and leaves a set opening for air to pass at all times."], ["permanent-stopping", "A stopping is a fixed barrier with no door leaf."]]
+},
+"ventilation-regulator": {
+"answer": "Lettered R, a ventilation regulator is an adjustable opening that limits how much air goes down one mine passage. Restricting an easy route pushes more air toward the harder ones.",
+"drawn": "A passage pinched by a solid black block at the top and bottom, with an arrow passing through the gap and the letter R at left.",
+"use": "Point the arrow with the airflow and record the opening setting and measured quantity. Treat a change at one regulator as a change to the whole network. Post who may adjust it, and re-measure nearby splits afterward.",
+"aka": ["Mine regulator", "Air regulator"],
+"similar": [["ventilation-door", "The door is lettered D with a swing arc and is normally kept shut."], ["mine-fan", "A fan adds pressure and has blades in a circle, while a regulator only restricts flow."]]
+},
+"overcast-at-air-crossing": {
+"answer": "An overcast is an enclosed air bridge that lets one mine air course cross over another without mixing. It keeps used air out of the fresh air at an intersection.",
+"drawn": "Two passages crossing at right angles, with an X in the center square and dashed lines where the lower passage runs beneath.",
+"use": "Label which air course goes over. Check clearance for equipment and belts below, and look at sealing where the bridge meets the ribs. If the crossing passes under instead, it is an undercast, so say so on the map.",
+"aka": ["Air crossing", "Air bridge", "Overcast"],
+"similar": [["permanent-stopping", "A stopping blocks one passage, while an overcast keeps two passages open and separate."]]
+},
+"blast-hole-pattern-staggered": {
+"answer": "A staggered blast hole pattern shows rows of holes offset from each other, so each hole sits behind the gap in the row ahead. This spreads explosive energy more evenly than a square grid.",
+"drawn": "A solid line for the free face with three rows of small ringed dots below it, five, four and five across, the middle row offset.",
+"use": "Dimension burden, spacing, hole diameter and depth, and number the holes. Survey the free face, since a thin burden can throw rock. The drawing supports a plan prepared by a licensed blaster and does not replace one.",
+"aka": ["Drill pattern", "Staggered drill pattern", "Blast layout"],
+"similar": [["blast-hole-delay-number", "The delay symbol is one ringed dot with a firing time, while the pattern shows the whole layout."]]
+},
+"loaded-blast-hole-section": {
+"answer": "Cut lengthwise, a loaded blast hole shows the explosive column, the primer near the bottom and the stemming packed on top. Stemming keeps the gas in the hole long enough to break the rock.",
+"drawn": "A vertical hole below a ground line with a dotted upper part, a hatched lower column, a small black primer and a lead wire out the top.",
+"use": "Label hole diameter, depth, subdrill, charge weight, primer position and stemming length. Compare these with the driller's log, because cavities and wet holes change the loading. Only trained and authorized people should load or alter a charge.",
+"aka": ["Blast hole loading diagram", "Charged hole section", "Powder column"],
+"similar": [["rock-bolt-section", "A rock bolt section shows a steel bar and plate in rock with no charge."], ["blast-hole-pattern-staggered", "The pattern is a plan of many holes and does not show what is inside them."]]
+},
+"blast-hole-delay-number": {
+"answer": "This symbol tags a blast hole with its firing delay, the time between the start signal and that hole's detonation. Delays let rock move in sequence and reduce ground vibration.",
+"drawn": "A ring with a solid center dot and the example text 25ms at its right.",
+"use": "Write the delay at every hole on the timing plan, then trace the sequence from the free face back. Look for holes that would fire out of order or together. Two people should compare the plan with the hookup before the area is cleared and the shot is fired.",
+"aka": ["Delay time", "Blast timing", "Detonator delay"],
+"similar": [["blast-hole-pattern-staggered", "The pattern shows positions of all holes with no firing times."], ["vertical-drill-hole", "The exploration hole has crosshair ticks and a hole number, not a time in milliseconds."]]
+},
+"explosives-magazine": {
+"answer": "Explosives magazine marks a secure structure built to store blasting explosives or detonators. Where it stands is controlled by separation from people, roads and other magazines.",
+"drawn": "A double-outlined rectangle with the letters EXPL in the center.",
+"use": "Show the storage type, permitted quantity and distances to occupied buildings and routes, checked by the responsible authority. Keep detonators and explosives in separate magazines. Some owners restrict who may see this location, so ask before issuing the sheet widely.",
+"aka": ["Powder magazine", "Explosive storage"],
+"similar": [["blast-hole-pattern-staggered", "The pattern shows where explosives are used, while the magazine is where they are stored."]]
+},
+"rock-bolt-section": {
+"answer": "A rock bolt in section is a steel bar anchored in a drilled hole to tie loose rock to sound rock behind it. The plate at the surface spreads the load and holds the face.",
+"drawn": "A thick bar running right through slanted hatch lines, with a face line and a solid black bearing plate at the left end.",
+"use": "Label bolt type, diameter, length, angle, grout or resin, and tension. Aim it across the joints it needs to hold. Note mesh or sprayed concrete used with it, and give the pull test frequency from the ground support plan.",
+"aka": ["Roof bolt", "Rockbolt"],
+"similar": [["mine-roof-bolt-plan", "The plan symbol shows only the square plate and bolt head as seen from below."], ["steel-set-ground-support-section", "Steel sets are arched ribs standing inside the opening, not bars in the rock."]]
+},
+"mine-roof-bolt-plan": {
+"answer": "Seen face on, a mine roof bolt is a square plate with the bolt head at its center. A grid of these on a map shows how the roof is supported.",
+"drawn": "An outlined square with a small open circle in the middle and diagonal lines from the circle to each corner.",
+"use": "Place them on the approved bolting pattern and dimension the spacing both ways. Note bolt length and type for each area. Look for missing bolts at intersections, where the roof span is widest, and never treat a map as proof that bolts are installed.",
+"aka": ["Roof bolt plate", "Roof bolt pattern symbol"],
+"similar": [["rock-bolt-section", "The section shows the bolt's full length in the rock, while this shows only its plate."]]
+},
+"steel-set-ground-support-section": {
+"answer": "Steel sets are arched steel ribs that support the roof and walls of a tunnel or mine drift. They are used where the rock is too broken to hold itself up with bolts alone.",
+"drawn": "A thick arch on straight legs with a thinner arch inside it, short cross lines between the two over the crown, and a floor line.",
+"use": "Dimension clear width and height inside the steel, not the excavated size. Note rib section, spacing, footing and lagging. Blocking between steel and rock must be tight for the set to take load, and gaps there are often missed at inspection.",
+"aka": ["Steel arch support", "Tunnel ribs", "Steel ribs and lagging"],
+"similar": [["rock-bolt-section", "A rock bolt works inside the rock, while a steel set stands in the opening and carries load as a frame."]]
+}
+}

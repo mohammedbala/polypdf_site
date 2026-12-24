@@ -1,0 +1,296 @@
+{
+"deciduous-tree-plan": {
+"answer": "A deciduous tree in plan is a general symbol for any shade tree that drops its leaves in the fall. The outline stands for the spread of the canopy and the center dot for the trunk.",
+"drawn": "A scalloped round outline with a solid center dot and seven forked branches that stop short of the edge.",
+"use": "Center the dot on the planting position and tag it with a species key and quantity. Decide whether the canopy is drawn at mature size or at a set age, and say so. Leafless winter sun is a reason to choose one on the south side of a building.",
+"aka": ["Shade tree symbol", "Broadleaf tree plan", "Tree plan symbol"],
+"similar": [["bare-branch-winter-canopy-plan", "The winter version has the branches only, with no scalloped outline around them."], ["ornamental-tree-multi-trunk", "The ornamental tree has three trunk dots instead of one."]]
+},
+"ornamental-tree-multi-trunk": {
+"answer": "Three trunk dots under one canopy mark a multi-trunk ornamental tree, a small accent tree with several stems from the base. It is chosen for form, flowers or bark close to eye level.",
+"drawn": "A thick scalloped outline with large lobes, and three solid dots near the center, each with its own forked branch.",
+"use": "Specify the number of stems and overall height, since nurseries size clumps differently from single trunks. Count it as one plant, not three. Allow space for low branching near walks, and light it from below if the bark is the feature.",
+"aka": ["Multi-stem tree", "Clump form tree", "Accent tree"],
+"similar": [["deciduous-tree-plan", "The general shade tree has one trunk dot with branches running out in all directions."], ["crape-myrtle-multi-trunk-plan", "The crape myrtle symbol has five trunks, each leading to a ruffled flower cluster."]]
+},
+"simple-canopy-with-center-mark-plan": {
+"answer": "This simple canopy is a plain circle with a cross at the trunk, the fastest way to show a tree on a plan. The circle gives spread and the cross gives the exact point to stake.",
+"drawn": "A single smooth circle with a small plus sign at its center.",
+"use": "Use it on layout sheets, base plans and early concepts where species is not yet set. Dimension to the cross. A circle can also be read as a column, tank or light, so keep it on its own layer and in the legend.",
+"aka": ["Circle tree symbol", "Tree location circle", "Generic tree"],
+"similar": [["street-tree-small-canopy-plan", "The small street tree also has a circle but shows a square tree pit and four branch lines."], ["loose-sketch-canopy-plan", "The sketch canopy has a looped hand-drawn edge around a crooked cross."]]
+},
+"bare-branch-winter-canopy-plan": {
+"answer": "Bare branch winter canopy shows a leafless tree from above, with only its branching pattern. It lets the paving, walls and planting under the tree stay readable.",
+"drawn": "A solid center dot with seven heavy branches, each forking and ending in thin twigs, and no outline around the crown.",
+"use": "Place it over detailed ground surfaces where a solid canopy would hide the design. Note mature spread separately, since there is no edge to scale. It also suits winter views and sun studies, but do not let it be read as a dead tree.",
+"aka": ["Leafless tree plan", "Winter tree symbol", "Branching tree symbol"],
+"similar": [["deciduous-tree-plan", "The leafed version encloses its branches in a scalloped canopy line."], ["weeping-willow-plan", "The willow has dense bundles of fine curved strands instead of forked twigs."]]
+},
+"loose-sketch-canopy-plan": {
+"answer": "A loose sketch canopy is a hand-drawn style tree symbol for concept and presentation plans. Its uneven edge tells the reader that size and species are still open.",
+"drawn": "A wobbly circle made of small loops, a partial wavy line inside the edge, and a small slanted cross at the center.",
+"use": "Use it on early sketches, client presentations and mood plans. Swap it for a keyed symbol before pricing, because contractors cannot count or buy from an illustrative tree. Vary its size and rotation so rows do not look stamped.",
+"aka": ["Hand-drawn tree symbol", "Concept tree symbol", "Sketch tree plan"],
+"similar": [["simple-canopy-with-center-mark-plan", "The simple canopy is a clean circle with an upright cross for exact layout."], ["shaded-canopy-plan", "The shaded canopy has a black shadow at lower right and a scalloped edge."]]
+},
+"shaded-canopy-plan": {
+"answer": "This tree symbol includes a black cast shadow, which makes the canopy look raised above the ground. It helps a rendered plan show height at a glance.",
+"drawn": "A scalloped canopy with a center dot, small curved leaf marks at lower right, and a solid black crescent shadow on the lower right side.",
+"use": "Keep every shadow on the sheet falling the same way, including buildings and walls. Use it on illustrative plans, since the black area can hide notes and linework. Do not read it as a sun study, because its length is not calculated.",
+"aka": ["Rendered tree plan", "Tree with shadow", "Presentation tree symbol"],
+"similar": [["loose-sketch-canopy-plan", "The sketch version is a looped line only, with no black shadow."], ["deciduous-tree-plan", "The general tree has branch lines inside the canopy and no shading."]]
+},
+"street-tree-small-canopy-plan": {
+"answer": "Street tree, small canopy, marks a compact tree in a sidewalk pit, suited to narrow strips and places under overhead wires. The center square is the opening in the paving.",
+"drawn": "A heavy circle with a dot inside a small square at the center and four straight lines running out toward the corners.",
+"use": "Space it along the curb and check it against wires, signs, meters and storefronts. Note pit size, grate or mulch, and soil volume. Keep sight lines open at corners and driveways, and set the pit clear of underground services.",
+"aka": ["Small street tree", "Tree in grate", "Tree pit symbol"],
+"similar": [["street-tree-medium-canopy-plan", "The medium tree has a wider circle and forked branch ends."], ["simple-canopy-with-center-mark-plan", "The simple canopy has a plus sign and no square pit."]]
+},
+"street-tree-medium-canopy-plan": {
+"answer": "A medium canopy street tree fills the gap between small ornamental trees and full shade trees. It shades a sidewalk and part of a lane where there is moderate space above and below ground.",
+"drawn": "A circle around a small dotted square, with four diagonal branches that each fork once.",
+"use": "Use the three street tree sizes together so the plan shows which blocks can hold which class. Label species on the schedule. Look at building faces and bus clearance on the street side, where lower limbs will need lifting.",
+"aka": ["Medium street tree", "Midsize street tree"],
+"similar": [["street-tree-small-canopy-plan", "The small tree has straight unforked lines and a heavier, tighter circle."], ["street-tree-large-canopy-plan", "The large tree has a double ring and branches that fork twice."]]
+},
+"street-tree-large-canopy-plan": {
+"answer": "This is a large canopy street tree, planted in a paved pit or strip to shade a street. It gives the most shade of the three sizes but needs the most soil and overhead room.",
+"drawn": "Two concentric circles with a small dotted square in the center and four diagonal branches that divide into several twigs.",
+"use": "Place it where there are no low wires and where roots have connected soil, not just a small pit. Note root barriers or structural soil. Check mature spread against facades and streetlights, since pruning around lights is a constant cost.",
+"aka": ["Large street tree", "Shade street tree", "Boulevard tree"],
+"similar": [["street-tree-medium-canopy-plan", "The medium tree has a single ring and simpler branching."], ["callery-pear-plan", "The callery pear also has two rings, but both are scalloped and there is no square pit."]]
+},
+"tree-group-centers-connected-plan": {
+"answer": "Tree group with connected centers shows several trees of one kind that share a single label. The straight lines between the trunk marks tell you which trees belong together.",
+"drawn": "Three overlapping circles joined into one cloverleaf outline, with three small crosses linked by thin lines in a triangle.",
+"use": "Put one leader and one quantity on the group, such as three of a species. Count the crosses, not the outline. If one tree changes species, break the line. Stake each center in the field, because the outline is only the shared canopy.",
+"aka": ["Grouped tree symbol", "Linked tree centers", "Tree cluster"],
+"similar": [["tree-massing-merged-canopies-plan", "The massing has seven overlapping scalloped canopies with dots and no connecting lines."]]
+},
+"tree-massing-merged-canopies-plan": {
+"answer": "Tree massing shows a stand of trees whose canopies have grown together, such as a screen or woodland edge. It reads as one block of planting while each trunk is still marked.",
+"drawn": "Seven overlapping scalloped canopies in two rows, each with a small solid dot, forming one long irregular outline.",
+"use": "Label the species mix, spacing and total count. Close spacing gives a quick effect but may call for thinning later, so note it. For existing woods, say whether trunks were surveyed or are only suggested by the drawing.",
+"aka": ["Tree mass", "Tree grove plan", "Woodland edge symbol"],
+"similar": [["tree-group-centers-connected-plan", "The connected group is three smooth circles with crosses joined by lines."], ["shrub-mass-plan", "A shrub mass uses the same merged idea for low plants, not trees."]]
+},
+"red-oak-plan": {
+"answer": "Red oak is shown with a sharply pointed, deeply notched canopy edge that echoes its bristle-tipped leaves. The real tree is a large, fairly fast-growing shade oak with strong fall color.",
+"drawn": "A spiky outline with deep rounded notches between pointed lobes, a solid center dot and five forked branches.",
+"use": "Give it a wide lawn, park or campus position with acidic, drained soil. Label it by botanical name, because several species are sold as red oak. In areas with oak wilt, note when pruning is allowed.",
+"aka": ["Northern red oak", "Quercus rubra", "Oak tree symbol"],
+"similar": [["white-oak-plan", "The white oak outline has rounded lobes, like its leaves, where red oak is pointed."], ["hawthorn-plan", "The hawthorn has a jagged edge without deep notches and shows short thorns on its branches."]]
+},
+"white-oak-plan": {
+"answer": "Rounded lobes around the canopy identify this symbol as a white oak, matching the soft-edged leaves of the species. White oak grows slowly into a very broad, long-lived tree.",
+"drawn": "An outline of wide rounded lobes separated by narrow rounded notches, with a center dot and curving forked branches.",
+"use": "On most sites this marks an existing tree to protect, so show the trunk diameter and a fence around the root zone. Avoid trenching, fill and parking beneath it. New ones transplant best when small, so do not overspecify size.",
+"aka": ["Quercus alba", "Eastern white oak"],
+"similar": [["red-oak-plan", "Red oak has sharp points along its edge instead of rounded lobes."]]
+},
+"red-maple-plan": {
+"answer": "Seven small maple leaves on stalks mark a red maple, a common shade tree known for red fall color and red flowers in early spring. It tolerates damp soil better than most maples.",
+"drawn": "Seven separate leaf outlines with shallow pointed lobes, each at the end of a straight line from the center dot.",
+"use": "Use it for lawns, wet swales and streets with adequate soil. Name the cultivar, because shape and color vary widely. Roots run near the surface, so keep it back from thin paving. In alkaline soil the leaves can turn yellow.",
+"aka": ["Acer rubrum", "Swamp maple", "Scarlet maple"],
+"similar": [["sugar-maple-plan", "The sugar maple has five larger leaves with veins drawn inside, set close to the center."], ["japanese-maple-plan", "Japanese maple leaves have long narrow spikes, and the tree is much smaller."]]
+},
+"sugar-maple-plan": {
+"answer": "Sugar maple is drawn as five large veined maple leaves around a trunk. The tree is a dense shade maple with orange fall color and the main source of maple syrup.",
+"drawn": "Five large leaves with deep pointed lobes and straight vein lines, packed closely around a center dot.",
+"use": "Place it in open lawn with good soil, away from road salt and compacted ground, which it handles poorly. Allow for deep shade below, where turf struggles. State single trunk and caliper on the plant schedule.",
+"aka": ["Acer saccharum", "Rock maple", "Hard maple"],
+"similar": [["red-maple-plan", "The red maple has seven smaller leaves without veins on longer stalks."], ["london-plane-plan", "The London plane has a zigzag canopy outline with small seed balls and no separate leaves."]]
+},
+"american-beech-plan": {
+"answer": "A ring of oval leaves with straight veins marks an American beech, a large forest tree with smooth gray bark. It keeps many of its tan leaves into winter, which gives some screening.",
+"drawn": "Nine pointed oval leaves with branching vein lines, arranged like petals on straight stems from a center dot.",
+"use": "Give it space, drained soil and no traffic over the shallow roots. Leave the lower limbs in place and avoid planting turf close in. Beech diseases are spreading in parts of its range, so check local advice first.",
+"aka": ["Fagus grandifolia", "Beech tree"],
+"similar": [["saucer-magnolia-plan", "The magnolia has seven tulip-shaped flowers around the center, not veined leaves."]]
+},
+"american-elm-plan": {
+"answer": "Curving branches that spin out from the trunk mark an American elm, once the classic arching street tree. Dutch elm disease killed many, so new planting relies on resistant cultivars.",
+"drawn": "A round outline of slanted, wave-like scallops with branches curving in the same direction from a center dot.",
+"use": "Name the disease-resistant cultivar on the plant list and do not accept a generic substitute. Space for a wide, high crown that can arch over a road. For existing elms, record condition and note pruning and removal rules in your area.",
+"aka": ["Ulmus americana", "White elm"],
+"similar": [["zelkova-plan", "Zelkova has a fine saw-toothed edge and straight branches that do not curve."]]
+},
+"zelkova-plan": {
+"answer": "Zelkova is a vase-shaped shade tree often planted in place of American elm. Its symbol uses a sawtooth outline that reflects the toothed edge of its leaves.",
+"drawn": "A circle with a regular small zigzag edge and many straight, narrowly forked branches spreading from a center dot.",
+"use": "Use it on streets and plazas where the upright lower branches clear vehicles and people. Set the first branch height for the traffic side. Check for tight forks at delivery, since narrow crotches can split later.",
+"aka": ["Japanese zelkova", "Zelkova serrata"],
+"similar": [["american-elm-plan", "The elm has curved branches and slanted rounded scallops."], ["callery-pear-plan", "The pear has two scalloped rings with short branches inside."]]
+},
+"littleleaf-linden-plan": {
+"answer": "Littleleaf linden is a neat, pyramidal shade tree with small heart-shaped leaves and fragrant early summer flowers. The symbol's edge repeats the pointed, heart-like leaf shape.",
+"drawn": "An outline of ten rounded lobes that each come to a small point, with forked branches running from a center dot.",
+"use": "It suits formal rows, streets and clipped screens. Allow for heavy bee activity while it blooms near seating. Aphids can drip sticky residue on parked cars, so think twice before lining a parking lot with it.",
+"aka": ["Tilia cordata", "Small-leaved lime", "Linden tree"],
+"similar": [["columnar-tree-plan", "The columnar tree is smaller with twelve pointed lobes and a simple starburst at the center."], ["eastern-redbud-plan", "The redbud shows six separate heart-shaped leaves on crooked stems."]]
+},
+"honeylocust-plan": {
+"answer": "Eight feathery arms mark a honeylocust, a shade tree with tiny leaflets and a light, open canopy. Grass and planting grow well below it because so much sun gets through.",
+"drawn": "Eight straight stems from a center dot, each lined on both sides with small oval leaflets, with no outer outline.",
+"use": "Specify a thornless, seedless cultivar, since the wild tree has long thorns and heavy pods. It handles paving, salt and drought fairly well, so it suits plazas. The small leaves clog fewer drains but can slip through grates.",
+"aka": ["Gleditsia triacanthos", "Thornless honeylocust"],
+"similar": [["white-ash-plan", "The ash has six arms with fewer, larger leaflets."], ["shagbark-hickory-plan", "The hickory has five arms ending in large pointed leaves."]]
+},
+"ginkgo-plan": {
+"answer": "Fan-shaped leaves with a notch mark a ginkgo, an ancient species that turns clear yellow in fall. It tolerates city air and compacted soil, though it grows slowly at first.",
+"drawn": "Seven fan-shaped leaves, each notched at the outer edge with fine radiating lines, on curved stems around a center dot.",
+"use": "Call for a named male cultivar, because female trees drop fruit with a strong bad smell. Young trees look sparse, so tell the client what to expect. Narrow forms fit tight streets, and leaves often fall nearly all at once.",
+"aka": ["Maidenhair tree", "Ginkgo biloba"],
+"similar": [["tulip-tree-plan", "The tulip tree has six leaves with four pointed corners, not fans."]]
+},
+"london-plane-plan": {
+"answer": "London plane is a tough, very large street tree with peeling, patterned bark and hanging seed balls. The small open circles in its symbol stand for those seed balls.",
+"drawn": "An uneven zigzag outline with a center dot, forked branches and six small open circles on short stalks inside.",
+"use": "Reserve it for wide streets, parks and plazas with generous soil. Roots can lift sidewalks where the pit is small. Note cultivar for disease resistance. Leaf and bark litter is heavy, so consider roof gutters nearby.",
+"aka": ["Platanus x acerifolia", "Plane tree", "Hybrid sycamore"],
+"similar": [["crabapple-plan", "The crabapple has solid dots for fruit inside a soft scalloped outline."], ["hawthorn-plan", "The hawthorn has a jagged edge too, but short thorns on its branches and no circles."]]
+},
+"tulip-tree-plan": {
+"answer": "The tulip tree is a tall, straight native tree with four-cornered leaves and cup-shaped flowers high in the crown. This symbol uses six of the distinctive leaves.",
+"drawn": "Six tulip-shaped leaf outlines with pointed corners and a few vein lines, on straight stems from a center dot.",
+"use": "Use it where great height is welcome and there is deep, moist soil. Keep it away from parking and buildings, since limbs can break and aphids drip honeydew. It transplants best in spring, so check the planting season.",
+"aka": ["Tulip poplar", "Yellow poplar", "Liriodendron tulipifera"],
+"similar": [["saucer-magnolia-plan", "The magnolia symbol has seven flower shapes with inner petals, not flat veined leaves."], ["ginkgo-plan", "Ginkgo leaves are notched fans with fine radiating lines."]]
+},
+"white-ash-plan": {
+"answer": "White ash is a large shade tree with compound leaves, shown here as six leafy arms. Emerald ash borer has killed ash trees across much of North America, so the symbol now often marks a tree under review.",
+"drawn": "Six stems from a center dot, each carrying pairs of oval leaflets and one at the tip, with no canopy outline.",
+"use": "On existing tree plans, note trunk size, health and whether it will be treated or removed. Avoid it in new schemes where the borer is present. Dead ash becomes brittle quickly, so plan removals before work starts below.",
+"aka": ["Fraxinus americana", "Ash tree"],
+"similar": [["honeylocust-plan", "Honeylocust has eight arms with many much smaller leaflets."], ["shagbark-hickory-plan", "Hickory has five arms with a few large, pointed leaflets toward the tip."]]
+},
+"shagbark-hickory-plan": {
+"answer": "Shagbark hickory is a tall native nut tree with bark that peels in long plates. Its symbol shows five compound leaves around the trunk.",
+"drawn": "Five stems from a center dot, each with three large pointed leaflets at the end and a smaller pair nearer the center.",
+"use": "It mostly appears as an existing tree to keep, because the deep taproot makes large specimens hard to move. Mark the root zone and fence it. Falling nuts can dent cars and litter paths, so keep parking out from below.",
+"aka": ["Carya ovata", "Hickory tree"],
+"similar": [["white-ash-plan", "The ash has six arms with even pairs of smaller leaflets along each."], ["honeylocust-plan", "Honeylocust arms are lined with many tiny leaflets."]]
+},
+"sweetgum-plan": {
+"answer": "Star-shaped leaves mark a sweetgum, a shade tree with bright mixed fall color. It drops hard, spiky seed balls that are a nuisance on walks and lawns.",
+"drawn": "Seven star-shaped leaf outlines, each with five main points, on straight stems from a center dot.",
+"use": "Set it away from sidewalks, patios and play areas, or name a cultivar with little or no fruit. It likes moist, acidic soil and room for wide surface roots. Narrow cultivars look very different, so do not substitute one for the other.",
+"aka": ["Liquidambar styraciflua", "American sweetgum", "Redgum"],
+"similar": [["japanese-maple-plan", "Japanese maple leaves have about seven thin spikes and the tree is far smaller."], ["red-maple-plan", "Red maple leaves have a broad base with shallow lobes, not a star shape."]]
+},
+"weeping-willow-plan": {
+"answer": "Bundles of fine trailing lines mark a weeping willow, a wide tree whose branches hang to the ground. It is a natural fit beside ponds and other open, wet ground.",
+"drawn": "A center dot with eight sprays of thin curved strands spreading out to a loose round edge, with no outline.",
+"use": "Keep it far from sewers, septic fields and foundations, because its roots seek water. The wood breaks in storms, so avoid parking and play areas. Draw it large, since the hanging canopy also takes the ground space beneath it.",
+"aka": ["Salix babylonica", "Willow tree"],
+"similar": [["bare-branch-winter-canopy-plan", "The winter tree has stiff forked branches instead of soft strands."]]
+},
+"cottonwood-plan": {
+"answer": "Cottonwood is a very large, fast-growing tree of riverbanks and plains, shown here by seven triangular leaves. It sheds cottony seed in early summer.",
+"drawn": "Seven triangular leaves with wide bases, pointed tips and vein lines, on slightly curved stems from a center dot.",
+"use": "It works for stream restoration and large open land. Avoid it near buildings, drains and mechanical intakes, which the cotton can clog. If fluff is a concern, call for a male selection. Mark old trees for a limb safety check.",
+"aka": ["Populus deltoides", "Eastern cottonwood", "Poplar"],
+"similar": [["eastern-redbud-plan", "The redbud has six heart-shaped leaves without veins on zigzag stems."], ["paper-birch-clump-plan", "The birch has three trunk dots and much smaller leaves."]]
+},
+"paper-birch-clump-plan": {
+"answer": "Three trunk dots with small pointed leaves mark a paper birch grown as a clump. The white peeling bark is its main attraction and shows best against dark evergreens.",
+"drawn": "Three solid dots close together at the center, each sending out curved stems that end in small pointed leaves, with no outline.",
+"use": "Use it in cooler regions with moist, shaded roots, since heat and drought invite the bronze birch borer. Specify clump form and stem count. Buy and count each clump as one plant, and place it where the bark is seen in winter.",
+"aka": ["Betula papyrifera", "White birch", "Canoe birch"],
+"similar": [["river-birch-clump-plan", "The river birch has open trunk circles and a jagged canopy outline."], ["cottonwood-plan", "The cottonwood has one trunk dot and seven large triangular leaves."]]
+},
+"river-birch-clump-plan": {
+"answer": "River birch, clump form, is a multi-stem tree with curling, salmon to brown bark. It takes heat and wet soil better than white-barked birches and is far less troubled by borers.",
+"drawn": "A finely jagged round outline with three open trunk circles at the center, short curved marks beside them and forked branches.",
+"use": "Plant it in rain gardens, low spots and lawns with steady moisture. It sheds twigs and leaves through summer, so keep it back from pools. In alkaline soil it yellows. Note the number of stems and overall height.",
+"aka": ["Betula nigra", "Red birch"],
+"similar": [["paper-birch-clump-plan", "The paper birch symbol has solid trunk dots and separate small leaves, with no outline."], ["ornamental-tree-multi-trunk", "The general multi-trunk tree has a smooth scalloped edge and solid dots."]]
+},
+"japanese-maple-plan": {
+"answer": "A Japanese maple is a small ornamental tree with finely cut leaves, used as a focal point near entries and patios. The symbol shows five spiky leaves around one trunk.",
+"drawn": "Five star-like leaves with long narrow points on slightly curved stems from a solid center dot.",
+"use": "Name the cultivar, form and height, because upright and weeping kinds look nothing alike. Shelter it from hot afternoon sun and wind. It is often one of the costliest plants on the list, so have the designer choose and tag it.",
+"aka": ["Acer palmatum", "Laceleaf maple"],
+"similar": [["sweetgum-plan", "Sweetgum has seven five-pointed stars and grows into a tall shade tree."], ["red-maple-plan", "The red maple has seven broader leaves with shallow lobes."]]
+},
+"flowering-dogwood-plan": {
+"answer": "Four-petaled blooms mark a flowering dogwood, a small spring-flowering tree of woodland edges. What look like petals are really bracts around a tiny cluster of true flowers.",
+"drawn": "Five flowers, each with four notched petals and a center dot, on straight stems from a solid trunk dot.",
+"use": "Place it in light shade with drained, acidic soil and mulch over shallow roots. Keep mowers off the trunk. State white or pink. Where disease is common, ask whether a resistant hybrid or kousa dogwood is acceptable.",
+"aka": ["Cornus florida", "Dogwood tree"],
+"similar": [["flowering-cherry-plan", "The cherry has a scalloped canopy around five ruffled flowers."], ["red-twig-dogwood-plan", "Red-twig dogwood is a shrub grown for its winter stems, not a tree with large bracts."]]
+},
+"flowering-cherry-plan": {
+"answer": "Flowering cherry is an ornamental tree grown for a short, showy spring bloom. Its symbol places five blossoms inside a rounded canopy.",
+"drawn": "A scalloped outline containing five small ruffled flowers with center dots, joined to a solid trunk dot by short stems.",
+"use": "Name the cultivar, since forms range from upright to weeping and bloom at different times. It needs good drainage and is fairly short-lived, so plan for replacement. Group them for effect, and keep walks clear of low branches.",
+"aka": ["Ornamental cherry", "Prunus serrulata", "Cherry blossom tree"],
+"similar": [["fruit-tree-orchard-plan", "The orchard tree has apple shapes in the canopy in place of flowers."], ["flowering-dogwood-plan", "Dogwood flowers have four petals and there is no canopy outline."]]
+},
+"saucer-magnolia-plan": {
+"answer": "Large cup-shaped flowers mark a saucer magnolia, a small, wide-spreading tree that blooms before its leaves open. A late frost can brown the flowers overnight.",
+"drawn": "Seven tulip-shaped blooms, each with an inner petal line, on curved stems around a solid center dot.",
+"use": "Avoid warm south-facing walls that push bloom too early. Give room for a low, wide crown, and avoid digging around the fleshy roots later. Note single or multi-stem form, and place it where the bare winter branching can be seen.",
+"aka": ["Magnolia x soulangeana", "Tulip magnolia"],
+"similar": [["tulip-tree-plan", "The tulip tree has six flat leaves with corners and veins, and grows very tall."], ["american-beech-plan", "The beech symbol has nine veined oval leaves."]]
+},
+"crabapple-plan": {
+"answer": "Solid dots on branch tips mark a crabapple, a small tree with spring flowers and small persistent fruit. Birds eat the fruit through winter.",
+"drawn": "A scalloped outline with uneven lobes and forked branches from the trunk dot, ending in ten solid black dots.",
+"use": "Choose a cultivar for disease resistance first and flower color second. Keep large-fruited types away from paving, where fallen fruit is slippery. Give it full sun, and note single trunk or low-branched form for planting under wires.",
+"aka": ["Malus", "Flowering crabapple", "Crab apple"],
+"similar": [["fruit-tree-orchard-plan", "The orchard symbol shows four apple outlines and stands for trees grown for harvest."], ["london-plane-plan", "The London plane has open circles inside a zigzag edge."]]
+},
+"eastern-redbud-plan": {
+"answer": "Heart-shaped leaves on crooked twigs mark an eastern redbud, a small tree covered in pink-purple flowers in early spring. The blooms open directly on bare branches and even on the trunk.",
+"drawn": "Six plain heart-shaped leaves pointing outward on zigzag stems from a small center dot.",
+"use": "Use it at woodland edges, small yards and under taller trees. Note single or multi-stem form. It dislikes wet feet and does not live long on poor sites. Pair it with evergreens so the early color stands out.",
+"aka": ["Cercis canadensis", "Redbud"],
+"similar": [["cottonwood-plan", "Cottonwood has seven triangular leaves with veins and is a giant tree."], ["littleleaf-linden-plan", "The linden has a closed canopy outline with branches inside."]]
+},
+"crape-myrtle-multi-trunk-plan": {
+"answer": "Five trunks with ruffled flower clusters mark a multi-trunk crape myrtle, a warm-climate tree that blooms for much of the summer. Its smooth, peeling bark is an asset in winter.",
+"drawn": "Five solid dots in a tight ring, each with a short stem, two side twigs and an oval cluster with a bumpy edge.",
+"use": "Choose the cultivar by mature height, so it never needs hard topping. State stem count, flower color and overall height. Give it full sun and open air to limit mildew. Drop zones for petals matter around pools.",
+"aka": ["Lagerstroemia indica", "Crepe myrtle", "Crapemyrtle"],
+"similar": [["serviceberry-multi-trunk-plan", "The serviceberry has four trunks and star-like flowers with narrow petals."], ["ornamental-tree-multi-trunk", "The generic symbol has three trunks inside a scalloped outline."]]
+},
+"serviceberry-multi-trunk-plan": {
+"answer": "Serviceberry in multi-trunk form is a small native tree with white spring flowers, edible early summer berries and good fall color. Birds usually get the fruit first.",
+"drawn": "Four solid dots at the center, each with a stem that forks to two narrow-petaled, star-like flowers, eight in all.",
+"use": "Plant it near windows, edges and rain gardens in sun or part shade. Some species are shrubs, so list the botanical name with stem count and height. Keep berries away from pale paving, which they stain.",
+"aka": ["Amelanchier", "Juneberry", "Shadbush", "Saskatoon"],
+"similar": [["crape-myrtle-multi-trunk-plan", "The crape myrtle has five trunks with ruffled oval flower clusters."], ["flowering-dogwood-plan", "The dogwood has one trunk and broad four-petaled blooms."]]
+},
+"hawthorn-plan": {
+"answer": "A jagged canopy with short spurs on the branches marks a hawthorn, a dense small tree with white flowers and red fruit. Many kinds carry long, sharp thorns.",
+"drawn": "An irregular sawtooth outline, a center dot, and forked branches with short side strokes that suggest thorns.",
+"use": "Call for a thornless cultivar near walks, schools and parking. The thorned types can serve as a barrier planting. Check rust and leaf spot resistance, and keep it apart from junipers where rust is a problem.",
+"aka": ["Crataegus", "Thorn tree"],
+"similar": [["red-oak-plan", "The red oak outline has deep notches between its points and branches without thorns."], ["zelkova-plan", "Zelkova has a very regular fine zigzag edge."]]
+},
+"callery-pear-plan": {
+"answer": "Callery pear is a white-flowering street tree that was planted widely and is now a problem in many regions. Its limbs split easily, and its seedlings invade fields and roadsides.",
+"drawn": "Two concentric scalloped rings around a center dot with nine short, narrowly forked branches.",
+"use": "Use it mainly to record existing trees and flag them for inspection or replacement. Some states restrict its sale, so check before listing it for planting. Suggest serviceberry or another small flowering tree where a white spring bloom is wanted.",
+"aka": ["Pyrus calleryana", "Bradford pear", "Flowering pear"],
+"similar": [["zelkova-plan", "Zelkova has one sawtooth ring and long straight branches."], ["street-tree-large-canopy-plan", "The large street tree has two smooth rings and a square pit at the trunk."]]
+},
+"fruit-tree-orchard-plan": {
+"answer": "This symbol stands for a fruit tree in an orchard or edible garden. The apple outlines signal a harvest tree in general, so the plan must still say which fruit.",
+"drawn": "A scalloped canopy with a center dot, four forked branches and an apple shape at top, bottom, left and right.",
+"use": "Label variety and rootstock, because the rootstock sets the final size and spacing. Check that at least one partner blooms at the same time if cross-pollination is needed. Leave access for ladders, picking and spraying, and show deer protection.",
+"aka": ["Orchard tree", "Apple tree symbol", "Edible tree"],
+"similar": [["crabapple-plan", "The crabapple shows ten small solid dots and is grown mostly for ornament."], ["flowering-cherry-plan", "The flowering cherry has blossoms in the canopy and gives little or no useful fruit."]]
+},
+"columnar-tree-plan": {
+"answer": "A columnar tree is a narrow upright form that adds height without much spread. In plan it is drawn small, which can hide how tall it will be.",
+"drawn": "A small outline of twelve pointed lobes around a solid dot with short straight branches like a starburst.",
+"use": "Use it for tight side yards, tall screens and rows that frame a view. Note mature height beside the symbol, since plan size says nothing about it. Name the cultivar, and set spacing by mature width so the row closes as intended.",
+"aka": ["Fastigiate tree", "Upright tree", "Narrow tree"],
+"similar": [["littleleaf-linden-plan", "The linden is drawn larger, with forked branches reaching each pointed lobe."], ["columnar-shrub-row-plan", "The columnar shrub row is a line of narrow shrubs, not one tree."]]
+}
+}

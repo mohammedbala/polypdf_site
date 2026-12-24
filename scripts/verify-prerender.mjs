@@ -11,6 +11,7 @@ import { verifyWorkflowFiles, verifyWorkflowHomeMarkup } from './workflow-demo-e
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const buildDirectory = path.resolve(root, process.env.BUILD_PATH || 'build');
 const routeMetadata = JSON.parse(fs.readFileSync(path.join(root, 'src/lib/route-metadata.json'), 'utf8'));
+const symbolPages = JSON.parse(fs.readFileSync(path.join(root, '.tmp/symbol-pages.json'), 'utf8'));
 const siteRelease = JSON.parse(fs.readFileSync(path.join(root, 'src/lib/siteRelease.json'), 'utf8'));
 const origin = 'https://www.polypdf.com';
 const defaultImageAlt =
@@ -36,7 +37,7 @@ for (const asset of Object.values(assets.files)) {
     'Executable module emitted as a media URL: ' + asset);
 }
 
-for (const [route, metadata] of Object.entries(routeMetadata)) {
+for (const [route, metadata] of [...Object.entries(routeMetadata), ...symbolPages.map((page) => [page.route, page.metadata])]) {
   const htmlPath = route === '/'
     ? path.join(buildDirectory, 'index.html')
     : path.join(buildDirectory, route.slice(1), 'index.html');

@@ -1,0 +1,324 @@
+{
+"can-buoy": {
+"answer": "A can buoy is an unlighted buoy with a flat-topped, cylindrical shape, used in the United States on the green side of a channel. The example label reads green, can, number 5, and green marks carry odd numbers.",
+"drawn": "A solid black leaning block above a small circle on a short horizontal line, with the label G C \"5\" at right.",
+"use": "The small circle is the charted position, so place that point, not the body, on the coordinates. In U.S. waters, vessels returning from sea keep it to port. Colors reverse in some other regions, so confirm the buoyage system.",
+"aka": ["Can", "Green can"],
+"similar": [["nun-buoy", "A nun is cone-shaped, red and even-numbered, drawn as an open triangle."], ["lighted-buoy", "The lighted buoy is a diamond with a teardrop flare."]]
+},
+"nun-buoy": {
+"answer": "A nun buoy is an unlighted buoy with a cone-shaped top, used in the United States on the red side of a channel. The label means red, nun, number 6, and red marks take even numbers.",
+"drawn": "An open, slightly leaning triangle above a small position circle on a short line, with the label R N \"6\" at right.",
+"use": "Show it on waterfront plans near dredging, piers and moorings so work stays out of the channel. Remember red right returning for U.S. waters only. Buoys shift on their chains, so treat the plotted point as approximate.",
+"aka": ["Nun", "Red nun"],
+"similar": [["can-buoy", "The can is a solid four-sided shape marked G C with an odd number."], ["daybeacon-red-triangle", "A daybeacon is fixed on a pile, with an R inside its triangle and no position circle."]]
+},
+"lighted-buoy": {
+"answer": "A lighted buoy floats on a mooring and shows a light so it can be found at night. The teardrop flare on the symbol is what tells you it has a light.",
+"drawn": "A solid black diamond over a small position circle with a short base line, and a black teardrop flare extending to lower right.",
+"use": "Add the light's color, rhythm, period and number beside it, because the symbol does not carry them. Check current notices before relying on a light, and arrange any relocation with the responsible authority well before dredging starts.",
+"aka": ["Light buoy", "Lit buoy"],
+"similar": [["light-or-lighthouse", "A fixed light is a star with a flare and has no buoy body."], ["can-buoy", "The can has no flare because it is not lighted."]]
+},
+"daybeacon-green-square": {
+"answer": "A green square daybeacon is a sign on a fixed pile or structure that marks the green side of a channel. It has no light. Bn stands for beacon, and 7 is the example number.",
+"drawn": "An open square containing the letter G, followed by the text Bn \"7\".",
+"use": "Plot it at the pile. Since it is fixed, it makes a better reference than a buoy, but it can sit outside the deep water. Note height, owner and whether construction barges will block the view of it.",
+"aka": ["Green daymark", "Square dayboard"],
+"similar": [["daybeacon-red-triangle", "The red daybeacon is a triangle with an R and an even number."], ["can-buoy", "A can floats on a mooring and shows a position circle."]]
+},
+"daybeacon-red-triangle": {
+"answer": "A red triangle daybeacon is an unlighted sign fixed to a pile, marking the red side of a channel. The label gives the beacon number, 8 in this example.",
+"drawn": "An open triangle, point up, with the letter R inside and the text Bn \"8\" to its right.",
+"use": "Use it on channel, marina and permit drawings in the U.S. system, where red is kept to starboard when returning from sea. Record pile condition as well, since damaged beacons should be reported to the authority that maintains them.",
+"aka": ["Red daymark", "Triangle dayboard"],
+"similar": [["daybeacon-green-square", "The green version is square with a G and takes odd numbers."], ["nun-buoy", "The nun is a floating mark, drawn with a circle for its position."]]
+},
+"light-or-lighthouse": {
+"answer": "This chart symbol marks a fixed navigation light, from a small light on a pile to a full lighthouse. The size of the symbol says nothing about the size of the structure.",
+"drawn": "A solid five-pointed star with a small white center and a black teardrop flare pointing to lower right.",
+"use": "Center the star on the light's position. Write its color, flash pattern, height and range beside it. When adding bright lighting on a pier nearby, check that it does not hide or imitate the light.",
+"aka": ["Navigational light", "Lighthouse symbol", "Lt Ho"],
+"similar": [["lighted-buoy", "The floating version pairs the flare with a diamond above a position circle."]]
+},
+"mooring-buoy": {
+"answer": "A mooring buoy is a permanently anchored float that a vessel ties to instead of dropping its own anchor. Here it is shown as the chart symbol, which marks position only.",
+"drawn": "A solid black dome with an open ring on top, above a small circle on a short horizontal line.",
+"use": "Show each buoy with a number and draw its swing circle, because the boat turns with wind and tide. Compare neighboring circles so vessels cannot touch. Note the largest vessel the mooring is meant for.",
+"aka": ["Mooring ball"],
+"similar": [["mooring-buoy-with-chain-and-sinker", "The detail view adds the chain, the block on the bottom and the water surface."], ["anchorage", "An anchor symbol marks an area for ships to drop anchor."]]
+},
+"anchorage": {
+"answer": "The anchor symbol marks an anchorage, a place suitable or set aside for vessels to anchor. It does not guarantee depth or holding ground at the exact spot shown.",
+"drawn": "An outlined anchor with a ring at the top, a crossbar, a straight shank and curved arms ending in solid arrow-shaped flukes.",
+"use": "Place it within the anchorage limits and draw the boundary if there is one. Keep cables, pipelines and outfalls away or clearly marked, since a dragging anchor can snag them. Add depth and bottom type.",
+"aka": ["Anchor symbol", "Anchoring area"],
+"similar": [["mooring-buoy", "At a mooring the vessel picks up a permanent buoy and does not use its own anchor."]]
+},
+"dangerous-wreck": {
+"answer": "This symbol marks a sunken wreck considered dangerous to vessels passing over it. The dotted outline is the danger limit, drawn to catch the eye and keep traffic away.",
+"drawn": "A horizontal line crossed by three short vertical strokes, the middle one longest, enclosed in a dotted oval.",
+"use": "Give the least depth over the wreck and the survey date if known. For dredging or pile work, investigate early, as wrecks may be protected as historic and can damage equipment.",
+"aka": ["Sunken wreck", "Wk"],
+"similar": [["submerged-rock-dangerous", "A dangerous rock is a single plus sign in a dotted circle."]]
+},
+"rock-awash": {
+"answer": "Rock awash marks a rock whose top is about level with the water at chart datum, the low water reference. It may be hidden at higher tide, which is what makes it a trap for boats.",
+"drawn": "A plain cross with one dot in each of its four corners and no outline around it.",
+"use": "Note the datum it relates to and any measured height. Check it against the tide level when planning barge access, because a clear route at high water may be blocked a few hours later.",
+"aka": ["Awash rock", "Rock awash at chart datum"],
+"similar": [["submerged-rock-dangerous", "That rock stays under water at low tide and has a dotted ring in place of the four dots."]]
+},
+"submerged-rock-dangerous": {
+"answer": "This symbol marks an underwater rock that is a danger to surface navigation. It stays covered at the low water reference level, so there may be nothing visible to warn a boat.",
+"drawn": "A plus sign centered inside a circle made of dots.",
+"use": "Write the depth over it if surveyed, or say that the depth is unknown. Keep vessel routes, moorings and barge spuds away. A project that would remove the rock needs a fresh survey first.",
+"aka": ["Underwater rock", "Sunken rock"],
+"similar": [["rock-awash", "A cross with four dots and no ring means the top sits near low water level."], ["dangerous-wreck", "The wreck symbol has three cross strokes and an oval outline."]]
+},
+"flood-current": {
+"answer": "The flood current arrow shows the direction water moves as the tide comes in. Feathers on the tail identify it as flood, and 1.5 kn is the example speed in knots.",
+"drawn": "A horizontal arrow pointing right with three slanted feathers at its tail and 1.5 kn written above.",
+"use": "Rotate it to the measured direction and say if the speed is a spring peak or an average. Compare with vessel berthing direction, silt curtain layout and diver work windows. Turnaround does not always match high water.",
+"aka": ["Flood tide", "Flood stream", "Incoming tide arrow"],
+"similar": [["ebb-current", "The ebb arrow has a plain tail with no feathers and shows outgoing flow."], ["wave-direction", "Wave direction is an arrow crossed by curved crests."]]
+},
+"ebb-current": {
+"answer": "An ebb current arrow shows the direction water moves as the tide goes out. The speed above it is an example, 1.5 knots.",
+"drawn": "A plain horizontal arrow pointing right with 1.5 kn above it and no marks on the tail.",
+"use": "Pair it with a flood arrow, since the two are often not exactly opposite. River flow can make the ebb stronger and longer. Label it on plans, because a bare arrow can pass for a slope or flow line.",
+"aka": ["Ebb tide", "Ebb stream", "Outgoing tide arrow"],
+"similar": [["flood-current", "The flood arrow is the one with feathers on its tail."]]
+},
+"mooring-cleat-plan": {
+"answer": "A mooring cleat is a two-horned fitting on a dock or deck where boat lines are tied. This is its top view, which shows both position and the direction it faces.",
+"drawn": "A long slim body tapering to rounded ends, with two bolt dots in the middle over a short base plate.",
+"use": "Locate cleats along the dock edge and align the long axis close to parallel with it. Give size and bolting. Check what is below, because a strong cleat bolted to thin decking pulls out under load.",
+"aka": ["Dock cleat", "Horn cleat"],
+"similar": [["mooring-bollard-plan", "A bollard is a heavy round post on a bolted square plate, for larger vessels."], ["double-bitts-plan", "Bitts are two posts on one base, with lines wrapped between them."]]
+},
+"mooring-bollard-plan": {
+"answer": "A mooring bollard in plan is a strong short post on a pier or quay that holds ships' lines. The black circle is the post and the square is its bolted base.",
+"drawn": "A square base plate with a small bolt dot in each corner and a large solid black circle in the center.",
+"use": "Number each bollard, dimension the spacing along the berth and list its rated capacity from the engineer. The rating depends on the anchorage into the structure and not only on the casting.",
+"aka": ["Quay bollard", "Dock bollard"],
+"similar": [["mooring-bollard-elevation", "The elevation shows the flared head that keeps the line from slipping off."], ["mooring-cleat-plan", "The cleat is long and narrow, for small craft."], ["fencing-gates/pipe-bollard-section", "A pipe bollard stops vehicles and is not made for mooring lines."]]
+},
+"mooring-bollard-elevation": {
+"answer": "This side view shows a mooring bollard with a narrow waist and wide head. The shape keeps a ship's line from riding up and off when the pull is upward.",
+"drawn": "A waisted post with a broad rounded head on a stepped base plate, with two dashed anchor bolts going down through a thick deck line.",
+"use": "Use it on mooring details to give height, anchor bolt size, embedment and grout. State the design load and line angles. Watch for corroded bolts on existing piers before assigning a bigger vessel.",
+"aka": ["T-head bollard"],
+"similar": [["mooring-bollard-plan", "From above only the round post and four bolts can be seen."], ["landscape-irrigation/removable-bollard-section", "That is a pedestrian or vehicle bollard that lifts out of a sleeve."]]
+},
+"double-bitts-plan": {
+"answer": "Double bitts are a pair of posts on a shared base, used to secure mooring or towing lines. The line is wound in figure eights around the two posts.",
+"drawn": "A rounded rectangular base with two sets of two concentric circles, one near each end.",
+"use": "Common on ship decks, barges and older piers. Note post diameter, spacing and whether the base is welded or bolted. Leave working room around them, since crews need to stand clear of a line under tension.",
+"aka": ["Bitts", "Double bollard", "Mooring bitts"],
+"similar": [["mooring-bollard-plan", "A single bollard is one solid circle on a square plate."], ["mooring-cleat-plan", "The cleat uses horns instead of two upright posts."]]
+},
+"cylindrical-fender-plan": {
+"answer": "A cylindrical fender is a thick rubber tube hung on a pier face to absorb the push of a berthing vessel. The hollow center lets it squash and spring back.",
+"drawn": "Two concentric circles hanging from a thick line with slanted hatching behind it, joined by a short vertical link.",
+"use": "Give diameters, length, spacing and how it is hung, by chain or bar. The drawing looks along the tube, so state if the tube is horizontal or vertical. Worn chains often fail before the rubber does.",
+"aka": ["Rubber fender", "Tube fender", "Dock bumper"],
+"similar": [["foam-filled-fender-plan", "A foam filled fender is a long float with tapered ends that rides on the water."]]
+},
+"foam-filled-fender-plan": {
+"answer": "A foam filled fender is a floating cushion between a vessel and a pier. Its closed-cell foam core keeps it afloat even if the skin is cut, unlike an air-filled fender.",
+"drawn": "A long body with beveled ends divided by three cross lines, held by a slanted line at each end to a thick straight wall.",
+"use": "Show its length and diameter and what flat surface it bears against. Because it floats, plan for the full tide range on the wall or pile behind it. Mark the chains and allow slack in them.",
+"aka": ["Foam fender", "Floating fender"],
+"similar": [["cylindrical-fender-plan", "The cylindrical type is a hollow rubber tube hung on the pier face."]]
+},
+"pile-dolphin-plan": {
+"answer": "A pile dolphin is a cluster of piles acting as one unit that stands apart from the pier. Vessels are moored to it or lean against it, and it can shield a bridge or dock from impact.",
+"drawn": "Seven circles packed together, one in the middle and six around it, inside a larger thin circle.",
+"use": "Count the piles and give type, size, batter and tip elevation. Say whether it is a mooring or breasting dolphin, because the loads differ. Show any fender, bollard and access walkway attached to it.",
+"aka": ["Dolphin", "Pile cluster", "Breasting dolphin", "Mooring dolphin"],
+"similar": [["pile-supported-pier-section", "A pier has rows of piles carrying a deck."], ["foundations-geotechnical/four-pile-cap-plan", "That cap is a building foundation over four piles on land."]]
+},
+"mooring-buoy-with-chain-and-sinker": {
+"answer": "This detail shows a complete mooring: a surface buoy, a chain and a heavy sinker on the bottom. The slack in the chain absorbs waves and tide so that the block is not jerked loose.",
+"drawn": "An oval float with a ring at a wavy waterline, a thick dashed chain curving down to a solid black block on a hatched seabed.",
+"use": "Give water depth at high and low tide, chain sizes, sinker weight and type. Compute swing radius from the lowest tide, when the chain reaches farthest. Schedule chain inspections, as wear concentrates near the bottom.",
+"aka": ["Mooring system", "Block and chain mooring", "Dead weight mooring"],
+"similar": [["mooring-buoy", "The chart symbol shows only position, as a dome over a small circle."]]
+},
+"vessel-plan": {
+"answer": "This outline is a generic ship or boat seen from above, used to show the vessel a berth is designed for. The pointed end is the bow and the dash-dot line is its centerline.",
+"drawn": "A long narrow hull, square at the left stern and pointed at the right bow, with a small deckhouse box and a centerline.",
+"use": "Scale it to the design vessel's length and beam and label both, plus draft. Test turning room, fender contact and gangway positions with it. Try the largest and the smallest vessel, as small ones may miss the fenders.",
+"aka": ["Ship outline", "Design vessel", "Boat plan"],
+"similar": [["barge-plan", "A barge is a plain rectangle with square ends."]]
+},
+"barge-plan": {
+"answer": "This symbol shows a flat-deck barge from above, a boxy vessel used to carry material or serve as a floating work platform. Most have no engine and are moved by a tug or pushboat.",
+"drawn": "A long rectangle divided by lines into deck panels, with a narrow strip and two dots at each end.",
+"use": "Scale it to the real length and width on work plans. Mark which navigation space it takes up and how it is held in place. Check loaded draft against low tide depth so it does not ground.",
+"aka": ["Deck barge", "Work barge", "Scow"],
+"similar": [["spud-barge-with-crane-plan", "The spud barge adds a crane and two squares for the piles that pin it down."], ["vessel-plan", "A ship or boat has a pointed bow."]]
+},
+"floating-dock-with-gangway-plan": {
+"answer": "A floating dock rises and falls with the water, and a hinged gangway links it to shore. The two black circles are guide piles that hold the dock in place while it moves up and down.",
+"drawn": "A hatched shoreline above a ladder-like gangway that overlaps a long segmented dock, with two solid circles on its outer edge.",
+"use": "Work out gangway length from the slope at the lowest water level. Show float size, pile top elevation above the highest expected water, and how utilities flex at the hinge.",
+"aka": ["Floating pier", "Boarding float", "Gangway and float"],
+"similar": [["pile-supported-pier-section", "A fixed pier stays at one height on its piles."], ["marina-slips-with-finger-piers-plan", "The slip layout shows many berths divided by narrow fingers."]]
+},
+"marina-slips-with-finger-piers-plan": {
+"answer": "Marina slips are individual boat berths separated by narrow finger piers off a main walkway. This plan shows two slips with a boat in each and a pile at the end of every finger.",
+"drawn": "A long walkway at top, three fingers extending down with black circles at their ends, and two boats between them with bows pointing away from the walkway.",
+"use": "Number every slip and give clear width and length. Check fairway width between rows for turning. Count piles, cleats and power pedestals from this plan, noting that two boats may share one finger.",
+"aka": ["Boat slips", "Marina berths", "Finger docks"],
+"similar": [["boat-hoist-slip-plan", "The hoist slip is for lifting boats out, with a machine straddling the water."], ["floating-dock-with-gangway-plan", "That symbol focuses on one float and its bridge to shore."]]
+},
+"boat-hoist-slip-plan": {
+"answer": "A boat hoist slip is an opening between two parallel piers where a wheeled hoist lifts boats out of the water in slings. The plan shows the machine straddling a boat.",
+"drawn": "Two long parallel piers with black wheels on them, a frame joining the wheels, two dashed sling lines and a boat outline in the middle.",
+"use": "Give clear slip width, wheel load and runway width, since these loads drive the pier design. Show the travel route to the yard and check overhead wires along it. The dashed lines are the slings under the hull.",
+"aka": ["Mobile boat hoist slip", "Haul-out slip", "Straddle hoist"],
+"similar": [["boat-ramp-plan", "A ramp launches boats on trailers down a slope, without a lift."]]
+},
+"shore-power-pedestal": {
+"answer": "A shore power pedestal is a dockside post where boats plug in for electricity. The example rating beside it is 50 amps.",
+"drawn": "A heavy square with a solid lightning bolt inside and the text 50A to its right.",
+"use": "Place one where cords reach each slip without crossing a walkway. List receptacle types and circuit numbers in a schedule. Electric current in the water can kill swimmers, so ground fault protection and testing belong in the design notes.",
+"aka": ["Dock pedestal", "Marina power post", "Shore power outlet"],
+"similar": [["general-contractor-punch/electrical-trade-tag", "The trade tag is a rounded square bolt that assigns work, with no ampere rating."]]
+},
+"pile-supported-pier-section": {
+"answer": "This section shows a fixed pier: a deck on caps that rest on piles driven into the bottom. Water passes freely underneath, which reduces wave force and keeps sediment moving.",
+"drawn": "A flat deck slab on three caps, each on a pile that passes through a thin waterline and into a hatched mudline.",
+"use": "Label deck, water and mudline elevations and pile tip depth. Note the clear height between high water and the caps. Piles deteriorate fastest in the splash zone, so mark that band for inspection or protection.",
+"aka": ["Open pile pier", "Fixed pier"],
+"similar": [["anchored-bulkhead-section", "A bulkhead is a solid wall that holds back soil on one side."], ["floating-dock-with-gangway-plan", "A floating dock moves with the tide."]]
+},
+"steel-sheet-piling-plan": {
+"answer": "Steel sheet piling is a wall of interlocking corrugated steel sections driven into the ground, seen here from above. It holds back soil or water for bulkheads, cofferdams and excavations.",
+"drawn": "A thick continuous line zigzagging in flat-topped trapezoid waves from left to right.",
+"use": "Give the section type, steel grade, tip and top elevations, and any coating. Measure wall length along the overall line, not around each bend. Show how corners are formed, since they need special pieces.",
+"aka": ["Sheet pile wall", "SSP", "Sheet piles"],
+"similar": [["anchored-bulkhead-section", "The section cuts through such a wall to show its anchor and soil levels."], ["foundations-geotechnical/soldier-pile-and-lagging-plan", "A soldier pile wall is spaced steel beams with boards between them."]]
+},
+"anchored-bulkhead-section": {
+"answer": "An anchored bulkhead is a retaining wall at the water's edge, held near its top by a rod tied to an anchor buried in the land. The anchor keeps the wall from tipping toward the water.",
+"drawn": "A vertical wall with a cap, water at left, ground at right, and a sloping rod from the wall to a solid black buried block.",
+"use": "Label the rod size, spacing, wale and anchor location. Building or digging behind the wall can cut the rod or load the wall, so show the anchor zone on site plans. Include drainage and the depth at the toe.",
+"aka": ["Tied-back bulkhead", "Seawall with deadman", "Quay wall"],
+"similar": [["riprap-revetment-section", "A revetment protects a sloped bank with stone and does not stand vertical."], ["foundations-geotechnical/tieback-anchor-section", "A tieback is grouted into the soil at an angle, with no buried block."]]
+},
+"riprap-revetment-section": {
+"answer": "A riprap revetment is a layer of large stones on a sloped bank that protects it from waves and currents. The dashed line beneath the rock is the filter layer that stops soil from washing out.",
+"drawn": "Angular stones climbing a slope from lower left to a flat bank at upper right, with a dashed line under them and a water level at left.",
+"use": "Give stone size, layer thickness, slope and bedding or fabric. The toe needs special care, since scour there lets the whole face slide. Measure stone by weight or volume along the slope length.",
+"aka": ["Rock revetment", "Rock armor", "Stone slope protection"],
+"similar": [["rubble-mound-breakwater-section", "A breakwater stands free with stone on both sides and across the top."], ["environmental-erosion/riprap-outlet-apron", "An outlet apron is a flat rock pad at the end of a pipe."]]
+},
+"rubble-mound-breakwater-section": {
+"answer": "A rubble mound breakwater is a heap of stone built offshore or at a harbor mouth to break waves. Large armor stone covers a core of smaller material.",
+"drawn": "A flat-topped trapezoid lined with armor stones on both slopes and the crest, a dashed inner line, the word CORE and a water level at left.",
+"use": "Label crest elevation, side slopes, armor size and each layer. Armor on the sea side is often heavier than on the harbor side. Volume grows quickly with depth, so check the bottom survey before pricing.",
+"aka": ["Rock breakwater"],
+"similar": [["riprap-revetment-section", "A revetment covers one face of an existing bank instead of standing in open water."]]
+},
+"tidal-datum-lines": {
+"answer": "These lines show reference water levels used in coastal work: mean high water, mean sea level and mean lower low water. They are long-term averages, so actual tides go above and below them.",
+"drawn": "Three stacked horizontal lines labeled MHW, MSL and MLLW, with a triangular water mark on the top one and the middle one dashed.",
+"use": "Add an elevation to each and state how they relate to the land survey datum. Mixing chart depths with land elevations is a costly error. Property and permit limits often follow the high water line.",
+"aka": ["MHW", "MLLW", "Mean high water", "Mean sea level"],
+"similar": [["surveying/edge-of-water", "Edge of water is what the surveyor saw on one day, not an average."]]
+},
+"boat-ramp-plan": {
+"answer": "A boat ramp is a sloped slab running into the water for launching boats from trailers. The DN arrow points down the slope, and the chevrons show the grooves that give tires grip.",
+"drawn": "A tall rectangle filled with chevron lines, a down arrow marked DN at right and a wavy waterline meeting both sides.",
+"use": "Give lane width, slope and the elevation of the lower end, which has to stay deep enough at low water. Show the maneuvering area at the top, boarding float and any scour stone at the toe.",
+"aka": ["Launch ramp", "Boat launch", "Slipway"],
+"similar": [["boat-hoist-slip-plan", "A hoist slip lifts boats vertically between two piers."]]
+},
+"dredge-area-limits": {
+"answer": "This boundary shows where material is to be dredged and to what depth. The example reads dredge to elevation minus 12.0, measured from the datum named on the drawing.",
+"drawn": "A tilted four-sided area with a heavy dashed outline, diagonal hatching and the text DREDGE TO EL. -12.0.",
+"use": "Give coordinates for each corner and name the datum. State whether the limit is the toe or the top of the side slopes, since that changes the volume. Keep the line back from piers, bulkheads and buried cables.",
+"aka": ["Dredge limits", "Dredging area", "Dredge footprint"],
+"similar": [["dredge-prism-section", "The prism is the cross-section of the same cut, with side slopes and overdepth."], ["turbidity-curtain", "The curtain line contains silt around the work and does not define digging."]]
+},
+"dredge-prism-section": {
+"answer": "A dredge prism is the cross-section of material to be removed from a channel or berth. The solid lines show the cut, and the dashed line below it is the allowance for overdepth.",
+"drawn": "A channel cut with sloping sides and a flat bottom marked -12.0, a dashed original bottom above it and a short dashed line beneath.",
+"use": "Give bottom width, side slopes, required depth and paid overdepth. Compare surveys before and after dredging to calculate pay volume. Material below the overdepth line is commonly dug at the contractor's cost.",
+"aka": ["Dredge cut", "Dredge template", "Channel section"],
+"similar": [["dredge-area-limits", "The plan boundary gives the extent and target elevation without side slopes."]]
+},
+"turbidity-curtain": {
+"answer": "A turbidity curtain is a floating fabric barrier that keeps stirred-up sediment within the work area. The circles stand for its floats and TC is the abbreviation.",
+"drawn": "A straight horizontal line strung with six open circles, with the letters TC below the middle.",
+"use": "Draw it around dredging or pile work and mark the anchors. Give skirt depth, leaving room above the bottom as the tide falls. Strong current can make a curtain useless, so check flow before specifying it.",
+"aka": ["Silt curtain", "TC", "Floating silt barrier"],
+"similar": [["environmental-erosion/silt-fence-line", "Silt fence stands on land and filters runoff before it reaches the water."], ["environmental-erosion/turbidity-curtain-line", "The same item drawn in the erosion control set."]]
+},
+"spud-barge-with-crane-plan": {
+"answer": "A spud barge is a work platform held in place by vertical piles called spuds that drop to the bottom. This one carries a crane for pile driving, dredging or lifting.",
+"drawn": "A rectangle with two small square spud wells at the left and a round crane base with a long tapered boom reaching past the right end.",
+"use": "Scale the barge and the boom to check reach over the work and clearance to wires. Spuds can pierce cables and pipelines, so locate those first. Keep the outline out of the navigation channel where possible.",
+"aka": ["Crane barge", "Floating crane", "Spud barge"],
+"similar": [["barge-plan", "The plain barge has no crane or spuds and needs other mooring."]]
+},
+"wave-direction": {
+"answer": "The wave direction symbol shows which way waves travel at the site. The arrow points where they are going, and the curved lines are the crests.",
+"drawn": "A horizontal arrow pointing right crossed by three short curved arcs.",
+"use": "Add wave height, period and the storm it stands for. Wave reports are often stated by the direction waves come from, so write which one you mean. Compare it with berth and breakwater alignment.",
+"aka": ["Wave arrow", "Swell direction", "Wave approach"],
+"similar": [["ebb-current", "A plain arrow with a speed shows moving water, not waves."], ["flood-current", "The flood arrow has straight feathers at the tail only."]]
+},
+"load-line-mark": {
+"answer": "A load line mark on a ship's side shows how deep it may be loaded in different waters and seasons. The line through the circle matches the summer salt water mark, S.",
+"drawn": "A circle cut by a horizontal line, a deck line above it, and a ladder of marks at right lettered TF, F, T, S, W and WNA.",
+"use": "Letters stand for tropical fresh, fresh, tropical, summer, winter and winter North Atlantic. Positions are assigned for each ship by its certifying body, so take the dimensions from the certificate and never scale this drawing.",
+"aka": ["Plimsoll line", "Plimsoll mark", "Freeboard mark"],
+"similar": [["draft-marks", "Draft marks measure how deep the hull sits, while load lines show the limit."]]
+},
+"draft-marks": {
+"answer": "Draft marks are the numbers on a hull that show how deep it is sitting in the water. By common practice the bottom of each numeral is the depth it names.",
+"drawn": "A vertical line with four ticks to the right, numbered 9, 8, 7 and 6 from top to bottom.",
+"use": "Place sets at the bow, stern and often amidships on both sides. Read all of them to find trim and list. State units, because vessels may use feet or metric, and check against depth at the berth.",
+"aka": ["Draught marks", "Draft scale"],
+"similar": [["load-line-mark", "The load line is a circle with lettered limits, not a numbered scale."], ["tidal-datum-lines", "Tidal lines describe water levels at a site, not the depth of a hull."]]
+},
+"midship-section-symbol": {
+"answer": "The midship section symbol marks the middle of a ship's length on hull drawings. Designers measure forward and aft from here, and the hull's typical cross-section is drawn at this point.",
+"drawn": "A circle overlaid by two arcs that curve toward each other and touch at the center, their ends extending past the ring.",
+"use": "Put it on profile and plan views at midlength between perpendiculars. Label it if the ship's largest section is somewhere else, since the two can differ. Use it along with frame numbers for location.",
+"aka": ["Amidships mark", "Midship mark"],
+"similar": [["frame-station-line", "A frame line locates one numbered frame anywhere along the hull."], ["load-line-mark", "The load line circle has a straight horizontal bar and lettered marks."]]
+},
+"frame-station-line": {
+"answer": "A frame station line locates one of a ship's transverse frames along its length. FR 42 means frame 42, and other items are placed by their distance from the nearest frame.",
+"drawn": "A thin vertical line rising from a short thick horizontal base, with FR 42 lettered at the top.",
+"use": "Place it on profiles and deck plans at the molded line. Check which end numbering starts from and the frame spacing, as spacing may change near the bow and stern. Repairs are usually described by frame numbers.",
+"aka": ["Frame line", "Frame number", "Station line"],
+"similar": [["midship-section-symbol", "The midship mark shows only the center of the ship's length."]]
+},
+"propeller-end-view": {
+"answer": "This is a ship's propeller seen along its shaft, with four blades around a hub. The dashed circle is the path of the blade tips and equals the propeller diameter.",
+"drawn": "Four rounded blade outlines around a small open hub, inside a dashed circle.",
+"use": "Dimension the diameter and the clearance from tip to hull. Say whether you are looking forward or aft, because the rotation direction reads opposite. The symbol shows four blades, so correct it if the vessel has another number.",
+"aka": ["Screw", "Ship propeller", "Prop"],
+"similar": [["bow-thruster-mark", "A thruster is a small two-blade shape in a solid circle, for sideways thrust."]]
+},
+"bow-thruster-mark": {
+"answer": "This hull marking warns that a bow thruster tunnel lies below the water at this point. The thruster pushes the bow sideways, and its wash can endanger small boats, divers and nearby structures.",
+"drawn": "A solid ring containing a two-blade propeller shape in solid black, tilted to the left.",
+"use": "Show it on the hull above the waterline over the tunnel, on both sides. For berth design, check scour of the bottom and of any slope stone where thrusters run close to a wall.",
+"aka": ["Thruster symbol", "Tunnel thruster mark"],
+"similar": [["propeller-end-view", "The main propeller has four open blades in a dashed circle."]]
+},
+"watertight-door-plan": {
+"answer": "A watertight door is a sealed door in a ship's bulkhead that keeps flooding from spreading to the next compartment. WTD tells you this opening is more than an ordinary swinging door.",
+"drawn": "A thick wall line with an opening, a door leaf swung up at an angle, a quarter arc and the letters WTD.",
+"use": "Show the swing side, clear opening, sill height and whether it is hinged or sliding. Never route pipe or cable through its opening. Mark its open or closed status rule on damage control plans.",
+"aka": ["WTD", "Bulkhead door"],
+"similar": [["fencing-gates/single-swing-gate-plan", "The gate has the same swing shape but closes a fence opening and resists no water."]]
+}
+}

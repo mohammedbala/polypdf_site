@@ -16,7 +16,7 @@ function files(dir) {
     return e.isDirectory() ? files(p) : e.name.endsWith('.html') ? [p] : [];
   });
 }
-test('every built download exercise keeps the actual drawing and live destination fragments', () => {
+test('every built download exercise keeps the actual drawing and live destination fragments', async () => {
   let pages=0,modules=0;
   const languages = new Set();
   const destinationIds = new Map();
@@ -66,6 +66,7 @@ test('every built download exercise keeps the actual drawing and live destinatio
         assert.notEqual(details.querySelector('summary').textContent,'Try a checked construction takeoff',file);
     }
     dom.window.close();
+    await new Promise(setImmediate); // Lets the closed page's memory go before the next one.
   }
   assert.ok(pages>100);
   for(const l of ['en',...locales.map(l=>l.language)]) assert.ok(languages.has(l),l);

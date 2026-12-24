@@ -1,0 +1,923 @@
+{
+ "camera-fixed": {
+  "answer": "A fixed camera is a security camera aimed at one scene and left there. The plan symbol shows its mounting point and the direction it faces, while the actual coverage depends on the lens.",
+  "drawn": "A mounting plate at left, a short arm, an open rectangular body and a solid black flared lens at right.",
+  "use": "Rotate the lens toward the scene and give each camera a number. Note mounting height, lens, resolution, indoor or outdoor rating and power method. Check for backlight from doors and windows, and for signs or ductwork that will block the view.",
+  "aka": [
+   "Bullet camera",
+   "CCTV camera",
+   "Fixed surveillance camera"
+  ],
+  "similar": [
+   [
+    "camera-fixed-with-field-of-view",
+    "The field of view version adds a dashed wedge showing the area covered."
+   ],
+   [
+    "camera-dome",
+    "A dome camera is drawn inside a circle and has no wall bracket."
+   ]
+  ]
+ },
+ "camera-fixed-with-field-of-view": {
+  "answer": "This symbol shows a fixed camera along with the wedge of space it can see. The wedge lets a reviewer check for blind spots before anything is installed.",
+  "drawn": "A small camera body with a black lens at left and two dashed lines spreading right to a dashed arc.",
+  "use": "Adjust the wedge angle and length to the real lens and target distance. Coverage at the far edge may show movement but not faces, so state the purpose of each view. Trim the wedge where walls or racks block it, and overlap neighbors at entrances.",
+  "aka": [
+   "Camera coverage symbol",
+   "Camera FOV",
+   "Camera view cone"
+  ],
+  "similar": [
+   [
+    "camera-fixed",
+    "The plain fixed camera shows only the device and its direction, with no coverage wedge."
+   ],
+   [
+    "motion-detector-wall",
+    "The motion detector is a solid half dome with three dashed rays and does not record images."
+   ]
+  ]
+ },
+ "camera-dome": {
+  "answer": "Dome camera marks a camera inside a round housing, normally on a ceiling or soffit. The cover protects the lens and makes it hard to tell where it points.",
+  "drawn": "A circle containing a small camera body with a black lens that faces right.",
+  "use": "Point the inner camera in the intended viewing direction even though the housing is round. Note indoor, outdoor or vandal-resistant type and the ceiling mounting. Keep it off the reflected light of nearby fixtures, which can glare in the cover.",
+  "aka": [
+   "Dome CCTV camera",
+   "Minidome",
+   "Ceiling camera"
+  ],
+  "similar": [
+   [
+    "camera-pan-tilt-zoom",
+    "The pan-tilt-zoom symbol adds two curved arrows outside the circle for a camera that moves."
+   ],
+   [
+    "camera-360-degree",
+    "The 360 degree camera is a circle with a center dot and the text 360°."
+   ]
+  ]
+ },
+ "camera-pan-tilt-zoom": {
+  "answer": "A pan-tilt-zoom camera can turn, tilt and zoom by remote control or preset. It suits large lots and lobbies with an operator, but it records only where it is pointed at that moment.",
+  "drawn": "A camera inside a circle, with a curved arrow sweeping over the top and another under the bottom.",
+  "use": "Place it high with an open view all around. Note power needs, since moving and heated models draw more than small fixed ones. List presets or tours, and add fixed cameras at doors that must always be recorded.",
+  "aka": [
+   "PTZ camera",
+   "PTZ",
+   "Moving camera"
+  ],
+  "similar": [
+   [
+    "camera-dome",
+    "A dome camera has the same circle and camera but no arrows, because its view is set at installation."
+   ],
+   [
+    "camera-360-degree",
+    "The 360 degree camera sees all directions at once without moving."
+   ]
+  ]
+ },
+ "camera-360-degree": {
+  "answer": "One lens looking in every direction makes this a 360 degree camera, also called a fisheye. It covers a whole open room from the ceiling, with less detail toward the edges.",
+  "drawn": "A circle with a solid black center dot and the text 360° above it.",
+  "use": "Center it in the space, clear of beams, hanging signs and light fixtures. Note ceiling height, since it sets the useful radius. Confirm the recorder software can flatten the round image, and add another camera where faces or plates must be read.",
+  "aka": [
+   "Fisheye camera",
+   "Panoramic camera",
+   "Hemispheric camera"
+  ],
+  "similar": [
+   [
+    "camera-multisensor",
+    "A multisensor camera has four black lens shapes because it combines several separate views."
+   ],
+   [
+    "motion-detector-ceiling-360-degree",
+    "The motion detector has dashed rings around its dot and senses movement without a picture."
+   ]
+  ]
+ },
+ "camera-multisensor": {
+  "answer": "A multisensor camera holds several lenses in one housing, each covering its own direction. It replaces a group of cameras at a corner or hallway crossing while using one mounting point and often one cable.",
+  "drawn": "A circle with a small solid center dot and four solid black tapered lens shapes set diagonally around it.",
+  "use": "Draw the coverage for each sensor, because they can often be aimed separately. Count one device for mounting but several video streams for storage, and check how the recording software licenses them. Verify the power class at the network switch.",
+  "aka": [
+   "Multi-lens camera",
+   "Multi-imager camera",
+   "Quad sensor camera"
+  ],
+  "similar": [
+   [
+    "camera-360-degree",
+    "The 360 degree type has one lens, one center dot and the text 360°."
+   ],
+   [
+    "camera-dome",
+    "A dome camera shows one camera body in the circle and one view."
+   ]
+  ]
+ },
+ "network-video-recorder": {
+  "answer": "NVR marks a network video recorder, the unit that stores and plays back video from the site's cameras. Losing it means losing the recordings, so it belongs in a locked room.",
+  "drawn": "A long rectangle lettered NVR, with a small dot above a short bar at the right end.",
+  "use": "Show it in the security or telecom room with rack space, power and network drops. Note channel count, storage days and backup power. Work out storage from resolution and frame rate, and update it whenever cameras are added.",
+  "aka": [
+   "NVR",
+   "Video recorder",
+   "Security recorder"
+  ],
+  "similar": [
+   [
+    "access-control-panel",
+    "The access panel is lettered ACP with a terminal strip and controls doors, not video."
+   ],
+   [
+    "video-monitor",
+    "The monitor displays video but does not store it."
+   ]
+  ]
+ },
+ "video-monitor": {
+  "answer": "Video monitor locates a screen used to watch camera images or other video, such as at a guard desk. The symbol shows the front of the display on its stand.",
+  "drawn": "A wide rectangle with a smaller screen rectangle inside, standing on a short post and flat base.",
+  "use": "Label screen size, mounting and the source feeding it. Plan power, data and a sight line that avoids window glare. Turn screens so visitors cannot see camera views, a point often missed at reception desks.",
+  "aka": [
+   "CCTV monitor",
+   "Security monitor",
+   "Display screen"
+  ],
+  "similar": [
+   [
+    "flat-panel-display-wall-mounted-plan",
+    "The flat panel symbol is a thin black bar on a wall seen from above, not a front view on a stand."
+   ]
+  ]
+ },
+ "card-reader": {
+  "answer": "A square lettered CR is a card reader, the device where a person presents a badge to unlock a door. The reader sends the badge data to a panel, which decides whether to release the lock.",
+  "drawn": "An outlined square with the letters CR in the middle.",
+  "use": "Place it on the secure approach side, on the latch side of the door. Give the door number, mounting height and credential type. Coordinate the back box with the door frame and glass, and pair every reader with a lock, a door contact and a way to exit.",
+  "aka": [
+   "CR",
+   "Badge reader",
+   "Proximity reader",
+   "Access card reader"
+  ],
+  "similar": [
+   [
+    "card-reader-with-keypad",
+    "The keypad version adds a second box of dots below for entering a code."
+   ],
+   [
+    "biometric-reader",
+    "The biometric reader has fingerprint ridges in the square instead of CR."
+   ]
+  ]
+ },
+ "card-reader-with-keypad": {
+  "answer": "This device combines a card reader with a keypad, so a door can ask for a badge, a code or both. Asking for both gives better protection against a lost or borrowed badge.",
+  "drawn": "Two stacked squares, the upper lettered CR and the lower filled with a grid of twelve dots.",
+  "use": "Use it at higher security doors and state which mode applies at what times. Note mounting height so users can reach the keys. Check for cameras or bystanders that could see a code being entered, and confirm the panel accepts the PIN format.",
+  "aka": [
+   "Keypad reader",
+   "Card and PIN reader"
+  ],
+  "similar": [
+   [
+    "card-reader",
+    "The basic reader is a single CR square and accepts only a credential."
+   ],
+   [
+    "alarm-keypad",
+    "The alarm keypad has a display window above its keys and arms an intrusion system."
+   ]
+  ]
+ },
+ "biometric-reader": {
+  "answer": "Biometric reader marks a device that identifies people by a body feature, such as a fingerprint. It cannot be lent like a card, but it needs enrollment and careful handling of personal data.",
+  "drawn": "An outlined square containing nested arches that look like fingerprint ridges.",
+  "use": "Note the method, since face, iris and hand readers may share this symbol. Allow for lighting, weather and gloves at the location. Add a backup way in for people the reader cannot read, and ask the owner about privacy rules early.",
+  "aka": [
+   "Fingerprint reader",
+   "Biometric scanner"
+  ],
+  "similar": [
+   [
+    "card-reader",
+    "The card reader square is lettered CR and reads a badge."
+   ]
+  ]
+ },
+ "electric-strike": {
+  "answer": "ES in a circle is an electric strike, a powered keeper in the door frame that releases the latch. The ordinary lock stays on the door, and people inside can normally still leave by the handle.",
+  "drawn": "The capital letters ES centered in a plain open circle, with no bracket, fill or pointer.",
+  "use": "Show it at the latch jamb and match it to the door hardware schedule. State whether it stays locked or unlocks when power fails. Fire-rated doors limit the choices. Check frame depth and latch type before ordering, because many strikes fit only certain locks.",
+  "aka": [
+   "ES",
+   "Door strike",
+   "Electric door release"
+  ],
+  "similar": [
+   [
+    "magnetic-lock",
+    "The magnetic lock is lettered ML and holds the door by magnet with no latch."
+   ],
+   [
+    "electrified-lockset",
+    "The electrified lockset is lettered EL and has its powered parts in the door, not in the frame."
+   ]
+  ]
+ },
+ "magnetic-lock": {
+  "answer": "A magnetic lock holds a door shut with an electromagnet on the frame and a steel plate on the door. It needs power to stay locked, so the door unlocks when power is cut.",
+  "drawn": "A plain open circle holding the capital letters ML. Only the letters separate it from the other lock circles.",
+  "use": "Place it at the door head and show every device that must release it, including the exit sensor, exit button and fire alarm connection. Review these doors with the fire authority early. Check header depth and which way the door swings, since the bracket changes.",
+  "aka": [
+   "Maglock",
+   "Electromagnetic lock",
+   "ML"
+  ],
+  "similar": [
+   [
+    "electric-strike",
+    "An electric strike is lettered ES and works with a normal latch in the frame."
+   ],
+   [
+    "door-contact",
+    "The door contact is lettered DC and only senses the door position without holding it."
+   ]
+  ]
+ },
+ "electrified-lockset": {
+  "answer": "An electrified lockset is a door lock whose handle is locked or freed by an electrical signal. The hardware sits in the door leaf, so wiring must cross the hinge side to reach it.",
+  "drawn": "An unfilled round tag with the letters EL in its center and nothing outside the ring.",
+  "use": "Tie it to the door hardware set and show the power transfer hinge or loop. Note the lock state on power loss. The door may need a factory wire channel, so tell the door supplier before fabrication, not after delivery.",
+  "aka": [
+   "Electric lock",
+   "EL",
+   "Electromechanical lock"
+  ],
+  "similar": [
+   [
+    "electric-strike",
+    "The strike, lettered ES, is in the frame and needs no wiring through the door."
+   ],
+   [
+    "magnetic-lock",
+    "The magnetic lock, lettered ML, has no handle or latch and relies on constant power."
+   ]
+  ]
+ },
+ "door-contact": {
+  "answer": "Door contact is a small switch that tells the security system whether a door is open or closed. It triggers forced-open and held-open alarms and confirms that the door closed after each use.",
+  "drawn": "The letters DC inside a single heavy-lined circle, with no door or wall shown.",
+  "use": "Show one per leaf on double doors. Note concealed or surface type and coordinate drilling with the frame. Place it near the latch side of the head so slight movement is detected. Decide who supplies it, since hardware and security trades both list them.",
+  "aka": [
+   "DC",
+   "Door position switch",
+   "DPS",
+   "Magnetic contact"
+  ],
+  "similar": [
+   [
+    "magnetic-lock",
+    "The magnetic lock, lettered ML, holds the door shut, while a contact only reports its position."
+   ],
+   [
+    "glass-break-detector",
+    "The glass break detector is lettered GB and listens for a broken window."
+   ]
+  ]
+ },
+ "request-to-exit-motion-sensor": {
+  "answer": "A request-to-exit motion sensor sees a person approaching from inside and tells the system that the door is opening for a normal exit. This stops a false forced-door alarm, and on some doors it also releases the lock.",
+  "drawn": "A rectangle lettered REX with three arrows fanning downward from its lower edge.",
+  "use": "Mount it on the secure side above the door and aim the arrows at the approach path. Limit its zone so passersby do not trigger it. Where it releases a magnetic lock, show the backup exit button as well.",
+  "aka": [
+   "REX",
+   "RTE sensor",
+   "Exit motion sensor"
+  ],
+  "similar": [
+   [
+    "request-to-exit-button",
+    "The exit button is a box lettered EXIT with a round push button that a person must press."
+   ],
+   [
+    "motion-detector-wall",
+    "The intrusion motion detector is a solid half dome and raises an alarm."
+   ]
+  ]
+ },
+ "request-to-exit-button": {
+  "answer": "The request-to-exit button releases a locked door when a person presses it from inside. It is commonly paired with a magnetic lock, which has no handle to turn.",
+  "drawn": "An upright rectangle with a ringed solid button in the upper half and the word EXIT below.",
+  "use": "Locate it beside the door at a reachable height and in plain view. Note wall box, wiring to the lock circuit and sign wording. Confirm that pressing it interrupts lock power directly where the approving authority expects that.",
+  "aka": [
+   "REX button",
+   "Push to exit button",
+   "Exit button"
+  ],
+  "similar": [
+   [
+    "request-to-exit-motion-sensor",
+    "The motion version is lettered REX with arrows and works without being touched."
+   ],
+   [
+    "duress-button",
+    "The duress button is a circle lettered DB and calls for help instead of opening a door."
+   ]
+  ]
+ },
+ "controlled-door-reader-and-strike": {
+  "answer": "This combined symbol shows a complete controlled door, with a card reader outside and an electric strike at the latch jamb. It gives the security layout for one opening at a glance.",
+  "drawn": "A door leaf standing open with a swing arc, a small circle lettered ES at the latch jamb, and a square lettered CR on the opposite side of the wall.",
+  "use": "Match the hinge side and swing to the architectural plan, and keep the reader on the unsecured side. The drawing does not show a door contact or an exit device, so add those. Label it with the door number used in the hardware schedule.",
+  "aka": [
+   "Access controlled door",
+   "Card access door"
+  ],
+  "similar": [
+   [
+    "card-reader",
+    "The CR square alone is only the reader, with no door, swing or lock shown."
+   ],
+   [
+    "electric-strike",
+    "The ES circle alone is only the lock device in the frame."
+   ]
+  ]
+ },
+ "access-control-panel": {
+  "answer": "Access control panel, lettered ACP, is the controller that checks credentials and operates door locks. Readers, contacts and locks from many doors wire back to it.",
+  "drawn": "A rectangle lettered ACP above a strip of eight small terminal squares.",
+  "use": "Place it inside a secure room, never on the public side of a door it controls. Note the doors served, power supply, batteries and network connection. Leave spare capacity and wall space, and show the fire alarm interface where locks release on alarm.",
+  "aka": [
+   "ACP",
+   "Door controller",
+   "Access controller"
+  ],
+  "similar": [
+   [
+    "network-video-recorder",
+    "The recorder box is lettered NVR and stores camera video."
+   ],
+   [
+    "alarm-keypad",
+    "A keypad is the user's interface at the wall, while the panel is the equipment in a back room."
+   ]
+  ]
+ },
+ "full-height-turnstile-plan": {
+  "answer": "A full-height turnstile is a floor-to-ceiling rotating gate that lets one person through at a time. It works without a guard at stadiums, plants and construction sites because it is very hard to climb over.",
+  "drawn": "A solid center hub with three arms at equal angles, between two curved cage walls open at the top and bottom.",
+  "use": "Show the direction of travel, reader positions and conduit through the slab. Provide a separate accessible gate beside it, and confirm the exit route does not depend on it. Check the footprint and slab anchors, and allow for shelter over outdoor units.",
+  "aka": [
+   "High security turnstile",
+   "Full-height rotating gate",
+   "Rotary turnstile"
+  ],
+  "similar": [
+   [
+    "vehicle-barrier-gate-plan",
+    "The barrier gate is a long striped arm on a post and stops vehicles, not people."
+   ]
+  ]
+ },
+ "vehicle-barrier-gate-plan": {
+  "answer": "Vehicle barrier gate shows an automatic arm that rises to let cars through at a parking entrance or checkpoint. It controls traffic but does not stop a determined vehicle or a person on foot.",
+  "drawn": "A square housing with a pivot dot, a long arm with black and white stripes, and a short vertical rest mark at the far end.",
+  "use": "Draw the arm to its true length and show the island, reader pedestal, loops and safety sensors. Check overhead clearance for the raised arm. Keep walkers on a separate path, and provide a means of opening for emergency vehicles.",
+  "aka": [
+   "Boom gate",
+   "Parking gate arm",
+   "Barrier arm"
+  ],
+  "similar": [
+   [
+    "full-height-turnstile-plan",
+    "The turnstile has three arms around a hub inside curved walls and passes people one by one."
+   ]
+  ]
+ },
+ "motion-detector-wall": {
+  "answer": "This is a wall-mounted motion detector for an intrusion alarm, which senses a person moving through its fan-shaped zone. Many models detect body heat, often combined with microwave.",
+  "drawn": "A solid black half dome on a vertical wall line, with three dashed rays spreading right to a solid arc.",
+  "use": "Aim it across the likely path of an intruder, since many heat-sensing models pick up crossing movement best. Keep it away from heaters, supply air and sunlit glass. Note mounting height and range, and redraw coverage when furniture or partitions change.",
+  "aka": [
+   "PIR detector",
+   "Motion sensor",
+   "Intrusion motion detector"
+  ],
+  "similar": [
+   [
+    "motion-detector-ceiling-360-degree",
+    "The ceiling type is a dot with two dashed rings and covers a circle below it."
+   ],
+   [
+    "request-to-exit-motion-sensor",
+    "The exit sensor is lettered REX and is aimed at one door from inside."
+   ]
+  ]
+ },
+ "motion-detector-ceiling-360-degree": {
+  "answer": "Dashed rings around a dot show a ceiling motion detector that covers a full circle below it. It suits open rooms where a wall unit would be blocked by shelving or partitions.",
+  "drawn": "A solid black center dot surrounded by two concentric dashed circles.",
+  "use": "Scale the outer ring to the listed coverage at the actual ceiling height. Check tall shelving, which casts blind areas. Mark it as a security device, because occupancy sensors for lighting are drawn in much the same way and are bought by another trade.",
+  "aka": [
+   "360 motion detector",
+   "Ceiling PIR",
+   "Ceiling motion sensor"
+  ],
+  "similar": [
+   [
+    "motion-detector-wall",
+    "The wall type is a half dome with rays pointing in one direction."
+   ],
+   [
+    "camera-360-degree",
+    "The camera has a solid outer circle and the text 360°, and it records video."
+   ]
+  ]
+ },
+ "glass-break-detector": {
+  "answer": "GB in a circle is a glass break detector, which listens for the sound of shattering glass. One unit can watch several windows in a room, so contacts are not needed on every pane.",
+  "drawn": "A heavy open circle around the letters GB. No window or coverage lines are drawn.",
+  "use": "Place it with a clear path to the glass and within its listed range. Note glass type, since laminated or filmed panes sound different when broken. Heavy curtains can muffle it, and noisy machinery can cause false alarms.",
+  "aka": [
+   "GB",
+   "Glassbreak sensor",
+   "Acoustic glass break detector"
+  ],
+  "similar": [
+   [
+    "door-contact",
+    "The door contact is lettered DC and detects opening, not breakage."
+   ],
+   [
+    "motion-detector-wall",
+    "A motion detector senses a person already inside, while this reacts as the glass breaks."
+   ]
+  ]
+ },
+ "duress-button": {
+  "answer": "A duress button sends a silent call for help when someone is threatened, such as at a reception desk or cash counter. It normally alerts security or police without sounding in the room.",
+  "drawn": "A simple circle with the letters DB in the middle. No button shape is drawn.",
+  "use": "Show the exact mounting spot, such as under the counter, within easy reach but safe from knees and cleaners. Note who receives the signal and how it is reset. Treat the drawing as sensitive, and test the button with the monitoring station.",
+  "aka": [
+   "Panic button",
+   "Hold-up button",
+   "DB"
+  ],
+  "similar": [
+   [
+    "request-to-exit-button",
+    "The exit button is a box marked EXIT and opens a door."
+   ],
+   [
+    "nurse-call-patient-station",
+    "Nurse call, lettered NC, is for patient care and signals the nurse station."
+   ]
+  ]
+ },
+ "alarm-keypad": {
+  "answer": "An alarm keypad is the wall unit where users arm and disarm the intrusion alarm. Its display shows zone status, so it is placed just inside the door people use first and last.",
+  "drawn": "An upright rectangle with a display window at the top and four rows of three dots below.",
+  "use": "Position it inside the entry so users reach it within the entry delay. Note height, cable type and which areas it controls. Keep the display out of view from outside, since it can reveal whether the building is armed.",
+  "aka": [
+   "Intrusion keypad",
+   "Security keypad",
+   "Arming station"
+  ],
+  "similar": [
+   [
+    "card-reader-with-keypad",
+    "That device has a CR square on top, not a display, and unlocks a door."
+   ],
+   [
+    "control-touch-panel",
+    "The AV touch panel is wider with six square buttons and runs room equipment."
+   ]
+  ]
+ },
+ "photoelectric-beam-pair": {
+  "answer": "Photoelectric beam pair shows a transmitter and receiver with an invisible beam between them. Breaking the beam signals that someone crossed a fence line, gate or long corridor.",
+  "drawn": "Two small squares lettered T and R joined by a long horizontal dashed line.",
+  "use": "Draw both ends at their real positions and keep the line between them clear. Note beam height, number of beams and distance. Outdoors, check for plants, snow, fog and sloping ground a person could crawl under. Both posts need power.",
+  "aka": [
+   "Photo beam detector",
+   "Photobeam",
+   "Active infrared beam"
+  ],
+  "similar": [
+   [
+    "motion-detector-wall",
+    "A motion detector covers a wedge from one device, while beams need a unit at each end."
+   ],
+   [
+    "fire-alarm-life-safety/projected-beam-smoke-detector",
+    "The fire alarm beam detects smoke high in a space, while this one detects people crossing."
+   ]
+  ]
+ },
+ "siren": {
+  "answer": "Siren marks a sounder that gives a loud alarm, usually for an intrusion system. It startles an intruder and tells people nearby that something is wrong.",
+  "drawn": "A small box joined to an open flared horn, with two curved sound waves in front.",
+  "use": "Turn the horn toward the area that must hear it. Note indoor or outdoor type, tamper protection and whether it includes a strobe. Keep its tone different from the fire alarm, and check local limits on how long it may sound.",
+  "aka": [
+   "Alarm siren",
+   "Alarm sounder",
+   "Security horn"
+  ],
+  "similar": [
+   [
+    "paging-horn",
+    "The paging horn has a wall bracket and no sound waves, and it carries voice announcements."
+   ],
+   [
+    "speaker-wall",
+    "The wall speaker is drawn in a square on a bracket and plays music or speech."
+   ]
+  ]
+ },
+ "video-door-station": {
+  "answer": "A video door station lets a visitor call from outside while someone inside sees and talks to them. It often includes a button that releases the door.",
+  "drawn": "A tall narrow plate with a ringed camera lens at the top, three speaker lines in the middle and a round call button below.",
+  "use": "Place it on the public side near the latch, with light on the visitor's face. Note camera height, back box, weather protection and which inside stations it calls. If it releases the door, show the link to the lock and access panel.",
+  "aka": [
+   "Video intercom",
+   "Video doorbell",
+   "Video entry station"
+  ],
+  "similar": [
+   [
+    "intercom-station",
+    "The basic intercom is a circle lettered IC and has audio only as drawn."
+   ],
+   [
+    "intercom-master-station",
+    "The master is the desk unit with a handset that answers calls from door stations."
+   ]
+  ]
+ },
+ "intercom-station": {
+  "answer": "IC in a circle marks an intercom station, a wall unit with a speaker, microphone and call button. It lets a person at a door, gate or room talk to a master station.",
+  "drawn": "The letters IC in an open circle, without a speaker shape or wall line.",
+  "use": "Give each station an address and list which master it calls. Note mounting height, back box and whether it is hands free. Check noise at docks and plant rooms, where a louder unit or handset may be needed.",
+  "aka": [
+   "IC",
+   "Intercom substation",
+   "Call station"
+  ],
+  "similar": [
+   [
+    "intercom-master-station",
+    "The master is a rectangle with a handset, display and keys, and it can call many stations."
+   ],
+   [
+    "video-door-station",
+    "The video station is drawn as a tall plate with a camera lens."
+   ]
+  ]
+ },
+ "intercom-master-station": {
+  "answer": "The intercom master station is the control unit that answers and calls the smaller intercom stations around a building. A guard or receptionist uses it to speak to visitors and sometimes to open doors.",
+  "drawn": "A wide rectangle with a thick curved handset at left, a display window at upper right and two rows of four dots below it.",
+  "use": "Show it at the staffed desk with power, data and a clear view of any related monitor. List stations and doors it controls. Plan a second master or call forwarding for hours when the desk is empty.",
+  "aka": [
+   "Intercom base station",
+   "Master intercom",
+   "Desk intercom"
+  ],
+  "similar": [
+   [
+    "intercom-station",
+    "The remote station is a simple IC circle and only calls the master."
+   ],
+   [
+    "alarm-keypad",
+    "The keypad is upright with no handset and controls the intrusion alarm."
+   ]
+  ]
+ },
+ "paging-horn": {
+  "answer": "A paging horn is a loud horn-shaped speaker for voice announcements in noisy or outdoor areas. Warehouses, yards and gyms use it where ceiling speakers would not be heard.",
+  "drawn": "A wall plate and arm at left, a small driver box and an open flared horn facing right, with no sound waves.",
+  "use": "Rotate the horn to the area it covers. Note mounting height, power tap and paging zone. Aim several at lower power instead of one at full volume, since echoes blur speech. It is not a fire alarm speaker unless listed and wired as one.",
+  "aka": [
+   "Horn speaker",
+   "PA horn",
+   "Horn loudspeaker"
+  ],
+  "similar": [
+   [
+    "siren",
+    "The siren has curved sound waves and produces an alarm tone."
+   ],
+   [
+    "speaker-wall",
+    "The wall speaker is a small speaker shape inside a square cabinet, for offices and quieter rooms."
+   ]
+  ]
+ },
+ "nurse-call-patient-station": {
+  "answer": "NC in a circle marks a nurse call patient station, the bedside point where a patient calls for staff. A call lights the lamp over the room door and shows at the nurse station.",
+  "drawn": "An unfilled circle lettered NC across the center, with no cord, lamp or bracket.",
+  "use": "Place one at each bed within reach of the pillow, and coordinate it with the headwall. Note single or dual cord and any bed or television connection. Toilet and shower emergency stations are separate devices, so draw and count them separately.",
+  "aka": [
+   "Patient station",
+   "Bedside call station",
+   "Nurse call button"
+  ],
+  "similar": [
+   [
+    "corridor-dome-light",
+    "The dome light is the lamp outside the room that lights when this station is used."
+   ],
+   [
+    "duress-button",
+    "The duress button is lettered DB and signals a security threat."
+   ]
+  ]
+ },
+ "corridor-dome-light": {
+  "answer": "A corridor dome light is the signal lamp above a patient room door that shows a nurse call from inside. Different colors or flash rates tell staff what kind of call it is.",
+  "drawn": "A circle on a wall bracket, divided by a cross, with the upper right quarter filled black.",
+  "use": "Place it over the door so it can be seen from both ends of the corridor. Add zone lights at corners. Note the number of lamp sections and coordinate with exit signs and door frames, which compete for the same wall space.",
+  "aka": [
+   "Dome light",
+   "Nurse call light",
+   "Over-door light"
+  ],
+  "similar": [
+   [
+    "nurse-call-patient-station",
+    "The patient station is a circle lettered NC at the bed, not a lamp in the corridor."
+   ],
+   [
+    "clock-wall-mounted",
+    "The clock also sits on a bracket, but it has two hands and no filled quarter."
+   ]
+  ]
+ },
+ "clock-wall-mounted": {
+  "answer": "Clock, wall mounted, locates a clock that needs a power or signal connection. In schools and hospitals the clocks are usually synchronized from one master time source.",
+  "drawn": "A circle on a wall bracket with two hands reading about four o'clock.",
+  "use": "Note single or double face, size, power and how it gets its time signal. Set the height clear of doors and whiteboards. Battery and wireless clocks need no conduit, so state the type before the electrician roughs in boxes.",
+  "aka": [
+   "Synchronized clock",
+   "Master time clock",
+   "Wall clock"
+  ],
+  "similar": [
+   [
+    "corridor-dome-light",
+    "The dome light has a cross and a black quarter in the circle in place of hands."
+   ]
+  ]
+ },
+ "speaker-ceiling": {
+  "answer": "A speaker shape inside a circle is a ceiling speaker, used for paging, background music or room audio. A grid of them gives even sound without any one being too loud.",
+  "drawn": "A circle containing a small open speaker outline that faces right.",
+  "use": "Lay them out on the reflected ceiling plan and coordinate with lights, diffusers and sprinklers. Label zone and power tap. Spacing depends on ceiling height, so recheck it if the ceiling moves. Note back cans and tile bridges as separate items.",
+  "aka": [
+   "Ceiling loudspeaker",
+   "In-ceiling speaker",
+   "Overhead speaker"
+  ],
+  "similar": [
+   [
+    "speaker-wall",
+    "The wall speaker is in a square on a bracket and aims sideways into the room."
+   ],
+   [
+    "microphone-ceiling",
+    "The microphone is also in a circle, but it picks up sound instead of playing it."
+   ]
+  ]
+ },
+ "speaker-wall": {
+  "answer": "This symbol is a wall speaker, a loudspeaker mounted on the wall and facing into the room. It is common for front audio beside a screen and where the ceiling is too high.",
+  "drawn": "A wall plate and short arm at left holding a square cabinet with a small open speaker outline inside.",
+  "use": "Point it toward the listeners and note height, tilt, and left or right channel. Show blocking in the wall for heavy cabinets. Check that a door or tall furniture will not cover it, and label the amplifier channel.",
+  "aka": [
+   "Wall mounted loudspeaker",
+   "Surface mount speaker"
+  ],
+  "similar": [
+   [
+    "speaker-ceiling",
+    "The ceiling speaker has the same outline in a circle with no bracket."
+   ],
+   [
+    "paging-horn",
+    "The paging horn is a flared horn without a square cabinet and suits noisy areas."
+   ]
+  ]
+ },
+ "subwoofer": {
+  "answer": "Subwoofer marks a speaker that reproduces only the lowest bass sounds. It supports the main speakers in theaters, churches and meeting rooms with music or video.",
+  "drawn": "A square cabinet outline with two concentric open circles centered inside for the cone.",
+  "use": "Place it on the plan near the front unless the audio designer says otherwise. Note size, whether it has a built-in amplifier, and the power outlet it needs. Low bass carries through walls and floors, so check neighbors and vibration.",
+  "aka": [
+   "Sub",
+   "Bass speaker",
+   "Low frequency speaker"
+  ],
+  "similar": [
+   [
+    "speaker-wall",
+    "A wall speaker sits on a bracket with a speaker outline and handles voice and most music."
+   ]
+  ]
+ },
+ "volume-control": {
+  "answer": "VC in a circle is a volume control, a wall knob or button that adjusts the speakers in one area. It lets people in a room turn paging or music down on their own.",
+  "drawn": "One open circle with the capitals VC inside. No knob, slider or scale is drawn.",
+  "use": "Show which speakers each control serves with a zone tag or line. Its rating must exceed the total load of those speakers. If emergency messages share the speakers, note how the control is bypassed so a message is still heard.",
+  "aka": [
+   "VC",
+   "Attenuator",
+   "Volume knob"
+  ],
+  "similar": [
+   [
+    "control-touch-panel",
+    "The touch panel shows six buttons and controls a whole room system, not just loudness."
+   ]
+  ]
+ },
+ "microphone-ceiling": {
+  "answer": "A microphone in a circle marks a ceiling microphone that picks up voices in a meeting room. It keeps the table clear, but noise from air outlets can spoil the sound.",
+  "drawn": "A circle containing a pill-shaped microphone in a curved cradle with a short stem.",
+  "use": "Center it over the seats, away from diffusers, projectors and speakers. Note pickup radius and cable type, or network drop for array models. Check room echo with the audio designer, since hard surfaces hurt more than distance.",
+  "aka": [
+   "Ceiling mic",
+   "Overhead microphone",
+   "Microphone array"
+  ],
+  "similar": [
+   [
+    "speaker-ceiling",
+    "The ceiling speaker shows a speaker cone in the circle and plays sound."
+   ]
+  ]
+ },
+ "flat-panel-display-wall-mounted-plan": {
+  "answer": "Seen from above, this is a flat panel display mounted on a wall. The plan shows how wide the screen is and how far it projects from the wall.",
+  "drawn": "A wall line with a small bracket box below it and a long solid black bar for the screen.",
+  "use": "Draw the bar to the real screen width and check viewing angles from the farthest seats. Coordinate backing, recessed power and data behind the panel, with heights on an elevation. Look at projection where the display hangs in a walkway.",
+  "aka": [
+   "Wall mounted TV",
+   "Flat screen TV",
+   "Wall display"
+  ],
+  "similar": [
+   [
+    "video-monitor",
+    "The monitor symbol is a front view on a stand, while this is a top view on a wall."
+   ],
+   [
+    "projection-screen-motorized-elevation",
+    "The projection screen has no electronics in the picture surface and needs a projector."
+   ]
+  ]
+ },
+ "projector-ceiling-plan": {
+  "answer": "A ceiling projector in plan shows the projector body, the spread of its beam and the screen it lights. The distance from lens to screen sets how large the picture will be.",
+  "drawn": "A box lettered P with a black lens at the top, two dashed lines spreading up to a thick horizontal screen line.",
+  "use": "Set the distance from the actual lens data and screen width. Keep lights, sprinklers and beams out of the dashed cone. Show the ceiling mount, power, data and video input, and leave room to change filters.",
+  "aka": [
+   "Video projector",
+   "Ceiling mounted projector"
+  ],
+  "similar": [
+   [
+    "projection-screen-motorized-elevation",
+    "The screen symbol is a front view of the surface that receives the image, not the projector."
+   ],
+   [
+    "camera-fixed-with-field-of-view",
+    "The camera also has a dashed spread, but it receives an image and is drawn with a flared black lens."
+   ]
+  ]
+ },
+ "projection-screen-motorized-elevation": {
+  "answer": "This elevation shows a motorized projection screen that rolls down from a case at the ceiling or wall. When it is up, the wall or whiteboard behind can be used.",
+  "drawn": "A long narrow case at the top, a rectangular screen surface below it with a down arrow, and a thick bottom bar.",
+  "use": "Dimension the viewing area, bottom height and the case. Show the motor side, power and control wiring. Recessed cases need ceiling framing and an access panel. Check that the lowered screen clears light fixtures, trim and the marker tray.",
+  "aka": [
+   "Electric projection screen",
+   "Motorized screen",
+   "Drop-down screen"
+  ],
+  "similar": [
+   [
+    "flat-panel-display-wall-mounted-plan",
+    "A flat panel makes its own picture and is drawn as a black bar in plan."
+   ],
+   [
+    "projector-ceiling-plan",
+    "The projector is the box lettered P that throws the picture onto this screen."
+   ]
+  ]
+ },
+ "control-touch-panel": {
+  "answer": "Control touch panel marks the screen people use to run a room's audio, video, lighting or shades. One button press can start the display, choose a source and lower the screen.",
+  "drawn": "A wide rounded rectangle with two rows of three small squares.",
+  "use": "Note wall or table mounting, size, and the network or control cable. Place it near the entry or presenter with a view of the equipment it controls. Agree on the button layout with the owner before programming, as late changes cost more.",
+  "aka": [
+   "AV touch panel",
+   "Room controller",
+   "Touch screen controller"
+  ],
+  "similar": [
+   [
+    "alarm-keypad",
+    "The alarm keypad is upright with a display and rows of dots and belongs to the security system."
+   ],
+   [
+    "volume-control",
+    "A volume control is a VC circle that changes only sound level."
+   ]
+  ]
+ },
+ "av-wall-plate": {
+  "answer": "An AV wall plate is a wall outlet for audio and video cables, such as a laptop connection by a table. The symbol shows the plate, while a note must say which connectors it holds.",
+  "drawn": "An upright rectangle with a screw dot at the top and bottom and a wide video connector outline in the middle.",
+  "use": "List each connector type and where its cable ends. Match mounting height to nearby power outlets and size the back box for cable bend. Long video runs may need extenders, which take space and power behind the plate.",
+  "aka": [
+   "HDMI wall plate",
+   "Input plate",
+   "Media plate"
+  ],
+  "similar": [
+   [
+    "av-floor-box",
+    "The floor box is a double square lettered AV and is set in the slab, not the wall."
+   ],
+   [
+    "network-telecom/data-outlet",
+    "A data outlet serves network jacks, while this plate has a video connector drawn in it."
+   ]
+  ]
+ },
+ "av-floor-box": {
+  "answer": "AV floor box marks a recessed box in the floor with audio, video, data and often power connections. It serves a conference table or lectern away from the walls.",
+  "drawn": "Two nested squares with the letters AV in the center.",
+  "use": "Dimension it from grid lines, because it is cast or cut into the slab early. Note connectors, conduits, lid finish and depth. Check slab thickness, reinforcing and the ceiling below. Confirm the table base will cover it without blocking the lid.",
+  "aka": [
+   "Floor box",
+   "Conference table floor box",
+   "Recessed AV floor box"
+  ],
+  "similar": [
+   [
+    "av-wall-plate",
+    "The wall plate is an upright rectangle with a connector drawn in it."
+   ],
+   [
+    "av-equipment-rack-plan",
+    "The rack is one larger square crossed by two horizontal bands and stands on the floor."
+   ]
+  ]
+ },
+ "audio-amplifier": {
+  "answer": "A triangle on a signal line is an audio amplifier, which boosts a low-level signal so it can drive speakers. Sound enters at the flat side and leaves at the point.",
+  "drawn": "An open triangle pointing right, with a line entering its flat left side and a line leaving its tip.",
+  "use": "Use it on audio riser and one-line diagrams, with the tip toward the speakers. Label channels, output power and speaker zones. Add up speaker taps with a margin for growth. Note rack space and heat, which are often left off the mechanical load.",
+  "aka": [
+   "Amp",
+   "Power amplifier",
+   "Audio amp"
+  ],
+  "similar": [
+   [
+    "speaker-ceiling",
+    "A speaker turns the amplified signal into sound, while the amplifier only boosts it."
+   ]
+  ]
+ },
+ "av-equipment-rack-plan": {
+  "answer": "This symbol locates an AV equipment rack, the frame or cabinet holding amplifiers, switchers and control gear. Its door swing and rear access matter as much as its footprint.",
+  "drawn": "A nearly square outline with a narrow band across the front and back and the letters AV in the middle.",
+  "use": "Draw it to actual depth and show working space at the front and rear, or a pull-out type. Note rack units, power circuits, network drops and heat output. Quiet rooms need fan noise considered, so many racks move to a closet.",
+  "aka": [
+   "AV rack",
+   "Equipment cabinet",
+   "Rack enclosure"
+  ],
+  "similar": [
+   [
+    "av-floor-box",
+    "The floor box is two nested squares and is a small connection point in the slab."
+   ],
+   [
+    "network-video-recorder",
+    "The recorder is one device, lettered NVR, that may be installed in a rack like this."
+   ]
+  ]
+ }
+}

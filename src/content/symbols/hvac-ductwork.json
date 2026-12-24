@@ -1,0 +1,450 @@
+{
+"supply-diffuser-4-way": {
+"answer": "The 4-way supply diffuser symbol marks a square ceiling outlet that throws conditioned air in all four directions. It suits a spot near the middle of a room or zone, where air can spread evenly without hitting a close wall.",
+"drawn": "Three nested squares joined by corner diagonals, like a stepped cone seen from below, with one arrow pointing out from each side.",
+"use": "Found on mechanical ductwork plans and reflected ceiling plans. Write the neck size and airflow beside it, and check that the face size fits the ceiling grid module. Count these by neck size, since two diffusers with the same face can have different necks.",
+"aka": ["four-way ceiling diffuser", "square cone diffuser", "supply air diffuser", "louvered ceiling diffuser"],
+"similar": [["supply-diffuser-3-way", "The 3-way version blacks out one side and drops that arrow, so no air is thrown toward that side."], ["return-grille-ceiling", "A return is a plain square with a single diagonal and no outward arrows, and it takes air out of the room."]]
+},
+"supply-diffuser-3-way": {
+"answer": "A 3-way supply diffuser is a square ceiling outlet that blows air in three directions and blocks the fourth. Designers use it beside a wall, column or partition so air does not dump against the nearby surface.",
+"drawn": "Nested squares with corner diagonals. The left wedge is solid black, and arrows leave the top, right and bottom sides only.",
+"use": "Rotate the symbol so the black wedge faces the obstruction, because the installer sets the blocked side from the plan. Record airflow and neck size next to it. Confirm in the schedule whether the pattern comes from the factory core or from a field-installed blank-off.",
+"aka": ["three-way ceiling diffuser", "3-way throw diffuser"],
+"similar": [["supply-diffuser-2-way", "The 2-way diffuser has two black wedges and only two arrows, on opposite sides."], ["supply-diffuser-4-way", "The 4-way diffuser has no black wedge and has an arrow on every side."]]
+},
+"supply-diffuser-2-way": {
+"answer": "This symbol shows a square ceiling diffuser with a two-way throw, sending supply air out of two opposite sides. Corridors and long narrow rooms are the usual reason to pick it, since the air travels along the length of the space.",
+"drawn": "Square diffuser face with the top and bottom wedges filled solid black, leaving open wedges and outward arrows at left and right.",
+"use": "On the duct plan, line up the two arrows with the long axis of the room or corridor. Check the submittal pattern too, because some two-way cores discharge from adjacent sides at a corner instead of opposite sides. Note the design airflow with the tag.",
+"aka": ["two-way ceiling diffuser", "2-way throw diffuser"],
+"similar": [["supply-diffuser-3-way", "Only one wedge is blacked out on the 3-way diffuser, and it carries three arrows."], ["linear-slot-diffuser", "A linear slot is a long thin strip fed by a plenum, not a square face with blanked wedges."]]
+},
+"round-ceiling-diffuser": {
+"answer": "A round ceiling diffuser is a circular supply outlet whose nested cones spread air outward in a full circle. It is common in hard ceilings and with exposed round duct, where a square lay-in face would look out of place.",
+"drawn": "Three concentric circles, the outer one heavy, with four arrows radiating diagonally from the rim.",
+"use": "Place it on the reflected ceiling plan and the duct plan at the same coordinates, then size it by neck diameter. In a hard ceiling, check how the balancing damper will be reached, since there is no tile to lift out.",
+"aka": ["round cone diffuser", "circular diffuser"],
+"similar": [["supply-diffuser-4-way", "The 4-way diffuser is square with arrows off each side, while this one is circular with diagonal arrows."], ["round-duct-riser-supply", "A riser is a circle crossed by an X with no arrows, and it marks vertical duct, not an outlet."]]
+},
+"linear-slot-diffuser": {
+"answer": "A linear slot diffuser is a long, narrow supply air outlet with one or more slots, fed from a plenum box above. Architects like it along window walls and ceiling reveals because it nearly disappears into the ceiling.",
+"drawn": "Long thin rectangle with one heavy line running down its middle, and a small divided box on top for the plenum inlet.",
+"use": "Dimension the active length and state the number and width of slots. Coordinate the run with lights, sprinklers and ceiling reveals. Watch for lengths of blank slot added only for appearance, which should not be counted as active diffuser.",
+"aka": ["slot diffuser", "linear diffuser"],
+"similar": [["supply-diffuser-2-way", "The 2-way diffuser is a square face with black blanked wedges instead of a continuous slot."]]
+},
+"return-grille-ceiling": {
+"answer": "The ceiling return grille symbol marks an opening where room air goes back to the air handler. It may connect to return duct or simply open into a ceiling plenum that carries the air back.",
+"drawn": "An empty square crossed by one diagonal line from the lower left corner to the upper right corner.",
+"use": "Look for it on duct plans and reflected ceiling plans. Read whether duct lines connect to it. If none do, the system may use a plenum return, and full-height walls will then need transfer openings. Add airflow and size, and compare total return with total supply.",
+"aka": ["return air grille", "RAG", "ceiling return"],
+"similar": [["exhaust-grille-ceiling", "The exhaust grille adds a half diagonal from the upper left corner to the center, and its air leaves the building."], ["supply-diffuser-4-way", "Supply diffusers show nested squares and outward arrows instead of a single diagonal."]]
+},
+"exhaust-grille-ceiling": {
+"answer": "An exhaust grille in the ceiling removes air that will be sent outdoors, not recirculated. Toilet rooms, janitor closets and similar spaces with odor or moisture are where it usually turns up.",
+"drawn": "Square with a full diagonal from lower left to upper right, plus a shorter diagonal from the upper left corner stopping at the center.",
+"use": "Trace each one back to an exhaust fan and add up the airflow for that fan. The half diagonal is easy to lose on a poor print, so confirm the tag prefix before you connect it to a duct main. An exhaust grille tied into return duct is a costly mistake.",
+"aka": ["exhaust air grille", "EAG", "toilet exhaust grille"],
+"similar": [["return-grille-ceiling", "A return grille has only the single full diagonal, and its air goes back to the unit."], ["ceiling-exhaust-fan", "The ceiling fan symbol shows a three-blade fan in a square because the motor sits right at the ceiling."]]
+},
+"eggcrate-return-grille": {
+"answer": "An eggcrate return grille is a ceiling return with an open grid core that passes a lot of air at low resistance. The core looks like a sheet of small square cells, often sized to drop into a ceiling grid opening.",
+"drawn": "A heavy square filled with an even grid of thin lines, forming rows and columns of small cells.",
+"use": "Use it on ceiling and duct plans where the schedule calls for a grid core instead of angled blades. You can see straight up through this grille, so note when ductwork or plenum surfaces above it should be painted flat black.",
+"aka": ["egg crate grille", "grid core return grille", "cube core grille"],
+"similar": [["return-grille-ceiling", "The general return symbol is a square with one diagonal and says nothing about the type of core."]]
+},
+"sidewall-supply-register": {
+"answer": "A sidewall supply register delivers air horizontally from a wall or the side of a duct. The word register usually means the grille has a damper behind it, so airflow can be trimmed at the face.",
+"drawn": "Two duct lines end at a thick vertical bar standing for the register face, and an arrow points away from it into the room. A break line closes the other end.",
+"use": "Appears on floor plans and elevations where ducts run above corridors or in soffits. Give the mounting height, since the plan alone cannot show it. Check the throw against beams, soffits and tall shelving that could knock the air stream down.",
+"aka": ["wall register", "sidewall supply grille", "high sidewall register"],
+"similar": [["sidewall-return-grille", "The return drawing is the same shape with the arrow pointing toward the bar instead of away from it."], ["louver", "A louver shows slanted blades in the end frame and sits in an exterior wall."]]
+},
+"sidewall-return-grille": {
+"answer": "This symbol marks a wall-mounted return grille that pulls room air into a duct or wall cavity. It serves rooms where a ceiling return is not possible or where returning air down low works better.",
+"drawn": "Open duct with a break line on the left, capped by a thick vertical bar. One arrow points left, into the bar.",
+"use": "Read the arrow before anything else, because it is the only mark that separates this from a supply register. State the height above the floor and keep furniture, casework and door swings away from the opening. Schedules often list low returns separately from high ones.",
+"aka": ["wall return grille", "low sidewall return", "return air grille"],
+"similar": [["sidewall-supply-register", "On the supply register the arrow leaves the face and heads into the room."], ["transfer-grille-in-wall", "A transfer grille has no duct and lets air pass through the wall from one room to another."]]
+},
+"transfer-grille-in-wall": {
+"answer": "A transfer grille is an unducted opening through a wall that lets air move from one room to the next. It gives supply air a way out of a closed room, often toward a corridor or a space with a return.",
+"drawn": "Plan view of a hatched wall with a gap. Slanted blades fill the gap, and an arrow passes through from bottom to top.",
+"use": "Mark it on mechanical plans and share it with whoever draws the walls. Check the wall rating first, because an opening in a rated wall usually brings a damper with it. Also note rooms that need sound privacy, where a lined transfer duct may be the better choice.",
+"aka": ["transfer air grille", "wall transfer opening"],
+"similar": [["sidewall-return-grille", "A sidewall return connects to ductwork, while the transfer opening has a room on both sides."], ["louver", "The louver symbol ends a duct at an exterior wall and is built to shed rain."]]
+},
+"air-device-tag": {
+"answer": "An air device tag identifies a diffuser, register or grille and lists its airflow. In the example shown, S-1 is the type on the schedule and 250 is the airflow, normally read in cubic feet per minute on US drawings.",
+"drawn": "Circle split by a horizontal line, with S-1 lettered in the upper half and 250 in the lower half.",
+"use": "Place one beside every outlet and inlet, or note a typical tag for a group. The type letter leads you to the schedule for size, finish and mounting. Balancers work straight from the lower number, so update it whenever the design airflow changes.",
+"aka": ["diffuser tag", "grille tag", "CFM tag", "GRD tag"],
+"similar": [["foodservice-equipment/equipment-item-number-tag", "A kitchen equipment tag holds only an item number, with no split line and no airflow value."]]
+},
+"supply-duct-section": {
+"answer": "A rectangle with a full X through it is a supply duct cut in section or a supply riser seen on plan. It tells you air under positive pressure from the unit is passing through that spot, toward or away from you.",
+"drawn": "Heavy rectangle with two diagonals running corner to corner and crossing at the center.",
+"use": "Seen in shaft plans, building sections and floor plans where duct passes between levels. Write the duct size next to it with the dimension you are looking at first. Add up or down notes, since the X by itself does not say which way the riser goes.",
+"aka": ["supply air riser", "supply duct cross section", "SA duct"],
+"similar": [["return-duct-section", "Return duct in section has one diagonal, not two."], ["exhaust-duct-section", "Exhaust duct has one full diagonal and one that stops halfway."], ["round-duct-riser-supply", "The round supply riser puts the same X inside a circle."]]
+},
+"return-duct-section": {
+"answer": "This is a return air duct cut through, drawn as a rectangle with a single diagonal. The duct is bringing room air back toward the air handler, and in plan the mark usually means a return riser.",
+"drawn": "A rectangle wider than it is tall, crossed by one line from the bottom left to the top right corner.",
+"use": "Check it in shafts, where supply, return and exhaust risers stand side by side and are easy to swap. Label the size and system name. Some offices use different diagonal conventions for return and exhaust, so read the mechanical legend before relying on the lines alone.",
+"aka": ["return air riser", "RA duct", "return duct cross section"],
+"similar": [["supply-duct-section", "Supply duct carries a full X instead of one line."], ["exhaust-duct-section", "An added half diagonal turns the return mark into the exhaust mark."]]
+},
+"exhaust-duct-section": {
+"answer": "An exhaust duct section shows duct carrying air out of the building, cut through so you see its end. The mark helps you keep contaminated or moist air separate from the return riser beside it.",
+"drawn": "Rectangle with a full lower-left to upper-right diagonal and a half diagonal from the upper left corner that ends at the middle.",
+"use": "Follow the riser up through each floor plan until you reach a fan or outlet, and make sure the size agrees on every level. Name the system next to it, because grease, lab and dryer exhaust are built very differently from general toilet exhaust.",
+"aka": ["exhaust air riser", "EA duct", "exhaust duct cross section"],
+"similar": [["return-duct-section", "Return has just the full diagonal, with no second short line."], ["supply-duct-section", "On supply the second diagonal continues all the way to the far corner."]]
+},
+"round-duct-riser-supply": {
+"answer": "A circle with an X inside marks round supply duct running vertically, seen from above. It shows where a round riser passes between floors or drops to equipment.",
+"drawn": "One heavy circle with two diagonal lines crossing at its center. There are no arrows or letters.",
+"use": "Call out the diameter with a round symbol and say whether the duct goes up, down or both. Compare the location on the floors above and below. On ceiling plans the same graphic can be mistaken for a light fixture or another circular device, so keep a leader and size on it.",
+"aka": ["round supply riser", "spiral duct riser"],
+"similar": [["supply-duct-section", "The rectangular version has the same X, only drawn in a rectangle."], ["round-ceiling-diffuser", "A round diffuser is drawn with concentric circles and arrows, because air enters the room there."]]
+},
+"duct-with-size-and-airflow": {
+"answer": "This symbol is a length of duct in plan with its size and flow direction written on it. The 24x12 shown is an example: the first number is normally the side you see in plan, and the second is the depth.",
+"drawn": "Two parallel heavy lines with break lines at both ends, the text 24x12 inside, and a small arrow pointing right.",
+"use": "Repeat the size after every transition and branch. Confirm on the general notes whether sizes are clear inside dimensions, since lined duct has to be made larger to keep them. The depth number is what matters when you check the duct against beams and ceiling height.",
+"aka": ["duct size callout", "rectangular duct plan", "double-line duct"],
+"similar": [["lined-duct", "Lined duct adds dashed lines just inside each wall to show the insulation."], ["duct-transition", "A transition shows the two sides tapering from one size to another."]]
+},
+"radius-elbow": {
+"answer": "A radius elbow is a duct turn with a smooth curved throat and heel. The gradual bend keeps air moving with little pressure loss and noise, so it is favored where there is room to make the wider turn.",
+"drawn": "Two concentric arcs form a quarter bend between a vertical duct below and a horizontal duct at right. Thin lines mark where the curve starts and stops.",
+"use": "Used in double-line duct plans and shop drawings. Note the throat radius if it is less than the project detail calls for. Before you accept a radius turn in a tight ceiling, check that the heel clears nearby structure, pipe and lights.",
+"aka": ["radius 90", "smooth radius elbow", "long radius duct elbow"],
+"similar": [["square-elbow-with-turning-vanes", "The square elbow has a sharp corner with small curved vanes on the diagonal."]]
+},
+"square-elbow-with-turning-vanes": {
+"answer": "A square elbow with turning vanes is a sharp 90 degree duct corner with curved blades inside that steer the air around it. It takes up less space than a radius bend while avoiding much of the turbulence of an empty corner.",
+"drawn": "Right-angle duct corner with a diagonal line from the outer to the inner corner. Small curved vanes are spaced along that diagonal.",
+"use": "Common on plans where ceilings are crowded. Say whether vanes are single or double thickness if the specification does not. Vanes tend to be missed at fabrication, so look for them before the duct is closed up. Avoid them in grease duct.",
+"aka": ["mitered elbow with vanes", "vaned elbow", "square throat elbow"],
+"similar": [["radius-elbow", "A radius elbow is drawn with smooth arcs and usually has no vanes in the turn."]]
+},
+"duct-transition": {
+"answer": "A duct transition is a tapered fitting that joins two different duct sizes. It lets the duct shrink after a branch takes some of the air, or change shape to pass under a beam.",
+"drawn": "A wide duct on the left narrows through two sloping sides to a smaller duct on the right. Thin vertical lines mark both ends of the taper.",
+"use": "Label the size on each side of the fitting. In plan you can only see a change in width, so note when the depth changes as well or when one face stays flat. Estimators should count each one as a separate fitting.",
+"aka": ["duct reducer", "tapered duct fitting", "duct increaser"],
+"similar": [["conical-tap-round-branch", "A conical tap is a flared branch off the side of a main, not a size change in the main run."]]
+},
+"duct-rise-in-direction-of-flow": {
+"answer": "The letter R with an arrow means the duct slopes up as you follow the airflow. Offsets like this carry a duct over a beam, pipe or other duct and are invisible in plan without the note.",
+"drawn": "Straight duct with break lines at both ends. Two thin cross lines box in a short arrow pointing right, and the letter R sits after it.",
+"use": "Place it exactly where the offset happens. Give the change in elevation or the bottom-of-duct height on both sides. Read the arrow and the letter together, since turning the arrow around would make the same piece of duct a drop.",
+"aka": ["duct offset up", "inclined rise", "duct rise"],
+"similar": [["duct-drop-in-direction-of-flow", "The drop has the letter D, showing that the duct goes lower as the air moves along."]]
+},
+"duct-drop-in-direction-of-flow": {
+"answer": "A D beside the flow arrow says the duct drops to a lower elevation in the direction the air is moving. The drawing is flat, so this small letter is the only clue that headroom changes past that point.",
+"drawn": "Two parallel duct walls with a pair of thin cross lines, an arrow pointing right between them, and a D to the right.",
+"use": "Check ceiling height on the low side first. Record bottom-of-duct elevations before and after the offset. During coordination, make sure sprinkler mains and conduit that crossed above the duct still clear it, and that the drop is long enough for the angle the fitting needs.",
+"aka": ["duct offset down", "inclined drop", "duct drop"],
+"similar": [["duct-rise-in-direction-of-flow", "The rise is lettered R and gains height along the airflow arrow."]]
+},
+"branch-takeoff-45-degree-entry": {
+"answer": "A 45 degree entry takeoff is a rectangular branch fitting with one angled side that scoops air out of the main duct. The slant faces the oncoming air, which cuts turbulence compared with a straight square tap.",
+"drawn": "Horizontal main with a flow arrow pointing right. A branch leaves the bottom, its left side cut at an angle and its right side straight.",
+"use": "Orientation matters. The angled side belongs on the upstream side of the branch, so compare it with the flow arrow. A fitting turned backward can starve that branch. Show the branch size and place a volume damper where the balancer can reach it.",
+"aka": ["45 degree clinch tap", "shoe tap", "boot tap", "45 degree lead-in takeoff"],
+"similar": [["conical-tap-round-branch", "The conical tap flares on both sides and feeds round duct."]]
+},
+"conical-tap-round-branch": {
+"answer": "A conical tap connects a round branch duct to a larger main through a flared collar. The flare eases air into the branch, giving lower losses than a straight cut-in collar.",
+"drawn": "Main duct across the top with break lines. Below it, two sides slope inward evenly to a narrow neck that ends in a break line.",
+"use": "Shown where round branches serve VAV boxes or diffusers. State the branch diameter and whether the tap includes a damper. Count them from the plan by size, and check that the main is tall enough to receive the wide end of the cone.",
+"aka": ["conical takeoff", "conical spin-in"],
+"similar": [["branch-takeoff-45-degree-entry", "The 45 degree entry slopes on one side only, so its direction relative to the airflow matters."]]
+},
+"flexible-duct": {
+"answer": "Flexible duct is bendable round duct, usually a wire coil inside a plastic liner with insulation around it. It makes the last short connection between rigid duct and a diffuser or terminal unit.",
+"drawn": "Tube with scalloped top and bottom edges and a zigzag line inside, joined at both ends to pairs of straight duct lines.",
+"use": "On duct plans, use it only for the length that is truly flex. Note the maximum length from the specification next to it. In the field, look for sags, kinks and sharp bends at the diffuser neck, since each one reduces airflow.",
+"aka": ["flex duct", "flex", "insulated flex"],
+"similar": [["flexible-connection", "A flexible connection is a short fabric collar at a fan, drawn as several straight lines and marked FC."]]
+},
+"flexible-connection": {
+"answer": "A flexible connection is a short fabric or rubber collar between a fan or air handler and its duct. It keeps vibration in the equipment from traveling down the metal and turning into noise.",
+"drawn": "A gap between two duct ends filled with thin vertical lines. The letters FC appear below.",
+"use": "Look for one at each duct connection to vibrating equipment, unless the fan is isolated inside its cabinet. Do not use an ordinary fabric collar on grease exhaust. The duct on both sides needs its own support so the fabric is slack and carries no load. Check that hangers near the unit do not bridge the joint and defeat it.",
+"aka": ["flex connector", "canvas connection", "vibration isolation connector", "duct connector"],
+"similar": [["flexible-duct", "Flexible duct is a longer run of bendable tube, drawn with wavy edges and a zigzag."]]
+},
+"lined-duct": {
+"answer": "Lined duct is sheet metal duct with insulation fastened to the inside surface. The liner absorbs fan and air noise and also reduces heat gain or loss through the metal.",
+"drawn": "Two heavy solid lines for the metal, with a dashed line just inside each one. Break lines close both ends.",
+"use": "Mark where lining starts and stops, since often only the first stretch after a unit is lined. State whether the size shown is the clear inside dimension or the metal dimension. Fabricators need that answer because the liner thickness changes the sheet metal size.",
+"aka": ["acoustically lined duct", "internally insulated duct", "duct liner"],
+"similar": [["duct-with-size-and-airflow", "Plain duct has no dashed lines inside its walls."], ["sound-attenuator", "A sound attenuator is a manufactured silencer section with curved baffles, not lining applied along a duct run."]]
+},
+"manual-volume-damper": {
+"answer": "A manual volume damper is a blade in the duct that a technician sets by hand to balance airflow. Once the system has been tested, the handle is locked and normally left alone.",
+"drawn": "Vertical line across the duct, extending above it and turning right as a short handle. The letters VD sit beside the handle.",
+"use": "Look for one in every branch that feeds a diffuser or group of diffusers. Placing it well upstream of the outlet keeps noise down. Above a hard ceiling, note an access panel or remote operator so the balancer can reach it.",
+"aka": ["balancing damper", "MVD", "volume damper", "manual balancing damper"],
+"similar": [["motorized-control-damper", "A motorized damper has a square M on a stem because an actuator moves the blade."], ["fire-damper", "Fire dampers are a solid black bar lettered FD and close in a fire, not for balancing."]]
+},
+"motorized-control-damper": {
+"answer": "This symbol shows a damper that an electric actuator opens, closes or modulates on command. Outside air intakes, relief openings and zone controls are typical places for one.",
+"drawn": "Tilted blade on a center pivot dot inside the duct, with a stem rising to a small square containing the letter M.",
+"use": "Coordinate it between the mechanical plan, the controls diagram and the electrical plan, since the actuator needs power and a signal. Say what position it takes when power fails. Leave space outside the duct for the actuator and for someone to service it.",
+"aka": ["motorized damper", "control damper", "MOD", "actuated damper"],
+"similar": [["manual-volume-damper", "The manual type has a handle marked VD and stays where someone sets it."], ["backdraft-damper", "A backdraft damper has no motor and moves only from air pressure or gravity."]]
+},
+"fire-damper": {
+"answer": "A fire damper closes automatically when heat reaches it, to slow the spread of fire through a duct where the duct passes through a fire-rated wall or floor. Most use a fusible link that melts and releases the blades.",
+"drawn": "Solid black vertical bar across the duct, slightly taller than the duct itself, with FD lettered above.",
+"use": "Compare the mechanical plan with the life safety plan and look for one wherever a duct crosses a rated assembly that calls for it. Every damper needs access for inspection and resetting, so pair it with an access door. List locations for the inspection record.",
+"aka": ["FD", "curtain fire damper"],
+"similar": [["smoke-damper", "Smoke dampers are lettered SD, drawn unfilled, and close by actuator to limit smoke movement."], ["combination-fire-smoke-damper", "The combination unit is half black, lettered FSD, and does both jobs in one frame."]]
+},
+"smoke-damper": {
+"answer": "A smoke damper is a low-leakage damper that closes on a signal to limit smoke moving through ductwork. It is driven by an actuator, usually tied to smoke detection or the fire alarm system.",
+"drawn": "Open rectangle across the duct with one steep diagonal inside, and the letters SD above.",
+"use": "Coordinate four items at each location: power, the detector or alarm signal, duct access and the smoke barrier on the life safety plan. Watch the abbreviation, because SD can also stand for smoke detector or supply diffuser on other sheets.",
+"aka": ["SD"],
+"similar": [["combination-fire-smoke-damper", "On the combination damper the triangle under the diagonal is filled black and the letters are FSD."], ["fire-damper", "A plain fire damper is a full black bar and commonly works from a heat-activated link without an actuator."], ["duct-smoke-detector", "The duct detector is a circle lettered DD that senses smoke but does not block the duct."]]
+},
+"combination-fire-smoke-damper": {
+"answer": "A combination fire/smoke damper blocks both fire and smoke in one assembly set in a duct. It is used where a duct crosses a wall or shaft that has to resist fire and also limit smoke.",
+"drawn": "Rectangle across the duct divided by a steep diagonal, with the lower right half solid black. FSD is lettered above.",
+"use": "Count these separately from plain fire dampers, because they cost more and need wiring. Show power, the control signal and an access door on the related drawings. Shaft walls and corridor walls are the places to look first when you check a set.",
+"aka": ["FSD", "fire smoke damper", "combo damper", "F/S damper"],
+"similar": [["fire-damper", "The fire damper is entirely black and marked FD, with no smoke control duty."], ["smoke-damper", "A smoke damper has the same frame with no fill and is marked SD."]]
+},
+"backdraft-damper": {
+"answer": "A backdraft damper lets air pass one way and swings shut when flow stops or reverses. It keeps outdoor air from coming back in through an exhaust duct when the fan is off.",
+"drawn": "Blade hanging at an angle from a pivot dot on the top of the duct. An arrow points right, and BDD is lettered above.",
+"use": "Match the arrow to the real flow direction, since a damper installed backward will block the airflow. Common at exhaust fans and relief openings. Gravity types depend on how they are mounted, so note whether the duct is horizontal or vertical.",
+"aka": ["BDD", "gravity damper", "check damper"],
+"similar": [["motorized-control-damper", "Motorized dampers have an M actuator and open only when told to."], ["plumbing-piping/check-valve", "A check valve does the same one-way job for water or other fluids in piping."]]
+},
+"duct-access-door": {
+"answer": "A duct access door is a small removable or hinged panel for reaching the inside of a duct. Dampers, coils, smoke detectors and turning vanes all need one nearby so they can be inspected and cleaned.",
+"drawn": "Small rectangle with one diagonal, sitting inside the duct between the two walls. AD is lettered above.",
+"use": "Place it next to the device it serves and on a side a person can actually get to. When the ceiling is hard, add a matching ceiling access panel on the architectural plan. Missing doors at fire dampers are a frequent punch list item.",
+"aka": ["AD", "access panel", "duct inspection door"],
+"similar": [["return-duct-section", "Return duct in section is also a rectangle with a diagonal, but it stands alone instead of sitting between duct walls."]]
+},
+"louver": {
+"answer": "A louver is an exterior wall opening with sloped blades that passes air while shedding rain. Outside air intakes, exhaust discharges and mechanical room ventilation end at louvers.",
+"drawn": "Duct with a break line on the left ending in a tall framed rectangle of slanted blades. The arrow at right points into it, showing intake air.",
+"use": "Show it on both mechanical plans and architectural elevations, with one party clearly assigned to furnish it. List overall size and free area, since the blades block much of the face. Keep intakes well away from exhaust outlets, flues and loading areas.",
+"aka": ["wall louver", "intake louver", "outside air louver", "exhaust louver"],
+"similar": [["sidewall-return-grille", "A sidewall return is a plain bar with no blades, and it opens to a room, not outdoors."], ["transfer-grille-in-wall", "Transfer grilles sit in interior walls and join two rooms."]]
+},
+"duct-heating-coil": {
+"answer": "A duct heating coil warms air as it passes through a section of ductwork. It may be a hot water coil, a steam coil or an electric heater, so the plan or schedule has to say which.",
+"drawn": "Rectangle with one diagonal set across the duct, a little taller than the duct. Two short vertical lines rise from the top for the pipe connections.",
+"use": "Water coils need supply and return piping, valves and a drain point, so match the symbol to the hydronic plan. Electric coils go to the electrical plan with kilowatts and voltage. Provide an access door upstream, where lint collects on the fins.",
+"aka": ["reheat coil", "booster coil", "HWC", "duct heater"],
+"similar": [["vav-terminal-unit-with-reheat", "There the coil is attached to a VAV box instead of standing alone in the duct."], ["smoke-damper", "A smoke damper has a similar diagonal in a frame but no pipe stubs, and it is lettered SD."]]
+},
+"sound-attenuator": {
+"answer": "A sound attenuator is a factory-made silencer installed in ductwork to absorb fan noise. Perforated baffles filled with absorbing material narrow the air path and soak up sound as the air goes by.",
+"drawn": "A box wider than the duct with two curved bulges inside, one from the top and one from the bottom. Short slanted hatching fills each bulge.",
+"use": "Usually located near the fan or where duct leaves the mechanical room. List length, airflow and pressure drop from the schedule. Leave straight duct before and after it, because elbows placed tight against a silencer raise both noise and pressure loss.",
+"aka": ["duct silencer", "sound trap", "duct muffler"],
+"similar": [["lined-duct", "Lined duct is ordinary duct with dashed lines for insulation inside the walls, and it has no baffles."]]
+},
+"air-filter-section": {
+"answer": "An air filter section holds the filters that clean air before it reaches a coil, fan or occupied space. It may be a filter rack in the duct or a housing bolted to a unit.",
+"drawn": "Tall rectangle across the duct with a zigzag line running from top to bottom, like the pleats of a filter.",
+"use": "Note filter size, depth, quantity and efficiency from the schedule. Show the side where filters slide out and keep that space free of pipe and conduit. If there are two stages, draw both, with the coarser prefilter on the upstream side.",
+"aka": ["filter bank", "filter rack", "filter box"],
+"similar": [["flexible-duct", "Flexible duct also has a zigzag, but it is stretched along a wavy-edged tube instead of standing across the duct."], ["duct-heating-coil", "The coil has a single diagonal and pipe stubs, not a repeating zigzag."]]
+},
+"duct-smoke-detector": {
+"answer": "A duct smoke detector samples air inside a duct and signals when it finds smoke. The signal is normally used to stop the fan or close dampers so the system does not spread smoke around the building.",
+"drawn": "Circle lettered DD above the duct, on a short stem that drops to a narrow rectangle inside the air stream.",
+"use": "Appears on mechanical, fire alarm and controls drawings, so check that all three agree on location and on who furnishes and wires it. Add an access door and, where the unit is hidden, a remote test station or indicator. Record which fan it shuts down.",
+"aka": ["duct detector", "DSD", "duct mounted smoke detector"],
+"similar": [["smoke-damper", "The smoke damper, lettered SD, physically closes off the duct instead of sensing smoke."], ["fire-alarm-life-safety/smoke-detector", "A space smoke detector mounts on the ceiling of a room and protects that area, not a duct."]]
+},
+"rooftop-unit": {
+"answer": "A rooftop unit is a packaged heating and cooling machine that sits on the roof and serves the space below through ducts. The cabinet holds the fan, coils, compressors and filters, so little equipment is needed indoors.",
+"drawn": "Long rectangle in plan. The left end has thin vertical intake lines, then stacked supply and return openings, and a three-blade condenser fan at right.",
+"use": "Use it on roof plans and mechanical plans, turned so the duct openings line up with the curb. Show weight for the structural engineer, service space around the cabinet, and gas, power and condensate connections. Tag it RTU with a number that matches the schedule.",
+"aka": ["RTU", "packaged rooftop unit", "package unit"],
+"similar": [["condensing-unit", "A condensing unit is only the outdoor half of a split system and has no duct openings."], ["air-handling-unit", "An air handler usually sits indoors and relies on a separate chiller, boiler or condensing unit."]]
+},
+"air-handling-unit": {
+"answer": "An air handling unit filters, heats or cools air and blows it through the duct system. It generally gets hot water, chilled water or refrigerant from equipment located elsewhere.",
+"drawn": "Long box split into sections: a zigzag filter, a panel marked H with a diagonal, one marked C with a diagonal, and a fan scroll at the right end.",
+"use": "Shown on mechanical room plans and airflow diagrams. Read the sections in the direction of air travel and confirm the coil order against the schedule. Reserve room to pull the coils and change filters, and plan a condensate trap at the cooling coil.",
+"aka": ["AHU", "air handler", "central station air handler"],
+"similar": [["fan-coil-unit", "A fan coil is a small unit for one room or zone, drawn as a box lettered FCU."], ["rooftop-unit", "A rooftop unit carries its own compressors and condenser fan and sits outdoors."]]
+},
+"vav-terminal-unit": {
+"answer": "A VAV terminal unit is a box with a damper that varies the amount of supply air going to a zone. A thermostat tells it to open for more cooling and to close down as the room is satisfied.",
+"drawn": "Box lettered VAV with a short slanted damper line at the left. A pair of duct lines enters on the left and a slightly wider pair leaves on the right.",
+"use": "Label inlet size with maximum and minimum airflow, and show which thermostat controls it. Give it straight duct at the inlet so the flow sensor reads correctly. Leave clear access to the control panel side, which is easily blocked by pipe or cable tray.",
+"aka": ["VAV box", "variable air volume box", "terminal box", "single duct VAV"],
+"similar": [["vav-terminal-unit-with-reheat", "The reheat version adds a narrow coil section with a diagonal and two pipe stubs at the outlet."], ["fan-powered-terminal-unit", "A fan-powered box shows a fan wheel inside and draws in plenum air."]]
+},
+"vav-terminal-unit-with-reheat": {
+"answer": "This is a VAV box with a heating coil on its outlet, so one zone can be warmed while the main unit still sends cool air. Perimeter rooms with windows are typical users.",
+"drawn": "Box marked VAV with a damper slash, and a narrow coil section with a diagonal at the right end. Two thin lines rise from the coil.",
+"use": "Coordinate the coil with the hydronic piping plan or the electrical plan, depending on the heat source. The two stubs show which end needs room for valves. In a takeoff, keep these apart from cooling-only boxes, because piping and controls add a lot of cost.",
+"aka": ["VAV with reheat coil", "VAV reheat box", "single duct reheat terminal"],
+"similar": [["vav-terminal-unit", "The basic box has no coil section or pipe stubs and cannot add heat."], ["fan-powered-terminal-unit", "Fan-powered boxes carry their own small fan, shown as a blade wheel."]]
+},
+"fan-powered-terminal-unit": {
+"answer": "A fan-powered terminal unit is a VAV box with its own small fan that mixes warm ceiling plenum air with cool primary air. It keeps air moving in a zone even when little cooling is called for.",
+"drawn": "Box with a damper slash at upper left, a three-blade fan at lower right, and a separate arrow entering low on the left for plenum air.",
+"use": "Write whether the fan is series or parallel, since the two run and wire differently. The motor needs power and the plenum inlet needs open space and often a filter. Think about noise before locating one over a private office or conference room.",
+"aka": ["FPTU", "fan-powered VAV box", "fan-powered box", "FPB"],
+"similar": [["vav-terminal-unit", "A standard VAV box has only a damper, with no fan and no plenum inlet arrow."], ["fan-coil-unit", "Fan coils recirculate room air across a coil and do not take primary air through a VAV damper."]]
+},
+"fan-coil-unit": {
+"answer": "A fan coil unit is a small box with a fan and a water coil that heats or cools one room. Hotels, apartments and offices use them because each space can have its own control.",
+"drawn": "Wide rectangle lettered FCU with a band of vertical louver lines along the bottom, and one arrow pointing out below.",
+"use": "Point the grille side into the room. Pipe connections and a condensate drain are needed at each unit, so check drain slope early. Note two-pipe or four-pipe service, because that decides whether heating and cooling are both available at any time.",
+"aka": ["FCU", "fan coil"],
+"similar": [["ductless-split-indoor-unit", "The ductless indoor unit uses refrigerant from an outdoor unit and is shown with three spreading arrows."], ["unit-heater-horizontal", "A unit heater, marked UH, only heats and usually hangs in open spaces such as garages."]]
+},
+"ductless-split-indoor-unit": {
+"answer": "A ductless split indoor unit is a wall-mounted or similar head that conditions one room without ductwork. Refrigerant lines connect it to an outdoor condensing unit or heat pump.",
+"drawn": "Heavy line for the wall with a shallow round-cornered box against it and a thin line near its front edge. Three arrows fan out below.",
+"use": "Back it to the wall line and aim the arrows into the room. Show the refrigerant line path, the condensate drain and the outdoor unit it belongs to. Drain routing is a common oversight on interior walls, where a small pump may be needed.",
+"aka": ["mini split head", "ductless head", "mini split indoor unit", "wall-mounted evaporator"],
+"similar": [["fan-coil-unit", "A water fan coil is lettered FCU with a louvered strip and connects to hydronic piping."], ["condensing-unit", "The condensing unit is the outdoor half, drawn as a square with a large fan."]]
+},
+"condensing-unit": {
+"answer": "A condensing unit is the outdoor part of a split air conditioning system. Its compressor and fan reject heat picked up indoors, and refrigerant pipes connect it to the indoor coil.",
+"drawn": "Large square with slightly rounded corners holding a circle and a three-blade fan.",
+"use": "Locate it on site, roof or mechanical plans with a pad or stand. Mark the clearance the manufacturer asks for around the coil and above the fan. Add a disconnect, and compare line set length to the indoor unit with the allowable limit.",
+"aka": ["CU", "outdoor unit", "AC condenser", "condenser"],
+"similar": [["ceiling-exhaust-fan", "The ceiling fan uses the same fan-in-a-square graphic at a smaller size, so read the tag and the location."], ["rooftop-unit", "A rooftop unit is one long cabinet that also contains the supply fan and duct openings."]]
+},
+"ceiling-exhaust-fan": {
+"answer": "A ceiling exhaust fan is a small fan mounted in the ceiling that pulls air out of a room and pushes it through a duct outdoors. Bathrooms and small toilet rooms are the usual spots.",
+"drawn": "Compact square with sharp corners around a circle and three fan blades.",
+"use": "Needs to appear on the mechanical, electrical and reflected ceiling plans. Note airflow, duct size and how it is switched, such as with the light, a timer or a humidity sensor. Follow the duct to a wall cap or roof cap, never into an attic or ceiling space.",
+"aka": ["bath fan", "bathroom exhaust fan", "CEF", "ceiling mounted fan"],
+"similar": [["exhaust-grille-ceiling", "The exhaust grille is only an opening served by a remote fan, drawn with diagonals and no blades."], ["roof-exhaust-fan", "A roof fan is a circle around a dashed square opening and sits outside on a curb."]]
+},
+"roof-exhaust-fan": {
+"answer": "A roof exhaust fan sits on a curb on the roof and draws air up through a duct or directly from the space below. One fan often serves a stack of toilet rooms or a whole area.",
+"drawn": "Heavy circle for the fan housing. A dashed square with an X inside marks the roof opening underneath.",
+"use": "Show it on the roof plan and give the matching tag on the plan below. Structural needs the opening size and weight, and roofing needs the curb. Check distance from outside air intakes and leave room to tip the housing back for cleaning if it is hinged.",
+"aka": ["REF", "power roof ventilator", "PRV", "mushroom fan"],
+"similar": [["ceiling-exhaust-fan", "Ceiling fans show the blades inside a small square and are mounted indoors."], ["roofing-waterproofing/roof-exhaust-fan-plan", "The roofing set version focuses on the roof plan and curb flashing for the same kind of fan."]]
+},
+"inline-fan": {
+"answer": "An inline fan is mounted within a run of duct so air goes straight in one end and out the other. It boosts or exhausts air where there is no room for a roof or ceiling fan.",
+"drawn": "Box between two duct stubs with an open triangle inside pointing right. A small arrow in the left duct shows entering air.",
+"use": "Keep the triangle pointed the way the air should go. Provide a flexible connection on each side, vibration hangers, a disconnect and an access path to the motor. Fans above finished ceilings often get forgotten when access panels are laid out.",
+"aka": ["in-line duct fan", "duct booster fan", "tubular inline fan"],
+"similar": [["hydronic-pump", "A pump uses a filled triangle inside a circle on a single pipe line, not a box between duct lines."], ["duct-with-size-and-airflow", "Plain duct has a flow arrow but no box around it."]]
+},
+"unit-heater-horizontal": {
+"answer": "A horizontal unit heater is a hanging heater with a fan that blows warm air sideways. It is a simple way to heat garages, warehouses, loading docks and mechanical rooms.",
+"drawn": "Tall box lettered UH with a narrow louvered grille on its right side. Three arrows spread out to the right.",
+"use": "Aim the arrows toward the area to be warmed, commonly across a cold outside wall or overhead door. Give the mounting height and the heat source. Gas-fired models need a flue and combustion air, while hot water ones need supply and return piping.",
+"aka": ["UH", "suspended unit heater", "garage heater"],
+"similar": [["fan-coil-unit", "Fan coils can both heat and cool, and their drawing shows one arrow below a wide grille."]]
+},
+"thermostat": {
+"answer": "A circled T marks a thermostat, the device that senses room temperature and tells the heating or cooling equipment what to do. On some projects the same mark means a wall temperature sensor wired to a building control system.",
+"drawn": "Single heavy circle with the capital letter T in the middle.",
+"use": "Mark it on mechanical floor plans and note the unit or VAV box it controls. Keep it off exterior walls and away from sun, supply air and heat-producing equipment. Coordinate height and location with light switches, casework and whiteboards.",
+"aka": ["T-stat", "zone thermostat"],
+"similar": [["humidistat", "The humidistat has an H in the circle and responds to moisture instead of temperature."], ["electrical-power-lighting/junction-box-ceiling", "Electrical plans also use lettered circles for boxes, so check which discipline drew the sheet."]]
+},
+"humidistat": {
+"answer": "An H in a circle stands for a humidistat, which senses relative humidity and turns humidifying or dehumidifying equipment on or off. Museums, server rooms, labs and pool areas often have one.",
+"drawn": "Plain circle with a capital H centered inside, the same size and line weight as a thermostat mark.",
+"use": "Label the setpoint range and the equipment it commands. Place it where it reads mixed room air, away from doors, humidifier discharge and wet processes. On a combined sensor, some offices put both letters in one circle, so read the controls legend.",
+"aka": ["hygrostat", "humidity controller"],
+"similar": [["thermostat", "A thermostat shows a T and controls by temperature."]]
+},
+"hydronic-pump": {
+"answer": "A hydronic pump moves heating or chilled water through a closed piping loop. On a diagram the triangle inside the circle points the way the water is being pushed.",
+"drawn": "Circle on a horizontal pipe line with a solid black triangle inside. The tip of the triangle touches the right side.",
+"use": "Used on piping plans and flow diagrams. Tag it, then list flow, head and motor horsepower in the schedule. Check that the diagram includes isolation valves, a strainer on the suction side and a check valve on the discharge.",
+"aka": ["circulator", "circulating pump", "HWP", "CHWP"],
+"similar": [["inline-fan", "An inline fan has an open triangle in a box and moves air through duct."], ["plumbing-piping/circulating-pump", "The plumbing version is for domestic hot water recirculation, not heating or chilled water loops."]]
+},
+"two-way-control-valve": {
+"answer": "A two-way control valve opens and closes on a control signal to vary water flow through a coil. As it closes, flow in the whole loop drops, so it is normally paired with a variable speed pump.",
+"drawn": "Two triangles meeting point to point on a pipe line, with a stem up to a half-dome actuator.",
+"use": "Expect it on the coil piping detail, most often on the return side. Note its size, flow coefficient and position on loss of power. A valve is frequently smaller than the pipe it sits in, so do not assume line size when you price it.",
+"aka": ["2-way valve", "modulating control valve", "CV"],
+"similar": [["three-way-control-valve", "The three-way valve has a third triangle and a pipe leaving the bottom."], ["balancing-valve-with-test-ports", "A balancing valve has a T handle and two small test ports, and it is set by hand."]]
+},
+"three-way-control-valve": {
+"answer": "A three-way control valve sends water either through a coil or around it by way of a bypass. Total flow in the system stays about the same, which suits constant speed pumps.",
+"drawn": "Three triangles meeting at a center point, with pipe leaving left, right and bottom. A stem rises to a half-dome actuator.",
+"use": "Identify which leg goes to the coil, which is the bypass and which is common, and letter them on the detail. Mixing and diverting valves are built differently and are not interchangeable. Crossed ports are a classic cause of a coil that will not heat or cool.",
+"aka": ["3-way valve", "mixing valve", "diverting valve"],
+"similar": [["two-way-control-valve", "Two-way valves have only two ports and no bypass leg."], ["instrumentation-pid/three-way-control-valve", "The process diagram version belongs to P&ID sheets, where it appears with instrument tags and signal lines."]]
+},
+"balancing-valve-with-test-ports": {
+"answer": "This valve sets the water flow through a coil or branch, and its two ports let a technician measure that flow. The pressure difference between the ports is converted to gallons per minute with the maker's chart.",
+"drawn": "Bow-tie valve with a flat T handle on top. A small circle on a short stem stands on the pipe at each side.",
+"use": "Commonly placed on the return side of a coil. Give design flow beside each valve so the balancer has a target. Leave straight pipe where the manufacturer asks for it, and turn the ports to a side a person can reach through the insulation.",
+"aka": ["manual balancing valve", "calibrated balancing valve"],
+"similar": [["two-way-control-valve", "Control valves carry a half-dome actuator and move automatically."], ["plumbing-piping/balancing-valve-with-test-ports", "The plumbing set shows the same type of valve, usually on domestic hot water return lines."]]
+},
+"float-and-thermostatic-steam-trap": {
+"answer": "An F&T steam trap drains condensate and vents air from a steam line or coil while holding back live steam. A float handles the water and a separate thermostatic element handles the air.",
+"drawn": "Open rectangle set in a horizontal pipe line, with F&T lettered inside.",
+"use": "Placed at low points of steam equipment, such as heating coils and heat exchangers, and at the ends of mains. Show the strainer ahead of it and the isolation valves around it. The trap must sit below the outlet it drains, so give elevations on the detail.",
+"aka": ["F&T trap", "steam trap", "float trap"],
+"similar": [["air-separator", "An air separator is a tank marked AS in a water loop and has nothing to do with steam."]]
+},
+"manual-air-vent": {
+"answer": "A manual air vent is a small valve at a high point that someone opens to let trapped air out of a water system. Air left in the pipe blocks flow and makes coils gurgle or run cold.",
+"drawn": "Small vertical bow-tie valve standing on a horizontal pipe. A tube above it curves over like a cane, with its end pointing down.",
+"use": "Put one at each high point of the hydronic piping and wherever pipe turns down after a rise. Check that it can be reached with a container under the tube. Coils mounted higher than the main nearly always need one.",
+"aka": ["MAV", "bleeder valve", "coin vent", "air bleeder"],
+"similar": [["air-separator", "The separator removes air continuously at one main location, while this vent is opened by hand at local high points."]]
+},
+"air-separator": {
+"answer": "An air separator pulls air bubbles out of heating or chilled water as it circulates. It slows the water so bubbles can rise and leave through a vent at the top.",
+"drawn": "Upright rounded tank lettered AS, with a pipe entering on the left, one leaving on the right and a short stub on top.",
+"use": "Usually set where the water is hottest and the pressure is lowest, on the suction side of the pumps. Show the vent, and the expansion tank connection where the design ties it in here. Check for strainer service space if the model includes one.",
+"aka": ["AS", "air eliminator", "air scoop"],
+"similar": [["manual-air-vent", "Manual vents are tiny valves at high points and work only when someone opens them."], ["plumbing-piping/expansion-tank", "An expansion tank absorbs the growth of heated water and normally has a single connection, not flow through it."]]
+},
+"heating-hot-water-supply-line": {
+"answer": "The HWS line is heating hot water supply pipe, carrying hot water from the boiler to coils, radiators and other heating units. It is a closed loop, separate from the hot water at sinks.",
+"drawn": "Solid line broken in the middle by the letters HWS.",
+"use": "Run it on hydronic plans and flow diagrams with pipe size and flow arrows. Check the legend carefully, since some offices use HWS for domestic hot water and HHWS for heating. Pair every supply run with its return when you do a takeoff.",
+"aka": ["HWS", "HHWS", "heating water supply", "hydronic supply"],
+"similar": [["heating-hot-water-return-line", "The return is dashed and lettered HWR, and brings cooler water back to the boiler."], ["plumbing-piping/domestic-hot-water-line", "Domestic hot water goes to fixtures for people to use and is normally kept separate from the heating loop."]]
+},
+"heating-hot-water-return-line": {
+"answer": "HWR marks heating hot water return, the pipe that brings cooled water back from coils and radiators to the boiler. It completes the loop that the supply pipe begins.",
+"drawn": "Dashed line interrupted at the center by the letters HWR.",
+"use": "Trace it from each coil back to the main and look for balancing valves and control valves along the way. Note direct or reverse return, because that changes both pipe length and balancing. Sizes grow toward the boiler as branches join.",
+"aka": ["HWR", "HHWR", "heating water return"],
+"similar": [["heating-hot-water-supply-line", "The supply line is solid and lettered HWS."], ["plumbing-piping/hot-water-return-line", "The plumbing return recirculates domestic hot water so taps get hot water quickly."]]
+},
+"chilled-water-supply-line": {
+"answer": "CHWS stands for chilled water supply, the pipe that takes cold water from the chiller to air handlers and fan coils. The water absorbs heat at the coils and goes back through a separate return.",
+"drawn": "Continuous solid line with CHWS lettered in a gap at the middle.",
+"use": "Label size and flow direction on piping plans. Insulation with an unbroken vapor barrier is what keeps this pipe from sweating, so check that hangers and valves are detailed for it. Allow for the added insulation thickness when you check space in a ceiling.",
+"aka": ["CHWS", "chilled water piping"],
+"similar": [["chilled-water-return-line", "The return is drawn dashed with CHWR and carries warmer water back to the chiller."], ["heating-hot-water-supply-line", "Heating supply is also solid but lettered HWS, so the two can be confused at small scale."]]
+},
+"chilled-water-return-line": {
+"answer": "CHWR is chilled water return, carrying water back to the chiller after it has picked up heat from the building. It is only somewhat warmer than the supply, so it still gets insulated.",
+"drawn": "Dashed line running left and right from the centered letters CHWR.",
+"use": "Look for it on hydronic plans beside the supply main. Coil control and balancing valves are often on this side, so most of the valve count comes from here. Confirm temperature sensors and flow meters are shown before the line reaches the chiller.",
+"aka": ["CHWR"],
+"similar": [["chilled-water-supply-line", "Supply is a solid line lettered CHWS and is the colder of the two."], ["heating-hot-water-return-line", "The heating return is dashed too, but its letters are HWR."]]
+}
+}

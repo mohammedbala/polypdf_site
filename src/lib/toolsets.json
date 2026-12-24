@@ -1,12 +1,12 @@
 {
- "version": "1.2.0",
+ "version": "1.2.1",
  "releaseDate": "2026-12-24",
  "minimumAppVersion": "1.5.7",
  "packCount": 56,
  "symbolCount": 3394,
  "complete": {
   "file": "/toolsets/polypdf-complete-toolset-library.zip",
-  "bytes": 4836673
+  "bytes": 4836385
  },
  "packs": [
   {
@@ -72,7 +72,7 @@
    },
    "zip": {
     "file": "/toolsets/hvac-ductwork.zip",
-    "bytes": 179122
+    "bytes": 179121
    }
   },
   {
@@ -351,7 +351,7 @@
    },
    "zip": {
     "file": "/toolsets/carpentry-framing.zip",
-    "bytes": 148643
+    "bytes": 148642
    }
   },
   {
@@ -582,7 +582,7 @@
    },
    "zip": {
     "file": "/toolsets/mechanical-gdt.zip",
-    "bytes": 180820
+    "bytes": 180819
    }
   },
   {
@@ -603,7 +603,7 @@
      "title": "Electrical One-Line & Schematic",
      "count": 54,
      "preview": {
-      "file": "/toolsets/previews/electrical-one-line.png?v=8c064b31",
+      "file": "/toolsets/previews/electrical-one-line.png?v=6815d3ab",
       "width": 1800,
       "height": 3416
      }
@@ -611,11 +611,11 @@
    ],
    "toolset": {
     "file": "/toolsets/electrical-one-line.polypdftools",
-    "bytes": 11670
+    "bytes": 11723
    },
    "zip": {
     "file": "/toolsets/electrical-one-line.zip",
-    "bytes": 150214
+    "bytes": 150426
    }
   },
   {
@@ -714,7 +714,7 @@
    },
    "zip": {
     "file": "/toolsets/roofing-waterproofing.zip",
-    "bytes": 204126
+    "bytes": 204125
    }
   },
   {
@@ -780,7 +780,7 @@
    },
    "zip": {
     "file": "/toolsets/fire-sprinkler.zip",
-    "bytes": 151677
+    "bytes": 151676
    }
   },
   {
@@ -846,7 +846,7 @@
    },
    "zip": {
     "file": "/toolsets/low-voltage-security-av.zip",
-    "bytes": 137307
+    "bytes": 137306
    }
   },
   {
@@ -879,7 +879,7 @@
    },
    "zip": {
     "file": "/toolsets/demolition-abatement.zip",
-    "bytes": 192423
+    "bytes": 192422
    }
   },
   {
@@ -900,7 +900,7 @@
      "title": "Underground Utilities",
      "count": 48,
      "preview": {
-      "file": "/toolsets/previews/underground-utilities.png?v=efd774cb",
+      "file": "/toolsets/previews/underground-utilities.png?v=c25215ce",
       "width": 1800,
       "height": 3048
      }
@@ -908,11 +908,11 @@
    ],
    "toolset": {
     "file": "/toolsets/underground-utilities.polypdftools",
-    "bytes": 14278
+    "bytes": 13958
    },
    "zip": {
     "file": "/toolsets/underground-utilities.zip",
-    "bytes": 129437
+    "bytes": 128781
    }
   },
   {
@@ -945,7 +945,7 @@
    },
    "zip": {
     "file": "/toolsets/paving-striping-parking.zip",
-    "bytes": 188179
+    "bytes": 188178
    }
   },
   {
@@ -978,7 +978,7 @@
    },
    "zip": {
     "file": "/toolsets/electronics.zip",
-    "bytes": 138217
+    "bytes": 138216
    }
   },
   {
@@ -1011,7 +1011,7 @@
    },
    "zip": {
     "file": "/toolsets/painting-wallcovering.zip",
-    "bytes": 150239
+    "bytes": 150238
    }
   },
   {
@@ -1088,7 +1088,7 @@
    "count": 53,
    "toolsetCount": 1,
    "thumbnail": {
-    "file": "/toolsets/previews/doors-frames-hardware-thumb.webp?v=d0a8be94",
+    "file": "/toolsets/previews/doors-frames-hardware-thumb.webp?v=62163800",
     "width": 720,
     "height": 440
    },
@@ -1098,7 +1098,7 @@
      "title": "Doors, Frames & Hardware",
      "count": 53,
      "preview": {
-      "file": "/toolsets/previews/doors-frames-hardware.png?v=a352ddd2",
+      "file": "/toolsets/previews/doors-frames-hardware.png?v=8b8522e7",
       "width": 1800,
       "height": 3416
      }
@@ -1106,11 +1106,11 @@
    ],
    "toolset": {
     "file": "/toolsets/doors-frames-hardware.polypdftools",
-    "bytes": 14548
+    "bytes": 14559
    },
    "zip": {
     "file": "/toolsets/doors-frames-hardware.zip",
-    "bytes": 139132
+    "bytes": 139157
    }
   },
   {
@@ -1143,7 +1143,7 @@
    },
    "zip": {
     "file": "/toolsets/masonry.zip",
-    "bytes": 188832
+    "bytes": 188831
    }
   },
   {
@@ -1176,7 +1176,7 @@
    },
    "zip": {
     "file": "/toolsets/flooring-tile.zip",
-    "bytes": 144068
+    "bytes": 144067
    }
   },
   {
@@ -1242,7 +1242,7 @@
    },
    "zip": {
     "file": "/toolsets/steel-erection-welding.zip",
-    "bytes": 140072
+    "bytes": 140071
    }
   },
   {
@@ -1275,7 +1275,7 @@
    },
    "zip": {
     "file": "/toolsets/network-telecom.zip",
-    "bytes": 130786
+    "bytes": 130785
    }
   },
   {
@@ -1319,7 +1319,7 @@
    "count": 37,
    "toolsetCount": 1,
    "thumbnail": {
-    "file": "/toolsets/previews/glazing-curtain-wall-thumb.webp?v=e6f85572",
+    "file": "/toolsets/previews/glazing-curtain-wall-thumb.webp?v=a35c3108",
     "width": 720,
     "height": 440
    },
@@ -1329,7 +1329,7 @@
      "title": "Glazing, Windows & Curtain Wall",
      "count": 37,
      "preview": {
-      "file": "/toolsets/previews/glazing-curtain-wall.png?v=4d999bba",
+      "file": "/toolsets/previews/glazing-curtain-wall.png?v=9fabbb1c",
       "width": 1800,
       "height": 2680
      }
@@ -1337,11 +1337,11 @@
    ],
    "toolset": {
     "file": "/toolsets/glazing-curtain-wall.polypdftools",
-    "bytes": 14219
+    "bytes": 14212
    },
    "zip": {
     "file": "/toolsets/glazing-curtain-wall.zip",
-    "bytes": 119485
+    "bytes": 119474
    }
   },
   {
@@ -1374,7 +1374,7 @@
    },
    "zip": {
     "file": "/toolsets/surveying.zip",
-    "bytes": 139064
+    "bytes": 139063
    }
   },
   {
@@ -1407,7 +1407,7 @@
    },
    "zip": {
     "file": "/toolsets/instrumentation-pid.zip",
-    "bytes": 147836
+    "bytes": 147835
    }
   },
   {
@@ -1440,7 +1440,7 @@
    },
    "zip": {
     "file": "/toolsets/solar-storage.zip",
-    "bytes": 108385
+    "bytes": 108384
    }
   },
   {
@@ -1506,7 +1506,7 @@
    },
    "zip": {
     "file": "/toolsets/railway.zip",
-    "bytes": 105723
+    "bytes": 105722
    }
   },
   {
@@ -1770,7 +1770,7 @@
    },
    "zip": {
     "file": "/toolsets/materials-ndt.zip",
-    "bytes": 119520
+    "bytes": 119519
    }
   },
   {
@@ -1803,7 +1803,7 @@
    },
    "zip": {
     "file": "/toolsets/healthcare-biomedical.zip",
-    "bytes": 145299
+    "bytes": 145298
    }
   },
   {
@@ -1836,7 +1836,7 @@
    },
    "zip": {
     "file": "/toolsets/chemical-process.zip",
-    "bytes": 157237
+    "bytes": 157236
    }
   },
   {
@@ -1869,7 +1869,7 @@
    },
    "zip": {
     "file": "/toolsets/oil-gas.zip",
-    "bytes": 142713
+    "bytes": 142712
    }
   },
   {
@@ -1968,7 +1968,7 @@
    },
    "zip": {
     "file": "/toolsets/foundations-geotechnical.zip",
-    "bytes": 154620
+    "bytes": 154619
    }
   },
   {

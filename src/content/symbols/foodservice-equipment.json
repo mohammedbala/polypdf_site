@@ -1,0 +1,240 @@
+{
+"range-six-burner": {
+"answer": "A six burner range is a commercial cooktop with two rows of three open burners, usually with an oven underneath. It is the main station for sauté work and pots in many kitchens.",
+"drawn": "Rectangle with six burner rings in two rows of three, each with four short grate marks. A front strip holds six knobs, and a narrow back strip is at the top.",
+"use": "Place the knob side toward the cook. Show gas size, electrical for ignition if needed and total heat input on the schedule. It belongs under a grease hood with fire suppression nozzles aimed at it, so check that the hood overlaps on every open side.",
+"aka": ["6 burner stove", "commercial range", "open burner range"],
+"similar": [["griddle", "A griddle has one flat cooking plate and three knobs instead of round burners."], ["charbroiler", "The charbroiler shows a row of grate bars across its full width."]]
+},
+"griddle": {
+"answer": "A griddle is a flat heated metal plate for eggs, pancakes, burgers and similar foods. Food cooks right on the plate, and grease runs to a trough and drawer.",
+"drawn": "Wide rectangle with a large blank cooking plate, a narrow strip along its front edge and three round knobs below.",
+"use": "Show the control side toward the operator and note the plate width, thickness and fuel. Countertop units need a stand or refrigerated base, so tag both items. Grease vapor means it goes beneath a Type I hood. Leave access to the grease drawer.",
+"aka": ["flat top grill", "flattop", "commercial griddle", "plancha"],
+"similar": [["charbroiler", "Charbroilers have open bars with flame or radiants below."], ["range-six-burner", "A range uses separate round burners for pots and pans."]]
+},
+"charbroiler": {
+"answer": "A charbroiler cooks meat on open grates above gas flames, radiants or charcoal. It leaves grill marks and gives off a great deal of smoke and grease.",
+"drawn": "Rectangle with closely spaced vertical grate bars inside an inner frame. Four knobs line the front.",
+"use": "Tell the hood designer early, since this is one of the heaviest loads on a cookline and can need more exhaust than its neighbors. Give width, fuel and gas size. Avoid placing it next to a fryer without the separation or splash guard the local authority wants.",
+"aka": ["char grill", "gas grill", "chargrill"],
+"similar": [["griddle", "The griddle surface is one solid plate, drawn blank."], ["wire-shelving-unit", "Wire shelving also has parallel lines but adds a post at each corner and no knobs."]]
+},
+"deep-fryer-twin-basket": {
+"answer": "This is a floor fryer with two baskets that hang in one tank of hot oil. The baskets let a cook run two batches at different times in a small footprint.",
+"drawn": "Tall narrow rectangle with two side-by-side baskets, each with cross lines and a thick handle pointing to the front.",
+"use": "Set the handles toward the cook. Note gas or electric supply, oil capacity and filter system. Keep water sources and open flame burners away from the hot oil as local rules direct, and leave a landing area for dumping baskets.",
+"aka": ["commercial fryer", "twin basket fryer", "floor fryer"],
+"similar": [["hot-food-table-four-well", "A hot food table has four square pans in a row and only keeps food warm."]]
+},
+"convection-oven": {
+"answer": "A convection oven has a fan that moves hot air around the food so it cooks faster and more evenly. Full-size models hold sheet pans and are often stacked two high.",
+"drawn": "Box with a fan circle crossed by a plus sign near the top, three rack lines, and two doors opening at the front with dashed swings.",
+"use": "Keep both door swings clear of the aisle and other equipment. Mark single or double stack, because the plan looks the same. Give gas or electric data and leave space at the motor side. Check hood needs with the cooking use planned.",
+"aka": ["fan oven", "double door convection oven"],
+"similar": [["combination-oven-steamer", "The combination oven adds steam, shown by three wavy lines, and has one door."], ["conveyor-pizza-oven", "A conveyor oven has a belt running out both ends instead of doors."]]
+},
+"combination-oven-steamer": {
+"answer": "A combination oven steamer cooks with hot air, steam or both together in one cabinet. Kitchens use it to roast, steam, reheat and bake without owning several machines.",
+"drawn": "Box with three wavy steam lines, a control strip with a knob at right, and one door swinging open at the lower left.",
+"use": "It needs more services than an ordinary oven: power or gas, treated water and a drain that can take hot discharge. Show all of them on the rough-in plan. Note water quality needs, since scale ruins these units, and check the door swing.",
+"aka": ["combi oven", "combi steamer", "combi"],
+"similar": [["convection-oven", "The convection oven has a fan mark and two doors, with no water or drain."]]
+},
+"conveyor-pizza-oven": {
+"answer": "A conveyor pizza oven bakes food as it rides a moving belt through a heated tunnel. Belt speed sets the baking time, so results stay the same whoever is working.",
+"drawn": "Large box with an arrow pointing right inside. A smaller section with vertical belt lines sticks out at each end.",
+"use": "Point the arrow in the direction of travel, from the make table toward the cutting station. Count the belt extensions in the overall length. Allow room to slide the belt out for cleaning, and note how many decks are stacked.",
+"aka": ["tunnel oven", "belt oven"],
+"similar": [["conveyor-dishwasher", "The dish machine looks similar but its arrow runs the entire length and dashed lines divide the tank."], ["convection-oven", "A convection oven loads from the front through doors."]]
+},
+"steam-jacketed-kettle-tilting": {
+"answer": "A tilting steam jacketed kettle heats soups, sauces and stocks through a double wall filled with steam. It tips forward to pour, so staff do not have to lift heavy pots.",
+"drawn": "Double circle between two rectangular side housings, with a triangular pour lip at the front.",
+"use": "Put a floor trough or drain in front of the lip, sized for the pour path. State capacity in gallons and whether steam comes from a built-in boiler or a central system. Add a hot and cold fill faucet and note anchoring to the floor.",
+"aka": ["steam kettle", "tilting kettle", "jacketed kettle", "trunnion kettle"],
+"similar": [["tilting-skillet-braising-pan", "The tilting skillet is a rectangular flat-bottomed pan."], ["planetary-mixer-floor", "A mixer has a round bowl too, but a long mixer head covers its upper half."]]
+},
+"tilting-skillet-braising-pan": {
+"answer": "A tilting skillet is a large flat-bottomed pan that can brown, braise, simmer and fry, then tips to empty. Schools, hospitals and catering kitchens use it for big batches.",
+"drawn": "Wide rectangle holding an inner pan with a V-shaped pour spout at the front center. A small round control sits at the lower right.",
+"use": "Show the open lid clearance at the back and the pour area at the front, where a floor trough is helpful. List capacity, fuel and water faucet. As it can produce grease, treat it like other cooking equipment when laying out the hood.",
+"aka": ["braising pan", "tilt skillet", "brat pan"],
+"similar": [["steam-jacketed-kettle-tilting", "The kettle is round and suited to liquids, not frying."], ["griddle", "A griddle is a flat plate with no sides and does not tip."]]
+},
+"reach-in-refrigerator-two-door": {
+"answer": "A two-door reach-in refrigerator is an upright cold cabinet for daily supplies near the work line. It keeps food within reach so cooks do not keep walking to the cooler.",
+"drawn": "Wide box lettered REF with a double front line. Two doors swing open below it, shown with dashed quarter circles.",
+"use": "Draw both swings, because an open door can close off a narrow aisle. Leave air space where the condenser needs it, which may be at the top or the back. Note plug type, finish, casters and whether doors are solid or glass.",
+"aka": ["2 door reach-in", "reach-in cooler", "upright refrigerator", "commercial fridge"],
+"similar": [["reach-in-freezer-one-door", "The freezer is lettered FRZ and this version has a single door."], ["undercounter-refrigerator", "An undercounter unit is low and fits beneath a work surface."]]
+},
+"reach-in-freezer-one-door": {
+"answer": "A one-door reach-in freezer is an upright cabinet that stores frozen food at the point of use. Its narrow shape suits a fry station or a small kitchen.",
+"drawn": "Narrow box lettered FRZ with one door open at the front and a dashed quarter-circle swing.",
+"use": "Choose the hinge side so the door opens away from the cook's path, and show it on the plan. Freezers heat the room, so tell the HVAC designer. Check for a separate circuit, since a tripped shared circuit can spoil the contents.",
+"aka": ["1 door freezer", "upright freezer", "single door freezer"],
+"similar": [["reach-in-refrigerator-two-door", "The refrigerator is twice as wide, has two doors and is lettered REF."]]
+},
+"undercounter-refrigerator": {
+"answer": "An undercounter refrigerator is a low cold cabinet that fits beneath a counter or serves as a work surface itself. Bars, coffee stations and tight cooklines rely on it.",
+"drawn": "Rectangle with a dashed inner outline lettered U/C REF. Two door fronts with short handles run along the bottom.",
+"use": "Dashed lines mean the unit is below the counter, so check the clear height to the underside. Doors are drawn closed, so add the swing yourself. Look for front ventilation if it is built in, and coordinate the outlet location behind it.",
+"aka": ["U/C refrigerator", "lowboy", "undercounter cooler"],
+"similar": [["refrigerated-prep-table", "The prep table has rows of food pans open in the top."], ["work-table-with-undershelf", "A work table is lettered SS TABLE and has an open shelf below, not a cold cabinet."]]
+},
+"refrigerated-prep-table": {
+"answer": "A refrigerated prep table has cold pans in the top and a refrigerator below, so sandwiches, salads or pizza can be made at one station. A cutting board usually runs along the front.",
+"drawn": "Wide rectangle with two rows of four pan openings at the back, a larger row above a smaller one, and a long board outline at the front.",
+"use": "Say how many pans and what size, since menus depend on it. The lid opens up at the back, so check for shelves above. Do not aim supply air at the open pans. Place a hand sink near the station.",
+"aka": ["sandwich prep table", "pizza prep table", "salad prep table", "make table"],
+"similar": [["hot-food-table-four-well", "The hot table has four single wells with a knob for each."], ["undercounter-refrigerator", "The undercounter unit has a solid top with no pans."]]
+},
+"walk-in-cooler": {
+"answer": "A walk-in cooler is a refrigerated room built from insulated panels, large enough to enter and shelve. It holds bulk deliveries that would not fit in cabinets.",
+"drawn": "Double-line room lettered WALK-IN COOLER with a two-fan evaporator on the back wall and a door swinging out at the lower right.",
+"use": "Show panel thickness, floor type and whether the slab is recessed so carts roll in level. Mark the evaporator drain, the condensing unit location and lighting. The door needs an inside release. Check sprinkler coverage and ceiling clearance above the box.",
+"aka": ["walk-in refrigerator", "walk-in box", "WIC", "cold room"],
+"similar": [["reach-in-refrigerator-two-door", "A reach-in is a movable cabinet that nobody walks into."]]
+},
+"ice-machine-on-bin": {
+"answer": "This symbol is an ice machine sitting on top of its storage bin. The upper unit makes ice and drops it into the bin until the bin is full.",
+"drawn": "Tall box divided in two. The upper part has three small squares for ice cubes, and the lower part has a long line for the bin door handle.",
+"use": "It needs cold water with a filter, power and a drain with an air gap, commonly at a floor sink. Air-cooled models give off a lot of heat, so avoid small closets. List daily output and bin capacity as two separate numbers.",
+"aka": ["ice maker", "modular ice machine", "ice cuber"],
+"similar": [["beverage-dispenser", "The beverage dispenser is lettered BEV and has a row of valves, though it may also hold ice."]]
+},
+"three-compartment-sink-with-drainboards": {
+"answer": "A three compartment sink is used to wash, rinse and sanitize dishes by hand in that order. The drainboards hold dirty items at one end and clean items at the other.",
+"drawn": "Long narrow fixture with three square bowls in the middle, two faucets at the back and ribbed drainboards at both ends.",
+"use": "Check that the largest pot or pan fits in a bowl. Label soiled and clean ends to match the work flow. Show hot and cold water, the drain connection that local rules want, and any grease interceptor. Count faucets and drains for rough-in.",
+"aka": ["3 compartment sink", "pot sink", "three bay sink", "manual warewashing sink"],
+"similar": [["prep-sink-with-drainboard", "The prep sink has one bowl and is for food, not dishes."], ["door-type-dishwasher-with-tables", "The dishwasher layout has a machine with an X between two tables."]]
+},
+"prep-sink-with-drainboard": {
+"answer": "A prep sink is used for washing produce and other food work, with a drainboard to hold what has been rinsed. It is kept apart from dishwashing and hand washing.",
+"drawn": "Rectangle with a square bowl and center drain at the left, a faucet at the back and four ribbed lines for the drainboard at right.",
+"use": "Show which side the drainboard is on, since these are ordered right or left handed. Food sinks usually drain through an air gap to a floor sink, so show that receptor next to it. Label it on plan so nobody treats it as a hand sink.",
+"aka": ["food prep sink", "vegetable sink", "one compartment sink"],
+"similar": [["three-compartment-sink-with-drainboards", "The three bowl version is for washing dishes and has a drainboard on both sides."], ["hand-sink-wall-mounted", "A hand sink is a small oval bowl fixed to the wall."]]
+},
+"hand-sink-wall-mounted": {
+"answer": "A wall mounted hand sink is a small sink only for employees to wash their hands. Inspectors look for it close to food prep, cooking and dishwashing areas.",
+"drawn": "Thick wall line with a small rounded fixture below it. Inside are an oval bowl with a drain and a faucet with two handles.",
+"use": "Place one where staff will really use it, and keep it reachable with doors and carts in place. Add soap, towels and a waste can. Side splash guards may be needed beside food surfaces. Show wall backing, because the sink hangs from the framing.",
+"aka": ["handwashing sink", "HS", "hand wash sink"],
+"similar": [["prep-sink-with-drainboard", "The prep sink is larger, square and has a ribbed drainboard."], ["plumbing-piping/lavatory-wall-hung", "A wall-hung lavatory is the restroom fixture on a plumbing plan."]]
+},
+"door-type-dishwasher-with-tables": {
+"answer": "This layout shows a door type dishwasher between a soiled dish table and a clean dish table. Racks slide in from one side, and the operator pulls the door down to run a cycle.",
+"drawn": "Center box with an X inside a square for the machine. A table with a small sink is at the left, and a table with ribbed lines is at the right.",
+"use": "Confirm which way the racks travel, because the tables are made to suit. Show hot water, power, drain and vapor exhaust or a condensing feature. High-temperature machines need a booster heater. Corner layouts require a different table arrangement.",
+"aka": ["door type warewasher", "hood type dishwasher", "single rack dishwasher"],
+"similar": [["conveyor-dishwasher", "The conveyor machine moves racks through by itself, shown with one long arrow."], ["three-compartment-sink-with-drainboards", "The three compartment sink washes by hand and has three bowls."]]
+},
+"conveyor-dishwasher": {
+"answer": "A conveyor dishwasher carries racks of dishes through wash, rinse and sanitizing sections on a moving track. Large cafeterias and hotels use it because it never stops for each load.",
+"drawn": "Long box with a smaller extension at each end. An arrow runs through the full length from left to right, and two dashed lines split the box into sections.",
+"use": "Match the arrow to the soiled-to-clean direction. Exhaust is often needed at both ends, so tell the mechanical designer. List steam or electric heat, water, drain and total length with tables. Leave a side open for removing scrap trays and curtains.",
+"aka": ["rack conveyor dishwasher", "tunnel dishwasher", "conveyor warewasher"],
+"similar": [["door-type-dishwasher-with-tables", "Door machines wash one rack at a time and show an X in the machine box."], ["conveyor-pizza-oven", "The pizza oven shows belt lines at both ends and a short arrow in the middle."]]
+},
+"food-waste-disposer": {
+"answer": "A food waste disposer grinds food scraps with water so they can go down the drain. In commercial kitchens it is mounted below a sink or a cone in the dish table.",
+"drawn": "Heavy circle with a smaller ring inside and three short blades spread from a round hub.",
+"use": "Ask the local sewer authority first, since some areas restrict them. Show the control panel, cold water supply, drain size and a floor area for the motor below. It should not discharge through a grease interceptor unless the plumbing design allows it.",
+"aka": ["garbage disposal", "food waste grinder", "FWD", "disposal"],
+"similar": [["hvac-ductwork/ceiling-exhaust-fan", "A fan also has three blades but sits in a square frame."]]
+},
+"work-table-with-undershelf": {
+"answer": "This is a stainless steel work table with a shelf below for bins, pots or small equipment. It is the basic prep surface in a commercial kitchen.",
+"drawn": "Rectangle lettered SS TABLE with a dashed rectangle inside for the shelf and four small circles at the corners for legs.",
+"use": "Give length, width and backsplash height, and note which side faces the wall. Say whether it has casters or fixed feet. If a mixer or slicer sits on top, add a power outlet nearby and check the load. Count tables by size in the takeoff.",
+"aka": ["stainless steel table", "prep table", "SS work table"],
+"similar": [["undercounter-refrigerator", "The dashed outline there is a refrigerator, lettered U/C REF, with door fronts."], ["refrigerated-prep-table", "A refrigerated prep table has cold pan openings in the top."]]
+},
+"planetary-mixer-floor": {
+"answer": "A floor planetary mixer is a heavy upright mixer for dough and large batches. Its beater spins while also circling the bowl, reaching all of the food.",
+"drawn": "Double circle for the bowl with a long rounded mixer head covering its upper half. A small ring at the tip marks the beater shaft.",
+"use": "Orient the bowl toward the operator with room to roll it out on a dolly. Give bowl size, horsepower and phase, since larger ones are often three phase. Anchor it to the floor if the maker says so, and place it near flour storage.",
+"aka": ["dough mixer", "stand mixer", "floor mixer"],
+"similar": [["steam-jacketed-kettle-tilting", "The kettle has boxes on both sides and a pour lip at the front."], ["slicer", "The slicer is a countertop machine with a flat blade and a sliding tray."]]
+},
+"slicer": {
+"answer": "A slicer cuts meat, cheese and vegetables with a round spinning blade while the food slides past on a carriage. It is a countertop machine in most kitchens.",
+"drawn": "Rounded base with a ribbed carriage at left, a thin black oval for the blade seen edge-on, and a small rounded housing at right.",
+"use": "Draw it on a sturdy table with free space on both sides of the carriage. Provide a nearby outlet so no cord crosses a work surface. Place it away from traffic, because bumping the operator can cause a serious cut. Leave room to take it apart for cleaning.",
+"aka": ["meat slicer", "deli slicer", "food slicer"],
+"similar": [["planetary-mixer-floor", "The floor mixer shows a round bowl under a long head."]]
+},
+"wire-shelving-unit": {
+"answer": "Wire shelving is open metal shelving on four posts for dry goods, walk-ins and clean dishes. The open wires let air move around the food and let dust fall through.",
+"drawn": "Long rectangle filled with a grid of vertical wires and one horizontal line, with a solid black dot at each corner for the posts.",
+"use": "Note length, depth, height, number of shelves and finish, since coated types are made for damp coolers. The plan shows only one level. Keep the bottom shelf high enough to clean beneath, and keep the top clear of sprinklers and lights.",
+"aka": ["wire rack", "chrome shelving", "storage shelving"],
+"similar": [["work-table-with-undershelf", "The work table has a solid top and is lettered SS TABLE."], ["charbroiler", "The charbroiler has bars only, with knobs along the front."]]
+},
+"hot-food-table-four-well": {
+"answer": "A hot food table keeps cooked food warm in pans set in heated wells. This one holds four pans side by side for a serving line. It is meant for holding, not for cooking.",
+"drawn": "Long rectangle with four double-outlined wells in a row and a small round control below each one.",
+"use": "Place the control side toward the server. Say whether wells are gas or electric and dry or wet, since wet wells need water and a drain. Add sneeze guards where customers pass by. Check the power load, because four elements add up.",
+"aka": ["steam table", "hot well table", "bain marie", "4 well hot table"],
+"similar": [["refrigerated-prep-table", "The cold prep table has two rows of smaller pans and a board at the front."], ["deep-fryer-twin-basket", "A fryer has two narrow baskets with handles."]]
+},
+"beverage-dispenser": {
+"answer": "A beverage dispenser serves soft drinks from a row of valves, mixing syrup with carbonated water. Many models have an ice bin and chute built in.",
+"drawn": "Box lettered BEV with six round valves in a row beneath it and a long drip tray at the front.",
+"use": "Trace the syrup lines to the bag-in-box rack and show the sleeve or chase they run through. It needs filtered water, power and a drain with an air gap. Water feeding a carbonator needs backflow protection of the right type, so flag it for the plumber.",
+"aka": ["soda dispenser", "soda fountain", "drink machine", "post-mix dispenser"],
+"similar": [["ice-machine-on-bin", "The ice machine shows three cubes and makes ice without dispensing drinks."]]
+},
+"exhaust-hood-type-i-grease": {
+"answer": "A Type I hood captures grease, smoke and heat from cooking equipment such as fryers, griddles and charbroilers. It has grease filters and normally works with a fire suppression system.",
+"drawn": "Dashed rectangle lettered TYPE I HOOD. A row of small squares for filters runs along the back, with an exhaust duct opening below them.",
+"use": "Draw the hood past the ends of the equipment as the design requires. Coordinate exhaust airflow, makeup air, grease duct enclosure, suppression nozzles and fuel shutoff. Dashed lines mean it is overhead, so check ceiling height, lights and sprinklers.",
+"aka": ["grease hood", "Type 1 hood", "kitchen exhaust hood", "vent hood"],
+"similar": [["exhaust-hood-type-ii-condensate", "The Type II hood has no filter row and is only for heat and steam."], ["fire-sprinkler/kitchen-hood-suppression-nozzle", "The nozzle symbol marks one suppression discharge point beneath the hood."]]
+},
+"exhaust-hood-type-ii-condensate": {
+"answer": "A Type II hood removes steam, heat and odor from equipment that does not produce grease, such as dishwashers. It must not be used above grease-producing equipment.",
+"drawn": "Dashed square lettered TYPE II with a small exhaust duct opening above the words, shown as a square with one and a half diagonals.",
+"use": "Look for it over dish machines and some steamers. Show a condensate gutter or drain if the hood has one. Duct should resist moisture and slope so water runs back. If the menu or equipment under it changes, review the hood type again.",
+"aka": ["condensate hood", "Type 2 hood", "vapor hood", "heat hood"],
+"similar": [["exhaust-hood-type-i-grease", "The Type I hood shows a row of grease filters and serves fryers, griddles and broilers."]]
+},
+"equipment-item-number-tag": {
+"answer": "An item number tag ties a piece of kitchen equipment on the plan to its line in the equipment schedule. The 24 here is just a sample number.",
+"drawn": "Circle with 24 inside and a short solid arrow pointing down from it.",
+"use": "Point the arrow at the item. Use the same number on the plan, schedule, rough-in sheets and cut sheets, and do not reuse one after an item is deleted. Look up who furnishes and who installs each number, since kitchens split this between several parties.",
+"aka": ["equipment tag", "item tag", "kitchen equipment number"],
+"similar": [["hvac-ductwork/air-device-tag", "The air device tag is a split circle with a type and an airflow."]]
+},
+"water-rough-in-hot-and-cold": {
+"answer": "This symbol locates hot and cold water connections for a piece of kitchen equipment before it arrives. The height is given above finished floor, with 18 inches shown as an example.",
+"drawn": "Two small circles with crosshairs, lettered HW and CW beneath, and +18\" AFF on the line below.",
+"use": "Dimension each point from finished walls or column lines on the plumbing rough-in sheet. Add pipe size. Keep hot on the left as you face the fixture unless the cut sheet differs. Check whether the item needs filtering or backflow protection.",
+"aka": ["HW CW stub-out", "water stub-up", "hot and cold rough-in"],
+"similar": [["gas-rough-in-with-shutoff", "The gas point has one crosshair circle, a valve and the letter G."], ["electrical-rough-in-equipment-connection", "The electrical point is a circle lettered J with voltage and amps."]]
+},
+"gas-rough-in-with-shutoff": {
+"answer": "This marks a gas connection for kitchen equipment with a shutoff valve ahead of it. The text gives pipe size and height above finished floor, shown here as 3/4 inch at 24 inches.",
+"drawn": "Crosshair circle joined to a bow-tie valve on a line marked G. The note 3/4\" @ +24\" AFF is underneath.",
+"use": "Replace the sample size with the one from the gas calculation and equipment data. Keep the shutoff reachable with equipment in place. Hood suppression usually needs a separate automatic gas shutoff, which this symbol does not show. Only a qualified gas installer should connect it.",
+"aka": ["gas stub-out", "gas connection point", "equipment gas rough-in"],
+"similar": [["water-rough-in-hot-and-cold", "Water points come as a pair lettered HW and CW with no valve drawn."], ["plumbing-piping/plug-valve-gas-cock", "The gas cock is only the valve and gives no height or connection point."]]
+},
+"electrical-rough-in-equipment-connection": {
+"answer": "This is an electrical connection point for a piece of kitchen equipment. The sample note reads 208 volts, three phase, 60 amps, mounted 12 inches above the floor.",
+"drawn": "Circle with the letter J for junction box, followed by two lines of text: 208V 3PH and 60A +12\".",
+"use": "Take voltage, phase and amps from the approved cut sheet, not from this example. Say if it is hardwired or a receptacle with a plug type. Dimension it so the box stays reachable and is not hidden behind fixed equipment. Note shutdown on hood activation where required.",
+"aka": ["electrical stub-up", "equipment power connection", "J-box rough-in"],
+"similar": [["electrical-power-lighting/junction-box-wall", "The general junction box symbol gives no equipment load or height."], ["water-rough-in-hot-and-cold", "Water rough-ins use open crosshair circles in place of a J."]]
+},
+"indirect-waste-to-floor-sink": {
+"answer": "This shows equipment draining into a floor sink through an open gap instead of a direct pipe connection. If the sewer backs up, waste spills on the floor and cannot reach the food equipment.",
+"drawn": "Arrow running from the left into a double square with a round drain in the center.",
+"use": "Use it at ice machines, prep sinks, steam tables and similar items. Place the floor sink where it can be cleaned and seen, not beneath a fixed cabinet. Note the pipe size and air gap detail, and keep the grate cut back for incoming lines.",
+"aka": ["indirect drain", "air gap drain", "indirect waste receptor"],
+"similar": [["plumbing-piping/floor-sink-with-half-grate", "The plumbing symbol is the floor sink fixture itself, without the arrow for incoming waste."]]
+}
+}

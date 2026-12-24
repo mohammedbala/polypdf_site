@@ -1,0 +1,261 @@
+{
+"fixed-window-elevation": {
+"answer": "A fixed window does not open. On an elevation, the lack of any dashed swing lines or arrows tells you the glass is stationary and gives light and view only.",
+"drawn": "Tall double-line frame with two short slanted glint marks near the middle of the glass.",
+"use": "Use it on window elevations and schedules. Check that the room has ventilation and any required escape opening from somewhere else, since this unit offers neither. Note how the outside will be cleaned on upper floors, and whether the glass is set from inside or outside.",
+"aka": ["picture window", "fixed lite", "inoperable window"],
+"similar": [["casement-window-elevation", "Casements have dashed lines meeting at the hinge side and a handle."], ["spandrel-glass-panel-elevation", "Spandrel glass is opaque and shown with full hatching instead of two glints."]]
+},
+"casement-window-elevation": {
+"answer": "A casement window is hinged at one side and swings like a door, usually outward by a crank. The dashed lines come to a point at the hinge side.",
+"drawn": "Upright frame with two dashed lines from the right corners meeting at the middle of the left side. A small handle is on the right.",
+"use": "Decide the swing by viewing from outside, and say so in the notes, since that is where most ordering errors start. Check that an open sash does not block a walkway or hit a column. Some offices reverse the dashed lines, so read the legend.",
+"aka": ["side-hinged window", "crank window", "crank-out window"],
+"similar": [["double-casement-window-elevation", "The double version has two sashes with points at both outer edges."], ["awning-window-elevation", "An awning is hinged at the top, so its dashed lines meet at the top."], ["tilt-and-turn-window-elevation", "A tilt-and-turn shows two dashed triangles because it opens two ways."]]
+},
+"double-casement-window-elevation": {
+"answer": "A double casement window has two side-hinged sashes in one frame, hinged at the outer edges. Opening both gives a wide clear opening in the middle.",
+"drawn": "Wide frame split by a center post. In the left sash, dashed lines meet at the far left, and in the right sash they meet at the far right.",
+"use": "State whether the center post stays or the sashes close against each other, because that changes the clear width. Order it as one unit, not two singles. Check that interior shades and screens will work with both cranks or handles.",
+"aka": ["pair of casements", "twin casement window"],
+"similar": [["casement-window-elevation", "The single casement has one sash and a handle mark."], ["horizontal-sliding-window-elevation", "A slider has an arrow for sideways travel and no dashed swing lines."]]
+},
+"awning-window-elevation": {
+"answer": "An awning window is hinged at the top and swings out at the bottom. The open sash acts like a small roof, so the room can be aired in light rain.",
+"drawn": "Wide frame with two dashed lines from the lower corners meeting at the center of the top.",
+"use": "Common above or below fixed glass and high on bathroom walls. Check how far the open sash projects over a path or deck. The meeting point of the dashes marks the hinge in this drawing, so do not flip it by accident.",
+"aka": ["top-hinged window", "top-hung window"],
+"similar": [["hopper-window-elevation", "A hopper is the reverse, hinged at the bottom with dashes meeting at the sill."]]
+},
+"hopper-window-elevation": {
+"answer": "A hopper window is hinged at the bottom and tips in at the top. Basements and high clerestory bands use it because it opens in a shallow space.",
+"drawn": "Wide frame with dashed lines running from the two upper corners down to one point at the center of the sill.",
+"use": "Make sure the sash clears blinds, shelves and heads when it tips into the room. An inward-opening sash can bring rain in, so look at the exposure. Name the latch and any pole or chain if it is out of reach.",
+"aka": ["bottom-hinged window", "basement hopper", "bottom-hung window"],
+"similar": [["awning-window-elevation", "On an awning the dashed lines peak at the head and the sash swings outward."], ["jalousie-window-elevation", "A jalousie has many narrow glass slats that turn together."]]
+},
+"double-hung-window-elevation": {
+"answer": "A double-hung window has two sashes that both slide up and down. Lowering the top one and raising the bottom one lets warm air leave and cool air enter.",
+"drawn": "Upright frame divided by a meeting rail. The upper half has an arrow pointing down, and the lower half has an arrow pointing up.",
+"use": "Only about half of the window can be open at a time, so work out the clear opening early for bedrooms. List sash size, balance type and tilt-in cleaning if wanted. Line up meeting rails across a facade, since mismatches are easy to see.",
+"aka": ["DH window", "double hung sash", "vertical sliding window"],
+"similar": [["single-hung-window-elevation", "The single-hung shows only the lower arrow because its top sash is fixed."]]
+},
+"single-hung-window-elevation": {
+"answer": "A single-hung window has a lower sash that slides up and an upper sash that stays put. It looks the same as a double-hung from the street but costs less.",
+"drawn": "Two-part upright frame with one arrow in the lower half pointing up. The upper half is blank.",
+"use": "Look for the single arrow when you count units, because schedules often mix both kinds. Plan how the outside of the fixed upper glass will be washed on higher floors. Screens usually cover only the lower half.",
+"aka": ["SH window", "single hung sash"],
+"similar": [["double-hung-window-elevation", "The double-hung adds a second arrow in the top sash."], ["fixed-window-elevation", "A fixed window has no meeting rail and no arrow."]]
+},
+"horizontal-sliding-window-elevation": {
+"answer": "This is a sliding window with one panel that moves sideways past a fixed panel. It opens without swinging into the room or over a walkway.",
+"drawn": "Wide frame with a vertical meeting stile. The left panel has an arrow pointing right, and the right panel is lettered F for fixed.",
+"use": "Describe it as seen from outside, using X for the moving panel and O for the fixed one if the project uses those letters. Check the clear opening, which is under half of the frame. Sill tracks need drain holes kept open.",
+"aka": ["slider window", "gliding window", "XO window"],
+"similar": [["double-casement-window-elevation", "Casement pairs swing on hinges, shown by dashed lines."], ["single-hung-window-elevation", "A single-hung slides vertically, with an arrow pointing up."]]
+},
+"tilt-and-turn-window-elevation": {
+"answer": "A tilt-and-turn window opens in two ways: it tips in at the top for air or swings in from the side for cleaning and full opening. One handle controls both movements.",
+"drawn": "Upright frame with two overlapping dashed triangles. One comes to a point at the middle of the left side, and the other points down to the center of the sill.",
+"use": "Write out the hinge side and the inward swing in words, since offices draw these triangles differently. Here each triangle points at the edge that stays put, so the one aimed at the sill is the tilt. Keep furniture, shades and faucets clear of the sash. Hardware is specific to the frame system, so order it as a unit.",
+"aka": ["tilt turn window", "dual action window", "European window"],
+"similar": [["casement-window-elevation", "A casement has only the side triangle and commonly opens outward."], ["hopper-window-elevation", "The hopper only tips and has one triangle pointing at the sill."]]
+},
+"jalousie-window-elevation": {
+"answer": "A jalousie window is a set of narrow glass slats that tilt together like a blind. Nearly the whole opening can admit air, which made it popular on porches in warm climates.",
+"drawn": "Upright frame filled with evenly spaced horizontal lines for the slats.",
+"use": "Give slat count or height and say which side has the crank. Jalousies leak air and are weak on security, so check that the space is not air conditioned. Laminated or tempered slats may be wanted near doors and floors.",
+"aka": ["louvered window", "louvre window", "glass louver window"],
+"similar": [["hvac-ductwork/louver", "A mechanical louver has fixed metal blades and ends a duct."], ["awning-window-elevation", "An awning window is a single hinged sash, not a stack of slats."]]
+},
+"monolithic-glass-section": {
+"answer": "Monolithic glass is a single solid sheet, with no air space or plastic layer. Interior partitions, storefronts in mild climates and mirrors commonly use it.",
+"drawn": "One narrow vertical strip with widely spaced diagonal lines and a break line across the top.",
+"use": "Label thickness and heat treatment, since a plain single sheet may be annealed, heat strengthened or tempered. It gives little insulation, so check condensation on exterior walls. Doors and low panels usually call for safety glass, which this drawing alone does not promise.",
+"aka": ["single glazing", "single pane glass", "monolithic lite"],
+"similar": [["laminated-glass-section", "Laminated glass has two hatched sheets with a black layer pressed between them."], ["insulating-glass-unit-section", "An insulating unit has an open air space between two sheets."]]
+},
+"laminated-glass-section": {
+"answer": "Laminated glass is two or more sheets bonded to a plastic interlayer. If it breaks, the pieces tend to stay stuck to the layer, which helps with falling glass, forced entry and noise.",
+"drawn": "Two diagonally hatched strips with a solid black band filling the space between them, and a break line at the top.",
+"use": "Write the makeup in order from outside to inside, including the interlayer type and thickness. Overhead glazing, guards and sound-rated rooms are common places. Keep the edges out of standing water, since moisture can cloud the bond.",
+"aka": ["lami glass", "laminated safety glass", "PVB laminated glass"],
+"similar": [["insulating-glass-unit-section", "The insulating unit has a clear gap with a spacer only at the edge."], ["monolithic-glass-section", "Monolithic glass is a single strip with no interlayer."]]
+},
+"insulating-glass-unit-section": {
+"answer": "An insulating glass unit is two sheets of glass sealed around an air or gas space to slow heat loss. The spacer at the edge holds them apart and contains a drying agent.",
+"drawn": "Two hatched glass strips with an open gap between. At the bottom, a small box with dots for the desiccant sits on a black seal.",
+"use": "Count surfaces from the outside, 1 through 4, and say which one has the low-e coating. Give overall thickness so the glazing pocket fits. Fog between the sheets means the seal has failed and the unit needs replacement, not cleaning.",
+"aka": ["IGU", "double glazing", "double pane glass", "insulated glass unit"],
+"similar": [["triple-insulating-glass-unit-section", "Triple units have three glass strips and two sealed spaces."], ["laminated-glass-section", "Laminated glass has a thin solid interlayer with no gap."]]
+},
+"triple-insulating-glass-unit-section": {
+"answer": "A triple insulating glass unit has three sheets of glass and two sealed spaces. It insulates better than a double unit and cuts cold drafts near the window.",
+"drawn": "Three hatched strips separated by two clear gaps. Each gap ends at the bottom in a dotted spacer over a black seal.",
+"use": "Check weight and thickness first, because hinges, setting blocks and frames made for double units may not suit it. Surfaces are numbered 1 to 6 from the outside. Show coating positions and gas fill, and note lifting equipment for large sizes.",
+"aka": ["triple glazing", "triple pane glass", "triple IGU"],
+"similar": [["insulating-glass-unit-section", "The standard unit has two sheets and a single space."]]
+},
+"tempered-glass-lite": {
+"answer": "A T on a glass panel marks tempered glass, heat treated to be stronger and to break into small pieces instead of long shards. It is a common choice where people could fall against the glass.",
+"drawn": "Plain upright rectangle in heavy outline with a capital T in the center.",
+"use": "Mark every lite that needs it on door and window elevations, such as doors, sidelites, low panels and shower enclosures. Tempered glass cannot be cut or drilled afterward, so sizes and holes must be final. Look for the permanent corner label on site.",
+"aka": ["toughened glass", "TG", "tempered panel"],
+"similar": [["wired-glass-lite-elevation", "Wired glass shows a diagonal grid, and wire by itself does not make glass impact-safe."], ["glass-type-tag", "A glass type tag such as GL-1 sends you to a schedule with the entire makeup."]]
+},
+"spandrel-glass-panel-elevation": {
+"answer": "Spandrel glass is opaque glass that covers floor edges, columns and ceilings on a glass facade. It keeps the look of a continuous glass wall while hiding what is behind it.",
+"drawn": "Wide double-line frame completely filled with diagonal hatching that rises to the right.",
+"use": "Outline all spandrel areas on the elevations and match them to the floor lines. Give the color, coating surface and insulation behind. Review a full-size sample beside clear glass, because the two can look very different in daylight. Heat buildup normally calls for strengthened glass.",
+"aka": ["spandrel panel", "opaque glass panel", "back-painted spandrel"],
+"similar": [["curtain-wall-bay-elevation", "The bay elevation shows the spandrel band together with the vision glass above and below."], ["fixed-window-elevation", "Vision glass has only two short glint lines and can be seen through."]]
+},
+"wired-glass-lite-elevation": {
+"answer": "Wired glass has a wire mesh embedded in it to hold the pieces when heat or impact cracks it. Older fire doors and stair windows often contain it.",
+"drawn": "Upright double-line frame filled with a diagonal crosshatch forming small diamonds.",
+"use": "On renovation surveys, record every lite with size and label. Traditional wired glass breaks easily and can cause bad cuts, so replacement in doors usually means a tested safety product. Use the fire rating on the label, not the look of the wire.",
+"aka": ["wire glass", "Georgian wired glass"],
+"similar": [["tempered-glass-lite", "The tempered lite is blank except for a T."], ["spandrel-glass-panel-elevation", "Spandrel hatching runs one way only and the glass is opaque."]]
+},
+"glass-type-tag": {
+"answer": "A glass type tag links a piece of glass on the drawings to its full description in the glass schedule. GL-1 is a sample label, usually meaning the first glass type on the project.",
+"drawn": "Horizontal rectangle in heavy outline with GL-1 lettered in the center.",
+"use": "Tag every lite or note a default type for untagged glass. Look up thickness, tint, coating, heat treatment and performance in the schedule. When one opening mixes vision and spandrel glass, tag each area, since a single tag invites a wrong order.",
+"aka": ["GL tag", "glazing tag", "glass mark"],
+"similar": [["window-type-tag", "The window tag is a hexagon and names the whole window with frame and operation."]]
+},
+"window-type-tag": {
+"answer": "A window type tag identifies which window unit goes in an opening. W3 in the hexagon is an example that points to window type 3 on the schedule and elevation sheet.",
+"drawn": "Hexagon in heavy outline with a flat top and bottom, lettered W3.",
+"use": "Place it beside each opening on the floor plan and exterior elevations. All openings with one tag must be identical in size, operation and glass. When a unit is handed, such as a casement, give left and right separate tags or a clear suffix.",
+"aka": ["window tag", "window mark", "window number"],
+"similar": [["glass-type-tag", "A GL tag in a rectangle covers only the glass."], ["architectural-plans/window-tag", "The architectural set carries its own window tag for floor plans."]]
+},
+"curtain-wall-mullion-captured-plan": {
+"answer": "A captured mullion holds the glass edges with a pressure plate screwed from outside and covered by a snap-on cap. From the street you see the cap as a line between panels.",
+"drawn": "Tall hollow tube below, with double glass panels on both sides. A nose runs up between the panels to a plate and a three-sided cap on top.",
+"use": "Exterior is at the top of this drawing, so rotate it to suit the plan. Give mullion depth, face width and cap profile. Pressure plate screws need the maker's torque, and the plate is where most water control happens, so check its end seals.",
+"aka": ["pressure plate mullion", "captured curtain wall", "stick curtain wall mullion", "capped mullion"],
+"similar": [["curtain-wall-mullion-structural-glazed-plan", "The structural glazed mullion has no outside cap, and sealant holds the glass."], ["unitized-curtain-wall-split-mullion-plan", "A split mullion is two interlocking halves instead of one tube."]]
+},
+"curtain-wall-mullion-structural-glazed-plan": {
+"answer": "In a structural glazed mullion, the glass is bonded to the frame with structural silicone, with no metal showing outside. The facade reads as smooth glass with thin sealant joints.",
+"drawn": "Hollow tube below two double glass panels that nearly meet. Black sealant pads join glass to tube, and a small circle and a black joint fill the gap between panels.",
+"use": "Label the structural silicone separately from the weather seal, since they do different jobs. Glass must be held by temporary clips until the silicone cures. Note who tests adhesion, and check if factory glazing is called for instead of field work.",
+"aka": ["SSG mullion", "structural silicone glazing", "capless curtain wall"],
+"similar": [["curtain-wall-mullion-captured-plan", "The captured type has an exterior cap over a pressure plate."], ["point-supported-glass-spider-fitting-elevation", "Point-supported glass is held by bolted fittings at its corners, not sealed along a tube."]]
+},
+"unitized-curtain-wall-split-mullion-plan": {
+"answer": "A split mullion is made of two halves that interlock when factory-built curtain wall panels are hung side by side. The joint lets panels move without opening up to air and water.",
+"drawn": "Two C-shaped halves face each other with a narrow gap and two short lines across the pocket. Double glass panels sit at both sides, with thin fins between.",
+"use": "Look here for the gaskets that make the seal, since the installer cannot see them once panels are engaged. Give the design joint width and tolerance. Installation goes in sequence around the building, so replacing a middle panel later is difficult.",
+"aka": ["unitized mullion", "interlocking mullion", "male female mullion"],
+"similar": [["curtain-wall-mullion-captured-plan", "A captured stick mullion is one tube put together on site."]]
+},
+"curtain-wall-corner-mullion-plan": {
+"answer": "A corner mullion turns a curtain wall around the corner of a building. It has to hold glass on two faces and take wind from both directions.",
+"drawn": "L-shaped inner mullion with a square cover at the outside corner. One double glass panel runs right, and another runs down.",
+"use": "Show the actual angle, because the drawing is a square 90 degree outside corner. Confirm glass sizes from field dimensions, since building error often ends up at the corners. Look for insulation in the hollow cover, a common cold spot.",
+"aka": ["90 degree corner mullion", "outside corner mullion", "corner post"],
+"similar": [["curtain-wall-mullion-captured-plan", "A typical mullion is straight, with both panels in one line."]]
+},
+"curtain-wall-transom-with-setting-block-section": {
+"answer": "This section cuts through a horizontal curtain wall member where glass sits above and below. The setting block carries the weight of the upper glass and keeps it off the metal.",
+"drawn": "Horizontal hollow tube at the right with a nose and cap on the left. Double glass runs up and down, and a black block sits beneath the upper unit.",
+"use": "Exterior is at the left. Check that blocks support both sheets of the insulating unit and leave a path for water to drain. Note block length and position along the sill. The nose carries the load, so heavy glass may need extra supports.",
+"aka": ["horizontal mullion", "curtain wall rail", "transom bar", "setting block detail"],
+"similar": [["glazing-pocket-with-gaskets-section", "The pocket detail is a general channel around the glass edge without the curtain wall tube."], ["weep-holes-at-glazed-sill-section", "The weep detail uses arrows to show how water gets out."]]
+},
+"storefront-mullion-center-glazed-plan": {
+"answer": "A center-glazed storefront mullion holds single glass in a pocket at the middle of the frame depth. Storefront is a lighter system than curtain wall and is typically used at ground level.",
+"drawn": "Small I-shaped frame member with a thin inner tube. One sheet of glass enters a gasketed pocket on each side at mid-depth.",
+"use": "Give the frame face and depth, often written like 2 x 4 1/2. Check height limits before using it for tall openings, because it spans between floors or a curb and header. Steel reinforcing can be hidden inside, so note where it is needed.",
+"aka": ["storefront framing", "center set storefront", "aluminum storefront mullion"],
+"similar": [["curtain-wall-mullion-captured-plan", "Curtain wall glass sits in front of a deep tube and has an exterior cap."]]
+},
+"curtain-wall-bay-elevation": {
+"answer": "This elevation shows a typical portion of curtain wall, with clear glass above and below an opaque spandrel band. The pattern repeats across the facade, so one bay explains the system.",
+"drawn": "Three by three grid in heavy line. The middle row is shorter and filled with diagonal hatching, and the other panels are blank.",
+"use": "Dimension mullion spacing and horizontals from grid lines and floor levels. Line the hatched band up with the slab edge. Add detail marks for the head, sill, stack joint and anchors, and tag each glass type.",
+"aka": ["curtain wall elevation", "typical bay", "glass facade elevation"],
+"similar": [["storefront-entrance-elevation", "The storefront elevation is one story high and includes a door."], ["spandrel-glass-panel-elevation", "That symbol is a single opaque panel, not a whole bay."]]
+},
+"storefront-entrance-elevation": {
+"answer": "A storefront entrance elevation shows a glass door set in an aluminum frame with fixed glass around it. It is the usual front of shops and offices at street level.",
+"drawn": "Frame with a glass door at the center, a vertical pull at its right, sidelites with low rails on both sides and a row of transom glass above.",
+"use": "Dimension the door opening and mark swing direction, which this view does not show. List hardware, threshold and any power operator. Door glass and nearby panels generally need safety glass. Check that the paving outside slopes away from the door and that the threshold is not a trip hazard.",
+"aka": ["storefront door", "shop front", "aluminum entrance"],
+"similar": [["curtain-wall-bay-elevation", "A curtain wall bay spans floors and has a hatched spandrel band."], ["doors-frames-hardware/full-glass-door-elevation", "The door symbol shows only the door leaf."]]
+},
+"slab-edge-mullion-anchor-section": {
+"answer": "This anchor fastens a curtain wall mullion to the edge of a concrete floor. It passes wind load, and at some floors the wall's weight, into the building.",
+"drawn": "Vertical mullion at the left, an angle clip bolted through it, and an embedded headed rod with a nut fixing the clip to a speckled concrete slab.",
+"use": "Coordinate embeds before the pour and keep them on the concrete shop drawings. Slab edges are seldom perfect, so the clip needs adjustment in three directions. Note which anchors are fixed and which slide, and leave room for fire safing.",
+"aka": ["mullion clip", "curtain wall anchor", "slab embed anchor"],
+"similar": [["curtain-wall-dead-load-anchor-elevation", "That view faces the clip and shows two fixed bolts for weight."], ["perimeter-fire-safing-at-slab-edge-section", "The safing detail shows the fire seal in the gap instead of the anchor."]]
+},
+"curtain-wall-dead-load-anchor-elevation": {
+"answer": "A dead load anchor carries the weight of the curtain wall and also resists wind. Its bolts are in round holes, so the mullion cannot slide up or down at that point.",
+"drawn": "Vertical mullion behind a wide plate. Two heavy bolts are stacked on the center line, with a plain round hole at each side.",
+"use": "Mark these on the wall elevation, generally one per mullion length. All other anchors on that length should allow vertical movement. If two fixed anchors end up on the same piece, temperature changes can buckle it or break glass.",
+"aka": ["fixed anchor", "gravity anchor", "DL anchor"],
+"similar": [["curtain-wall-wind-load-anchor-elevation", "The wind load anchor has one bolt in a vertical slot and lets the mullion move."]]
+},
+"curtain-wall-wind-load-anchor-elevation": {
+"answer": "A wind load anchor holds a curtain wall against pressure and suction but lets the mullion slide vertically. That freedom absorbs heat expansion and floor deflection.",
+"drawn": "Wide plate over a vertical mullion with a single bolt centered in a tall slot. A round hole is on each side.",
+"use": "Check the bolt position in the slot at installation, since it needs room both up and down. Low-friction washers and the right tightness keep it free to move. Label it WL on the elevation so it is not welded or fully locked by mistake.",
+"aka": ["slotted anchor", "WL anchor", "lateral anchor"],
+"similar": [["curtain-wall-dead-load-anchor-elevation", "The dead load anchor has two bolts in round holes and carries the weight."], ["steel-erection-welding/long-slotted-hole", "The steel symbol is only the slot, without plate or mullion."]]
+},
+"perimeter-fire-safing-at-slab-edge-section": {
+"answer": "Perimeter fire safing fills the gap between a floor slab and the curtain wall to slow the spread of fire and smoke to the next story. It is commonly mineral wool packed in place with a sealant on top.",
+"drawn": "Glass panel with hatched insulation at the left, a block of wavy lines between it and a speckled concrete slab, and a thick black seal across the top.",
+"use": "Use the exact tested assembly named for the project, including wool density, compression, supports and seal thickness. The insulation behind the spandrel must be held mechanically. Inspect it before ceilings and trim cover it, because gaps at mullions are common.",
+"aka": ["safing insulation", "perimeter fire barrier", "slab edge firestop", "safing"],
+"similar": [["slab-edge-mullion-anchor-section", "The anchor section covers the bracket at that edge and shows no fire seal."], ["sealant-joint-with-backer-rod-section", "A weather joint has a round backer rod and offers no tested fire resistance on its own."]]
+},
+"point-supported-glass-spider-fitting-elevation": {
+"answer": "A spider fitting is a metal bracket with arms that hold the corners of four glass panels by bolts. It makes a wall that looks almost frameless.",
+"drawn": "Center hub with four thick diagonal arms, each ending in a round bolt fitting. Double lines for the glass joints cross behind it.",
+"use": "Holes are drilled before the glass is heat treated, so field changes are not possible. Show the structure behind that supports each hub. Note the joint width, sealant and movement allowance in the bolts. Stock spare glass, since lead times are long.",
+"aka": ["spider glazing", "spider bracket", "point fixed glazing", "bolted glass"],
+"similar": [["curtain-wall-mullion-structural-glazed-plan", "Structural glazing bonds the full edge of the glass to a tube."]]
+},
+"glass-railing-in-base-shoe-section": {
+"answer": "This detail shows a glass guard held along its bottom edge in a heavy metal channel called a base shoe. No posts are needed, so the channel and its anchors take all the force at the top.",
+"drawn": "Vertical hatched glass panel set in a U-shaped shoe on a floor line. An upside-down U cap covers the top edge.",
+"use": "Look closely at the anchors into the floor, since they do the hardest work. Specify glass makeup and whether laminated glass is wanted. Exterior shoes need drainage, because trapped water can freeze or damage the edge of the laminate. Show how panels are leveled.",
+"aka": ["glass guardrail", "base shoe railing", "frameless glass railing", "structural glass balustrade"],
+"similar": [["glazing-pocket-with-gaskets-section", "The glazing pocket holds window glass with gaskets and is not made to act as a guard."]]
+},
+"sealant-joint-with-backer-rod-section": {
+"answer": "This is a flexible joint between two materials, with sealant on top of a foam backer rod. The rod sets the sealant depth and keeps it from sticking to the bottom of the joint.",
+"drawn": "Two hatched blocks with a gap. A round dotted rod sits in the gap, and a black hourglass-shaped sealant bead covers it.",
+"use": "Dimension width and depth, since a bead that is too deep tears instead of stretching. Choose a rod a little larger than the gap. Sealant should bond only to the two sides. Prime and test adhesion on coated metal and stone.",
+"aka": ["caulk joint", "backer rod detail", "expansion sealant joint", "weather seal joint"],
+"similar": [["perimeter-fire-safing-at-slab-edge-section", "Fire safing fills a gap with mineral wool as a tested barrier."], ["glazing-pocket-with-gaskets-section", "Gaskets are pressed into a channel around glass instead of applied wet."]]
+},
+"glazing-pocket-with-gaskets-section": {
+"answer": "A glazing pocket is the channel in a frame that holds the edge of the glass, with rubber gaskets on both faces. The gaskets grip the glass, seal it and cushion it from the metal.",
+"drawn": "U-shaped frame holding a double glass unit. Black wedge gaskets press in at both sides, and a black setting block sits under the glass.",
+"use": "Check three dimensions on the detail: how far the glass goes in, the gap at the face and the gap at the edge. Too little bite can let glass come out in wind, and no edge gap can crack it. Gaskets should be cut long and not stretched.",
+"aka": ["glazing channel", "glazing rabbet", "dry glazing detail"],
+"similar": [["weep-holes-at-glazed-sill-section", "The weep detail adds openings and arrows for drainage."], ["curtain-wall-transom-with-setting-block-section", "The transom section shows glass both above and below a curtain wall tube."]]
+},
+"weep-holes-at-glazed-sill-section": {
+"answer": "Weep holes are small openings that let water out of a window or curtain wall sill. Some water usually gets past the outer seal, so the frame has to collect it and send it back outside.",
+"drawn": "Double glass on a black block over a box-shaped sill. One arrow points down through a gap into the box, and another points left through a slot to the outside.",
+"use": "Give weep size, spacing and position, and keep setting blocks from covering them. Look for caulk, paint or debris in the slots during inspection, because blocked weeps are a leading cause of leaks. Baffles may be added to stop wind-driven rain and insects.",
+"aka": ["weeps", "drainage holes", "weep slot"],
+"similar": [["storefront-sill-on-subsill-flashing-section", "Subsill flashing is a separate pan below the frame that catches water."], ["glazing-pocket-with-gaskets-section", "The plain pocket shows gaskets and block but no drainage path."]]
+},
+"storefront-sill-on-subsill-flashing-section": {
+"answer": "This section shows a storefront sill sitting on subsill flashing, a metal pan that catches leakage and sends it outside. The raised leg at the back stops water from reaching the interior.",
+"drawn": "Hollow sill tube on an L-shaped pan with a tall leg at the right. Black shims and a round sealant bead sit under the pan, above hatched floor.",
+"use": "Exterior is at the left. Look for end dams at both ends of the pan, which are the piece most often forgotten. Fasteners through the pan need sealant. Shims must not block drainage, and the front sealant line needs gaps where weeps are shown.",
+"aka": ["sill pan", "subsill", "sill flashing", "storefront sill receptor"],
+"similar": [["weep-holes-at-glazed-sill-section", "Weep holes drain the frame itself instead of a pan beneath it."]]
+}
+}

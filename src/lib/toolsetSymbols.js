@@ -1,4 +1,4 @@
-// Symbol names are 95 KB, so they stay out of the bundle. A prerendered pack page embeds its own
+// Symbol names are about 200 KB, so they stay out of the bundle. A prerendered pack page embeds its own
 // list, which the browser reads back to hydrate the same markup. Anything else loads the file.
 export const SYMBOLS_ELEMENT_ID = 'toolset-symbols';
 
@@ -18,13 +18,14 @@ export const loadSymbols = () => {
   return request;
 };
 
+export const symbolPath = (pack, symbol) => `/toolsets/${pack}/${symbol}/`;
 export const searchPacks = (packs, symbols, query) => {
   const words = query.toLowerCase().split(/\s+/).filter(Boolean);
   const has = (text) => words.every((word) => text.toLowerCase().includes(word));
   if (!words.length) return packs.map((pack) => ({ pack, matches: [] }));
   return packs.map((pack) => ({
     pack,
-    matches: (symbols?.[pack.slug] || []).flatMap(([, names]) => names).filter(has),
+    matches: (symbols?.[pack.slug] || []).flatMap(([, items]) => items).filter(([name]) => has(name)),
     named: has(`${pack.title} ${pack.summary}`)
   })).filter(({ matches, named }) => named || matches.length);
 };

@@ -160,7 +160,7 @@ def stage_archive(root, archive_stream, free_bytes=None):
     with tarfile.open(fileobj=archive_stream, mode="r|*") as archive:
         first = archive.next()
         require(first is not None and first.name == "deploy-manifest.json" and first.isfile()
-                and first.size < 4 * MIB, "Manifest must be the first archive entry")
+                and first.size < 16 * MIB, "Manifest must be the first archive entry")
         manifest = json.load(archive.extractfile(first))
         validate_manifest(manifest, root)
         previous = current_target(root)
