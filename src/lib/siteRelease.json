@@ -1,8 +1,8 @@
 {
-  "version": "1.7.0",
-  "build": "129",
-  "releaseDate": "2026-12-23",
-  "summary": "Text boxes and callouts grow as you type and keep their line breaks when you zoom.",
+  "version": "1.7.1",
+  "build": "130",
+  "releaseDate": "2026-12-24",
+  "summary": "Save tagged PDFs repeatedly and avoid large increases in file size when editing imported annotations.",
   "screenshotVersion": "1.4.3",
   "screenshotBuild": "20",
   "screenshotCacheToken": "1.4.3-20",

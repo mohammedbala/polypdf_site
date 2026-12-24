@@ -96,6 +96,8 @@ export const fetchWindowsRelease = async () => {
 const release115 = ['Print the current view, use Full Screen Editing, and sort filenames in natural order when combining PDFs.'];
 const release116 = ['Open detailed drawings more reliably, synchronize zoom and pan in split views, and retain visible signatures on printed copies.'];
 const RELEASE_PROSE = {
+  'macOS 1.7.0 (129)': ['Text boxes and callouts grow as you type and keep their line breaks when you zoom.'],
+  'Windows 1.7.0 (129)': ['Text boxes and callouts grow as you type and keep their line breaks when you zoom.'],
   'macOS 1.6.43 (128)': ['Snap measurements to linework on detailed drawings, even when the PDF includes a particularly complex sheet.'],
   'Windows 1.6.43 (128)': ['Snap measurements to linework on detailed drawings, even when the PDF includes a particularly complex sheet.'],
   'macOS 1.6.42 (127)': ['Save combined forms without losing field values and choose when to add a timestamp to a digital signature.'],
@@ -292,6 +294,7 @@ const FALLBACK_RELEASES = [
   { platform: 'macOS', version: siteRelease.version, build: Number(siteRelease.build), date: formatFeedDate(siteRelease.releaseDate), notes: `/downloads/PolyPDFMac-v${siteRelease.version}-${siteRelease.build}.html` },
   { platform: 'Windows', version: siteRelease.version, build: Number(siteRelease.build), date: formatFeedDate(siteRelease.releaseDate), notes: `/downloads/windows/PolyPDFWin-v${siteRelease.version}-${siteRelease.build}.html` },
   ...[
+    { version: '1.7.0', build: 129, macDate: 'December 24, 2026', windowsDate: 'December 24, 2026' },
     { version: '1.6.43', build: 128, macDate: 'December 16, 2026', windowsDate: 'December 16, 2026' },
     { version: '1.6.42', build: 127, macDate: 'December 14, 2026', windowsDate: 'December 14, 2026' },
     { version: '1.6.41', build: 126, macDate: 'December 8, 2026', windowsDate: 'December 8, 2026' },
