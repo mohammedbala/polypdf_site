@@ -121,7 +121,7 @@
 "cylindrical-fender-plan": {
 "answer": "A cylindrical fender is a thick rubber tube hung on a pier face to absorb the push of a berthing vessel. The hollow center lets it squash and spring back.",
 "drawn": "Two concentric circles hanging from a thick line with slanted hatching behind it, joined by a short vertical link.",
-"use": "Give diameters, length, spacing and how it is hung, by chain or bar. The drawing looks along the tube, so state if the tube is horizontal or vertical. Worn chains often fail before the rubber does.",
+"use": "Give diameters, length, spacing and how it is hung, by chain or bar. In plan, the two circles mean the tube stands vertically. A tube hung horizontally along the face shows as a long rectangle in plan and as these circles only in a cross section. Worn chains often fail before the rubber does.",
 "aka": ["Rubber fender", "Tube fender", "Dock bumper"],
 "similar": [["foam-filled-fender-plan", "A foam filled fender is a long float with tapered ends that rides on the water."]]
 },

@@ -186,7 +186,7 @@
 "drawn": "A circle divided by an X, with the top and bottom quarters filled black and the side quarters open.",
 "use": "Place it in the riser room and list system number, area served, valve size and design data. Every part of the pipe must stay above freezing, so look closely at vestibules, attics and docks. Allow wall space for the drain, gauges and flow switch.",
 "aka": ["Wet system riser", "Wet pipe sprinkler riser"],
-"similar": [["dry-pipe-riser", "The dry riser puts the crossed circle in a solid triangle and holds air in the pipes until a head opens."], ["preaction-riser", "The preaction riser uses a solid diamond and normally waits for a detection signal before water enters the pipe."]]
+"similar": [["dry-pipe-riser", "The dry riser puts the crossed circle in a solid triangle and holds air in the pipes until a head opens."], ["preaction-riser", "The preaction riser uses a solid diamond and normally waits for a detection signal before water enters the pipe."], ["fire-alarm-life-safety/exit-sign-ceiling-double-face", "Lighting and egress plans use the same quartered circle for a two-face ceiling exit sign, so tag the riser with its system number and check the legend."]]
 },
 "dry-pipe-riser": {
 "answer": "A dry pipe riser feeds a sprinkler system filled with air or nitrogen under pressure. When a head opens, the pressure drops, the dry pipe valve trips and water follows, which protects areas that freeze.",

@@ -211,8 +211,8 @@
 },
 "birdhouse-on-post-elevation": {
 "answer": "A birdhouse on post is a nesting box mounted on its own pole, shown from the front. The entrance hole size and mounting height decide which birds will use it.",
-"drawn": "A small gabled box with a round black entrance hole and a short perch mark, set on a thick post at a ground line.",
-"use": "Name the target species in the note and size the hole and height to suit it. Face it away from strong prevailing wind and sun, provide a clean-out door and consider a predator guard on the post.",
+"drawn": "A small gabled box with a round black entrance hole, set on a thick post at a ground line.",
+"use": "Name the target species in the note and size the hole and height to suit it. Face it away from strong prevailing wind and sun, provide a clean-out door and consider a predator guard on the post. Leave off a perch, since birds do not need one and it can help predators and house sparrows.",
 "aka": ["Nest box", "Nesting box"],
 "similar": [["playhouse-elevation", "A playhouse is a child-size building at ground level with a door and windows."]]
 },
@@ -310,7 +310,7 @@
 "trampoline-plan": {
 "answer": "This symbol is a round trampoline seen from above, with the jumping mat in the middle and the springs around it. Residential and in-ground models can both be shown this way.",
 "drawn": "Two concentric circles with a continuous zigzag of springs between them and a plus sign at the center.",
-"use": "Give frame diameter and whether it sits above or flush with grade. In-ground units need a pit with drainage and air release. Check overhead for branches and wires, which are easy to miss on a plan.",
+"use": "Give frame diameter and whether it sits above or flush with grade. In-ground units need a pit with drainage and air release. Check overhead for branches and wires. US federal playground safety guidance lists trampolines among equipment not recommended for public playgrounds, so confirm with the owner before showing one in a park.",
 "aka": ["In-ground trampoline"],
 "similar": [["merry-go-round-plan", "The merry-go-round has a black hub, handrails and rotation arrows."]]
 },

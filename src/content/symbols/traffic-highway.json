@@ -260,7 +260,7 @@
 },
 "bike-lane-symbol": {
 "answer": "A bicycle painted in a lane marks it as space for people riding bikes. Drivers should not travel or park in it, though they may cross it to turn where markings allow.",
-"drawn": "Side view of a bicycle in heavy black line, with two wheels, a frame, a seat and handlebars. No rider or arrow is shown.",
+"drawn": "Side view of a bicycle facing left in heavy black line, with two wheels, a frame, a seat and handlebars. No rider or arrow is shown.",
 "use": "Place it after each intersection and at intervals along the lane. Add a direction arrow, since the picture does not give one. Keep the lane clear of drain grates with slots along the wheel direction and of car door swings beside parking.",
 "aka": ["bicycle lane marking", "bike symbol", "cycle lane symbol"],
 "similar": [["paving-striping-parking/shared-lane-marking", "A shared lane marking adds chevrons and means bikes and cars use the same lane."]]

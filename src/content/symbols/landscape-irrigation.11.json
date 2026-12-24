@@ -211,7 +211,7 @@
 },
 "root-watering-bubbler-section": {
 "answer": "A root watering bubbler releases water inside a perforated tube set in the ground beside a tree. It sends water and air to deeper soil and reduces surface runoff.",
-"drawn": "A vertical slotted tube below a hatched grade line, with a black bubbler inside near the top, a bent supply pipe at left and arrows leaving both sides.",
+"drawn": "A vertical slotted tube with a black grate flush with a hatched grade line, a black bubbler inside near the top, a bent supply pipe at left and arrows leaving both sides.",
 "use": "Install it at the outer edge of the root ball, with the grate flush to grade so it is not a trip hazard. Note tube length and number per tree. Wrap it in fabric where fine soil could fill it.",
 "aka": ["Deep root watering system", "Root zone waterer"],
 "similar": [["tree-bubbler-pair-plan", "Surface bubblers wet the soil from the top and are seen here in plan."], ["container-drip-section", "The container detail shows emitters feeding a pot from the surface."]]

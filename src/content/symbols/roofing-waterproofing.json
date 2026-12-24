@@ -134,8 +134,8 @@
 },
 "gravel-stop-metal-edge-section": {
 "answer": "A gravel stop is metal edging at the perimeter of a low-slope roof, with a raised lip that keeps gravel and water from running over. It also holds the membrane edge against wind.",
-"drawn": "Thick edge metal with a small raised hump, a flange lying on the membrane and a face turned down over crossed blocking, insulation and a hatched deck.",
-"use": "Call out face height, cleat, metal type and fastener spacing. Perimeters see the highest wind uplift, so the edge system needs the design pressures. Check that blocking matches the total insulation height.",
+"drawn": "Thick edge metal with a small raised hump, a flange lying on the membrane and a face turned down over crossed blocking, insulation and a hatched deck. A thinner line for the stripping ply covers the flange and laps onto the membrane.",
+"use": "Call out face height, cleat, metal type and fastener spacing. The flange is stripped in with flashing ply lapped onto the membrane. Perimeters see the highest wind uplift, so the edge system needs the design pressures. Check that blocking matches the total insulation height.",
 "aka": ["Edge metal", "Metal roof edge", "Fascia edge"],
 "similar": [["drip-edge-at-eave-section", "Drip edge has no raised lip and is used under shingles."], ["metal-coping-at-parapet-section", "Coping wraps over a wall top and covers both sides."]]
 },
@@ -162,7 +162,7 @@
 },
 "roof-expansion-joint-section": {
 "answer": "A roof expansion joint is a built-in gap across the roof that lets two parts of the building move separately without tearing the membrane. A flexible cover bridges the opening on raised curbs.",
-"drawn": "Two insulated ribbed decks with a gap between them, a crossed wood curb at each edge, a domed cap over both and a hanging loop below it.",
+"drawn": "Two insulated ribbed decks with a gap between them, a crossed wood curb standing on the deck at each edge, a domed cap over both and a hanging loop below it. Base flashing turns up each curb under the cap.",
 "use": "Line it up with the structural expansion joint on every floor below. Show how it ends at the parapet and at corners, where it most often leaks. Never run a membrane straight across it without a joint detail.",
 "aka": ["Expansion joint cover", "Building movement joint"],
 "similar": [["ridge-vent-section", "A ridge vent also covers a gap, but at a sloped peak and for air flow."], ["waterstop-at-construction-joint-section", "A waterstop seals a joint inside concrete, below the surface."]]
@@ -197,7 +197,7 @@
 },
 "roof-curb-section": {
 "answer": "A roof curb is a raised frame around an opening or under equipment that keeps the joint above standing water. The section shows one side of it, with flashing turned up under a metal cap.",
-"drawn": "A tall crossed wood member with a thick flashing running up its left side over a cant, a metal cap above, and an insulated ribbed deck at lower left.",
+"drawn": "A tall crossed wood member with a thick flashing running up its left side over a cant, a metal cap above, and an insulated ribbed deck at lower left. The curb stands on crossed wood blocking that bears on the deck.",
 "use": "Dimension height from the finished roof surface, since added insulation shortens it. Check that the counterflashing or cap laps the membrane. Order curbs early, because structural openings depend on their size.",
 "aka": ["Equipment curb detail", "Curb flashing"],
 "similar": [["base-flashing-at-parapet-section", "That detail turns membrane up a full wall instead of a short framed curb."], ["equipment-curb-with-rooftop-unit-plan", "The plan shows the curb as a dashed rectangle under a unit."]]
@@ -253,8 +253,8 @@
 },
 "mechanically-attached-membrane-seam-section": {
 "answer": "This detail shows a single-ply membrane fastened to the deck with screws and plates along its edge, then covered by the next sheet. Welding or bonding the overlap hides and seals the fasteners.",
-"drawn": "Two overlapping thick lines above crosshatched insulation, with a plate and long screw running through the lower sheet into a ribbed deck.",
-"use": "Give fastener type, spacing along the seam and sheet width. Corners and perimeters usually need closer rows for wind. Confirm that the screw reaches the deck by the required amount with the actual insulation thickness.",
+"drawn": "Two overlapping thick lines above crosshatched insulation, with a plate and long screw running through the lower sheet and a top rib of the steel deck.",
+"use": "Give fastener type, spacing along the seam and sheet width. Corners and perimeters usually need closer rows for wind. Screws go through the top ribs of the deck, not the low ones. Confirm that the screw passes the deck by the required amount with the actual insulation thickness.",
 "aka": ["Mechanically fastened seam", "In-seam attachment", "Lap seam"],
 "similar": [["ballasted-roof-section", "A ballasted membrane is held by stone, with no fasteners in the field."], ["open-seam-or-split", "That mark reports a seam that has failed."]]
 },

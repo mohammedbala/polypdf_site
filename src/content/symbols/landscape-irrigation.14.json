@@ -197,7 +197,7 @@
 },
 "pondless-waterfall-section": {
 "answer": "A pondless waterfall lets water disappear into a buried basin of stone and be pumped back to the top. With no open pool, it needs less upkeep and suits yards where standing water is a worry.",
-"drawn": "Rocky steps at the left lead to a basin filled with round stones. A vertical vault holds a pump, and a dashed pipe runs back up under the steps.",
+"drawn": "Rocky steps at the left lead to a basin filled with round stones. A vertical vault with slotted sides holds a pump, and a dashed pipe runs back up under the steps.",
 "use": "Size the basin to hold all the water in the falls and stream when the pump shuts off, plus a reserve for evaporation. Show vault access for cleaning the pump, the liner limits, an overflow and a water supply for refilling.",
 "aka": ["disappearing waterfall", "pond-free waterfall", "pondless water feature"],
 "similar": [["garden-waterfall-elevation", "That waterfall drops into a visible pool."], ["bubbling-boulder-elevation", "A bubbling boulder uses the same hidden basin with a single drilled rock."]]

@@ -226,7 +226,7 @@
 "glass-railing-in-base-shoe-section": {
 "answer": "This detail shows a glass guard held along its bottom edge in a heavy metal channel called a base shoe. No posts are needed, so the channel and its anchors take all the force at the top.",
 "drawn": "Vertical hatched glass panel set in a U-shaped shoe on a floor line. An upside-down U cap covers the top edge.",
-"use": "Look closely at the anchors into the floor, since they do the hardest work. Specify glass makeup and whether laminated glass is wanted. Exterior shoes need drainage, because trapped water can freeze or damage the edge of the laminate. Show how panels are leveled.",
+"use": "Look closely at the anchors into the floor, since they do the hardest work. Specify the glass makeup, and check the code before using single tempered glass, because laminated glass is commonly required in guards. Exterior shoes need drainage, because trapped water can freeze or damage the edge of the laminate. Show how panels are leveled.",
 "aka": ["glass guardrail", "base shoe railing", "frameless glass railing", "structural glass balustrade"],
 "similar": [["glazing-pocket-with-gaskets-section", "The glazing pocket holds window glass with gaskets and is not made to act as a guard."]]
 },
@@ -246,15 +246,15 @@
 },
 "weep-holes-at-glazed-sill-section": {
 "answer": "Weep holes are small openings that let water out of a window or curtain wall sill. Some water usually gets past the outer seal, so the frame has to collect it and send it back outside.",
-"drawn": "Double glass on a black block over a box-shaped sill. One arrow points down through a gap into the box, and another points left through a slot to the outside.",
+"drawn": "Double glass on a black block over a box-shaped sill. One arrow points down through a gap into the box, and another points left through a slot at the box floor to the outside.",
 "use": "Give weep size, spacing and position, and keep setting blocks from covering them. Look for caulk, paint or debris in the slots during inspection, because blocked weeps are a leading cause of leaks. Baffles may be added to stop wind-driven rain and insects.",
 "aka": ["weeps", "drainage holes", "weep slot"],
 "similar": [["storefront-sill-on-subsill-flashing-section", "Subsill flashing is a separate pan below the frame that catches water."], ["glazing-pocket-with-gaskets-section", "The plain pocket shows gaskets and block but no drainage path."]]
 },
 "storefront-sill-on-subsill-flashing-section": {
 "answer": "This section shows a storefront sill sitting on subsill flashing, a metal pan that catches leakage and sends it outside. The raised leg at the back stops water from reaching the interior.",
-"drawn": "Hollow sill tube on an L-shaped pan with a tall leg at the right. Black shims and a round sealant bead sit under the pan, above hatched floor.",
-"use": "Exterior is at the left. Look for end dams at both ends of the pan, which are the piece most often forgotten. Fasteners through the pan need sealant. Shims must not block drainage, and the front sealant line needs gaps where weeps are shown.",
+"drawn": "Hollow sill tube on two short supports in an L-shaped pan with a tall leg at the right. Black shims and a round sealant bead sit under the pan, above hatched floor.",
+"use": "Exterior is at the left. Look for end dams at both ends of the pan, which are the piece most often forgotten. Fasteners through the pan need sealant. Shims must not block drainage. Keep the sealant between the pan and the floor continuous, and keep sealant off the front edge or weep openings where the pan drains.",
 "aka": ["sill pan", "subsill", "sill flashing", "storefront sill receptor"],
 "similar": [["weep-holes-at-glazed-sill-section", "Weep holes drain the frame itself instead of a pan beneath it."]]
 }

@@ -226,13 +226,13 @@
 "glass-guard-elevation": {
 "answer": "A glass guard uses safety glass panels to protect an open edge while keeping a clear view. The glass, its base channel and the cap must work as an engineered system.",
 "drawn": "Three clear panels with short diagonal glare lines, under a heavy black cap and on a hatched base strip.",
-"use": "Call out glass type and thickness, panel width, base shoe or clamps and top rail. Laminated glass is often chosen so a broken lite stays in place. Order panels after field measurement, because tempered glass cannot be trimmed.",
+"use": "Call out glass type and thickness, panel width, base shoe or clamps and top rail. Many codes require laminated glass in guards, with single tempered glass allowed only where nobody can walk below or the area is protected from falling glass. Order panels after field measurement, because tempered glass cannot be trimmed.",
 "aka": ["Glass railing", "Glass balustrade"],
 "similar": [["cable-rail-elevation", "Cable rail has many thin horizontal lines instead of panels."], ["general-contractor-punch/glazing-trade-tag", "The glazing tag is a four-pane window naming the trade."]]
 },
 "stair-handrail-elevation": {
-"answer": "A stair handrail gives people something to hold while going up or down. The level parts at the top and bottom are extensions that help a person steady themselves before the first and last step.",
-"drawn": "A sloping rail above a short run of steps, held by two posts, with a short level section and turned-down end at both the top and bottom.",
+"answer": "A stair handrail gives people something to hold while going up or down. The level part at the top and the sloped part that runs one tread depth past the bottom riser are extensions that help a person steady themselves before the first and last step.",
+"drawn": "A sloping rail above a short run of steps, held by two posts, level at the top landing and continuing at the stair slope past the bottom riser, with a turned-down end at both ends.",
 "use": "Measure height from the stair nosing line, not the floor. Show extensions and where they could stick out into a corridor. Check if a separate guard is needed on the open side, since a handrail alone does not fill that role.",
 "aka": ["Stair rail", "Banister"],
 "similar": [["wall-mounted-handrail-section", "The wall type is carried on brackets and shown cut through."], ["pipe-guardrail-elevation", "A guardrail runs level along an edge to prevent falls."]]

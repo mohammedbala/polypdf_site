@@ -183,7 +183,7 @@
 },
 "mri-scanner-plan": {
 "answer": "This plan shows an MRI scanner with its patient table. The machine uses a very strong magnet that is always on in most systems, so metal objects and some implants are dangerous near it.",
-"drawn": "A wide rounded gantry marked MRI, split into three by vertical lines, with a dashed bore and a long narrow table extending down.",
+"drawn": "A wide rounded gantry marked MRI, split into three by vertical lines, with a dashed bore running through it and a long narrow table extending down.",
 "use": "Lay out the room from the manufacturer's site drawings, including shielding, vent pipe, delivery route and controlled zones. Show the five gauss line with it, and keep steel, elevators and vehicles at the distances given.",
 "aka": ["Magnetic resonance imaging", "MR scanner"],
 "similar": [["ct-scanner-plan", "CT has a thinner gantry marked CT and uses X-rays, so it needs radiation shielding and not magnetic zoning."], ["mri-five-gauss-line", "The dashed oval shows the field boundary around the magnet."]]
@@ -226,7 +226,7 @@
 "mri-five-gauss-line": {
 "answer": "The five gauss line marks where the magnetic field around an MRI drops to 5 gauss. It has long been used as a warning boundary for people with pacemakers and other sensitive devices.",
 "drawn": "A dash-dot oval around a small divided square for the magnet, with 5 G lettered on the line at the bottom.",
-"use": "Plot it from the manufacturer's field map, in plan and in section, since it passes through walls, floors and roofs. Show access control wherever it reaches occupied space. Newer documents may use another limit, so confirm with the MR safety officer.",
+"use": "Plot it from the manufacturer's field map, in plan and in section, since it passes through walls, floors and roofs. Show access control wherever it reaches occupied space. A 2022 international standard raised the limit to 9 gauss (0.9 mT), so newer vendor drawings may show 9 G. Many sites still use 5 G. Confirm with the MR safety officer.",
 "aka": ["5 gauss line", "MRI fringe field boundary", "0.5 mT line"],
 "similar": [["mri-scanner-plan", "The scanner plan shows the machine and table, not the field."], ["cubicle-curtain-track", "The curtain track is an open U-shaped dash-dot line around a bed."]]
 },

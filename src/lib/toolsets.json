@@ -1,12 +1,12 @@
 {
- "version": "1.2.1",
+ "version": "1.2.2",
  "releaseDate": "2026-12-24",
  "minimumAppVersion": "1.5.7",
  "packCount": 56,
  "symbolCount": 3394,
  "complete": {
   "file": "/toolsets/polypdf-complete-toolset-library.zip",
-  "bytes": 4836385
+  "bytes": 4846321
  },
  "packs": [
   {
@@ -27,7 +27,7 @@
      "title": "Plumbing & Piping",
      "count": 67,
      "preview": {
-      "file": "/toolsets/previews/plumbing-piping.png?v=5511cc79",
+      "file": "/toolsets/previews/plumbing-piping.png?v=f1b91384",
       "width": 1800,
       "height": 4520
      }
@@ -35,11 +35,11 @@
    ],
    "toolset": {
     "file": "/toolsets/plumbing-piping.polypdftools",
-    "bytes": 16290
+    "bytes": 16305
    },
    "zip": {
     "file": "/toolsets/plumbing-piping.zip",
-    "bytes": 167487
+    "bytes": 167522
    }
   },
   {
@@ -136,7 +136,7 @@
      "title": "Evergreens, Conifers & Palms",
      "count": 32,
      "preview": {
-      "file": "/toolsets/previews/landscape-irrigation-evergreens-conifers-and-palms.png?v=5bda5bdb",
+      "file": "/toolsets/previews/landscape-irrigation-evergreens-conifers-and-palms.png?v=ff408324",
       "width": 1800,
       "height": 2312
      }
@@ -146,7 +146,7 @@
      "title": "Shrubs & Hedges",
      "count": 36,
      "preview": {
-      "file": "/toolsets/previews/landscape-irrigation-shrubs-and-hedges.png?v=eed974c4",
+      "file": "/toolsets/previews/landscape-irrigation-shrubs-and-hedges.png?v=9d8c6ab8",
       "width": 1800,
       "height": 2312
      }
@@ -176,7 +176,7 @@
      "title": "Planting Details & Tree Care",
      "count": 37,
      "preview": {
-      "file": "/toolsets/previews/landscape-irrigation-planting-details-and-tree-care.png?v=6c5155c6",
+      "file": "/toolsets/previews/landscape-irrigation-planting-details-and-tree-care.png?v=774d1b43",
       "width": 1800,
       "height": 2680
      }
@@ -206,7 +206,7 @@
      "title": "Paving & Hardscape",
      "count": 36,
      "preview": {
-      "file": "/toolsets/previews/landscape-irrigation-paving-and-hardscape.png?v=f0855b3e",
+      "file": "/toolsets/previews/landscape-irrigation-paving-and-hardscape.png?v=8a7e66b4",
       "width": 1800,
       "height": 2312
      }
@@ -216,7 +216,7 @@
      "title": "Walls, Steps, Edging & Boulders",
      "count": 42,
      "preview": {
-      "file": "/toolsets/previews/landscape-irrigation-walls-steps-edging-and-boulders.png?v=dcdd20dc",
+      "file": "/toolsets/previews/landscape-irrigation-walls-steps-edging-and-boulders.png?v=18b64179",
       "width": 1800,
       "height": 2680
      }
@@ -226,7 +226,7 @@
      "title": "Sprinkler Heads",
      "count": 37,
      "preview": {
-      "file": "/toolsets/previews/landscape-irrigation-sprinkler-heads.png?v=e365d01a",
+      "file": "/toolsets/previews/landscape-irrigation-sprinkler-heads.png?v=bf0e543e",
       "width": 1800,
       "height": 2680
      }
@@ -256,7 +256,7 @@
      "title": "Pools, Ponds & Water Features",
      "count": 41,
      "preview": {
-      "file": "/toolsets/previews/landscape-irrigation-pools-ponds-and-water-features.png?v=19a7c3a9",
+      "file": "/toolsets/previews/landscape-irrigation-pools-ponds-and-water-features.png?v=e64cc379",
       "width": 1800,
       "height": 2680
      }
@@ -276,7 +276,7 @@
      "title": "Site Furnishings & Play",
      "count": 55,
      "preview": {
-      "file": "/toolsets/previews/landscape-irrigation-site-furnishings-and-play.png?v=a95e6353",
+      "file": "/toolsets/previews/landscape-irrigation-site-furnishings-and-play.png?v=6dfa4469",
       "width": 1800,
       "height": 3784
      }
@@ -296,7 +296,7 @@
      "title": "Drainage & Green Infrastructure",
      "count": 48,
      "preview": {
-      "file": "/toolsets/previews/landscape-irrigation-drainage-and-green-infrastructure.png?v=2a599794",
+      "file": "/toolsets/previews/landscape-irrigation-drainage-and-green-infrastructure.png?v=90159b9d",
       "width": 1800,
       "height": 3048
      }
@@ -314,11 +314,11 @@
    ],
    "toolset": {
     "file": "/toolsets/landscape-irrigation.polypdftools",
-    "bytes": 884233
+    "bytes": 885099
    },
    "zip": {
     "file": "/toolsets/landscape-irrigation.zip",
-    "bytes": 2829082
+    "bytes": 2830474
    }
   },
   {
@@ -339,7 +339,7 @@
      "title": "Carpentry & Framing",
      "count": 48,
      "preview": {
-      "file": "/toolsets/previews/carpentry-framing.png?v=ec3497eb",
+      "file": "/toolsets/previews/carpentry-framing.png?v=27b09c41",
       "width": 1800,
       "height": 3048
      }
@@ -347,11 +347,11 @@
    ],
    "toolset": {
     "file": "/toolsets/carpentry-framing.polypdftools",
-    "bytes": 17603
+    "bytes": 17687
    },
    "zip": {
     "file": "/toolsets/carpentry-framing.zip",
-    "bytes": 148642
+    "bytes": 148448
    }
   },
   {
@@ -372,7 +372,7 @@
      "title": "Site Prep, Excavation & Earthwork",
      "count": 54,
      "preview": {
-      "file": "/toolsets/previews/site-prep-excavation.png?v=1d62d1b9",
+      "file": "/toolsets/previews/site-prep-excavation.png?v=1b2bc33d",
       "width": 1800,
       "height": 3416
      }
@@ -380,11 +380,11 @@
    ],
    "toolset": {
     "file": "/toolsets/site-prep-excavation.polypdftools",
-    "bytes": 31208
+    "bytes": 31417
    },
    "zip": {
     "file": "/toolsets/site-prep-excavation.zip",
-    "bytes": 207734
+    "bytes": 208492
    }
   },
   {
@@ -395,7 +395,7 @@
    "count": 58,
    "toolsetCount": 1,
    "thumbnail": {
-    "file": "/toolsets/previews/site-logistics-thumb.webp?v=46c8e4e2",
+    "file": "/toolsets/previews/site-logistics-thumb.webp?v=473d99b7",
     "width": 720,
     "height": 440
    },
@@ -405,7 +405,7 @@
      "title": "Site Logistics, Cranes & Scaffolding",
      "count": 58,
      "preview": {
-      "file": "/toolsets/previews/site-logistics.png?v=dfc203b1",
+      "file": "/toolsets/previews/site-logistics.png?v=dfe3b8e0",
       "width": 1800,
       "height": 3784
      }
@@ -413,11 +413,11 @@
    ],
    "toolset": {
     "file": "/toolsets/site-logistics.polypdftools",
-    "bytes": 26365
+    "bytes": 26705
    },
    "zip": {
     "file": "/toolsets/site-logistics.zip",
-    "bytes": 196415
+    "bytes": 197111
    }
   },
   {
@@ -438,7 +438,7 @@
      "title": "Traffic & Highway Construction",
      "count": 46,
      "preview": {
-      "file": "/toolsets/previews/traffic-highway.png?v=ee6d97cc",
+      "file": "/toolsets/previews/traffic-highway.png?v=fbed4423",
       "width": 1800,
       "height": 3048
      }
@@ -446,11 +446,11 @@
    ],
    "toolset": {
     "file": "/toolsets/traffic-highway.polypdftools",
-    "bytes": 19038
+    "bytes": 19039
    },
    "zip": {
     "file": "/toolsets/traffic-highway.zip",
-    "bytes": 156760
+    "bytes": 156779
    }
   },
   {
@@ -570,7 +570,7 @@
      "title": "Mechanical Design & GD&T",
      "count": 67,
      "preview": {
-      "file": "/toolsets/previews/mechanical-gdt.png?v=60dad490",
+      "file": "/toolsets/previews/mechanical-gdt.png?v=39c8c1ce",
       "width": 1800,
       "height": 4520
      }
@@ -578,11 +578,11 @@
    ],
    "toolset": {
     "file": "/toolsets/mechanical-gdt.polypdftools",
-    "bytes": 13428
+    "bytes": 13430
    },
    "zip": {
     "file": "/toolsets/mechanical-gdt.zip",
-    "bytes": 180819
+    "bytes": 180832
    }
   },
   {
@@ -603,7 +603,7 @@
      "title": "Electrical One-Line & Schematic",
      "count": 54,
      "preview": {
-      "file": "/toolsets/previews/electrical-one-line.png?v=6815d3ab",
+      "file": "/toolsets/previews/electrical-one-line.png?v=9be142bd",
       "width": 1800,
       "height": 3416
      }
@@ -611,11 +611,11 @@
    ],
    "toolset": {
     "file": "/toolsets/electrical-one-line.polypdftools",
-    "bytes": 11723
+    "bytes": 11705
    },
    "zip": {
     "file": "/toolsets/electrical-one-line.zip",
-    "bytes": 150426
+    "bytes": 150418
    }
   },
   {
@@ -636,7 +636,7 @@
      "title": "Concrete & Rebar",
      "count": 47,
      "preview": {
-      "file": "/toolsets/previews/concrete-rebar.png?v=24ef21cf",
+      "file": "/toolsets/previews/concrete-rebar.png?v=845005f9",
       "width": 1800,
       "height": 3048
      }
@@ -644,11 +644,11 @@
    ],
    "toolset": {
     "file": "/toolsets/concrete-rebar.polypdftools",
-    "bytes": 24122
+    "bytes": 24121
    },
    "zip": {
     "file": "/toolsets/concrete-rebar.zip",
-    "bytes": 153827
+    "bytes": 153855
    }
   },
   {
@@ -669,7 +669,7 @@
      "title": "Drywall, Ceilings & Insulation",
      "count": 46,
      "preview": {
-      "file": "/toolsets/previews/drywall-insulation.png?v=e9cae06a",
+      "file": "/toolsets/previews/drywall-insulation.png?v=a772441a",
       "width": 1800,
       "height": 3048
      }
@@ -677,11 +677,11 @@
    ],
    "toolset": {
     "file": "/toolsets/drywall-insulation.polypdftools",
-    "bytes": 29227
+    "bytes": 29224
    },
    "zip": {
     "file": "/toolsets/drywall-insulation.zip",
-    "bytes": 155344
+    "bytes": 155306
    }
   },
   {
@@ -702,7 +702,7 @@
      "title": "Roofing & Waterproofing",
      "count": 51,
      "preview": {
-      "file": "/toolsets/previews/roofing-waterproofing.png?v=d2de7c04",
+      "file": "/toolsets/previews/roofing-waterproofing.png?v=3a991adc",
       "width": 1800,
       "height": 3416
      }
@@ -710,11 +710,11 @@
    ],
    "toolset": {
     "file": "/toolsets/roofing-waterproofing.polypdftools",
-    "bytes": 30634
+    "bytes": 30766
    },
    "zip": {
     "file": "/toolsets/roofing-waterproofing.zip",
-    "bytes": 204125
+    "bytes": 205234
    }
   },
   {
@@ -780,7 +780,7 @@
    },
    "zip": {
     "file": "/toolsets/fire-sprinkler.zip",
-    "bytes": 151676
+    "bytes": 151677
    }
   },
   {
@@ -846,7 +846,7 @@
    },
    "zip": {
     "file": "/toolsets/low-voltage-security-av.zip",
-    "bytes": 137306
+    "bytes": 137307
    }
   },
   {
@@ -867,7 +867,7 @@
      "title": "Demolition & Abatement",
      "count": 50,
      "preview": {
-      "file": "/toolsets/previews/demolition-abatement.png?v=03a3b080",
+      "file": "/toolsets/previews/demolition-abatement.png?v=a6e36ec3",
       "width": 1800,
       "height": 3416
      }
@@ -875,11 +875,11 @@
    ],
    "toolset": {
     "file": "/toolsets/demolition-abatement.polypdftools",
-    "bytes": 21319
+    "bytes": 21353
    },
    "zip": {
     "file": "/toolsets/demolition-abatement.zip",
-    "bytes": 192422
+    "bytes": 192519
    }
   },
   {
@@ -900,7 +900,7 @@
      "title": "Underground Utilities",
      "count": 48,
      "preview": {
-      "file": "/toolsets/previews/underground-utilities.png?v=c25215ce",
+      "file": "/toolsets/previews/underground-utilities.png?v=59cecde1",
       "width": 1800,
       "height": 3048
      }
@@ -908,11 +908,11 @@
    ],
    "toolset": {
     "file": "/toolsets/underground-utilities.polypdftools",
-    "bytes": 13958
+    "bytes": 13940
    },
    "zip": {
     "file": "/toolsets/underground-utilities.zip",
-    "bytes": 128781
+    "bytes": 128814
    }
   },
   {
@@ -923,7 +923,7 @@
    "count": 43,
    "toolsetCount": 1,
    "thumbnail": {
-    "file": "/toolsets/previews/paving-striping-parking-thumb.webp?v=ab42fb42",
+    "file": "/toolsets/previews/paving-striping-parking-thumb.webp?v=01255b73",
     "width": 720,
     "height": 440
    },
@@ -933,7 +933,7 @@
      "title": "Paving, Striping & Parking",
      "count": 43,
      "preview": {
-      "file": "/toolsets/previews/paving-striping-parking.png?v=16db3458",
+      "file": "/toolsets/previews/paving-striping-parking.png?v=277d539a",
       "width": 1800,
       "height": 3048
      }
@@ -941,11 +941,11 @@
    ],
    "toolset": {
     "file": "/toolsets/paving-striping-parking.polypdftools",
-    "bytes": 41530
+    "bytes": 41531
    },
    "zip": {
     "file": "/toolsets/paving-striping-parking.zip",
-    "bytes": 188178
+    "bytes": 188187
    }
   },
   {
@@ -1032,7 +1032,7 @@
      "title": "Elevators, Escalators & Conveying",
      "count": 43,
      "preview": {
-      "file": "/toolsets/previews/elevators-conveying.png?v=312f1ead",
+      "file": "/toolsets/previews/elevators-conveying.png?v=b62ecf4d",
       "width": 1800,
       "height": 3048
      }
@@ -1040,11 +1040,11 @@
    ],
    "toolset": {
     "file": "/toolsets/elevators-conveying.polypdftools",
-    "bytes": 16185
+    "bytes": 16201
    },
    "zip": {
     "file": "/toolsets/elevators-conveying.zip",
-    "bytes": 142682
+    "bytes": 143173
    }
   },
   {
@@ -1065,7 +1065,7 @@
      "title": "Millwork, Cabinets & Finish Carpentry",
      "count": 36,
      "preview": {
-      "file": "/toolsets/previews/millwork-finish-carpentry.png?v=1960cd93",
+      "file": "/toolsets/previews/millwork-finish-carpentry.png?v=84cc7585",
       "width": 1800,
       "height": 2312
      }
@@ -1073,11 +1073,11 @@
    ],
    "toolset": {
     "file": "/toolsets/millwork-finish-carpentry.polypdftools",
-    "bytes": 20391
+    "bytes": 20319
    },
    "zip": {
     "file": "/toolsets/millwork-finish-carpentry.zip",
-    "bytes": 123560
+    "bytes": 123710
    }
   },
   {
@@ -1098,7 +1098,7 @@
      "title": "Doors, Frames & Hardware",
      "count": 53,
      "preview": {
-      "file": "/toolsets/previews/doors-frames-hardware.png?v=8b8522e7",
+      "file": "/toolsets/previews/doors-frames-hardware.png?v=ce6be09a",
       "width": 1800,
       "height": 3416
      }
@@ -1106,11 +1106,11 @@
    ],
    "toolset": {
     "file": "/toolsets/doors-frames-hardware.polypdftools",
-    "bytes": 14559
+    "bytes": 14567
    },
    "zip": {
     "file": "/toolsets/doors-frames-hardware.zip",
-    "bytes": 139157
+    "bytes": 139148
    }
   },
   {
@@ -1131,7 +1131,7 @@
      "title": "Masonry, Brick & Stone",
      "count": 43,
      "preview": {
-      "file": "/toolsets/previews/masonry.png?v=7fb9e6f3",
+      "file": "/toolsets/previews/masonry.png?v=080ef9ad",
       "width": 1800,
       "height": 3048
      }
@@ -1139,11 +1139,11 @@
    ],
    "toolset": {
     "file": "/toolsets/masonry.polypdftools",
-    "bytes": 46794
+    "bytes": 46893
    },
    "zip": {
     "file": "/toolsets/masonry.zip",
-    "bytes": 188831
+    "bytes": 188849
    }
   },
   {
@@ -1220,7 +1220,7 @@
    "count": 47,
    "toolsetCount": 1,
    "thumbnail": {
-    "file": "/toolsets/previews/steel-erection-welding-thumb.webp?v=5d6ffa8a",
+    "file": "/toolsets/previews/steel-erection-welding-thumb.webp?v=80dff972",
     "width": 720,
     "height": 440
    },
@@ -1230,7 +1230,7 @@
      "title": "Steel Erection & Welding",
      "count": 47,
      "preview": {
-      "file": "/toolsets/previews/steel-erection-welding.png?v=3c083d1c",
+      "file": "/toolsets/previews/steel-erection-welding.png?v=5a5786bf",
       "width": 1800,
       "height": 3048
      }
@@ -1238,11 +1238,11 @@
    ],
    "toolset": {
     "file": "/toolsets/steel-erection-welding.polypdftools",
-    "bytes": 15187
+    "bytes": 15269
    },
    "zip": {
     "file": "/toolsets/steel-erection-welding.zip",
-    "bytes": 140071
+    "bytes": 141517
    }
   },
   {
@@ -1253,7 +1253,7 @@
    "count": 47,
    "toolsetCount": 1,
    "thumbnail": {
-    "file": "/toolsets/previews/network-telecom-thumb.webp?v=a65cd19b",
+    "file": "/toolsets/previews/network-telecom-thumb.webp?v=5b596f20",
     "width": 720,
     "height": 440
    },
@@ -1263,7 +1263,7 @@
      "title": "Network, Data Center & Telecom",
      "count": 47,
      "preview": {
-      "file": "/toolsets/previews/network-telecom.png?v=0d654b94",
+      "file": "/toolsets/previews/network-telecom.png?v=5b0bf995",
       "width": 1800,
       "height": 3048
      }
@@ -1271,11 +1271,11 @@
    ],
    "toolset": {
     "file": "/toolsets/network-telecom.polypdftools",
-    "bytes": 13364
+    "bytes": 13377
    },
    "zip": {
     "file": "/toolsets/network-telecom.zip",
-    "bytes": 130785
+    "bytes": 130791
    }
   },
   {
@@ -1329,7 +1329,7 @@
      "title": "Glazing, Windows & Curtain Wall",
      "count": 37,
      "preview": {
-      "file": "/toolsets/previews/glazing-curtain-wall.png?v=9fabbb1c",
+      "file": "/toolsets/previews/glazing-curtain-wall.png?v=e73242b7",
       "width": 1800,
       "height": 2680
      }
@@ -1337,11 +1337,11 @@
    ],
    "toolset": {
     "file": "/toolsets/glazing-curtain-wall.polypdftools",
-    "bytes": 14212
+    "bytes": 14251
    },
    "zip": {
     "file": "/toolsets/glazing-curtain-wall.zip",
-    "bytes": 119474
+    "bytes": 119560
    }
   },
   {
@@ -1418,7 +1418,7 @@
    "count": 36,
    "toolsetCount": 1,
    "thumbnail": {
-    "file": "/toolsets/previews/solar-storage-thumb.webp?v=a3e64f9e",
+    "file": "/toolsets/previews/solar-storage-thumb.webp?v=5dc16375",
     "width": 720,
     "height": 440
    },
@@ -1428,7 +1428,7 @@
      "title": "Solar, EV Charging & Energy Storage",
      "count": 36,
      "preview": {
-      "file": "/toolsets/previews/solar-storage.png?v=bbc9134a",
+      "file": "/toolsets/previews/solar-storage.png?v=05ed360c",
       "width": 1800,
       "height": 2312
      }
@@ -1436,11 +1436,11 @@
    ],
    "toolset": {
     "file": "/toolsets/solar-storage.polypdftools",
-    "bytes": 11215
+    "bytes": 11286
    },
    "zip": {
     "file": "/toolsets/solar-storage.zip",
-    "bytes": 108384
+    "bytes": 108562
    }
   },
   {
@@ -1461,7 +1461,7 @@
      "title": "Fencing, Gates & Railings",
      "count": 36,
      "preview": {
-      "file": "/toolsets/previews/fencing-gates.png?v=96742bac",
+      "file": "/toolsets/previews/fencing-gates.png?v=1c91ff4c",
       "width": 1800,
       "height": 2312
      }
@@ -1469,11 +1469,11 @@
    ],
    "toolset": {
     "file": "/toolsets/fencing-gates.polypdftools",
-    "bytes": 23739
+    "bytes": 23730
    },
    "zip": {
     "file": "/toolsets/fencing-gates.zip",
-    "bytes": 127071
+    "bytes": 127153
    }
   },
   {
@@ -1494,7 +1494,7 @@
      "title": "Railway & Transit",
      "count": 34,
      "preview": {
-      "file": "/toolsets/previews/railway.png?v=66d3ad02",
+      "file": "/toolsets/previews/railway.png?v=ab8abded",
       "width": 1800,
       "height": 2312
      }
@@ -1502,11 +1502,11 @@
    ],
    "toolset": {
     "file": "/toolsets/railway.polypdftools",
-    "bytes": 17332
+    "bytes": 17326
    },
    "zip": {
     "file": "/toolsets/railway.zip",
-    "bytes": 105722
+    "bytes": 105738
    }
   },
   {
@@ -1527,7 +1527,7 @@
      "title": "Hydraulics & Pneumatics",
      "count": 61,
      "preview": {
-      "file": "/toolsets/previews/hydraulics-pneumatics.png?v=d50cfc2e",
+      "file": "/toolsets/previews/hydraulics-pneumatics.png?v=19bd0a91",
       "width": 1800,
       "height": 4152
      }
@@ -1535,11 +1535,11 @@
    ],
    "toolset": {
     "file": "/toolsets/hydraulics-pneumatics.polypdftools",
-    "bytes": 17073
+    "bytes": 17062
    },
    "zip": {
     "file": "/toolsets/hydraulics-pneumatics.zip",
-    "bytes": 171875
+    "bytes": 171884
    }
   },
   {
@@ -1560,7 +1560,7 @@
      "title": "Building Automation & HVAC Controls",
      "count": 35,
      "preview": {
-      "file": "/toolsets/previews/building-automation.png?v=df8b8172",
+      "file": "/toolsets/previews/building-automation.png?v=02628569",
       "width": 1800,
       "height": 2312
      }
@@ -1568,11 +1568,11 @@
    ],
    "toolset": {
     "file": "/toolsets/building-automation.polypdftools",
-    "bytes": 9576
+    "bytes": 9642
    },
    "zip": {
     "file": "/toolsets/building-automation.zip",
-    "bytes": 112316
+    "bytes": 112446
    }
   },
   {
@@ -1593,7 +1593,7 @@
      "title": "Commercial Kitchen & Foodservice",
      "count": 34,
      "preview": {
-      "file": "/toolsets/previews/foodservice-equipment.png?v=d81bac9e",
+      "file": "/toolsets/previews/foodservice-equipment.png?v=10c1ba88",
       "width": 1800,
       "height": 2312
      }
@@ -1601,11 +1601,11 @@
    ],
    "toolset": {
     "file": "/toolsets/foodservice-equipment.polypdftools",
-    "bytes": 13514
+    "bytes": 13522
    },
    "zip": {
     "file": "/toolsets/foodservice-equipment.zip",
-    "bytes": 119984
+    "bytes": 120011
    }
   },
   {
@@ -1616,7 +1616,7 @@
    "count": 32,
    "toolsetCount": 1,
    "thumbnail": {
-    "file": "/toolsets/previews/siding-exterior-thumb.webp?v=3dd98ee8",
+    "file": "/toolsets/previews/siding-exterior-thumb.webp?v=5decee17",
     "width": 720,
     "height": 440
    },
@@ -1626,7 +1626,7 @@
      "title": "Siding, Cladding & Exterior Finishes",
      "count": 32,
      "preview": {
-      "file": "/toolsets/previews/siding-exterior.png?v=c1e3c4fd",
+      "file": "/toolsets/previews/siding-exterior.png?v=3c6ff222",
       "width": 1800,
       "height": 2312
      }
@@ -1634,11 +1634,11 @@
    ],
    "toolset": {
     "file": "/toolsets/siding-exterior.polypdftools",
-    "bytes": 20551
+    "bytes": 20701
    },
    "zip": {
     "file": "/toolsets/siding-exterior.zip",
-    "bytes": 126466
+    "bytes": 126651
    }
   },
   {
@@ -1649,7 +1649,7 @@
    "count": 53,
    "toolsetCount": 1,
    "thumbnail": {
-    "file": "/toolsets/previews/environmental-erosion-thumb.webp?v=265d3858",
+    "file": "/toolsets/previews/environmental-erosion-thumb.webp?v=8b5bbdb8",
     "width": 720,
     "height": 440
    },
@@ -1659,7 +1659,7 @@
      "title": "Environmental & Erosion Control",
      "count": 53,
      "preview": {
-      "file": "/toolsets/previews/environmental-erosion.png?v=fdc515f8",
+      "file": "/toolsets/previews/environmental-erosion.png?v=3a62d351",
       "width": 1800,
       "height": 3416
      }
@@ -1667,11 +1667,11 @@
    ],
    "toolset": {
     "file": "/toolsets/environmental-erosion.polypdftools",
-    "bytes": 31090
+    "bytes": 31927
    },
    "zip": {
     "file": "/toolsets/environmental-erosion.zip",
-    "bytes": 204418
+    "bytes": 206252
    }
   },
   {
@@ -1682,7 +1682,7 @@
    "count": 47,
    "toolsetCount": 1,
    "thumbnail": {
-    "file": "/toolsets/previews/water-wastewater-thumb.webp?v=aaed974e",
+    "file": "/toolsets/previews/water-wastewater-thumb.webp?v=c1163891",
     "width": 720,
     "height": 440
    },
@@ -1692,7 +1692,7 @@
      "title": "Water & Wastewater Treatment",
      "count": 47,
      "preview": {
-      "file": "/toolsets/previews/water-wastewater.png?v=66cb91fa",
+      "file": "/toolsets/previews/water-wastewater.png?v=2fe66417",
       "width": 1800,
       "height": 3048
      }
@@ -1700,11 +1700,11 @@
    ],
    "toolset": {
     "file": "/toolsets/water-wastewater.polypdftools",
-    "bytes": 24282
+    "bytes": 24295
    },
    "zip": {
     "file": "/toolsets/water-wastewater.zip",
-    "bytes": 159776
+    "bytes": 159899
    }
   },
   {
@@ -1715,7 +1715,7 @@
    "count": 54,
    "toolsetCount": 1,
    "thumbnail": {
-    "file": "/toolsets/previews/safety-engineering-thumb.webp?v=f8ad0fb1",
+    "file": "/toolsets/previews/safety-engineering-thumb.webp?v=ae21374c",
     "width": 720,
     "height": 440
    },
@@ -1725,7 +1725,7 @@
      "title": "Safety Engineering & Hazard Marks",
      "count": 54,
      "preview": {
-      "file": "/toolsets/previews/safety-engineering.png?v=c967b921",
+      "file": "/toolsets/previews/safety-engineering.png?v=397f8ef6",
       "width": 1800,
       "height": 3416
      }
@@ -1733,11 +1733,11 @@
    ],
    "toolset": {
     "file": "/toolsets/safety-engineering.polypdftools",
-    "bytes": 24947
+    "bytes": 24924
    },
    "zip": {
     "file": "/toolsets/safety-engineering.zip",
-    "bytes": 208748
+    "bytes": 208638
    }
   },
   {
@@ -1748,7 +1748,7 @@
    "count": 37,
    "toolsetCount": 1,
    "thumbnail": {
-    "file": "/toolsets/previews/materials-ndt-thumb.webp?v=3b1e7546",
+    "file": "/toolsets/previews/materials-ndt-thumb.webp?v=421540b0",
     "width": 720,
     "height": 440
    },
@@ -1758,7 +1758,7 @@
      "title": "Materials & Nondestructive Testing",
      "count": 37,
      "preview": {
-      "file": "/toolsets/previews/materials-ndt.png?v=0632ef0b",
+      "file": "/toolsets/previews/materials-ndt.png?v=17807491",
       "width": 1800,
       "height": 2680
      }
@@ -1766,11 +1766,11 @@
    ],
    "toolset": {
     "file": "/toolsets/materials-ndt.polypdftools",
-    "bytes": 14227
+    "bytes": 14441
    },
    "zip": {
     "file": "/toolsets/materials-ndt.zip",
-    "bytes": 119519
+    "bytes": 120632
    }
   },
   {
@@ -1791,7 +1791,7 @@
      "title": "Healthcare & Biomedical Facilities",
      "count": 40,
      "preview": {
-      "file": "/toolsets/previews/healthcare-biomedical.png?v=0fedc72f",
+      "file": "/toolsets/previews/healthcare-biomedical.png?v=8f714953",
       "width": 1800,
       "height": 2680
      }
@@ -1799,11 +1799,11 @@
    ],
    "toolset": {
     "file": "/toolsets/healthcare-biomedical.polypdftools",
-    "bytes": 20075
+    "bytes": 20082
    },
    "zip": {
     "file": "/toolsets/healthcare-biomedical.zip",
-    "bytes": 145298
+    "bytes": 145295
    }
   },
   {
@@ -1814,7 +1814,7 @@
    "count": 51,
    "toolsetCount": 1,
    "thumbnail": {
-    "file": "/toolsets/previews/chemical-process-thumb.webp?v=13c6a599",
+    "file": "/toolsets/previews/chemical-process-thumb.webp?v=789fe138",
     "width": 720,
     "height": 440
    },
@@ -1824,7 +1824,7 @@
      "title": "Chemical Process Equipment",
      "count": 51,
      "preview": {
-      "file": "/toolsets/previews/chemical-process.png?v=944691bf",
+      "file": "/toolsets/previews/chemical-process.png?v=ccb32c9b",
       "width": 1800,
       "height": 3416
      }
@@ -1832,11 +1832,11 @@
    ],
    "toolset": {
     "file": "/toolsets/chemical-process.polypdftools",
-    "bytes": 21318
+    "bytes": 21342
    },
    "zip": {
     "file": "/toolsets/chemical-process.zip",
-    "bytes": 157236
+    "bytes": 157107
    }
   },
   {
@@ -1847,7 +1847,7 @@
    "count": 47,
    "toolsetCount": 1,
    "thumbnail": {
-    "file": "/toolsets/previews/oil-gas-thumb.webp?v=f8e4e78c",
+    "file": "/toolsets/previews/oil-gas-thumb.webp?v=56e9c9b6",
     "width": 720,
     "height": 440
    },
@@ -1857,7 +1857,7 @@
      "title": "Petroleum, Oil & Gas",
      "count": 47,
      "preview": {
-      "file": "/toolsets/previews/oil-gas.png?v=c4ad2308",
+      "file": "/toolsets/previews/oil-gas.png?v=c57b1938",
       "width": 1800,
       "height": 3048
      }
@@ -1865,11 +1865,11 @@
    ],
    "toolset": {
     "file": "/toolsets/oil-gas.polypdftools",
-    "bytes": 19939
+    "bytes": 20131
    },
    "zip": {
     "file": "/toolsets/oil-gas.zip",
-    "bytes": 142712
+    "bytes": 143414
    }
   },
   {
@@ -1890,7 +1890,7 @@
      "title": "Nuclear & Radiation Protection",
      "count": 52,
      "preview": {
-      "file": "/toolsets/previews/nuclear-radiation.png?v=2083516f",
+      "file": "/toolsets/previews/nuclear-radiation.png?v=98b9bd2d",
       "width": 1800,
       "height": 3416
      }
@@ -1898,11 +1898,11 @@
    ],
    "toolset": {
     "file": "/toolsets/nuclear-radiation.polypdftools",
-    "bytes": 28387
+    "bytes": 29046
    },
    "zip": {
     "file": "/toolsets/nuclear-radiation.zip",
-    "bytes": 201532
+    "bytes": 203741
    }
   },
   {
@@ -1979,7 +1979,7 @@
    "count": 49,
    "toolsetCount": 1,
    "thumbnail": {
-    "file": "/toolsets/previews/mining-geology-thumb.webp?v=ffac3503",
+    "file": "/toolsets/previews/mining-geology-thumb.webp?v=3739f2c1",
     "width": 720,
     "height": 440
    },
@@ -1989,7 +1989,7 @@
      "title": "Mining & Geology",
      "count": 49,
      "preview": {
-      "file": "/toolsets/previews/mining-geology.png?v=779523ca",
+      "file": "/toolsets/previews/mining-geology.png?v=ef6059b2",
       "width": 1800,
       "height": 3416
      }
@@ -1997,11 +1997,11 @@
    ],
    "toolset": {
     "file": "/toolsets/mining-geology.polypdftools",
-    "bytes": 18449
+    "bytes": 20107
    },
    "zip": {
     "file": "/toolsets/mining-geology.zip",
-    "bytes": 144069
+    "bytes": 147887
    }
   },
   {
@@ -2012,7 +2012,7 @@
    "count": 51,
    "toolsetCount": 1,
    "thumbnail": {
-    "file": "/toolsets/previews/agricultural-thumb.webp?v=d1ff1cc8",
+    "file": "/toolsets/previews/agricultural-thumb.webp?v=40deb515",
     "width": 720,
     "height": 440
    },
@@ -2022,7 +2022,7 @@
      "title": "Agricultural Engineering",
      "count": 51,
      "preview": {
-      "file": "/toolsets/previews/agricultural.png?v=347bb1bd",
+      "file": "/toolsets/previews/agricultural.png?v=9ef58722",
       "width": 1800,
       "height": 3416
      }
@@ -2030,11 +2030,11 @@
    ],
    "toolset": {
     "file": "/toolsets/agricultural.polypdftools",
-    "bytes": 32865
+    "bytes": 32986
    },
    "zip": {
     "file": "/toolsets/agricultural.zip",
-    "bytes": 200285
+    "bytes": 200455
    }
   }
  ]

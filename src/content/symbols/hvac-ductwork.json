@@ -149,7 +149,7 @@
 "duct-drop-in-direction-of-flow": {
 "answer": "A D beside the flow arrow says the duct drops to a lower elevation in the direction the air is moving. The drawing is flat, so this small letter is the only clue that headroom changes past that point.",
 "drawn": "Two parallel duct walls with a pair of thin cross lines, an arrow pointing right between them, and a D to the right.",
-"use": "Check ceiling height on the low side first. Record bottom-of-duct elevations before and after the offset. During coordination, make sure sprinkler mains and conduit that crossed above the duct still clear it, and that the drop is long enough for the angle the fitting needs.",
+"use": "Check ceiling height on the low side first. Record bottom-of-duct elevations before and after the offset. During coordination, make sure sprinkler mains, conduit and lights that run below the duct still clear it after the drop, and that the drop is long enough for the angle the fitting needs.",
 "aka": ["duct offset down", "inclined drop", "duct drop"],
 "similar": [["duct-rise-in-direction-of-flow", "The rise is lettered R and gains height along the airflow arrow."]]
 },
@@ -368,7 +368,7 @@
 "drawn": "Plain circle with a capital H centered inside, the same size and line weight as a thermostat mark.",
 "use": "Label the setpoint range and the equipment it commands. Place it where it reads mixed room air, away from doors, humidifier discharge and wet processes. On a combined sensor, some offices put both letters in one circle, so read the controls legend.",
 "aka": ["hygrostat", "humidity controller"],
-"similar": [["thermostat", "A thermostat shows a T and controls by temperature."]]
+"similar": [["thermostat", "A thermostat shows a T and controls by temperature."], ["fire-alarm-life-safety/heat-detector", "Fire alarm plans often use the same circled H for a heat detector, so check the sheet discipline and legend."]]
 },
 "hydronic-pump": {
 "answer": "A hydronic pump moves heating or chilled water through a closed piping loop. On a diagram the triangle inside the circle points the way the water is being pushed.",

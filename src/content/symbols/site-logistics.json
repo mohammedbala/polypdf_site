@@ -50,7 +50,7 @@
 },
 "material-hoist-elevation": {
 "answer": "A material hoist elevation shows a mast fixed to a building with a platform that raises materials between floors. Hoists built only for material are not for riders, so workers need a separate way up.",
-"drawn": "A heavy vertical wall line, a lattice mast tied to it by three horizontal ties, a crossed square carriage on the right, and a ground line.",
+"drawn": "A heavy vertical wall line, a lattice mast on a base plate at grade, tied to it by three horizontal ties, a crossed square carriage on the right, and a ground line.",
 "use": "Use it on exterior elevations and hoist drawings. Dimension the mast height above the top landing and show each tie level against real floor structure. Label platform capacity, and note gates at every landing where the edge is open.",
 "aka": ["Material lift", "Goods hoist"],
 "similar": [["personnel-hoist-plan", "The personnel hoist carries workers and is drawn from above as two boxes lettered CAR beside a mast."], ["mast-climbing-platform-elevation", "A mast climber is a work platform for crews, drawn with long railed decks on both sides of the mast."]]
@@ -148,7 +148,7 @@
 },
 "stabilized-construction-entrance": {
 "answer": "A stabilized construction entrance is a pad of coarse stone where site traffic meets the paved road. The rough stone knocks mud off tires so less sediment is tracked onto the street and into storm drains.",
-"drawn": "A rectangle filled with dots for stone, flaring with curved lines at the right end toward a dashed line for the road edge.",
+"drawn": "A pad filled with dots for stone, flaring with curved lines at the right end to meet a dashed line for the road edge.",
 "use": "Place it at every vehicle exit on erosion control and logistics plans. Note stone size, pad length, thickness and filter fabric from the detail. The common failure is upkeep, so plan for topping up stone once the voids fill with mud.",
 "aka": ["Stabilized construction exit", "Rock construction entrance", "Tracking pad", "SCE"],
 "similar": [["wheel-wash", "A wheel wash uses water and is drawn with droplets on a slatted pad, while this entrance is dry stone."]]
@@ -295,7 +295,7 @@
 },
 "debris-chute-elevation": {
 "answer": "A debris chute is a string of tapered tubes that carries waste from upper floors down to a container. It keeps falling material enclosed and cuts trips on the hoist.",
-"drawn": "A heavy wall line at left with ties to a stack of five tapered buckets, emptying into an open-top bin at the bottom.",
+"drawn": "A heavy wall line at left with a sloped spout into the top of five stacked tapered buckets. Two ties hold the stack, which empties into a bin standing clear of the wall.",
 "use": "Show the opening at each floor, the support points and the container below. Fence off the drop area and note dust control and a cover over the bin. Confirm the structure or scaffold can carry the chute, and close it before the bin is swapped.",
 "aka": ["Trash chute", "Rubbish chute", "Construction chute"],
 "similar": [["roll-off-dumpster-plan", "The dumpster is only the waste box seen from above, while the chute is the vertical drop that feeds it."]]
@@ -323,7 +323,7 @@
 },
 "light-tower-elevation": {
 "answer": "Lamps on a tall mast above a small trailer make this a light tower, a towable unit for lighting night work. One tower can replace many small lights on roadwork, pours and security areas.",
-"drawn": "Two divided lamp boxes on a crossbar at the top of a straight mast, on a trailer with one wheel, stabilizer legs and a tow bar.",
+"drawn": "Two divided lamp boxes resting on a crossbar at the top of a straight mast, on a trailer with one wheel, stabilizer legs and a tow bar.",
 "use": "Position towers so beams overlap and shadows do not fall on edges or excavations. Aim lamps away from drivers and neighbors. Note mast height, power source and stabilizer setup, and check overhead lines before the mast goes up.",
 "aka": ["Portable light tower", "Mobile lighting tower", "Light plant"],
 "similar": [["portable-generator-plan", "The generator symbol is a plan view box with a circled G and has no mast or lamps."]]

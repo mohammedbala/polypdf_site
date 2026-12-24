@@ -190,7 +190,7 @@
 },
 "exhaust-hood-type-i-grease": {
 "answer": "A Type I hood captures grease, smoke and heat from cooking equipment such as fryers, griddles and charbroilers. It has grease filters and normally works with a fire suppression system.",
-"drawn": "Dashed rectangle lettered TYPE I HOOD. A row of small squares for filters runs along the back, with an exhaust duct opening below them.",
+"drawn": "Dashed rectangle lettered TYPE I HOOD. An exhaust duct opening sits at the back, with a row of small squares for the filters in front of it.",
 "use": "Draw the hood past the ends of the equipment as the design requires. Coordinate exhaust airflow, makeup air, grease duct enclosure, suppression nozzles and fuel shutoff. Dashed lines mean it is overhead, so check ceiling height, lights and sprinklers.",
 "aka": ["grease hood", "Type 1 hood", "kitchen exhaust hood", "vent hood"],
 "similar": [["exhaust-hood-type-ii-condensate", "The Type II hood has no filter row and is only for heat and steam."], ["fire-sprinkler/kitchen-hood-suppression-nozzle", "The nozzle symbol marks one suppression discharge point beneath the hood."]]

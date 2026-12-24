@@ -58,14 +58,14 @@
 "pressure-vacuum-breaker-elevation": {
 "answer": "A pressure vacuum breaker stops irrigation water from being siphoned back into the drinking water line. When supply pressure drops, an air inlet under its bonnet opens and breaks the suction.",
 "drawn": "Riser from hatched ground passes a shutoff with a handle, then a body with a black dome cap. A second shutoff leads to a pipe curving down to the right.",
-"use": "Show the mounting height above the highest sprinkler or outlet it serves, because the device depends on that difference. It does not protect against back pressure, so it is a poor match with a booster pump downstream. Note freeze protection.",
+"use": "Show the mounting height above the highest sprinkler or outlet it serves, because the device depends on that difference. It does not protect against back pressure, so do not use it where a downstream pump or other source could create back pressure. Chemical or fertilizer injection generally calls for a reduced pressure assembly. Check the local code. Note freeze protection.",
 "aka": ["PVB", "PVB backflow preventer", "vacuum breaker"],
 "similar": [["anti-siphon-valve-elevation", "An anti-siphon valve combines one zone valve with its own breaker, while a PVB protects the whole system."], ["reduced-pressure-backflow-assembly-irrigation", "The RP handles back pressure too and discharges through a relief valve."]]
 },
 "anti-siphon-valve-elevation": {
 "answer": "An anti-siphon valve joins an electric zone valve and an atmospheric vacuum breaker in one body above ground. Small residential systems use one per zone so no separate backflow device is needed, where local rules accept it.",
 "drawn": "Valve body on two pipe legs above hatched ground, with a flow arrow pointing right. On top are a black trapezoid cap, a solenoid with a wire, and a ribbed bonnet.",
-"use": "Set it higher than every head on its zone and show that height on the elevation. Do not put another shutoff downstream, since the breaker is not made for constant pressure. Group them against a wall or shrubs, out of the way of mowers.",
+"use": "Set it higher than every head on its zone and show that height on the elevation. Do not put another shutoff downstream, since the breaker is not made for constant pressure. It gives no protection against back pressure from a pump. Keep it out of the way of mowers.",
 "aka": ["ASV", "anti-siphon sprinkler valve", "atmospheric vacuum breaker valve"],
 "similar": [["pressure-vacuum-breaker-elevation", "A PVB is one device ahead of all zones and has no solenoid."], ["remote-control-valve", "An ordinary remote control valve sits below grade in a box and gives no backflow protection."]]
 },

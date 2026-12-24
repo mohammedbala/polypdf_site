@@ -51,7 +51,7 @@
 "vee-groove-weld": {
 "answer": "A vee groove weld joins two edges that are both beveled so they form a V. The number inside gives the total angle of the opening, 60 degrees in this example.",
 "drawn": "Leader with a horizontal line. Two slanted lines spread downward from one point on the line, with 60 degrees written below them.",
-"use": "Shown for butt joints in plate and pipe. Look for a depth or effective size at the left. If it is missing, ask whether full or partial penetration is meant. Root opening and any grinding flush should also appear on the symbol or in the notes.",
+"use": "Shown for butt joints in plate and pipe. Look for a depth of bevel, or a weld size in parentheses, at the left. Under the AWS convention, a symbol with neither means complete joint penetration. Structural practice asks for CJP in the tail, so state it there. Show root opening and any flush grinding too.",
 "aka": ["V-groove weld", "single V butt weld", "vee butt weld"],
 "similar": [["vee-groove-weld-with-back-weld", "The back weld version adds a half circle on the other side of the line."], ["cjp-single-bevel-weld-with-backing", "Only one part is beveled there, and an open rectangle shows a backing bar."]]
 },
@@ -71,8 +71,8 @@
 },
 "arc-spot-puddle-weld": {
 "answer": "An arc spot weld, commonly called a puddle weld, fastens steel deck by melting through the sheet into the beam or joist below. The sample gives a 5/8 inch weld diameter at 12 inch spacing.",
-"drawn": "Open circle touching the underside of the reference line, with 5/8 at its left and 12 at its right.",
-"use": "Compare the callout with the deck attachment pattern in the notes, which often differs at panel ends, edges and side laps. Say whether the diameter is visible or effective. Thin sheet may need weld washers, and burn holes without fusion are a common rejection.",
+"drawn": "Open circle touching the underside of the reference line, with 5/8 at its left and 12 at its right. A forked tail at the right end is lettered SMAW.",
+"use": "Name the welding process in the tail, because the same circle marks resistance spot and projection welds. Compare the callout with the deck attachment pattern in the notes, which often differs at panel ends, edges and side laps. Say whether the diameter is visible or effective. Thin sheet may need weld washers, and burn holes are a common rejection.",
 "aka": ["puddle weld", "arc spot weld", "deck weld"],
 "similar": [["stud-weld-callout", "The stud symbol has an X inside the circle and attaches a shear stud."], ["plug-weld-callout", "A plug weld fills a hole made beforehand and is drawn as a rectangle."]]
 },

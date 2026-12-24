@@ -158,7 +158,7 @@
  "card-reader": {
   "answer": "A square lettered CR is a card reader, the device where a person presents a badge to unlock a door. The reader sends the badge data to a panel, which decides whether to release the lock.",
   "drawn": "An outlined square with the letters CR in the middle.",
-  "use": "Place it on the secure approach side, on the latch side of the door. Give the door number, mounting height and credential type. Coordinate the back box with the door frame and glass, and pair every reader with a lock, a door contact and a way to exit.",
+  "use": "Place it on the unsecured side, where people approach to enter, on the latch side of the door. Give the door number, mounting height and credential type. Coordinate the back box with the door frame and glass, and pair every reader with a lock, a door contact and a way to exit.",
   "aka": [
    "CR",
    "Badge reader",
@@ -314,7 +314,7 @@
  "request-to-exit-button": {
   "answer": "The request-to-exit button releases a locked door when a person presses it from inside. It is commonly paired with a magnetic lock, which has no handle to turn.",
   "drawn": "An upright rectangle with a ringed solid button in the upper half and the word EXIT below.",
-  "use": "Locate it beside the door at a reachable height and in plain view. Note wall box, wiring to the lock circuit and sign wording. Confirm that pressing it interrupts lock power directly where the approving authority expects that.",
+  "use": "Locate it beside the door at a reachable height and in plain view. Note wiring and sign wording. On a magnetically locked exit door released by a sensor, building codes generally require the button to cut lock power directly, independent of the access control electronics, for at least 30 seconds. Confirm details with the approving authority.",
   "aka": [
    "REX button",
    "Push to exit button",

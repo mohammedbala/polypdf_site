@@ -92,8 +92,8 @@
 },
 "geologic-section-line": {
 "answer": "A geologic section line shows where a vertical slice has been drawn through the map. The letters A and A' match the title of the cross section, and the arrows show the viewing direction.",
-"drawn": "A dash-dot horizontal line with a down arrow at each end, lettered A at left and A' at right.",
-"use": "Run it through the drill holes and outcrops that control the section, bending it if necessary. Keep A on the same side in both drawings. Note the vertical exaggeration on the section itself, because slopes and dips look steeper when it is applied.",
+"drawn": "A dash-dot horizontal line with an up arrow at each end, lettered A at left and A' at right.",
+"use": "Run it through the drill holes and outcrops that control the section, bending it if necessary. The arrows here point up the sheet, so A stays at the left in both the map and the section. Note the vertical exaggeration on the section itself, because slopes and dips look steeper when it is applied.",
 "aka": ["Cross section line", "Section A-A'", "Profile line"],
 "similar": [["inclined-drill-hole-with-trace", "A drill hole trace starts at a collar circle with a hole number, not at lettered arrows."]]
 },
@@ -165,7 +165,7 @@
 "drawn": "An irregular dashed outline, roughly oval, containing six scattered small x marks.",
 "use": "Trace the exposed limits from the field survey and add the rock type. On site plans, compare outcrops with basements, trenches and septic areas before pricing excavation. Loose boulders are not outcrop, so confirm that the rock is attached.",
 "aka": ["Bedrock exposure", "Rock exposure", "Ledge"],
-"similar": [["mine-dump-or-spoil-pile", "The dump has a solid outline with short lines pointing inward and is piled waste, not bedrock."], ["igneous-rock-pattern", "That fill has plus signs in a square box and names a rock type in section."]]
+"similar": [["mine-dump-or-spoil-pile", "The dump has a small solid crest line with short lines fanning out toward a dashed toe, and is piled waste, not bedrock."], ["igneous-rock-pattern", "That fill has plus signs in a square box and names a rock type in section."]]
 },
 "open-pit-mine-or-quarry": {
 "answer": "Crossed picks on a map mark an open pit mine or quarry, where rock or ore is dug from the surface. The upright version is commonly read as a working site.",
@@ -205,7 +205,7 @@
 "mine-adit-or-tunnel-portal": {
 "answer": "This Y-shaped symbol marks a mine adit or tunnel portal, a near-level opening driven into a hillside. Adits serve for access, drainage and ventilation.",
 "drawn": "A horizontal line that splits at its right end into two short arms, like a Y on its side.",
-"use": "Put the open fork at the portal and run the stem in the direction of the tunnel. Note whether it is open, gated or collapsed, and any water draining out. Old portals can have bad air and weak roofs, so record access restrictions.",
+"use": "Put the point where the three lines meet at the portal, and run the long line in the direction of the tunnel. Note whether it is open, gated or collapsed, and any water draining out. Old portals can have bad air and weak roofs, so record access restrictions.",
 "aka": ["Adit symbol", "Mine tunnel entrance", "Portal"],
 "similar": [["vertical-mine-shaft", "A shaft goes straight down and is a half-filled square."], ["prospect-pit", "A prospect pit is an X that marks a shallow dig with no tunnel."]]
 },
@@ -218,8 +218,8 @@
 },
 "mine-dump-or-spoil-pile": {
 "answer": "Mine dump or spoil pile outlines waste rock or overburden heaped near a mine. These piles may be loose, steep or chemically reactive, so they matter to drainage and future building.",
-"drawn": "A solid irregular outline with short straight lines pointing inward from the edge toward an empty center.",
-"use": "Outline the surveyed toe and add height, volume and material. Show runoff controls and any seepage at the base. For building or road work, treat the material as uncontrolled fill until it has been tested.",
+"drawn": "A small solid crest outline inside a larger dashed toe line. Short lines fan outward and downhill from the crest and stop before the toe.",
+"use": "Fit the dashed line to the surveyed toe and the solid line to the crest, then add height, volume and material. Lines that point inward from the outer edge would mean a pit. Show runoff controls and any seepage at the base. For building or road work, treat the material as uncontrolled fill until it has been tested.",
 "aka": ["Waste rock dump", "Spoil heap", "Overburden pile"],
 "similar": [["rock-outcrop", "An outcrop has a dashed outline and x marks and is natural bedrock in place."], ["open-pit-mine-or-quarry", "Crossed picks mark where material was dug out, while the dump is where waste was placed."]]
 },
@@ -228,7 +228,7 @@
 "drawn": "A solid horizontal line above a dashed one, joined by alternating long and short slope ticks that start at the solid line.",
 "use": "Keep the ticks starting at the crest and pointing downhill. Label crest and toe elevations and bench number. The gap between the lines and the bench height together give the face angle, so check it against the slope design, and update it after each blast survey.",
 "aka": ["Bench crest line", "Highwall crest and toe", "Pit slope hachures"],
-"similar": [["mine-dump-or-spoil-pile", "A dump has a closed outline with ticks inside, while a bench is an open pair of lines."]]
+"similar": [["mine-dump-or-spoil-pile", "A dump is a closed crest line with ticks fanning out on all sides, while a bench is an open pair of lines."]]
 },
 "room-and-pillar-workings-plan": {
 "answer": "Room and pillar workings are underground areas where blocks of ore or coal are left to hold up the roof while the rooms around them are mined. The plan shows what was left and what is open.",
@@ -337,7 +337,7 @@
 },
 "steel-set-ground-support-section": {
 "answer": "Steel sets are arched steel ribs that support the roof and walls of a tunnel or mine drift. They are used where the rock is too broken to hold itself up with bolts alone.",
-"drawn": "A thick arch on straight legs with a thinner arch inside it, short cross lines between the two over the crown, and a floor line.",
+"drawn": "A heavy steel arch on straight legs stands inside a thinner rock line, with short blocks wedged between them over the crown, short ground strokes outside the rock line, and a floor line.",
 "use": "Dimension clear width and height inside the steel, not the excavated size. Note rib section, spacing, footing and lagging. Blocking between steel and rock must be tight for the set to take load, and gaps there are often missed at inspection.",
 "aka": ["Steel arch support", "Tunnel ribs", "Steel ribs and lagging"],
 "similar": [["rock-bolt-section", "A rock bolt works inside the rock, while a steel set stands in the opening and carries load as a frame."]]
