@@ -1,0 +1,22 @@
+POLYPDF SYMBOL LICENSE
+
+Copyright 2026 Euclidean Software LLC (PolyPDF)
+
+FREE FOR COMMERCIAL USE
+You may use these symbols free of charge in personal and commercial work.
+That includes drawings, CAD files, templates, reports, websites and products you sell or issue
+to clients. Clients may keep using and editing the symbols in the files you give them.
+You may edit them, convert them to other formats and share them with your project team.
+Credit is welcome but not required.
+
+NOT ALLOWED
+You may not sell, sublicense or republish the symbols, edited or not, as a symbol library
+or similar collection, whether alone or together with other symbols.
+
+NO WARRANTY
+The symbols are provided "as is", without warranty of any kind. To the extent the law allows,
+Euclidean Software LLC is not liable for any loss that results from their use. No licensed
+professional or standards body has reviewed or endorsed them. Check each one against your project
+standards before you issue a drawing.
+
+https://www.polypdf.com/toolsets/#license

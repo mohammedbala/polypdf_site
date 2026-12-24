@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createCanvas, loadImage } from '@napi-rs/canvas';
+import JSZip from 'jszip';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const source = process.argv[2] && path.resolve(process.argv[2]);
@@ -77,6 +78,11 @@ const library = {
 fs.writeFileSync(path.join(root, 'src/lib/toolsets.json'), JSON.stringify(library, null, 1) + '\n');
 // Names stay out of the JavaScript bundle. Pages embed their own list; search loads this file.
 fs.writeFileSync(path.join(target, 'symbols.json'), JSON.stringify(symbols) + '\n');
+
+// Every ZIP carries the same license. The site also offers it on its own.
+const license = (await JSZip.loadAsync(read(catalog.complete))).file('LICENSE.txt');
+assert.ok(license, 'The library has no LICENSE.txt');
+fs.writeFileSync(path.join(target, 'LICENSE.txt'), await license.async('nodebuffer'));
 
 fs.writeFileSync(path.join(target, 'SHA256SUMS.txt'), checksums.join('\n') + '\n');
 

@@ -1,12 +1,12 @@
 {
- "version": "1.2.2",
+ "version": "1.2.3",
  "releaseDate": "2026-12-24",
  "minimumAppVersion": "1.5.7",
  "packCount": 56,
  "symbolCount": 3394,
  "complete": {
   "file": "/toolsets/polypdf-complete-toolset-library.zip",
-  "bytes": 4846321
+  "bytes": 4850832
  },
  "packs": [
   {
@@ -39,7 +39,7 @@
    },
    "zip": {
     "file": "/toolsets/plumbing-piping.zip",
-    "bytes": 167522
+    "bytes": 168303
    }
   },
   {
@@ -72,7 +72,7 @@
    },
    "zip": {
     "file": "/toolsets/hvac-ductwork.zip",
-    "bytes": 179121
+    "bytes": 179903
    }
   },
   {
@@ -105,7 +105,7 @@
    },
    "zip": {
     "file": "/toolsets/electrical-power-lighting.zip",
-    "bytes": 166290
+    "bytes": 167070
    }
   },
   {
@@ -318,7 +318,7 @@
    },
    "zip": {
     "file": "/toolsets/landscape-irrigation.zip",
-    "bytes": 2830474
+    "bytes": 2831262
    }
   },
   {
@@ -351,7 +351,7 @@
    },
    "zip": {
     "file": "/toolsets/carpentry-framing.zip",
-    "bytes": 148448
+    "bytes": 149231
    }
   },
   {
@@ -384,7 +384,7 @@
    },
    "zip": {
     "file": "/toolsets/site-prep-excavation.zip",
-    "bytes": 208492
+    "bytes": 209276
    }
   },
   {
@@ -417,7 +417,7 @@
    },
    "zip": {
     "file": "/toolsets/site-logistics.zip",
-    "bytes": 197111
+    "bytes": 197895
    }
   },
   {
@@ -450,7 +450,7 @@
    },
    "zip": {
     "file": "/toolsets/traffic-highway.zip",
-    "bytes": 156779
+    "bytes": 157566
    }
   },
   {
@@ -483,7 +483,7 @@
    },
    "zip": {
     "file": "/toolsets/civil-site.zip",
-    "bytes": 192162
+    "bytes": 192945
    }
   },
   {
@@ -516,7 +516,7 @@
    },
    "zip": {
     "file": "/toolsets/structural.zip",
-    "bytes": 120641
+    "bytes": 121425
    }
   },
   {
@@ -549,7 +549,7 @@
    },
    "zip": {
     "file": "/toolsets/industrial-manufacturing.zip",
-    "bytes": 143677
+    "bytes": 144458
    }
   },
   {
@@ -582,7 +582,7 @@
    },
    "zip": {
     "file": "/toolsets/mechanical-gdt.zip",
-    "bytes": 180832
+    "bytes": 181612
    }
   },
   {
@@ -615,7 +615,7 @@
    },
    "zip": {
     "file": "/toolsets/electrical-one-line.zip",
-    "bytes": 150418
+    "bytes": 151201
    }
   },
   {
@@ -648,7 +648,7 @@
    },
    "zip": {
     "file": "/toolsets/concrete-rebar.zip",
-    "bytes": 153855
+    "bytes": 154639
    }
   },
   {
@@ -681,7 +681,7 @@
    },
    "zip": {
     "file": "/toolsets/drywall-insulation.zip",
-    "bytes": 155306
+    "bytes": 156086
    }
   },
   {
@@ -714,7 +714,7 @@
    },
    "zip": {
     "file": "/toolsets/roofing-waterproofing.zip",
-    "bytes": 205234
+    "bytes": 206019
    }
   },
   {
@@ -747,7 +747,7 @@
    },
    "zip": {
     "file": "/toolsets/general-contractor-punch.zip",
-    "bytes": 194303
+    "bytes": 195089
    }
   },
   {
@@ -780,7 +780,7 @@
    },
    "zip": {
     "file": "/toolsets/fire-sprinkler.zip",
-    "bytes": 151677
+    "bytes": 152456
    }
   },
   {
@@ -813,7 +813,7 @@
    },
    "zip": {
     "file": "/toolsets/fire-alarm-life-safety.zip",
-    "bytes": 141733
+    "bytes": 142518
    }
   },
   {
@@ -846,7 +846,7 @@
    },
    "zip": {
     "file": "/toolsets/low-voltage-security-av.zip",
-    "bytes": 137307
+    "bytes": 138090
    }
   },
   {
@@ -879,7 +879,7 @@
    },
    "zip": {
     "file": "/toolsets/demolition-abatement.zip",
-    "bytes": 192519
+    "bytes": 193304
    }
   },
   {
@@ -912,7 +912,7 @@
    },
    "zip": {
     "file": "/toolsets/underground-utilities.zip",
-    "bytes": 128814
+    "bytes": 129596
    }
   },
   {
@@ -945,7 +945,7 @@
    },
    "zip": {
     "file": "/toolsets/paving-striping-parking.zip",
-    "bytes": 188187
+    "bytes": 188970
    }
   },
   {
@@ -978,7 +978,7 @@
    },
    "zip": {
     "file": "/toolsets/electronics.zip",
-    "bytes": 138216
+    "bytes": 138998
    }
   },
   {
@@ -1011,7 +1011,7 @@
    },
    "zip": {
     "file": "/toolsets/painting-wallcovering.zip",
-    "bytes": 150238
+    "bytes": 151019
    }
   },
   {
@@ -1044,7 +1044,7 @@
    },
    "zip": {
     "file": "/toolsets/elevators-conveying.zip",
-    "bytes": 143173
+    "bytes": 143953
    }
   },
   {
@@ -1077,7 +1077,7 @@
    },
    "zip": {
     "file": "/toolsets/millwork-finish-carpentry.zip",
-    "bytes": 123710
+    "bytes": 124493
    }
   },
   {
@@ -1110,7 +1110,7 @@
    },
    "zip": {
     "file": "/toolsets/doors-frames-hardware.zip",
-    "bytes": 139148
+    "bytes": 139928
    }
   },
   {
@@ -1143,7 +1143,7 @@
    },
    "zip": {
     "file": "/toolsets/masonry.zip",
-    "bytes": 188849
+    "bytes": 189632
    }
   },
   {
@@ -1176,7 +1176,7 @@
    },
    "zip": {
     "file": "/toolsets/flooring-tile.zip",
-    "bytes": 144067
+    "bytes": 144848
    }
   },
   {
@@ -1209,7 +1209,7 @@
    },
    "zip": {
     "file": "/toolsets/architectural-plans.zip",
-    "bytes": 170044
+    "bytes": 170828
    }
   },
   {
@@ -1242,7 +1242,7 @@
    },
    "zip": {
     "file": "/toolsets/steel-erection-welding.zip",
-    "bytes": 141517
+    "bytes": 142301
    }
   },
   {
@@ -1275,7 +1275,7 @@
    },
    "zip": {
     "file": "/toolsets/network-telecom.zip",
-    "bytes": 130791
+    "bytes": 131573
    }
   },
   {
@@ -1308,7 +1308,7 @@
    },
    "zip": {
     "file": "/toolsets/aerospace.zip",
-    "bytes": 159626
+    "bytes": 160408
    }
   },
   {
@@ -1341,7 +1341,7 @@
    },
    "zip": {
     "file": "/toolsets/glazing-curtain-wall.zip",
-    "bytes": 119560
+    "bytes": 120342
    }
   },
   {
@@ -1374,7 +1374,7 @@
    },
    "zip": {
     "file": "/toolsets/surveying.zip",
-    "bytes": 139063
+    "bytes": 139843
    }
   },
   {
@@ -1407,7 +1407,7 @@
    },
    "zip": {
     "file": "/toolsets/instrumentation-pid.zip",
-    "bytes": 147835
+    "bytes": 148622
    }
   },
   {
@@ -1440,7 +1440,7 @@
    },
    "zip": {
     "file": "/toolsets/solar-storage.zip",
-    "bytes": 108562
+    "bytes": 109342
    }
   },
   {
@@ -1473,7 +1473,7 @@
    },
    "zip": {
     "file": "/toolsets/fencing-gates.zip",
-    "bytes": 127153
+    "bytes": 127937
    }
   },
   {
@@ -1506,7 +1506,7 @@
    },
    "zip": {
     "file": "/toolsets/railway.zip",
-    "bytes": 105738
+    "bytes": 106521
    }
   },
   {
@@ -1539,7 +1539,7 @@
    },
    "zip": {
     "file": "/toolsets/hydraulics-pneumatics.zip",
-    "bytes": 171884
+    "bytes": 172669
    }
   },
   {
@@ -1572,7 +1572,7 @@
    },
    "zip": {
     "file": "/toolsets/building-automation.zip",
-    "bytes": 112446
+    "bytes": 113229
    }
   },
   {
@@ -1605,7 +1605,7 @@
    },
    "zip": {
     "file": "/toolsets/foodservice-equipment.zip",
-    "bytes": 120011
+    "bytes": 120790
    }
   },
   {
@@ -1638,7 +1638,7 @@
    },
    "zip": {
     "file": "/toolsets/siding-exterior.zip",
-    "bytes": 126651
+    "bytes": 127432
    }
   },
   {
@@ -1671,7 +1671,7 @@
    },
    "zip": {
     "file": "/toolsets/environmental-erosion.zip",
-    "bytes": 206252
+    "bytes": 207032
    }
   },
   {
@@ -1704,7 +1704,7 @@
    },
    "zip": {
     "file": "/toolsets/water-wastewater.zip",
-    "bytes": 159899
+    "bytes": 160682
    }
   },
   {
@@ -1737,7 +1737,7 @@
    },
    "zip": {
     "file": "/toolsets/safety-engineering.zip",
-    "bytes": 208638
+    "bytes": 209422
    }
   },
   {
@@ -1770,7 +1770,7 @@
    },
    "zip": {
     "file": "/toolsets/materials-ndt.zip",
-    "bytes": 120632
+    "bytes": 121418
    }
   },
   {
@@ -1803,7 +1803,7 @@
    },
    "zip": {
     "file": "/toolsets/healthcare-biomedical.zip",
-    "bytes": 145295
+    "bytes": 146078
    }
   },
   {
@@ -1836,7 +1836,7 @@
    },
    "zip": {
     "file": "/toolsets/chemical-process.zip",
-    "bytes": 157107
+    "bytes": 157889
    }
   },
   {
@@ -1869,7 +1869,7 @@
    },
    "zip": {
     "file": "/toolsets/oil-gas.zip",
-    "bytes": 143414
+    "bytes": 144198
    }
   },
   {
@@ -1902,7 +1902,7 @@
    },
    "zip": {
     "file": "/toolsets/nuclear-radiation.zip",
-    "bytes": 203741
+    "bytes": 204524
    }
   },
   {
@@ -1935,7 +1935,7 @@
    },
    "zip": {
     "file": "/toolsets/marine-waterfront.zip",
-    "bytes": 154170
+    "bytes": 154952
    }
   },
   {
@@ -1968,7 +1968,7 @@
    },
    "zip": {
     "file": "/toolsets/foundations-geotechnical.zip",
-    "bytes": 154619
+    "bytes": 155402
    }
   },
   {
@@ -2001,7 +2001,7 @@
    },
    "zip": {
     "file": "/toolsets/mining-geology.zip",
-    "bytes": 147887
+    "bytes": 148673
    }
   },
   {
@@ -2034,7 +2034,7 @@
    },
    "zip": {
     "file": "/toolsets/agricultural.zip",
-    "bytes": 200455
+    "bytes": 201237
    }
   }
  ]

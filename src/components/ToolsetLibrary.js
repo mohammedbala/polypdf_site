@@ -27,6 +27,9 @@ function Instructions({ toolsetCount = 1 }) {
     <p>You need PolyPDF {library.minimumAppVersion} or newer. Placing symbols from a toolset requires <Link to="/buy/?source=toolset_library">PolyPDF Pro</Link>. Each placed symbol is a group of ordinary markups, so you can recolor it, resize it, or ungroup it and edit one line.</p>
     <h2>Use the SVG files elsewhere</h2>
     <p>The ZIP also holds every symbol as a black SVG with a transparent background. You can open those files in other software that reads SVG. They do not need PolyPDF. For one symbol as DXF, PDF, EPS, EMF, PNG or another format, open its own page from a pack page or the library search.</p>
+    <h2 id="license">Free for commercial use</h2>
+    <p>Use these symbols free of charge in personal and commercial work, including drawings, CAD files, templates and products you sell or issue to clients. You may edit them, convert them and share them with your project team. Credit is welcome but not required.</p>
+    <p>You may not sell or republish them, edited or not, as a symbol library or similar collection. They come without a warranty. <a href="/toolsets/LICENSE.txt">Read the full license</a>.</p>
     <h2>Check the symbols before you issue a drawing</h2>
     <p>Symbols vary by standard, region, and office. These are original drawings of common conventions. No licensed professional or standards body has reviewed or endorsed them, and they are not drawn to scale. Compare each one with your project standards and include a legend.</p>
   </section>;
@@ -86,6 +89,10 @@ export function ToolsetLibraryPage() {
       <div className="toolset-downloads"><ToolsetDownload {...library.complete} feature="complete_library">Download the complete library</ToolsetDownload></div>
     </section>
     <Instructions />
+    <section className="toolset-help" aria-labelledby="toolset-data">
+      <h2 id="toolset-data">For software and AI agents</h2>
+      <p>The <a href="/toolsets/catalog.json">library catalog (JSON)</a> lists every pack. Each pack has its own list with every symbol's meaning, other names, page and direct SVG, DXF, PDF and PNG addresses.</p>
+    </section>
   </ResourceLayout>;
 }
 

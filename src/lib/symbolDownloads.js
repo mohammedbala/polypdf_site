@@ -1,4 +1,5 @@
-// Makes each download from the page's SVG, in the visitor's browser. Everything heavy loads on first use.
+// SVG, DXF and PDF are stored files. The visitor's browser makes the rest from the page's SVG.
+// Everything heavy loads on first use.
 
 export const PIXEL_SIZES = [512, 1024, 2048, 4096];
 export const formats = [
@@ -87,6 +88,7 @@ export const makeDownload = async (id, page, pixels) => {
   if (id !== 'zip') return { name: `${stem}.${id}`, blob: new Blob([await make(id, page, pixels)], { type: types[id] }) };
   const archive = new (await zipLibrary())();
   for (const format of formats) archive.file(`${stem}.${format.id}`, await make(format.id, page, pixels));
+  archive.file('LICENSE.txt', await load('/toolsets/LICENSE.txt', 'arrayBuffer'));
   return { name: `${stem}-all-formats.zip`, blob: await archive.generateAsync({ type: 'blob', compression: 'DEFLATE' }) };
 };
 export const saveDownload = ({ name, blob }) => {

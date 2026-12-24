@@ -61,10 +61,15 @@ const symbols = await symbolPages.writeSymbolFiles(await symbolPages.loadSymbolP
 fs.mkdirSync(path.join(root, '.tmp'), { recursive: true });
 fs.writeFileSync(path.join(root, symbolPages.DATA_FILE), JSON.stringify(symbols));
 fs.writeFileSync(path.join(buildDirectory, 'sitemap-symbols.xml'), symbolPages.symbolSitemap(symbols));
+symbolPages.writeCatalog(symbols, buildDirectory);
+// The library and pack pages point to the same information as JSON.
+const jsonVersion = (route) => (route === '/toolsets' ? `${origin}/toolsets/catalog.json` : /^\/toolsets\/[a-z0-9-]+$/.test(route) && `${origin}${route}/symbols.json`);
 
 for (const [route, entry] of [...Object.entries(metadata), ...symbols.map((page) => [page.route, page.metadata])]) {
   const url = `${origin}${route === '/' ? '/' : `${route.replace(/\/+$/, '')}/`}`;
-  const html = renderMetadata(entry, url);
+  const json = jsonVersion(route);
+  const page = renderMetadata(entry, url);
+  const html = json ? page.replace('</head>', `<link rel="alternate" type="application/json" href="${json}" /></head>`) : page;
 
   const outputDirectory = route === '/' ? buildDirectory : path.join(buildDirectory, route.slice(1));
   fs.mkdirSync(outputDirectory, { recursive: true });

@@ -16,7 +16,7 @@ const inches = (points) => (points / 72).toFixed(2);
 function Downloads({ page, pack }) {
   const [pixels, setPixels] = useState(1024);
   const [state, setState] = useState({});
-  // The buttons need JavaScript, so they stay disabled until the page can answer them.
+  // SVG, DXF and PDF are plain links. The buttons need JavaScript, so they stay disabled until the page can answer them.
   const [ready, setReady] = useState(false);
   useEffect(() => setReady(true), []);
   const download = async (id, label) => {
@@ -27,13 +27,13 @@ function Downloads({ page, pack }) {
       saveDownload(file);
       setState({ message: `${file.name} is ready. Check your downloads folder.` });
     } catch {
-      setState({ message: `The ${label} file could not be made. Check your connection and try again, or use the SVG.`, failed: true });
+      setState({ message: `The ${label} file could not be made. Check your connection and try again, or use the SVG, DXF or PDF.`, failed: true });
     }
   };
   const button = (id, label, text) => <button type="button" className="symbol-button" disabled={!ready || Boolean(state.busy)} onClick={() => download(id, label)}>{text}</button>;
   return <section className="symbol-downloads" aria-labelledby="symbol-downloads">
     <h2 id="symbol-downloads">Download this symbol</h2>
-    <p>Free. No account or email required. Your browser makes the files from the SVG on this page.</p>
+    <p>Free for commercial use, with no account or email. <a href="/toolsets/#license">Read the license</a>.</p>
     <div className="symbol-all">
       {button('zip', 'ZIP', 'Download all formats (ZIP)')}
       <label>Image size <select value={pixels} onChange={(event) => setPixels(Number(event.target.value))}>
@@ -42,12 +42,12 @@ function Downloads({ page, pack }) {
     </div>
     <p role="status" className={state.failed ? 'symbol-status symbol-failed' : 'symbol-status'}>{state.message}</p>
     <ul className="symbol-formats">{formats.map(({ id, label, use }) => <li key={id}>
-      {id === 'svg'
-        ? <a className="symbol-button" href={page.svg} download={`${page.slug}-symbol.svg`} onClick={() => trackEvent('sample_download', { source: 'toolset_symbol', feature: id })}>{label}</a>
+      {page[id]
+        ? <a className="symbol-button" href={page[id]} download={`${page.slug}-symbol.${id}`} onClick={() => trackEvent('sample_download', { source: 'toolset_symbol', feature: id })}>{label}</a>
         : button(id, label, label)}
       <span>{use}</span>
     </li>)}</ul>
-    <p className="symbol-note">DXF and vector files are drawn at {inches(page.size[0])} × {inches(page.size[1])} in, the size on a printed sheet. In model space, scale the DXF by your plot scale. White areas are cut out in the DXF so it works on a dark background.</p>
+    <p className="symbol-note">DXF, PDF, EPS and EMF files are drawn at {inches(page.size[0])} × {inches(page.size[1])} in, the size on a printed sheet. Scale the SVG to that size. In model space, scale the DXF by your plot scale. White areas are cut out in the DXF so it works on a dark background.</p>
   </section>;
 }
 

@@ -4,6 +4,7 @@ const crypto = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
 
+const Module = require('node:module');
 const zlib = require('node:zlib');
 const { promisify } = require('node:util');
 
@@ -14,6 +15,10 @@ const routeOf = (pack, slug) => `/toolsets/${pack}/${slug}`;
 const hash = (bytes) => crypto.createHash('sha256').update(bytes).digest('hex').slice(0, 8);
 const IMAGE = { width: 1200, height: 900 };
 const RELATED = 8;
+const LICENSE = { name: 'PolyPDF Symbol License', url: `${ORIGIN}/toolsets/#license`, text: `${ORIGIN}/toolsets/LICENSE.txt`,
+  summary: 'Free for personal and commercial use, including work sold or issued to clients. Editing is allowed. Credit is not required. Do not sell or republish the symbols as a symbol collection.' };
+const FILE_TYPES = { svg: 'image/svg+xml', dxf: 'image/vnd.dxf', pdf: 'application/pdf', png: 'image/png' };
+const REVIEW_NOTE = 'These are original drawings of common conventions. Symbols vary by standard, region and office. No licensed professional or standards body has reviewed them, and they are not drawn to scale.';
 
 const fits = (limit, ...choices) => choices.find((choice) => choice.length <= limit);
 // People search for "exit sign symbol", so the word goes before a qualifier: Exit Sign Symbol, Wall.
@@ -81,10 +86,10 @@ async function loadSymbolPages() {
     // Take the next symbols in the group, wrapping around, so every page is linked from several others.
     const around = [...items.slice(index + 1), ...items.slice(0, index)].map(([, other]) => routeOf(pack.slug, other)).filter((other) => !others.has(other));
     const everywhere = names[pack.slug].flatMap(([, list]) => list.map(([, other]) => routeOf(pack.slug, other))).filter((other) => other !== route && !others.has(other) && !around.includes(other));
-    const file = `${route}/${slug}-symbol.png`;
+    const stem = `${route}/${slug}-symbol`, file = `${stem}.png`;
     const image = { file, ...IMAGE, alt: `${withSymbol(name, 'symbol')}. ${text.drawn}` };
     pages.push({ svg, data: {
-      route, slug, name, packSlug: pack.slug, category, size: [width, height], svg: svgUrl(route), image,
+      route, slug, name, packSlug: pack.slug, category, size: [width, height], svg: svgUrl(route), dxf: `${stem}.dxf`, pdf: `${stem}.pdf`, image,
       heading: `${withSymbol(name, 'symbol')}${shared ? (name.includes(',') ? ` (${pack.title})` : ` for ${pack.title}`) : ''}`,
       metadata: { title: titleFor(name, pack, shared), description: descriptionFor(text.answer), robots: 'index, follow, max-image-preview:large',
         image: file, imageAlt: image.alt, imageWidth: IMAGE.width, imageHeight: IMAGE.height, dateModified: library.releaseDate },
@@ -125,13 +130,32 @@ async function grayPng(rgba, width, height) {
     chunk('IDAT', await promisify(zlib.deflate)(pixels, { level: 9 })), chunk('IEND', Buffer.alloc(0))]);
 }
 
-/** Writes each page's SVG and its 1200 × 900 preview, and returns the page data with final image addresses. */
+// The browser code makes these formats too. Compiling it here keeps one converter for both.
+function loadExporter() {
+  const babel = require('@babel/core');
+  const compile = (file) => {
+    const { code } = babel.transformSync(fs.readFileSync(file, 'utf8'), { filename: file, plugins: [require.resolve('@babel/plugin-transform-modules-commonjs')], babelrc: false, configFile: false });
+    const compiled = new Module(file, module);
+    compiled.require = (request) => (request.startsWith('.') ? compile(path.join(path.dirname(file), `${request}.js`)) : require(request));
+    compiled._compile(code, file);
+    return compiled.exports;
+  };
+  return compile(path.join(root, 'src/lib/symbolExport.js'));
+}
+
+/** Writes each page's SVG, DXF, PDF and 1200 × 900 preview, and returns the page data with final addresses and sizes. */
 async function writeSymbolFiles(pages, build) {
   const { createCanvas, loadImage } = require('@napi-rs/canvas');
+  const { parseSymbol, toDxf, toPdf } = loadExporter();
   const write = async ({ data, svg }) => {
     const directory = path.join(build, data.route), [width, height] = data.size;
     fs.mkdirSync(directory, { recursive: true });
-    fs.writeFileSync(path.join(directory, `${data.slug}-symbol.svg`), svg);
+    const symbol = parseSymbol(svg), save = (type, contents) => {
+      const bytes = Buffer.from(contents);
+      fs.writeFileSync(path.join(directory, `${data.slug}-symbol.${type}`), bytes);
+      return bytes.length;
+    };
+    data.bytes = { svg: save('svg', svg), dxf: save('dxf', await toDxf(symbol)), pdf: save('pdf', toPdf(symbol)) };
     const scale = Math.min((IMAGE.width - 160) / width, (IMAGE.height - 160) / height, 24);
     const size = [width * scale, height * scale].map(Math.round);
     const picture = await loadImage(Buffer.from(svg.replace(/width="[^"]*" height="[^"]*"/, `width="${size[0]}" height="${size[1]}"`)));
@@ -140,7 +164,7 @@ async function writeSymbolFiles(pages, build) {
     context.fillRect(0, 0, IMAGE.width, IMAGE.height);
     context.drawImage(picture, Math.round((IMAGE.width - size[0]) / 2), Math.round((IMAGE.height - size[1]) / 2), ...size);
     const png = await grayPng(context.getImageData(0, 0, IMAGE.width, IMAGE.height).data, IMAGE.width, IMAGE.height);
-    fs.writeFileSync(path.join(directory, `${data.slug}-symbol.png`), png);
+    data.bytes.png = save('png', png);
     // Images are cached for a year, so a changed drawing needs a new address.
     data.image.file = data.metadata.image = `${data.image.file}?v=${hash(png)}`;
   };
@@ -155,17 +179,48 @@ ${pages.map(({ route, metadata }) => `  <url><loc>${ORIGIN}${route}/</loc><lastm
 </urlset>
 `;
 
+const symbolFiles = (page) => ({ svg: ORIGIN + page.svg, dxf: ORIGIN + page.dxf, pdf: ORIGIN + page.pdf, png: ORIGIN + page.image.file });
+
+/** Files that let software search the library without opening every page: one index, and one list per pack. */
+function writeCatalog(pages, build) {
+  const library = readJson('src/lib/toolsets.json');
+  const common = { library: 'PolyPDF toolset library', version: library.version, released: library.releaseDate, language: 'en-US',
+    publisher: { name: 'PolyPDF', url: `${ORIGIN}/` }, license: LICENSE, note: REVIEW_NOTE,
+    sizes: 'sizeInches is [width, height] on a printed sheet. DXF and PDF files are drawn at that size. The SVG and PNG are larger, so scale them to it.' };
+  const save = (file, value) => fs.writeFileSync(path.join(build, 'toolsets', file), `${JSON.stringify(value)}\n`);
+  const download = ({ file, bytes }) => ({ url: ORIGIN + file, bytes });
+  save('catalog.json', { ...common, page: `${ORIGIN}/toolsets/`, symbolCount: library.symbolCount, packCount: library.packCount,
+    howToUse: 'Each pack\'s "symbols" address lists every symbol in it with its meaning, other names, page and file addresses. To find a symbol by name across all packs, search "names". The addresses in a pack\'s list always point to the current drawing. In "addresses", {pack} and {symbol} are ids, such as plumbing-piping and gate-valve, and a cache may hold an older SVG or PNG for up to a year.',
+    names: { url: `${ORIGIN}/toolsets/symbols.json`, shape: '{ pack: [[category, [[name, symbol], ...]], ...] }' },
+    addresses: { page: `${ORIGIN}/toolsets/{pack}/{symbol}/`, ...Object.fromEntries(Object.keys(FILE_TYPES).map((type) => [type, `${ORIGIN}/toolsets/{pack}/{symbol}/{symbol}-symbol.${type}`])) },
+    fileTypes: FILE_TYPES, complete: download(library.complete),
+    packs: library.packs.map((pack) => ({ id: pack.slug, title: pack.title, summary: `${pack.summary}.`, symbolCount: pack.count, page: `${ORIGIN}/toolsets/${pack.slug}/`,
+      symbols: `${ORIGIN}/toolsets/${pack.slug}/symbols.json`, zip: download(pack.zip), polypdfToolset: download(pack.toolset) })) });
+  for (const pack of library.packs) {
+    const symbols = pages.filter((page) => page.packSlug === pack.slug);
+    if (symbols.length !== pack.count) throw new Error(`${pack.slug}: the catalog has ${symbols.length} of ${pack.count} symbols.`);
+    save(`${pack.slug}/symbols.json`, { ...common, pack: { id: pack.slug, title: pack.title, page: `${ORIGIN}/toolsets/${pack.slug}/` }, catalog: `${ORIGIN}/toolsets/catalog.json`,
+      symbolCount: pack.count, symbols: symbols.map((page) => ({ id: page.slug, name: page.name, category: page.category, page: `${ORIGIN}${page.route}/`,
+        meaning: page.answer, drawn: page.drawn, use: page.use, otherNames: page.aka,
+        similar: page.similar.map(([packSlug, slug, name, , difference]) => ({ name, page: `${ORIGIN}${routeOf(packSlug, slug)}/`, difference })),
+        sizeInches: page.size.map((points) => Number((points / 72).toFixed(3))), files: symbolFiles(page), bytes: page.bytes })) });
+  }
+}
+
 const symbolStructuredData = (page, pack) => {
   const url = `${ORIGIN}${page.route}/`, packUrl = `${ORIGIN}/toolsets/${pack.slug}/`;
-  const image = { '@type': 'ImageObject', '@id': `${url}#image`, url: ORIGIN + page.image.file, contentUrl: ORIGIN + page.image.file, width: page.image.width, height: page.image.height, caption: page.image.alt };
+  const rights = { license: LICENSE.url, acquireLicensePage: LICENSE.url, creditText: 'PolyPDF', creator: { '@id': `${ORIGIN}/#organization` }, copyrightNotice: 'Euclidean Software LLC' };
+  const media = Object.entries(symbolFiles(page)).filter(([type]) => type !== 'png').map(([type, contentUrl]) => ({ '@type': type === 'svg' ? 'ImageObject' : 'MediaObject',
+    name: `${page.heading} (${type.toUpperCase()})`, contentUrl, encodingFormat: FILE_TYPES[type], ...(page.bytes && { contentSize: `${page.bytes[type]} B` }), isAccessibleForFree: true, ...rights }));
+  const image = { '@type': 'ImageObject', '@id': `${url}#image`, url: ORIGIN + page.image.file, contentUrl: ORIGIN + page.image.file, width: page.image.width, height: page.image.height, caption: page.image.alt, encodingFormat: FILE_TYPES.png, ...rights };
   return [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Home', `${ORIGIN}/`], ['Toolset library', `${ORIGIN}/toolsets/`], [pack.title, packUrl], [page.name, url]]
       .map(([name, item], index) => ({ '@type': 'ListItem', position: index + 1, name, item })) },
     { '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${url}#webpage`, url, name: page.metadata.title, description: page.metadata.description, inLanguage: 'en-US', publisher: { '@id': `${ORIGIN}/#organization` },
-      dateModified: page.metadata.dateModified, isPartOf: { '@id': `${ORIGIN}/#website` }, primaryImageOfPage: image,
+      dateModified: page.metadata.dateModified, isPartOf: { '@id': `${ORIGIN}/#website` }, primaryImageOfPage: image, associatedMedia: media,
       mainEntity: { '@type': 'DefinedTerm', '@id': `${url}#symbol`, name: page.heading, description: page.answer, url, image: { '@id': image['@id'] },
         ...(page.aka.length && { alternateName: page.aka }), inDefinedTermSet: { '@type': 'DefinedTermSet', name: `${pack.title} symbols`, url: packUrl } } }
   ];
 };
 
-module.exports = { loadSymbolPages, writeSymbolFiles, symbolSitemap, symbolStructuredData, DATA_FILE: '.tmp/symbol-pages.json' };
+module.exports = { LICENSE, loadSymbolPages, writeSymbolFiles, writeCatalog, symbolSitemap, symbolStructuredData, DATA_FILE: '.tmp/symbol-pages.json' };
