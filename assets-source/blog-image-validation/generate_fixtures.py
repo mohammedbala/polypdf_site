@@ -3,6 +3,12 @@
 
 The owned documents contain only fictional names, identifiers, quantities, and revisions.
 Public-domain source images are supplied explicitly so their hashes can be checked before use.
+
+fixtures/ keeps the drawings that the recorded screenshots show, so do not regenerate into it.
+The current public guide sheets come from this script:
+  generate_fixtures.py --output-dir public/samples/guides --only measurement-diagnostics.pdf \
+    takeoff-demo.pdf symbol-count-demo.pdf markup-coordination-demo.pdf issued-set.pdf \
+    compare-rev-a.pdf compare-rev-b.pdf
 """
 
 from __future__ import annotations
@@ -24,11 +30,13 @@ from pypdf.generic import (
     NumberObject,
     TextStringObject,
 )
+from reportlab import rl_config
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import landscape, letter
 from reportlab.lib.utils import ImageReader
 from reportlab.pdfgen import canvas
 
+rl_config.invariant = 1  # fixed dates and document ID, so output is reproducible
 
 INK = colors.HexColor("#18212A")
 MUTED = colors.HexColor("#52606D")
@@ -48,7 +56,7 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
-def sheet_frame(c: canvas.Canvas, width: float, height: float, *, sheet: str, title: str, revision: str, scale: str) -> None:
+def sheet_frame(c: canvas.Canvas, width: float, height: float, *, sheet: str, title: str, revision: str, scale: str, date: str = "2026-08-19") -> None:
     c.setFillColor(PAPER)
     c.rect(0, 0, width, height, fill=1, stroke=0)
     c.setStrokeColor(INK)
@@ -69,7 +77,7 @@ def sheet_frame(c: canvas.Canvas, width: float, height: float, *, sheet: str, ti
     c.setFillColor(INK)
     c.drawString(width - 316, 62, f"REVISION: {revision}")
     c.drawString(width - 316, 46, f"SCALE: {scale}")
-    c.drawString(width - 316, 30, "DATE: 2026-08-19")
+    c.drawString(width - 316, 30, f"DATE: {date}")
     c.setFont("Helvetica-Bold", 16)
     c.drawCentredString(width - 78, 49, sheet)
 
@@ -95,22 +103,32 @@ def dimension(c: canvas.Canvas, x1: float, y1: float, x2: float, y2: float, labe
         c.line(x - 4, y1, x + 4, y1)
         c.line(x - 4, y2, x + 4, y2)
         c.saveState()
-        c.translate(x + 7, (y1 + y2) / 2)
+        c.translate(x - 4, (y1 + y2) / 2)
         c.rotate(90)
         c.setFont("Helvetica-Bold", 9)
         c.drawCentredString(0, 0, label)
         c.restoreState()
 
 
-def door(c: canvas.Canvas, x: float, y: float, width: float = 54, hinge: str = "left") -> None:
+def door(c: canvas.Canvas, x: float, y: float, along: str, swing: str, width: float = 54, background: colors.Color = PAPER) -> None:
+    """Cut a 3 ft opening in a finished wall. The hinge is at (x, y); directions are N, S, E or W."""
+    angles = {"E": 0, "N": 90, "W": 180, "S": 270}
+    steps = {"E": (width, 0), "N": (0, width), "W": (-width, 0), "S": (0, -width)}
+    jamb = (x + steps[along][0], y + steps[along][1])
+    c.saveState()
+    c.setLineCap(0)
+    c.setStrokeColor(background)
+    c.setLineWidth(5)
+    c.line(x, y, *jamb)
     c.setStrokeColor(INK)
+    c.setLineWidth(0.5)
+    c.line(x, y, *jamb)
     c.setLineWidth(1.3)
-    if hinge == "left":
-        c.line(x, y, x + width, y)
-        c.arc(x, y - width, x + 2 * width, y + width, 90, 90)
-    else:
-        c.line(x, y, x - width, y)
-        c.arc(x - 2 * width, y - width, x, y + width, 0, 90)
+    c.line(x, y, x + steps[swing][0], y + steps[swing][1])
+    start = angles[along] if (angles[along] + 90) % 360 == angles[swing] else angles[swing]
+    c.setLineWidth(0.8)
+    c.arc(x - width, y - width, x + width, y + width, start, 90)
+    c.restoreState()
 
 
 def diffuser(c: canvas.Canvas, x: float, y: float, size: float = 18) -> None:
@@ -121,7 +139,11 @@ def diffuser(c: canvas.Canvas, x: float, y: float, size: float = 18) -> None:
     c.line(x - size / 2, y + size / 2, x + size / 2, y - size / 2)
 
 
-def room_label(c: canvas.Canvas, x: float, y: float, name: str, number: str) -> None:
+def room_label(c: canvas.Canvas, x: float, y: float, name: str, number: str, mask: bool = False) -> None:
+    if mask:
+        half = c.stringWidth(name, "Helvetica-Bold", 10) / 2 + 4
+        c.setFillColor(PAPER)
+        c.rect(x - half, y - 10, 2 * half, 26, fill=1, stroke=0)
     c.setFillColor(INK)
     c.setFont("Helvetica-Bold", 10)
     c.drawCentredString(x, y + 5, name)
@@ -143,13 +165,16 @@ def generate_measurement_diagnostics(path: Path) -> None:
     c.rect(86, 208, 360, 216, fill=0, stroke=1)
     c.line(266, 208, 266, 424)
     c.line(86, 316, 446, 316)
-    door(c, 238, 316, 28)
+    door(c, 100, 424, "E", "N", background=LIGHT)
+    door(c, 244, 316, "W", "N", background=LIGHT)
+    door(c, 266, 416, "S", "E", background=LIGHT)
+    door(c, 266, 289, "S", "E", background=LIGHT)
     room_label(c, 176, 365, "OPEN OFFICE", "101")
     room_label(c, 356, 365, "MEETING", "102")
     room_label(c, 176, 255, "STUDIO", "103")
     room_label(c, 356, 255, "SUPPORT", "104")
     dimension(c, 86, 208, 446, 208, "20'-0\"", offset=-30)
-    dimension(c, 86, 208, 86, 424, "12'-0\"", offset=-30)
+    dimension(c, 86, 208, 86, 424, "12'-0\"", offset=-18)
     c.setFillColor(PAPER)
     c.roundRect(548, 118, 194, 400, 10, fill=1, stroke=1)
     c.setFillColor(INK)
@@ -163,11 +188,20 @@ def generate_measurement_diagnostics(path: Path) -> None:
         inset = 8 + step * 8
         c.line(582 + inset, 284, 582 + inset, 410)
     dimension(c, 582, 284, 708, 284, "14\"", offset=-24)
-    c.setFont("Helvetica", 9)
+    c.setFont("Helvetica", 8.5)
     c.setFillColor(MUTED)
-    c.drawString(566, 164, "A single page can contain more than one drawing scale.")
-    c.drawString(566, 149, "Verify a second known span before relying on a quantity.")
+    c.drawString(566, 176, "A single page can contain more")
+    c.drawString(566, 165, "than one drawing scale.")
+    c.drawString(566, 148, "Verify a second known span")
+    c.drawString(566, 137, "before relying on a quantity.")
     c.save()
+
+
+def draw_workshop_doors(c: canvas.Canvas, x0: float, y0: float, building_h: float) -> None:
+    door(c, x0 + 108, y0 + building_h, "E", "N")
+    door(c, x0 + 264, y0 + 162, "W", "N")
+    door(c, x0 + 384, y0 + 162, "W", "N")
+    door(c, x0 + 270, y0 + 240, "N", "W")
 
 
 def draw_takeoff_plan(c: canvas.Canvas, width: float, height: float) -> None:
@@ -179,15 +213,14 @@ def draw_takeoff_plan(c: canvas.Canvas, width: float, height: float) -> None:
     c.setLineWidth(2)
     c.line(x0 + 270, y0, x0 + 270, y0 + building_h)
     c.line(x0, y0 + 162, x0 + building_w, y0 + 162)
-    door(c, x0 + 240, y0 + 162, 30)
-    door(c, x0 + 390, y0 + 162, 30)
-    room_label(c, x0 + 135, y0 + 245, "ASSEMBLY", "101")
-    room_label(c, x0 + 405, y0 + 245, "WORKROOM", "102")
+    draw_workshop_doors(c, x0, y0, building_h)
+    room_label(c, x0 + 135, y0 + 228, "ASSEMBLY", "101")
+    room_label(c, x0 + 405, y0 + 228, "WORKROOM", "102")
     room_label(c, x0 + 135, y0 + 82, "STORAGE", "103")
     room_label(c, x0 + 405, y0 + 82, "SERVICE", "104")
-    for row in range(3):
+    for row_offset in (68, 196, 260):
         for col in range(4):
-            diffuser(c, x0 + 84 + col * 120, y0 + 68 + row * 96)
+            diffuser(c, x0 + 84 + col * 120, y0 + row_offset)
     dimension(c, x0, y0, x0 + building_w, y0, "30'-0\"", offset=-30)
     dimension(c, x0, y0, x0, y0 + building_h, "18'-0\"", offset=-34)
     c.setFillColor(LIGHT)
@@ -234,8 +267,7 @@ def generate_auto_area(path: Path) -> None:
     c.setLineWidth(2)
     c.line(x0 + 270, y0, x0 + 270, y0 + building_h)
     c.line(x0, y0 + 162, x0 + building_w, y0 + 162)
-    door(c, x0 + 240, y0 + 162, 30)
-    door(c, x0 + 390, y0 + 162, 30)
+    draw_workshop_doors(c, x0, y0, building_h)
 
     def corner_label(x: float, y: float, name: str, number: str) -> None:
         c.setFillColor(INK)
@@ -286,21 +318,23 @@ def generate_symbol_count(path: Path) -> None:
         c.line(x, y0, x, y0 + h)
     c.setDash(3, 3)
     c.setLineWidth(0.6)
-    for gx in range(int(x0 + 24), int(x0 + w), 48):
-        c.line(gx, y0, gx, y0 + h)
-    for gy in range(int(y0 + 24), int(y0 + h), 48):
+    # 2 ft x 2 ft lay-in grid, set out separately in each room
+    for start, count in ((18, 5), (195, 6), (402, 5)):
+        for step in range(count):
+            gx = x0 + start + step * 36
+            c.line(gx, y0, gx, y0 + h)
+    for step in range(10):
+        gy = y0 + 12 + step * 36
         c.line(x0, gy, x0 + w, gy)
     c.setDash()
-    coords = []
-    for row in range(3):
-        for col in range(4):
-            coords.append((x0 + 72 + col * 140, y0 + 72 + row * 102))
-    for x, y in coords:
-        diffuser(c, x, y, 20)
-    c.setFillColor(INK)
-    room_label(c, x0 + 95, y0 + 320, "READING", "201")
-    room_label(c, x0 + 285, y0 + 320, "CLASSROOM", "202")
-    room_label(c, x0 + 475, y0 + 320, "MAKER LAB", "203")
+    for row_offset in (66, 174, 282):
+        for col_offset in (72, 213, 357, 492):
+            diffuser(c, x0 + col_offset, y0 + row_offset, 20)
+    for col_offset in (144, 285, 528):
+        c.circle(x0 + col_offset, y0 + 102, 9, fill=0, stroke=1)
+    room_label(c, x0 + 95, y0 + 320, "READING", "201", mask=True)
+    room_label(c, x0 + 285, y0 + 320, "CLASSROOM", "202", mask=True)
+    room_label(c, x0 + 475, y0 + 320, "MAKER LAB", "203", mask=True)
     c.setFillColor(LIGHT)
     c.roundRect(660, 250, 96, 234, 8, fill=1, stroke=0)
     c.setFillColor(INK)
@@ -335,8 +369,13 @@ def generate_markup(path: Path) -> None:
     c.line(x0 + 206, y0, x0 + 206, y0 + h)
     c.line(x0 + 412, y0, x0 + 412, y0 + h)
     c.line(x0, y0 + 175, x0 + w, y0 + 175)
-    door(c, x0 + 176, y0 + 175, 30)
-    door(c, x0 + 382, y0 + 175, 30)
+    door(c, x0 + 200, y0 + 175, "W", "N")
+    door(c, x0 + 406, y0 + 175, "W", "N")
+    door(c, x0 + 440, y0 + 175, "E", "N")
+    door(c, x0 + 206, y0 + 320, "S", "W")
+    door(c, x0 + 206, y0 + 30, "N", "W")
+    door(c, x0 + 412, y0 + 30, "N", "E")
+    door(c, x0 + 282, y0, "E", "N")
     room_label(c, x0 + 103, y0 + 265, "EXAM", "301")
     room_label(c, x0 + 309, y0 + 265, "TEAM", "302")
     room_label(c, x0 + 515, y0 + 265, "PROCEDURE", "303")
@@ -357,7 +396,7 @@ def generate_markup(path: Path) -> None:
 
 def draw_compare_base(c: canvas.Canvas, width: float, height: float, *, revision: str, changed: bool) -> None:
     title = "Visitor Center - Controlled Revision Comparison"
-    sheet_frame(c, width, height, sheet="A-401", title=title, revision=revision, scale="1/4\" = 1'-0\"")
+    sheet_frame(c, width, height, sheet="A-401", title=title, revision=revision, scale="1/4\" = 1'-0\"", date="2026-08-26" if changed else "2026-08-19")
     x0, y0, w, h = 90, 140, 620, 336
     c.setStrokeColor(INK)
     c.setLineWidth(3)
@@ -365,25 +404,32 @@ def draw_compare_base(c: canvas.Canvas, width: float, height: float, *, revision
     c.setLineWidth(1.5)
     c.line(x0 + 230, y0, x0 + 230, y0 + h)
     c.line(x0 + 430, y0, x0 + 430, y0 + h)
-    c.line(x0, y0 + 168, x0 + w, y0 + 168)
-    door_x = x0 + (335 if changed else 300)
-    door(c, door_x, y0 + 168, 34)
-    if not changed:
-        c.line(x0 + 430, y0 + 168, x0 + 620, y0 + 168)
-    else:
-        c.setStrokeColor(INK)
-        c.circle(x0 + 525, y0 + 84, 20, fill=0, stroke=1)
+    c.line(x0, y0 + 168, x0 + 430, y0 + 168)
+    if changed:
+        c.setLineWidth(1)
+        c.rect(x0 + 584, y0 + 30, 34.5, 108, fill=0, stroke=1)
+        c.circle(x0 + 602, y0 + 84, 12, fill=0, stroke=1)
         c.setFont("Helvetica", 7)
         c.setFillColor(INK)
-        c.drawCentredString(x0 + 525, y0 + 80, "SINK")
-    c.setFillColor(INK)
+        c.drawCentredString(x0 + 562, y0 + 81, "SINK")
+    else:
+        c.line(x0 + 430, y0 + 168, x0 + 620, y0 + 168)
+    door(c, x0 + (389 if changed else 354), y0 + 168, "W", "N")
+    door(c, x0 + 88, y0 + h, "E", "N")
+    door(c, x0 + 230, y0 + 190, "N", "W")
+    door(c, x0 + 430, y0 + 190, "N", "E")
+    door(c, x0 + 230, y0 + 30, "N", "W")
+    door(c, x0 + 430, y0 + 30, "N", "E")
     room_label(c, x0 + 115, y0 + 250, "LOBBY", "401")
     room_label(c, x0 + 330, y0 + 250, "GALLERY", "402")
     room_label(c, x0 + 525, y0 + 250, "OFFICE", "403")
+    room_label(c, x0 + 115, y0 + 84, "STORAGE", "404")
+    room_label(c, x0 + 330, y0 + 84, "WORKROOM", "405")
+    room_label(c, x0 + 525, y0 + 125, "PANTRY", "406")
     c.setFillColor(AMBER)
     c.setFont("Helvetica-Bold", 8)
     if changed:
-        c.drawString(102, 110, "CONTROLLED CHANGES: DOOR MOVED, LOWER PARTITION REMOVED, SINK ADDED")
+        c.drawString(102, 110, "CONTROLLED CHANGES: DOOR MOVED, LOWER PARTITION REMOVED, SINK AND COUNTER ADDED")
     else:
         c.drawString(102, 110, "CONTROLLED BASELINE FOR POLYPDF COMPARE DOCUMENTS")
 
@@ -590,8 +636,17 @@ def generate_redaction(path: Path) -> None:
     base.unlink()
 
 
+ISSUED_SHEETS = [
+    ("G-001", "Cover and Sheet Index"),
+    ("A-101", "Floor Plan"),
+    ("A-201", "Building Elevations"),
+    ("M-101", "Mechanical Plan"),
+    ("E-101", "Electrical Plan"),
+]
+
+
 def draw_issue_page(c: canvas.Canvas, width: float, height: float, *, sheet: str, title: str, index: int) -> None:
-    sheet_frame(c, width, height, sheet=sheet, title=title, revision="ISSUE 02", scale="AS NOTED")
+    sheet_frame(c, width, height, sheet=sheet, title=title, revision="ISSUE 02", scale="NTS")
     c.setFillColor(INK)
     c.setFont("Helvetica-Bold", 22)
     c.drawString(62, height - 92, title.upper())
@@ -605,15 +660,23 @@ def draw_issue_page(c: canvas.Canvas, width: float, height: float, *, sheet: str
         c.roundRect(x0, y0, 610, 320, 16, fill=0, stroke=1)
         c.setFont("Helvetica-Bold", 30)
         c.setFillColor(INK)
-        c.drawCentredString(391, 340, "ISSUE 02 - REVIEW SET")
+        c.drawCentredString(391, 410, "ISSUE 02 - REVIEW SET")
         c.setFont("Helvetica", 11)
-        c.drawCentredString(391, 310, "Synthetic five-sheet drawing package")
+        c.drawCentredString(391, 385, "Synthetic five-sheet drawing package")
+        c.setFont("Helvetica-Bold", 11)
+        c.drawString(300, 340, "SHEET INDEX")
+        c.setFont("Helvetica", 11)
+        for row, (code, name) in enumerate(ISSUED_SHEETS):
+            c.drawString(300, 318 - row * 20, code)
+            c.drawString(346, 318 - row * 20, name)
     else:
         c.rect(x0, y0, 610, 320, fill=0, stroke=1)
         for row in range(1, 4):
             c.line(x0, y0 + row * 80, x0 + 610, y0 + row * 80)
         for col in range(1, 5):
             c.line(x0 + col * 122, y0, x0 + col * 122, y0 + 320)
+        c.setFillColor(PAPER)
+        c.rect(240, 296, 302, 24, fill=1, stroke=0)
         c.setFont("Helvetica-Bold", 14)
         c.setFillColor(INK)
         c.drawCentredString(391, 302, f"{sheet} CONTROLLED DRAWING CONTENT")
@@ -621,15 +684,8 @@ def draw_issue_page(c: canvas.Canvas, width: float, height: float, *, sheet: str
 
 def generate_issued_set(path: Path) -> None:
     width, height = landscape(letter)
-    pages = [
-        ("G-001", "Cover and Sheet Index"),
-        ("A-101", "Floor Plan"),
-        ("A-201", "Building Elevations"),
-        ("M-101", "Mechanical Plan"),
-        ("E-101", "Electrical Plan"),
-    ]
     c = canvas.Canvas(str(path), pagesize=(width, height), pageCompression=1)
-    for index, (sheet, title) in enumerate(pages, start=1):
+    for index, (sheet, title) in enumerate(ISSUED_SHEETS, start=1):
         draw_issue_page(c, width, height, sheet=sheet, title=title, index=index)
         c.bookmarkPage(sheet)
         c.addOutlineEntry(f"{sheet} - {title}", sheet, level=0, closed=False)
@@ -700,10 +756,13 @@ def validate_pdf(path: Path) -> dict[str, object]:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output-dir", required=True, type=Path)
-    parser.add_argument("--uva-tiff", required=True, type=Path)
-    parser.add_argument("--piedmont-tiff", required=True, type=Path)
-    parser.add_argument("--nasa-pdf", required=True, type=Path)
+    parser.add_argument("--uva-tiff", type=Path)
+    parser.add_argument("--piedmont-tiff", type=Path)
+    parser.add_argument("--nasa-pdf", type=Path)
+    parser.add_argument("--only", nargs="+", metavar="FILE", help="write only these owned sheets; no source files needed")
     args = parser.parse_args()
+    if not args.only and not (args.uva_tiff and args.piedmont_tiff and args.nasa_pdf):
+        parser.error("supply --uva-tiff, --piedmont-tiff and --nasa-pdf, or choose owned sheets with --only")
     args.output_dir.mkdir(parents=True, exist_ok=True)
 
     outputs = {
@@ -718,9 +777,18 @@ def main() -> None:
         "issued-set.pdf": generate_issued_set,
         "plugin-reference-sheet.pdf": generate_plugin_sheet,
     }
+    compare = ["compare-rev-a.pdf", "compare-rev-b.pdf"]
+    if args.only:
+        unknown = set(args.only) - set(outputs) - set(compare)
+        if unknown:
+            parser.error(f"unknown owned sheet: {', '.join(sorted(unknown))}")
     for name, generator in outputs.items():
-        generator(args.output_dir / name)
-    generate_compare(args.output_dir / "compare-rev-a.pdf", args.output_dir / "compare-rev-b.pdf")
+        if not args.only or name in args.only:
+            generator(args.output_dir / name)
+    if not args.only or set(compare) & set(args.only):
+        generate_compare(*(args.output_dir / name for name in compare))
+    if args.only:
+        return
     image_to_pdf(
         args.uva_tiff,
         args.output_dir / "habs-uva-pavilion-sheet-3.pdf",
