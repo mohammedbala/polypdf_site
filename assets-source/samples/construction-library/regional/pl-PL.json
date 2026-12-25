@@ -40,7 +40,6 @@
     "reference": "ODCINEK WZORCOWY",
     "graphicScale": "PODZIAŁKA LINIOWA",
     "caseworkDeveloped": "LADA RECEPCYJNA - WIDOK ROZWINIĘTY",
-    "coordinationExercise": "Osobny układ ćwiczeniowy: nie powtarza rozwiązań z rysunków M101 i E101.",
     "cableTray": "KORYTO KABLOWE",
     "openingProvided": "OTWÓR JUŻ PRZEWIDZIANY W ŚCIANIE",
     "pavingSurface": "KOSTKA BRUKOWA 80 mm",
@@ -67,7 +66,7 @@
     "open": "Otwarte",
     "review": "Do sprawdzenia",
     "location": "Lokalizacja / Uwaga",
-    "response": "Oczekiwana odpowiedź",
+    "response": "Wymagane działanie",
     "room101": "SALA WIELOFUNKCYJNA",
     "room102": "SALA ZAJĘĆ",
     "room103": "SALA SPOTKAŃ",
@@ -167,7 +166,6 @@
     "waterHeater": "PODGRZEWACZ WODY",
     "stackVent": "Odpowietrzenie ponad dach",
     "presenceNote": "Oświetlenie korytarza i WC jest załączane czujnikami obecności.",
-    "sprinklerNote": "Rozstaw tryskaczy jest schematyczny; nie pokazano sieci rurociągów.",
     "panel": "ROZDZIELNICA",
     "circuit": "OBWÓD",
     "circuitNote": "Wyszukuj każdą grupę symboli osobno, także obrócone oprawy. Nie wykonano obliczeń elektrycznych.",
@@ -180,7 +178,7 @@
     "hotWater": "WODA CIEPŁA",
     "wasteWater": "ŚCIEKI",
     "riser": "SCHEMAT PIONÓW",
-    "sanitaryNote": "Średnice nominalne mają charakter demonstracyjny. Nie wykonano obliczeń hydraulicznych.",
+    "sanitaryNote": "Średnice nominalne podane na P501 mają charakter demonstracyjny. Nie wykonano obliczeń hydraulicznych.",
     "sprinkler": "TRYSKACZ",
     "smoke": "CZUJKA DYMU",
     "exit": "ZNAK WYJŚCIA",
@@ -312,7 +310,7 @@
     "tree": "D",
     "shrub": "K",
     "bench": "LA",
-    "panel": "RG"
+    "panel": "R"
   },
   "symbolTagSides": {
     "socket": "above"
