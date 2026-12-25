@@ -3,8 +3,8 @@ Dokument;Opis;Wartość;Jednostka
 01;Obwód działki (m);200,00;m
 01;Miejsca parkingowe;8;-
 01;Powierzchnia utwardzona (m²);144,00;m²
-01;Długość wodociągu (m);39,00;m
-01;Długość kanalizacji (m);34,00;m
+01;Długość przyłącza wody (m);39,00;m
+01;Długość przyłącza kanalizacyjnego (m);34,00;m
 01;Długość kabla elektrycznego (m);57,00;m
 02;Powierzchnia prostokątnego obrysu (m²);360,00;m²
 02;Obwód budynku (m);78,00;m

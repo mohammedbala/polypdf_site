@@ -3,128 +3,139 @@
   "locale": "de-DE",
   "region": "DE",
   "status": "passed",
-  "reviewer": "Codex visual inspection",
-  "manifestSha256": "cd65ee35ca1fb682c90bb5a0b6d3608599054b247fea77d97cdc444a4fb43603",
-  "scope": "All 24 rendered sheets inspected in the contact sheet; 10 full-size page views checked for crowded labels, legends, revisions, schedules and details. Not construction standards certification.",
+  "reviewer": "AI visual inspection",
+  "manifestSha256": "c0fbf40556b2d5c0dc87fa647084de81edaf82126102e71752a8a43e0e95703e",
+  "scope": "All 24 rendered sheets inspected in the contact sheet. Two rounds of AI discipline review before packaging opened sheets at full size in several languages; every language uses the same geometry. Not a review by a licensed professional and not construction standards certification.",
   "fullSizePages": [
+    "01-1",
     "01-2",
+    "02-1",
+    "02-2",
     "03-1",
     "04-1",
     "04-2",
+    "05-1",
+    "05-2",
+    "06-1",
+    "06-2",
     "07-1",
+    "07-2",
     "08-1",
+    "08-2",
     "09-1",
+    "09-2",
+    "10-1",
     "10-2",
     "11-1",
     "11-2"
   ],
   "corrections": [
-    "Moved the foundation dimension inside the frame.",
-    "Matched countertop geometry to its stated 4.32 square metres.",
-    "Placed shrub tags beside symbols and separated the paving label from bench tags.",
-    "Moved cabinet and foundation details below their scale labels.",
-    "Kept both conflicting symbols visible in the coordination detail."
+    "Building section mark, section and elevations now agree.",
+    "Supply air, hot and cold water, waste and power are connected from source to outlet.",
+    "Columns moved clear of doors, windows and the corridor; counts and quantities unchanged.",
+    "Site access, paving and service entries match the building plans.",
+    "Trade terms corrected for this language."
   ],
   "previews": [
     {
       "file": "previews/01-1.png",
-      "sha256": "16e81128955d3a00305bee95f1e7615321d4f2ae0051e81a6864867aa569304a"
+      "sha256": "8c6a70cf63f3fc845c73168f3e93f3e7ec3142deaaee17c7fcf1eca16c9bc5b3"
     },
     {
       "file": "previews/01-2.png",
-      "sha256": "b0254b40d942e14756a7e8aff81f51e85a3a0800d5d4e0652f08bac82da289bd"
+      "sha256": "b308e7c9c7b969c732b40c4744ca16cfb825d72e0f6de3a7831c636d42851efe"
     },
     {
       "file": "previews/02-1.png",
-      "sha256": "795e4ec07257f8b91157f3d832f2255f76b78b3461180d84239639b67e1f85c7"
+      "sha256": "294ba9942b2bbf95c8e578750c4fbc6f0a1b1c05c6d70564ad8f0e129c61de36"
     },
     {
       "file": "previews/02-2.png",
-      "sha256": "9d9b2bd548fb04cd8604a3c6187d4377f99db618bd69b3795e5f27f9f2720af2"
+      "sha256": "cab0c3fd4fd3322a36771fefe959e4747da8fbf916b90a6b7b5ff13168e8ccc1"
     },
     {
       "file": "previews/03-1.png",
-      "sha256": "e084de66eb2b2d91f6c183a68775e3dd36f41fa67434b787eac08921f5846ff7"
+      "sha256": "be3fd0f7a766c0734f285909ad4b8fe0fcdd7e3d156f4df4c8242a0e0d28c43e"
     },
     {
       "file": "previews/03-2.png",
-      "sha256": "3b5ff2802474af6944900c4f63aeb13a4a7fad6264074e9f63a12ba7fa88d983"
+      "sha256": "d6ebf93a0bab3946ac6ec05967abd854fb8e64793ac8e5ec1974ec5dde5af2c8"
     },
     {
       "file": "previews/04-1.png",
-      "sha256": "b1732c3e9ff3f5cfa0aa5c25fe944fcc3867c82fe853cd12e1736e4878c7970e"
+      "sha256": "c6f67d9ab82f645466d7b5005573a7ce24254785f8cba172fe97ddc0d47807cb"
     },
     {
       "file": "previews/04-2.png",
-      "sha256": "c879b85f16dd85ef8d43fc900b732e91a8ddd648bd01192858b2cc2382d13ffc"
+      "sha256": "9d0162cef42c14bb73af95c6d9c78310f0f69dd8dfb19d8bf7911b7f3a3419f3"
     },
     {
       "file": "previews/05-1.png",
-      "sha256": "d2dcdb11ddc67c9acce33cbcc30157ab4fb26c53ffa504c57ee8aef65bba1e42"
+      "sha256": "e0463ebcb91658628970a15942618800574bd25af7fbfc75c6086ac84143307b"
     },
     {
       "file": "previews/05-2.png",
-      "sha256": "b54b07ef793fbdbbe4f27e4dc4c943bac8933b7f654242ca2173854ca636cce5"
+      "sha256": "dd9ae1b6d2debf30918c508252ee47cf9859ff25a4ca7ef44032bed5c72041b5"
     },
     {
       "file": "previews/06-1.png",
-      "sha256": "2e02a7bce843f12938a56a473882ed2c285b91693461ebab75238e9162397a38"
+      "sha256": "d90860745545353bf710c5148ab40a2381bdf19ea890d90b5760a3b70c33a8b4"
     },
     {
       "file": "previews/06-2.png",
-      "sha256": "f9ee88cc1996df2f64c3808737af014baa90a628b328721d503a549ecba39647"
+      "sha256": "9fff9737a3ba37f6cb7a113674b6972a8fb18df60c612a9b743246785e302ccf"
     },
     {
       "file": "previews/07-1.png",
-      "sha256": "ff39380b9566edff18d28b7ffbcd50e490aca3ad27b87bffbbf037e5c9043117"
+      "sha256": "cd794d434fd9530447e40ad1904733963739ba16af8ab883d6c7541c499fdf01"
     },
     {
       "file": "previews/07-2.png",
-      "sha256": "54fdd6ae4813ae2ade9eeca2a4a3156b5337e5c3e711a34dd8f0adb4a847ac16"
+      "sha256": "b10d889ff1a33c0dc472f8642a6855b5e6471cf4355c593916609d564b69c44d"
     },
     {
       "file": "previews/08-1.png",
-      "sha256": "356d19db732f9a7ab9cc3603d5684425f0e3389c94928087e56c2063abb25d18"
+      "sha256": "48f5a53067701013829efd5ebb5312eb34fdaeb3b2c33886a3ffbcffdbc5b679"
     },
     {
       "file": "previews/08-2.png",
-      "sha256": "3cf893ac4c22a82261301fb05bee77daf2ef2cc233d0e9ad2c8f89a8dee5de34"
+      "sha256": "d8355239bd88531f168d3e19c05581180b052ef74295119c07af30bae2d1b3d3"
     },
     {
       "file": "previews/09-1.png",
-      "sha256": "9d0628d7fc3bb80d63a00eba949caa28adcd80be33fb4c6140d35bf29b6da4ee"
+      "sha256": "528cf073087a9a1ac62195461a98126b7d1a813dd88f73e5335c6db4e439d242"
     },
     {
       "file": "previews/09-2.png",
-      "sha256": "4b9f87785c8dfb2fed9390e98b0291cb10a23b37cecb14ec4ee8e3da63914901"
+      "sha256": "6892fbe56d3773f75a40cc2454f2c0f4a613abb3a738295cb6b87aacc6c9ed90"
     },
     {
       "file": "previews/10-1.png",
-      "sha256": "1148d172cb818f16bb51d6a3f65e1ee5dd8324a6c09b87826c25d4dd41d9bb42"
+      "sha256": "642f1f050ddd9410f47514d2271a57a28d23e966c9c5c09e68c9d6b22bb859ec"
     },
     {
       "file": "previews/10-2.png",
-      "sha256": "f821bfaa14c87fe08d98fade394bff3a2e3adc37ced0245472e96d0d33dd771c"
+      "sha256": "9578e80f5a6d53e8a6a18ed40f0a3fb83f08075a29b10d7cf6ea5d3d8d36cf29"
     },
     {
       "file": "previews/11-1.png",
-      "sha256": "c0d7ce6b7048dd4b4a7b8c8a4825b8f09ffc099a1c428dcce503b43ff302ac76"
+      "sha256": "b6bff11d0eed9d40b8cadfd8a35816c1a944c8f9788118ded680084e054ff920"
     },
     {
       "file": "previews/11-2.png",
-      "sha256": "3644c4982e3143aa4aae1136fa0925ec74d48c211d8c164bfd153f85b8cca986"
+      "sha256": "9fbbc284de8d8dc2b442544494f13e31c0b2396e5216ca5ed74eb638bf2c2acd"
     },
     {
       "file": "previews/12-1.png",
-      "sha256": "87ff696f658de3db39a6a983231ece68e1ba236d5b93a3ee0669035b09bfdff0"
+      "sha256": "4014798cea743aa7c429278e124f3a8d6a754031c190321736821691c2a025be"
     },
     {
       "file": "previews/12-2.png",
-      "sha256": "ce3e3561787f8149ddd8bc3a67db122e91f2ef89247d32aad0b7c3975ed1ffd0"
+      "sha256": "cc93a72cab353979c2d4bb19f84c2735eefd711fa777d862e8d1450dad4e60c3"
     }
   ],
   "contactSheet": {
     "file": "CONTACT-SHEET.png",
-    "sha256": "6763d300e0c96f860bf5a125ef6d47bc489636796a44fb76cb354eeed9c03877"
+    "sha256": "ec2a9333ab536264224cbd65bccf3f4f844d98026a9ad39f59ecbee5ef2045df"
   }
 }

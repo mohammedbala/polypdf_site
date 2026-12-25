@@ -6,7 +6,7 @@ Documento;Descrizione;Valore;Unità
 01;Lunghezza della rete idrica (m);39,00;m
 01;Lunghezza della rete fognaria (m);34,00;m
 01;Lunghezza della rete elettrica (m);57,00;m
-02;Impronta rettangolare (m²);360,00;m²
+02;Superficie coperta (m²);360,00;m²
 02;Perimetro dell'edificio (m);78,00;m
 02;Area del locale 103 (m²);36,00;m²
 02;Area del locale 104 (m²);36,00;m²
@@ -14,7 +14,7 @@ Documento;Descrizione;Valore;Unità
 02;Spostamento della parete (m);0,00;m
 02;Spostamento della porta (m);0,00;m
 02;Larghezza della finestra aggiunta (m);0,00;m
-03;Impronta rettangolare (m²);360,00;m²
+03;Superficie coperta (m²);360,00;m²
 03;Perimetro dell'edificio (m);78,00;m
 03;Area del locale 103 (m²);45,00;m²
 03;Area del locale 104 (m²);27,00;m²
@@ -24,9 +24,9 @@ Documento;Descrizione;Valore;Unità
 03;Larghezza della finestra aggiunta (m);1,50;m
 04;Pilastri;12;-
 04;Plinti;12;-
-04;Area della soletta (m²);360,00;m²
-04;Spessore della soletta (m);0,15;m
-04;Volume della soletta (m³);54,00;m³
+04;Area della soletta controterra (m²);360,00;m²
+04;Spessore della soletta controterra (m);0,15;m
+04;Volume della soletta controterra (m³);54,00;m³
 04;Volume totale dei plinti (m³);17,496;m³
 04;Lunghezza totale delle travi (m);132,00;m
 09;Area pavimentata (m²);144,00;m²

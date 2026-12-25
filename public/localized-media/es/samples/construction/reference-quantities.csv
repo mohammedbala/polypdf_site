@@ -6,7 +6,7 @@ Documento;Descripción;Valor;Unidad
 01;Longitud de la red de abastecimiento (m);39,00;m
 01;Longitud de la red de saneamiento (m);34,00;m
 01;Longitud de la red eléctrica (m);57,00;m
-02;Huella rectangular (m²);360,00;m²
+02;Superficie construida (m²);360,00;m²
 02;Perímetro del edificio (m);78,00;m
 02;Superficie de la estancia 103 (m²);36,00;m²
 02;Superficie de la estancia 104 (m²);36,00;m²
@@ -14,7 +14,7 @@ Documento;Descripción;Valor;Unidad
 02;Desplazamiento del tabique (m);0,00;m
 02;Desplazamiento de la puerta (m);0,00;m
 02;Ancho de la ventana añadida (m);0,00;m
-03;Huella rectangular (m²);360,00;m²
+03;Superficie construida (m²);360,00;m²
 03;Perímetro del edificio (m);78,00;m
 03;Superficie de la estancia 103 (m²);45,00;m²
 03;Superficie de la estancia 104 (m²);27,00;m²

@@ -89,19 +89,29 @@ def write_guide(records):
         preview=rec['file'].removesuffix('.pdf')+'--page-01.png'
         blocks.append(f'<article><div class="number">{key}</div><div><h2><a href="{rec["file"]}">{name}</a></h2><p class="sheets">{html.escape(sheets)} · 2 sheets · 36 x 24 in</p><a href="{rec["file"]}"><img loading="lazy" src="previews/{preview}" alt="Preview of {html.escape(name)}"></a><p>{html.escape(purpose)}</p><p class="steps">{html.escape(steps)}</p><details><summary>Known quantities and sample facts</summary><table>{facts}</table></details></div></article>')
     guide='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PolyPDF Construction Demo Library</title><style>
-    *{box-sizing:border-box}body{margin:0;background:#f1f0ec;color:#17252c;font:16px/1.6 system-ui,sans-serif}main{max-width:1180px;margin:auto;padding:64px 32px}header{border-bottom:2px solid #17252c;padding-bottom:36px;margin-bottom:34px}.eyebrow{font-size:12px;letter-spacing:.16em;font-weight:750}h1{font-size:clamp(32px,5vw,58px);line-height:1.1;max-width:850px;margin:18px 0}header p{max-width:850px}a{color:#284b60;text-decoration-thickness:1px;text-underline-offset:4px}.intro{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-bottom:45px}.intro div{background:#fff;padding:24px;border-top:3px solid #284b60}h2{font-size:24px;line-height:1.3;margin:0}h3{margin:0 0 10px}article{display:grid;grid-template-columns:70px 1fr;gap:20px;padding:35px 0;border-top:1px solid #c4c9cb}.number{font:28px ui-monospace,monospace;color:#647079}.sheets{font:12px ui-monospace,monospace;color:#647079;margin:12px 0 20px}article img{display:block;max-width:100%;width:100%;border:1px solid #d0d5d7;background:white}article p{max-width:850px}.steps{border-left:3px solid #284b60;padding-left:17px}details{background:#fff;padding:15px 20px;max-width:100%}summary{cursor:pointer;font-weight:650}table{border-collapse:collapse;width:100%;margin-top:15px;font-size:13px;overflow-wrap:anywhere}th,td{padding:10px;text-align:left;border-top:1px solid #e0e3e4;vertical-align:top}th{width:35%;font-weight:550;color:#647079}footer{margin-top:60px;color:#647079;font-size:13px}@media(max-width:650px){main{padding:32px 18px}.intro{grid-template-columns:1fr}article{grid-template-columns:36px 1fr;gap:12px}.number{font-size:20px}}</style><main>
-    <header><div class="eyebrow">POLYPDF / OWNED DEMONSTRATION ASSETS / OCTOBER 2026</div><h1>Twelve drawing sets.<br>Repeatable construction demos.</h1><p>24 original sheets for a fictional 5,760 SF community center. Each PDF has two ARCH D sheets, a consistent title block and page bookmarks. Eleven sets retain native vector linework and searchable text; the twelfth is an image-only scan.</p></header>
-    <section class="intro"><div><h3>Start with a fresh copy</h3><p>Keep these originals as your reusable master library. Duplicate the relevant PDF before adding markups, measurements, OCR or review responses.</p><p><a href="CONTACT-SHEET.png">View all 24 sheets</a> · <a href="DEMO-MANIFEST.json">Open the sample facts</a></p></div><div><h3>Calibrate before measuring</h3><p>The principal building plans use 1/4 in = 1 ft (1:48): a 20 ft reference is 360 PDF points. Site and detail views use other scales printed beside each view. Define Scale Regions for sheets with multiple scales.</p><p>Symbol Search returns candidates: review them and keep plan counts separate from legend examples.</p></div></section>
+    *{box-sizing:border-box}body{margin:0;background:#f1f0ec;color:#17252c;font:16px/1.6 system-ui,sans-serif}main{max-width:1180px;margin:auto;padding:64px 32px}header{border-bottom:2px solid #17252c;padding-bottom:36px;margin-bottom:34px}.eyebrow{font-size:12px;letter-spacing:.16em;font-weight:750}h1{font-size:clamp(32px,5vw,58px);line-height:1.1;max-width:850px;margin:18px 0}header p{max-width:850px}a{color:#284b60;text-decoration-thickness:1px;text-underline-offset:4px}.intro{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-bottom:45px}.intro div{background:#fff;padding:24px;border-top:3px solid #284b60}h2{font-size:24px;line-height:1.3;margin:0}.intro h2{font-size:1.17em;line-height:inherit;margin:0 0 10px}article{display:grid;grid-template-columns:70px minmax(0,1fr);gap:20px;padding:35px 0;border-top:1px solid #c4c9cb}.number{font:28px ui-monospace,monospace;color:#647079}.sheets{font:12px ui-monospace,monospace;color:#647079;margin:12px 0 20px}article img{display:block;max-width:100%;width:100%;border:1px solid #d0d5d7;background:white}article p{max-width:850px}article>div{min-width:0;overflow-wrap:anywhere}.steps{border-left:3px solid #284b60;padding-left:17px}details{background:#fff;padding:15px 20px;max-width:100%}summary{cursor:pointer;font-weight:650}table{border-collapse:collapse;width:100%;margin-top:15px;font-size:13px;overflow-wrap:anywhere}th,td{padding:10px;text-align:left;border-top:1px solid #e0e3e4;vertical-align:top}th{width:35%;font-weight:550;color:#647079}footer{margin-top:60px;color:#647079;font-size:13px}@media(max-width:650px){main{padding:32px 18px}.intro{grid-template-columns:1fr}article{grid-template-columns:36px minmax(0,1fr);gap:12px}.number{font-size:20px}}</style><main>
+    <nav aria-label="PolyPDF resources"><a href="https://www.polypdf.com/samples/">Back to sample library</a> · <a href="https://www.polypdf.com/">PolyPDF home</a></nav>
+<header><div class="eyebrow">POLYPDF / OWNED DEMONSTRATION ASSETS / OCTOBER 2026</div><h1>Twelve drawing sets.<br>Repeatable construction demos.</h1><p>24 original sheets for a fictional 5,760 SF community center. Each PDF has two ARCH D sheets, a consistent title block and page bookmarks. Eleven sets retain native vector linework and searchable text; the twelfth is an image-only scan.</p></header>
+    <section class="intro"><div><h2>Start with a fresh copy</h2><p>Keep these originals as your reusable master library. Duplicate the relevant PDF before adding markups, measurements, OCR or review responses.</p><p><a href="contact-sheet.png">View all 24 sheets</a> · <a href="DEMO-MANIFEST.json">Open the sample facts</a></p></div><div><h2>Calibrate before measuring</h2><p>The principal building plans use 1/4 in = 1 ft (1:48): a 20 ft reference is 360 PDF points. Site and detail views use other scales printed beside each view. Define Scale Regions for sheets with multiple scales.</p><p>Symbol Search returns candidates: review them and keep plan counts separate from legend examples.</p></div></section>
     '''+''.join(blocks)+'''<footer>Original synthetic drawings created for PolyPDF demonstrations. Fictional project, address, schedules and coordination issues. Demonstration only - not for construction. No outside project drawings or customer information are included. The supplied source can regenerate this library; SHA256SUMS.txt records the final PDF bytes.</footer></main></html>'''
     (ROOT/'DEMO-GUIDE.html').write_text(guide)
 
 def package():
-    (ROOT/'SHA256SUMS.txt').write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.name+'\n'for p in sorted(ROOT.glob('*.pdf'))))
-    zip_path=ROOT.parent/'PolyPDF-Construction-Demo-Library.zip'
+    """Verify the build, then add its previews, checksums and ZIP in the published layout."""
+    preview_dir=TEMP/'preview'
+    subprocess.run([sys.executable,str(Path(__file__).with_name('verify_library.py')),str(ROOT)],check=True)
+    (ROOT/'QA-REPORT.json').unlink()
+    (ROOT/'previews').mkdir(exist_ok=True)
+    for p in sorted(preview_dir.glob('*--page-*.png')):shutil.copy(p,ROOT/'previews'/p.name)
+    shutil.copy(preview_dir/'CONTACT-SHEET-24-PAGES.png',ROOT/'contact-sheet.png')
+    pdfs=sorted(ROOT.glob('*.pdf'))
+    (ROOT/'SHA256SUMS.txt').write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.name+'\n'for p in pdfs))
+    files=pdfs+[ROOT/n for n in('DEMO-GUIDE.html','DEMO-MANIFEST.json','README.txt','SHA256SUMS.txt','contact-sheet.png')]+sorted((ROOT/'previews').glob('*.png'))
+    zip_path=ROOT/'polypdf-construction-demo-library.zip'
     with zipfile.ZipFile(zip_path,'w',zipfile.ZIP_DEFLATED)as z:
-        for p in sorted(ROOT.rglob('*')):
-            if p.is_file() and not any(part in ('__pycache__','tmp') for part in p.relative_to(ROOT).parts):
-                z.write(p,arcname='PolyPDF-Construction-Demo-Library/'+str(p.relative_to(ROOT)))
+        for p in files:
+            info=zipfile.ZipInfo('PolyPDF-Construction-Demo-Library/'+p.relative_to(ROOT).as_posix(),(2026,12,25,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED
+            z.writestr(info,p.read_bytes())
     return zip_path
 
 def main():
@@ -116,4 +126,6 @@ def main():
     write_guide(records)
     print(json.dumps({'pdfs':len(records),'pages':sum(len(r['pages'])for r in records),'directory':str(ROOT)},indent=2))
 
-if __name__=='__main__':main()
+if __name__=='__main__':
+    main()
+    if '--package' in sys.argv:print(package())

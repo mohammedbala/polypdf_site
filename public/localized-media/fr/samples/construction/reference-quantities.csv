@@ -1,10 +1,10 @@
 Document;Description;Valeur;Unité
-01;Surface de la parcelle (m²);2 400,00;m²
+01;Surface de la parcelle (m²);2 400,00;m²
 01;Périmètre de la parcelle (m);200,00;m
 01;Places de stationnement;8;-
 01;Surface revêtue (m²);144,00;m²
 01;Longueur du réseau d'eau potable (m);39,00;m
-01;Longueur du réseau d'évacuation (m);34,00;m
+01;Longueur du réseau d'assainissement (m);34,00;m
 01;Longueur du réseau électrique (m);57,00;m
 02;Emprise rectangulaire (m²);360,00;m²
 02;Périmètre du bâtiment (m);78,00;m

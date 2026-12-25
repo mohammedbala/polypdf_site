@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "locale": "it-IT",
   "region": "IT",
-  "manifestSha256": "1f07d29187e6de7c87a438ce4f9079d6d3de581b4d0a174f85dd53740e57372b",
+  "manifestSha256": "971d8e5ced980da8242fd3e6d30081def5614f21832629e37c5625db43d058ab",
   "automatedStatus": "passed",
   "manualVisualReview": "required; keep a separate source-bound receipt",
   "limits": "Demonstration geometry only. No standards certification or native application workflow validation.",
@@ -10,7 +10,7 @@
     {
       "id": "01",
       "file": "01-Planimetria-e-terreno.pdf",
-      "sha256": "b63eb88b5d6fca15f5d1d3e51a69867a399031b542c035f64dc0bb2db3e0dfaa",
+      "sha256": "a54d7ce87142614761b29de384fae77c2f13b08d8a99840f3dbc8e39d7f2b2ed",
       "pages": [
         {
           "sheet": "C101",
@@ -19,7 +19,7 @@
           "physicalReferences": 16,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 128,
+            "drawing_operators": 146,
             "text_show_operators": 60,
             "image_xobjects": 0,
             "layer_tags": []
@@ -29,12 +29,12 @@
         {
           "sheet": "C201",
           "page": 2,
-          "textItems": 65,
+          "textItems": 77,
           "physicalReferences": 4,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 163,
-            "text_show_operators": 65,
+            "drawing_operators": 280,
+            "text_show_operators": 77,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -45,17 +45,17 @@
     {
       "id": "02",
       "file": "02-Architettura-Revisione-A.pdf",
-      "sha256": "9361ed4e7988cc82ff248abbb73f740eaaee4233139d3ec46f05d3fac2e06edb",
+      "sha256": "df88ac5a668b615830f3b1dc24320550b4c86f6a1cc327ad2b73701332e02845",
       "pages": [
         {
           "sheet": "A101",
           "page": 1,
-          "textItems": 90,
-          "physicalReferences": 60,
+          "textItems": 91,
+          "physicalReferences": 74,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 466,
-            "text_show_operators": 90,
+            "drawing_operators": 559,
+            "text_show_operators": 91,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -65,10 +65,10 @@
           "sheet": "A201",
           "page": 2,
           "textItems": 62,
-          "physicalReferences": 17,
+          "physicalReferences": 20,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 204,
+            "drawing_operators": 304,
             "text_show_operators": 62,
             "image_xobjects": 0,
             "layer_tags": []
@@ -80,17 +80,17 @@
     {
       "id": "03",
       "file": "03-Architettura-Revisione-B.pdf",
-      "sha256": "37c93ed8ab68857c5dcdb763295143a3294045683e1be5b30d378f144b311d11",
+      "sha256": "88345b217b6ddaaabaaa659fccbb8ef14317d3667ab23358d63be4819ef0109d",
       "pages": [
         {
           "sheet": "A101",
           "page": 1,
-          "textItems": 92,
-          "physicalReferences": 60,
+          "textItems": 93,
+          "physicalReferences": 74,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 478,
-            "text_show_operators": 92,
+            "drawing_operators": 576,
+            "text_show_operators": 93,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -100,10 +100,10 @@
           "sheet": "A201",
           "page": 2,
           "textItems": 62,
-          "physicalReferences": 18,
+          "physicalReferences": 21,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 209,
+            "drawing_operators": 309,
             "text_show_operators": 62,
             "image_xobjects": 0,
             "layer_tags": []
@@ -115,17 +115,17 @@
     {
       "id": "04",
       "file": "04-Fondazioni-e-strutture.pdf",
-      "sha256": "0c7082748a8f8500e90c836b4f04764c70fd617e2d56f254d66f81b824c8b124",
+      "sha256": "3b1b9989851682727d3e6c76b3eb8dbcece3a7ca5ca9867926cf9ec2d7535f2e",
       "pages": [
         {
           "sheet": "S101",
           "page": 1,
-          "textItems": 61,
+          "textItems": 68,
           "physicalReferences": 15,
           "symbolInstances": 12,
           "pdf": {
-            "drawing_operators": 247,
-            "text_show_operators": 61,
+            "drawing_operators": 367,
+            "text_show_operators": 68,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -134,12 +134,12 @@
         {
           "sheet": "S201",
           "page": 2,
-          "textItems": 64,
+          "textItems": 70,
           "physicalReferences": 2,
           "symbolInstances": 12,
           "pdf": {
-            "drawing_operators": 259,
-            "text_show_operators": 64,
+            "drawing_operators": 356,
+            "text_show_operators": 70,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -150,17 +150,17 @@
     {
       "id": "05",
       "file": "05-Ventilazione.pdf",
-      "sha256": "2d61a6c44790addb4037111d15c0e5ab007bb3e9681f0a9c0631244035955f90",
+      "sha256": "ec4537ca9843d646a3e7da2a27fca5219b0cb991197a59bc2dd948cd95db2a6b",
       "pages": [
         {
           "sheet": "M101",
           "page": 1,
-          "textItems": 79,
+          "textItems": 81,
           "physicalReferences": 5,
           "symbolInstances": 23,
           "pdf": {
-            "drawing_operators": 818,
-            "text_show_operators": 79,
+            "drawing_operators": 841,
+            "text_show_operators": 81,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -169,12 +169,12 @@
         {
           "sheet": "M501",
           "page": 2,
-          "textItems": 57,
+          "textItems": 61,
           "physicalReferences": 3,
-          "symbolInstances": 6,
+          "symbolInstances": 18,
           "pdf": {
-            "drawing_operators": 242,
-            "text_show_operators": 57,
+            "drawing_operators": 478,
+            "text_show_operators": 61,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -185,17 +185,17 @@
     {
       "id": "06",
       "file": "06-Illuminazione-e-impianti-elettrici.pdf",
-      "sha256": "195e5b2cbcbb479c3f6243d2c6361207b856757e717100ab3e003e6600a09008",
+      "sha256": "a37a39657dbb9947f70206b7f51e2f7b670d6977dbc77ae0db783cd22ddf038e",
       "pages": [
         {
           "sheet": "E101",
           "page": 1,
-          "textItems": 103,
+          "textItems": 110,
           "physicalReferences": 5,
           "symbolInstances": 47,
           "pdf": {
-            "drawing_operators": 885,
-            "text_show_operators": 103,
+            "drawing_operators": 920,
+            "text_show_operators": 110,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -204,12 +204,12 @@
         {
           "sheet": "E501",
           "page": 2,
-          "textItems": 59,
+          "textItems": 60,
           "physicalReferences": 2,
           "symbolInstances": 9,
           "pdf": {
-            "drawing_operators": 214,
-            "text_show_operators": 59,
+            "drawing_operators": 217,
+            "text_show_operators": 60,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -220,17 +220,17 @@
     {
       "id": "07",
       "file": "07-Rete-idrica-e-scarichi.pdf",
-      "sha256": "e1dac65f0d60f3fa3b942ea7f1dab3281ddff1af9cfd9e8de8efeb74413b5fe4",
+      "sha256": "3352a80928c0537ec0b31d8cb52f368c5357e16c1291f7398068287d76036ef1",
       "pages": [
         {
           "sheet": "P101",
           "page": 1,
-          "textItems": 70,
+          "textItems": 75,
           "physicalReferences": 7,
           "symbolInstances": 15,
           "pdf": {
-            "drawing_operators": 540,
-            "text_show_operators": 70,
+            "drawing_operators": 672,
+            "text_show_operators": 75,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -239,12 +239,12 @@
         {
           "sheet": "P501",
           "page": 2,
-          "textItems": 62,
+          "textItems": 63,
           "physicalReferences": 0,
-          "symbolInstances": 9,
+          "symbolInstances": 10,
           "pdf": {
-            "drawing_operators": 183,
-            "text_show_operators": 62,
+            "drawing_operators": 214,
+            "text_show_operators": 63,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -255,17 +255,17 @@
     {
       "id": "08",
       "file": "08-Protezione-antincendio-Esercizio.pdf",
-      "sha256": "c61a8a67781af0a08e765d693aeed906703011521ec66918402365fe74aa7e48",
+      "sha256": "7bfb39e18f156a6cba5c0cb4f0e97765bbc905b33966e8f98a1d40713f7e3b83",
       "pages": [
         {
           "sheet": "F101",
           "page": 1,
-          "textItems": 103,
+          "textItems": 107,
           "physicalReferences": 5,
           "symbolInstances": 44,
           "pdf": {
-            "drawing_operators": 986,
-            "text_show_operators": 103,
+            "drawing_operators": 1044,
+            "text_show_operators": 107,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -274,12 +274,12 @@
         {
           "sheet": "F501",
           "page": 2,
-          "textItems": 60,
+          "textItems": 62,
           "physicalReferences": 0,
-          "symbolInstances": 7,
+          "symbolInstances": 6,
           "pdf": {
-            "drawing_operators": 157,
-            "text_show_operators": 60,
+            "drawing_operators": 171,
+            "text_show_operators": 62,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -290,17 +290,17 @@
     {
       "id": "09",
       "file": "09-Verde-e-spazi-esterni.pdf",
-      "sha256": "554e65c0fbde8c3d3ae0650c9d3ef81dac8fe41377608f075222b954b0e7683c",
+      "sha256": "1230bebbc48aa3f8c9c0ee3320e891c85cd99eaf101f2ab01aef73777b5b5efc",
       "pages": [
         {
           "sheet": "L101",
           "page": 1,
-          "textItems": 110,
+          "textItems": 111,
           "physicalReferences": 13,
           "symbolInstances": 53,
           "pdf": {
-            "drawing_operators": 875,
-            "text_show_operators": 110,
+            "drawing_operators": 909,
+            "text_show_operators": 111,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -309,12 +309,12 @@
         {
           "sheet": "L501",
           "page": 2,
-          "textItems": 67,
-          "physicalReferences": 7,
+          "textItems": 71,
+          "physicalReferences": 8,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 125,
-            "text_show_operators": 67,
+            "drawing_operators": 169,
+            "text_show_operators": 71,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -325,17 +325,17 @@
     {
       "id": "10",
       "file": "10-Finiture-e-arredi.pdf",
-      "sha256": "e406f29075a18001a5c9965991f1573c8f477e2205136bca9f397aae9c9e5dd8",
+      "sha256": "1ea7e56d922096eb68d9e7ca1d2f8829146d1750e48cad37dad9ed2d0cdca8ec",
       "pages": [
         {
           "sheet": "I101",
           "page": 1,
-          "textItems": 86,
-          "physicalReferences": 15,
+          "textItems": 87,
+          "physicalReferences": 17,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 458,
-            "text_show_operators": 86,
+            "drawing_operators": 507,
+            "text_show_operators": 87,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -345,10 +345,10 @@
           "sheet": "I501",
           "page": 2,
           "textItems": 56,
-          "physicalReferences": 14,
+          "physicalReferences": 16,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 165,
+            "drawing_operators": 217,
             "text_show_operators": 56,
             "image_xobjects": 0,
             "layer_tags": []
@@ -360,17 +360,17 @@
     {
       "id": "11",
       "file": "11-Coordinamento-e-revisione.pdf",
-      "sha256": "b9f7b47e85236cafcaa99b4d4c0338b25f904bacfa2e87af0314b210ad61060b",
+      "sha256": "813f7b9477bb2c72369349b0402cfc1828c85a49ebb33e487c3930c9eaa145b1",
       "pages": [
         {
           "sheet": "X101",
           "page": 1,
-          "textItems": 56,
+          "textItems": 63,
           "physicalReferences": 6,
           "symbolInstances": 8,
           "pdf": {
-            "drawing_operators": 454,
-            "text_show_operators": 56,
+            "drawing_operators": 556,
+            "text_show_operators": 63,
             "image_xobjects": 0,
             "layer_tags": [
               "/LARCH",
@@ -384,12 +384,12 @@
         {
           "sheet": "X102",
           "page": 2,
-          "textItems": 70,
+          "textItems": 69,
           "physicalReferences": 0,
           "symbolInstances": 2,
           "pdf": {
-            "drawing_operators": 115,
-            "text_show_operators": 70,
+            "drawing_operators": 109,
+            "text_show_operators": 69,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -400,7 +400,7 @@
     {
       "id": "12",
       "file": "12-Tavole-esistenti-scansionate.pdf",
-      "sha256": "517808026c5fd214668ebd7f835e32b1e8a31f35c042339a37f0ccc9a0881ff1",
+      "sha256": "98ff984adbd8df01ed04313fd8bf03a7de8a229629f26219c13a5da36f0260e8",
       "pages": [
         {
           "sheet": "A101",
@@ -436,175 +436,175 @@
   "previews": [
     {
       "file": "previews/01-1.png",
-      "sha256": "94cef854fb32a5c1c571f19ec87c4b2aafb8d527d55aa87197cfff56e2289483",
+      "sha256": "6c8a84930e3c5e03a91e01432480f738bfe66d2e7b1569b5dc1e6788ff9245b1",
       "pdf": "01-Planimetria-e-terreno.pdf",
-      "pdfSha256": "b63eb88b5d6fca15f5d1d3e51a69867a399031b542c035f64dc0bb2db3e0dfaa",
+      "pdfSha256": "a54d7ce87142614761b29de384fae77c2f13b08d8a99840f3dbc8e39d7f2b2ed",
       "page": 1
     },
     {
       "file": "previews/01-2.png",
-      "sha256": "b292b9578670896082b49947a31c992fb9b0aa0d5db3b447d1e626071024882e",
+      "sha256": "f5d3eb2ca436685358525f43e1d9a88a6f7695d0c11d8ebb72a49d81e3cad06e",
       "pdf": "01-Planimetria-e-terreno.pdf",
-      "pdfSha256": "b63eb88b5d6fca15f5d1d3e51a69867a399031b542c035f64dc0bb2db3e0dfaa",
+      "pdfSha256": "a54d7ce87142614761b29de384fae77c2f13b08d8a99840f3dbc8e39d7f2b2ed",
       "page": 2
     },
     {
       "file": "previews/02-1.png",
-      "sha256": "7961775b536a77768d59ecd85bc2a634dec7ff646076cbde7e31a0a96adbc8ef",
+      "sha256": "85dd52bf427708a0949661b7122d2bca0cb67cbe76844a853b987f439987e220",
       "pdf": "02-Architettura-Revisione-A.pdf",
-      "pdfSha256": "9361ed4e7988cc82ff248abbb73f740eaaee4233139d3ec46f05d3fac2e06edb",
+      "pdfSha256": "df88ac5a668b615830f3b1dc24320550b4c86f6a1cc327ad2b73701332e02845",
       "page": 1
     },
     {
       "file": "previews/02-2.png",
-      "sha256": "8f1f05c3ac7efd7cd833192578a0ce26a53c7d0cb80166c4b10859974d355e38",
+      "sha256": "9d012590cb410a47d53a67d120230ed716dd9b970c40efdd62dd0943be1f7710",
       "pdf": "02-Architettura-Revisione-A.pdf",
-      "pdfSha256": "9361ed4e7988cc82ff248abbb73f740eaaee4233139d3ec46f05d3fac2e06edb",
+      "pdfSha256": "df88ac5a668b615830f3b1dc24320550b4c86f6a1cc327ad2b73701332e02845",
       "page": 2
     },
     {
       "file": "previews/03-1.png",
-      "sha256": "47d4cdf71474ac7e18648d8d46f0724089ce9ed000c0f87987e1561a15a51647",
+      "sha256": "5ccea2f1cdeef1e9fb65e2ca5b7bf2e8b591246d67ec19380a559ec4f8148882",
       "pdf": "03-Architettura-Revisione-B.pdf",
-      "pdfSha256": "37c93ed8ab68857c5dcdb763295143a3294045683e1be5b30d378f144b311d11",
+      "pdfSha256": "88345b217b6ddaaabaaa659fccbb8ef14317d3667ab23358d63be4819ef0109d",
       "page": 1
     },
     {
       "file": "previews/03-2.png",
-      "sha256": "3b0d2b1394e28728b14896ddd392e21d5665b0370c21a28cdc803d0c2a6383bb",
+      "sha256": "c4a7e077a0e07b37b24ab76793eebbe30a65dd42b57dd64c719c62b323caeb75",
       "pdf": "03-Architettura-Revisione-B.pdf",
-      "pdfSha256": "37c93ed8ab68857c5dcdb763295143a3294045683e1be5b30d378f144b311d11",
+      "pdfSha256": "88345b217b6ddaaabaaa659fccbb8ef14317d3667ab23358d63be4819ef0109d",
       "page": 2
     },
     {
       "file": "previews/04-1.png",
-      "sha256": "12a92c0f3b273315d941809c5dbc75cefde89b9d9a2ae0cb5a9dc1c1f42fd285",
+      "sha256": "7f11215e88453ec6ea38a34f67945b1b1b7aff3b617218ae4e6c048971c68567",
       "pdf": "04-Fondazioni-e-strutture.pdf",
-      "pdfSha256": "0c7082748a8f8500e90c836b4f04764c70fd617e2d56f254d66f81b824c8b124",
+      "pdfSha256": "3b1b9989851682727d3e6c76b3eb8dbcece3a7ca5ca9867926cf9ec2d7535f2e",
       "page": 1
     },
     {
       "file": "previews/04-2.png",
-      "sha256": "2c23ea3443da3256f170378a14a3cb2bdbf05bd753f1a5934d9590d5f3ae5cb8",
+      "sha256": "0dfc0796e2eb2116138c4c98a814e7b98527a464af0e2957e4d8bc6276aa9440",
       "pdf": "04-Fondazioni-e-strutture.pdf",
-      "pdfSha256": "0c7082748a8f8500e90c836b4f04764c70fd617e2d56f254d66f81b824c8b124",
+      "pdfSha256": "3b1b9989851682727d3e6c76b3eb8dbcece3a7ca5ca9867926cf9ec2d7535f2e",
       "page": 2
     },
     {
       "file": "previews/05-1.png",
-      "sha256": "198d777d0cfaca3522023aaa217f14ac4bd6b78b6c439b75e380e5e80b1accea",
+      "sha256": "f5ca4b38098c68961c631123b1eeeaed9dccfca1310ac8192b68c4f8aba54340",
       "pdf": "05-Ventilazione.pdf",
-      "pdfSha256": "2d61a6c44790addb4037111d15c0e5ab007bb3e9681f0a9c0631244035955f90",
+      "pdfSha256": "ec4537ca9843d646a3e7da2a27fca5219b0cb991197a59bc2dd948cd95db2a6b",
       "page": 1
     },
     {
       "file": "previews/05-2.png",
-      "sha256": "91cb731a394e8adc4952c34c432837f071c40170119d0d73d6a722cae76181e4",
+      "sha256": "d71e0544492bc2e5bdad0a049e58559ac8c9c4d74d4b0318e1de44e6703edd90",
       "pdf": "05-Ventilazione.pdf",
-      "pdfSha256": "2d61a6c44790addb4037111d15c0e5ab007bb3e9681f0a9c0631244035955f90",
+      "pdfSha256": "ec4537ca9843d646a3e7da2a27fca5219b0cb991197a59bc2dd948cd95db2a6b",
       "page": 2
     },
     {
       "file": "previews/06-1.png",
-      "sha256": "b8fe447a0adae5d4b5aa4b2b3e24c57036c35ff14eca24cb62fe8c3a80ee458e",
+      "sha256": "c691f2b6f25f887d513508c0efd6b5105dd307880edb5b3ffadeef2a2a8614c7",
       "pdf": "06-Illuminazione-e-impianti-elettrici.pdf",
-      "pdfSha256": "195e5b2cbcbb479c3f6243d2c6361207b856757e717100ab3e003e6600a09008",
+      "pdfSha256": "a37a39657dbb9947f70206b7f51e2f7b670d6977dbc77ae0db783cd22ddf038e",
       "page": 1
     },
     {
       "file": "previews/06-2.png",
-      "sha256": "962f8b08fc014dfee3ca8417d06c3a17834a5c70945ac3000ca10f85b19039f3",
+      "sha256": "6343bd0326a62f3e02a3c8225a71b4a9909597dd90f6c8cf4809f22f8d93c7db",
       "pdf": "06-Illuminazione-e-impianti-elettrici.pdf",
-      "pdfSha256": "195e5b2cbcbb479c3f6243d2c6361207b856757e717100ab3e003e6600a09008",
+      "pdfSha256": "a37a39657dbb9947f70206b7f51e2f7b670d6977dbc77ae0db783cd22ddf038e",
       "page": 2
     },
     {
       "file": "previews/07-1.png",
-      "sha256": "e31ea3c158dfa251a5f471e6470a860296e28fd1ebdfc153ca6536dc6e3d24fa",
+      "sha256": "5133035830ea251b9b19c604a430b7b9106f1ec0355dabe6e06fd1bf497fc6ee",
       "pdf": "07-Rete-idrica-e-scarichi.pdf",
-      "pdfSha256": "e1dac65f0d60f3fa3b942ea7f1dab3281ddff1af9cfd9e8de8efeb74413b5fe4",
+      "pdfSha256": "3352a80928c0537ec0b31d8cb52f368c5357e16c1291f7398068287d76036ef1",
       "page": 1
     },
     {
       "file": "previews/07-2.png",
-      "sha256": "40666c0a3bf0097f3116f2667161655cd75c97fae70a4e0717d54f3c3bc89a30",
+      "sha256": "2a7e4121c5b8f80ab7ce6a2060fca2fe1441459307601fe900161a625f717cf7",
       "pdf": "07-Rete-idrica-e-scarichi.pdf",
-      "pdfSha256": "e1dac65f0d60f3fa3b942ea7f1dab3281ddff1af9cfd9e8de8efeb74413b5fe4",
+      "pdfSha256": "3352a80928c0537ec0b31d8cb52f368c5357e16c1291f7398068287d76036ef1",
       "page": 2
     },
     {
       "file": "previews/08-1.png",
-      "sha256": "f42a6aa9d596cbff7334d8e54cee5f46763fb49c99bb7e35ad99c0a67f0c707d",
+      "sha256": "3048458001d8c3e4b389dd628f206b801e706c5274f7cf8b49e1335b0ddd6214",
       "pdf": "08-Protezione-antincendio-Esercizio.pdf",
-      "pdfSha256": "c61a8a67781af0a08e765d693aeed906703011521ec66918402365fe74aa7e48",
+      "pdfSha256": "7bfb39e18f156a6cba5c0cb4f0e97765bbc905b33966e8f98a1d40713f7e3b83",
       "page": 1
     },
     {
       "file": "previews/08-2.png",
-      "sha256": "a821329d322cba67973353759d3dee9f10edfa43b9ab991e661c9bac799f1718",
+      "sha256": "9b23fe76be2d61f8df988266af6c80d310d14d349483c417683efed9a02dc76d",
       "pdf": "08-Protezione-antincendio-Esercizio.pdf",
-      "pdfSha256": "c61a8a67781af0a08e765d693aeed906703011521ec66918402365fe74aa7e48",
+      "pdfSha256": "7bfb39e18f156a6cba5c0cb4f0e97765bbc905b33966e8f98a1d40713f7e3b83",
       "page": 2
     },
     {
       "file": "previews/09-1.png",
-      "sha256": "b58d42105240c893f01317780f1cbab0af9ca5eb809d651a973678f933753d41",
+      "sha256": "1783d0b4d6715b7159618db199d935f40d248ba86d6164727c05a794291849f0",
       "pdf": "09-Verde-e-spazi-esterni.pdf",
-      "pdfSha256": "554e65c0fbde8c3d3ae0650c9d3ef81dac8fe41377608f075222b954b0e7683c",
+      "pdfSha256": "1230bebbc48aa3f8c9c0ee3320e891c85cd99eaf101f2ab01aef73777b5b5efc",
       "page": 1
     },
     {
       "file": "previews/09-2.png",
-      "sha256": "e0aa48d760f61ef5886c74249beda7b54296864f578e6b301eb8b157101e6089",
+      "sha256": "e01af4bb53ab7b1ebee0f8b8040552052b79dcc48fc38483aeb0303f9d79ecb9",
       "pdf": "09-Verde-e-spazi-esterni.pdf",
-      "pdfSha256": "554e65c0fbde8c3d3ae0650c9d3ef81dac8fe41377608f075222b954b0e7683c",
+      "pdfSha256": "1230bebbc48aa3f8c9c0ee3320e891c85cd99eaf101f2ab01aef73777b5b5efc",
       "page": 2
     },
     {
       "file": "previews/10-1.png",
-      "sha256": "c11e67c6bd761357ddd4f797919c069e581fe0a8d3f4c5113ad797ded4e38dff",
+      "sha256": "bb7b7c8d7112f1be50f7e212e358fe812a8ec3bbaa9def66f14e5c5a827b7071",
       "pdf": "10-Finiture-e-arredi.pdf",
-      "pdfSha256": "e406f29075a18001a5c9965991f1573c8f477e2205136bca9f397aae9c9e5dd8",
+      "pdfSha256": "1ea7e56d922096eb68d9e7ca1d2f8829146d1750e48cad37dad9ed2d0cdca8ec",
       "page": 1
     },
     {
       "file": "previews/10-2.png",
-      "sha256": "ab0ca015d0eb5b9286008d64fed052888883993c40b48432a455a8137f6617ca",
+      "sha256": "37b00652e08c57272dac9715bd0e08bb6f541b4e94e5e8b231a4abc29a83988e",
       "pdf": "10-Finiture-e-arredi.pdf",
-      "pdfSha256": "e406f29075a18001a5c9965991f1573c8f477e2205136bca9f397aae9c9e5dd8",
+      "pdfSha256": "1ea7e56d922096eb68d9e7ca1d2f8829146d1750e48cad37dad9ed2d0cdca8ec",
       "page": 2
     },
     {
       "file": "previews/11-1.png",
-      "sha256": "518a4c357e642c4e9e4fa980b93c700bce41fd8e362f97afa3cdbe127429c068",
+      "sha256": "acf0849cd4a5023bc6638fc324e86e752e71becee7eee794fb601bb0c66adc0c",
       "pdf": "11-Coordinamento-e-revisione.pdf",
-      "pdfSha256": "b9f7b47e85236cafcaa99b4d4c0338b25f904bacfa2e87af0314b210ad61060b",
+      "pdfSha256": "813f7b9477bb2c72369349b0402cfc1828c85a49ebb33e487c3930c9eaa145b1",
       "page": 1
     },
     {
       "file": "previews/11-2.png",
-      "sha256": "03bcca7f0b19cf487005bfb2db756bddacddc145bf8e67c07d7f3da6b8242bf2",
+      "sha256": "1af0bc77f95d270cdc5de8d38c95e5b3de71ba66c26649d59fe6a032be2ca4d4",
       "pdf": "11-Coordinamento-e-revisione.pdf",
-      "pdfSha256": "b9f7b47e85236cafcaa99b4d4c0338b25f904bacfa2e87af0314b210ad61060b",
+      "pdfSha256": "813f7b9477bb2c72369349b0402cfc1828c85a49ebb33e487c3930c9eaa145b1",
       "page": 2
     },
     {
       "file": "previews/12-1.png",
-      "sha256": "2468ad152f27d69c4454e785b17b7d889cf8dbf595827abe9d6ac92a256027ef",
+      "sha256": "bc2548319b01995b8c9ffc3dc56ac86bfe821b644128c405238f13ccc512b317",
       "pdf": "12-Tavole-esistenti-scansionate.pdf",
-      "pdfSha256": "517808026c5fd214668ebd7f835e32b1e8a31f35c042339a37f0ccc9a0881ff1",
+      "pdfSha256": "98ff984adbd8df01ed04313fd8bf03a7de8a229629f26219c13a5da36f0260e8",
       "page": 1
     },
     {
       "file": "previews/12-2.png",
-      "sha256": "721f1010779b829b8994da17e07db60db613ad7fe22e6341f87df2ff5556bdef",
+      "sha256": "daa205fa083c1a97222522e66a8780bac854298d13104dcff2be18dc3ace1bfb",
       "pdf": "12-Tavole-esistenti-scansionate.pdf",
-      "pdfSha256": "517808026c5fd214668ebd7f835e32b1e8a31f35c042339a37f0ccc9a0881ff1",
+      "pdfSha256": "98ff984adbd8df01ed04313fd8bf03a7de8a229629f26219c13a5da36f0260e8",
       "page": 2
     }
   ],
   "contactSheet": {
     "file": "CONTACT-SHEET.png",
-    "sha256": "b4f710c0fa2541c1742509b2992450307a2049328526c38c77e38e1468b1e493"
+    "sha256": "d30551ea00d6c3bbc600a28ff0eb66e5e67614e3ea5519a243a45ca6c1d26a70"
   }
 }

@@ -10,7 +10,7 @@
   "revision": "A",
   "sourcePdf": {
     "url": "https://www.polypdf.com/samples/construction/06-Electrical-Lighting-and-Power.pdf",
-    "sha256": "7cf37860e4da7a744fb4e66f594c6e3f6e4cdc4d37f932a6c0155267223a6e60"
+    "sha256": "643f171f737344594fab12bfed5eac22e24e8dca4fad48d7bccb26421b5858c7"
   },
   "reviewCsv": {
     "file": "electrical-count-review.csv",

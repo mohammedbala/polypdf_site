@@ -38,7 +38,7 @@
         "gross_area_sf": 5760,
         "gross_perimeter_ft": 312,
         "calibration_20ft_points": 360,
-        "doors_plan": 12,
+        "doors_plan": 13,
         "meeting_room_103_sf": 576,
         "maker_room_104_sf": 576,
         "internal_detail_links": 2
@@ -68,14 +68,14 @@
         "gross_area_sf": 5760,
         "gross_perimeter_ft": 312,
         "calibration_20ft_points": 360,
-        "doors_plan": 12,
+        "doors_plan": 13,
         "meeting_room_103_sf": 720,
         "maker_room_104_sf": 432,
         "internal_detail_links": 2,
         "changes": [
-          "A101: north partition between rooms103/104 shifts east from x72ft to x78ft (+6ft).",
-          "A101: room104 door hinge moves east from x81ft to x84ft (+3ft).",
-          "A101/A201 south elevation: add6ft glazing from x17ft to x23ft.",
+          "A101: north partition between rooms 103/104 shifts east from x = 72 ft to x = 78 ft (+6 ft).",
+          "A101: room 104 door hinge moves east from x = 81 ft to x = 84 ft (+3 ft).",
+          "A101/A201 south elevation: add 6 ft glazing from x = 17 ft to x = 23 ft.",
           "Revision/date fields and issue note update."
         ]
       }
@@ -193,19 +193,19 @@
           ],
           [
             7,
-            12
+            9
           ],
           [
             17,
-            12
+            9
           ],
           [
             31,
-            12
+            9
           ],
           [
             41,
-            12
+            9
           ],
           [
             54,
@@ -217,7 +217,7 @@
           ],
           [
             78,
-            10
+            5
           ],
           [
             90,
@@ -226,75 +226,75 @@
         ],
         "receptacle_positions_ft": [
           [
-            2,
+            1,
             46
           ],
           [
-            22,
+            23,
             46
           ],
           [
             12,
-            58
+            59
           ],
           [
-            26,
+            25,
             46
           ],
           [
-            46,
+            47,
             46
           ],
           [
             36,
-            58
+            59
           ],
           [
-            50,
+            49,
             46
           ],
           [
-            70,
+            71,
             46
           ],
           [
             60,
-            58
+            59
           ],
           [
-            74,
+            73,
             46
           ],
           [
-            94,
+            95,
             46
           ],
           [
             84,
-            58
+            59
           ],
           [
-            2,
+            1,
             8
           ],
           [
-            22,
+            23,
             8
           ],
           [
-            26,
+            25,
             8
           ],
           [
-            46,
+            47,
             8
           ],
           [
-            49.5,
+            49,
             18
           ],
           [
-            61.5,
+            61,
             18
           ]
         ],
@@ -423,33 +423,33 @@
     },
     {
       "path": "drawings/02-Architectural-Revision-A.pdf",
-      "bytes": 55727,
-      "sha256": "0a05c64b7074e55576952ccc493fcc3f07761fe038c53f3ec0ac73562bcebe51"
+      "bytes": 62360,
+      "sha256": "72eba5cbca8b6d3cd060246eb63fed7dff93e945b527297b33956f39c2f6ced6"
     },
     {
       "path": "drawings/03-Architectural-Revision-B.pdf",
-      "bytes": 55855,
-      "sha256": "546ea7eac41a9451f28b236a836bec95d9df0b3ce01b9b6c33d25547ff2c5647"
+      "bytes": 62520,
+      "sha256": "00fb47e1d417d69ee88f4362dfbca40d5e9912846a66505d2beef4bf193aeda9"
     },
     {
       "path": "drawings/06-Electrical-Lighting-and-Power.pdf",
-      "bytes": 55599,
-      "sha256": "7cf37860e4da7a744fb4e66f594c6e3f6e4cdc4d37f932a6c0155267223a6e60"
+      "bytes": 58142,
+      "sha256": "643f171f737344594fab12bfed5eac22e24e8dca4fad48d7bccb26421b5858c7"
     },
     {
       "path": "drawings/10-Interiors-Finishes-and-Millwork.pdf",
-      "bytes": 52764,
-      "sha256": "b9d65475168417b3257c6e91d860f66812bef26fa7ff89f20bacb871559e1c74"
+      "bytes": 53212,
+      "sha256": "dcbf3c7ecfb5a4c371b1bc1a2ca05e731a44b5d4f2fb58ae1284ad0a70ace5d4"
     },
     {
       "path": "drawings/11-Coordination-and-Review.pdf",
-      "bytes": 53365,
-      "sha256": "ca941a1691d9ba9d2debfb5fa0e0c757c92d50106a90362d0747f88a31121681"
+      "bytes": 53262,
+      "sha256": "db6110e7be55d297dfc2f4ab7d5076e904a64f3bd32ce7cf9564e08eb05b2ef8"
     },
     {
       "path": "drawings/12-Scanned-Legacy-Drawings.pdf",
-      "bytes": 907821,
-      "sha256": "234887c9b7b3be62e6f120acb1a9b9e1adce5da515b6582c92eb96df9685cec0"
+      "bytes": 959360,
+      "sha256": "66b5a22cb80ceb482a8622bde329514f724007d157bdd12e148ebfa118d15571"
     }
   ]
 }

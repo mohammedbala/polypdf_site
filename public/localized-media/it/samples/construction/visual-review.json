@@ -3,196 +3,117 @@
   "locale": "it-IT",
   "region": "IT",
   "status": "passed",
-  "reviewer": "Codex visual inspection",
-  "manifestSha256": "1f07d29187e6de7c87a438ce4f9079d6d3de581b4d0a174f85dd53740e57372b",
-  "scope": "All 24 final sheets inspected in contact sheet; twelve full-size previews inspected for Italian text expansion, schedules, tags, notes and scan legibility. Editorial draft; no standards certification or native app UI evidence.",
-  "fullSizePages": [
-    "03-2",
-    "06-1",
-    "11-2",
-    "01-1",
-    "04-2",
-    "05-2",
-    "07-2",
-    "08-2",
-    "09-1",
-    "10-2",
-    "12-1",
-    "02-1"
+  "reviewer": "AI visual inspection",
+  "manifestSha256": "971d8e5ced980da8242fd3e6d30081def5614f21832629e37c5625db43d058ab",
+  "scope": "All 24 rendered sheets inspected in the contact sheet. Two rounds of AI discipline review before packaging opened sheets at full size in several languages; every language uses the same geometry. Not a review by a licensed professional and not construction standards certification.",
+  "fullSizePages": [],
+  "corrections": [
+    "Building section mark, section and elevations now agree.",
+    "Supply air, hot and cold water, waste and power are connected from source to outlet.",
+    "Columns moved clear of doors, windows and the corridor; counts and quantities unchanged.",
+    "Site access, paving and service entries match the building plans.",
+    "Trade terms corrected for this language."
   ],
-  "corrections": [],
   "previews": [
     {
       "file": "previews/01-1.png",
-      "sha256": "94cef854fb32a5c1c571f19ec87c4b2aafb8d527d55aa87197cfff56e2289483",
-      "pdf": "01-Planimetria-e-terreno.pdf",
-      "pdfSha256": "b63eb88b5d6fca15f5d1d3e51a69867a399031b542c035f64dc0bb2db3e0dfaa",
-      "page": 1
+      "sha256": "6c8a84930e3c5e03a91e01432480f738bfe66d2e7b1569b5dc1e6788ff9245b1"
     },
     {
       "file": "previews/01-2.png",
-      "sha256": "b292b9578670896082b49947a31c992fb9b0aa0d5db3b447d1e626071024882e",
-      "pdf": "01-Planimetria-e-terreno.pdf",
-      "pdfSha256": "b63eb88b5d6fca15f5d1d3e51a69867a399031b542c035f64dc0bb2db3e0dfaa",
-      "page": 2
+      "sha256": "f5d3eb2ca436685358525f43e1d9a88a6f7695d0c11d8ebb72a49d81e3cad06e"
     },
     {
       "file": "previews/02-1.png",
-      "sha256": "7961775b536a77768d59ecd85bc2a634dec7ff646076cbde7e31a0a96adbc8ef",
-      "pdf": "02-Architettura-Revisione-A.pdf",
-      "pdfSha256": "9361ed4e7988cc82ff248abbb73f740eaaee4233139d3ec46f05d3fac2e06edb",
-      "page": 1
+      "sha256": "85dd52bf427708a0949661b7122d2bca0cb67cbe76844a853b987f439987e220"
     },
     {
       "file": "previews/02-2.png",
-      "sha256": "8f1f05c3ac7efd7cd833192578a0ce26a53c7d0cb80166c4b10859974d355e38",
-      "pdf": "02-Architettura-Revisione-A.pdf",
-      "pdfSha256": "9361ed4e7988cc82ff248abbb73f740eaaee4233139d3ec46f05d3fac2e06edb",
-      "page": 2
+      "sha256": "9d012590cb410a47d53a67d120230ed716dd9b970c40efdd62dd0943be1f7710"
     },
     {
       "file": "previews/03-1.png",
-      "sha256": "47d4cdf71474ac7e18648d8d46f0724089ce9ed000c0f87987e1561a15a51647",
-      "pdf": "03-Architettura-Revisione-B.pdf",
-      "pdfSha256": "37c93ed8ab68857c5dcdb763295143a3294045683e1be5b30d378f144b311d11",
-      "page": 1
+      "sha256": "5ccea2f1cdeef1e9fb65e2ca5b7bf2e8b591246d67ec19380a559ec4f8148882"
     },
     {
       "file": "previews/03-2.png",
-      "sha256": "3b0d2b1394e28728b14896ddd392e21d5665b0370c21a28cdc803d0c2a6383bb",
-      "pdf": "03-Architettura-Revisione-B.pdf",
-      "pdfSha256": "37c93ed8ab68857c5dcdb763295143a3294045683e1be5b30d378f144b311d11",
-      "page": 2
+      "sha256": "c4a7e077a0e07b37b24ab76793eebbe30a65dd42b57dd64c719c62b323caeb75"
     },
     {
       "file": "previews/04-1.png",
-      "sha256": "12a92c0f3b273315d941809c5dbc75cefde89b9d9a2ae0cb5a9dc1c1f42fd285",
-      "pdf": "04-Fondazioni-e-strutture.pdf",
-      "pdfSha256": "0c7082748a8f8500e90c836b4f04764c70fd617e2d56f254d66f81b824c8b124",
-      "page": 1
+      "sha256": "7f11215e88453ec6ea38a34f67945b1b1b7aff3b617218ae4e6c048971c68567"
     },
     {
       "file": "previews/04-2.png",
-      "sha256": "2c23ea3443da3256f170378a14a3cb2bdbf05bd753f1a5934d9590d5f3ae5cb8",
-      "pdf": "04-Fondazioni-e-strutture.pdf",
-      "pdfSha256": "0c7082748a8f8500e90c836b4f04764c70fd617e2d56f254d66f81b824c8b124",
-      "page": 2
+      "sha256": "0dfc0796e2eb2116138c4c98a814e7b98527a464af0e2957e4d8bc6276aa9440"
     },
     {
       "file": "previews/05-1.png",
-      "sha256": "198d777d0cfaca3522023aaa217f14ac4bd6b78b6c439b75e380e5e80b1accea",
-      "pdf": "05-Ventilazione.pdf",
-      "pdfSha256": "2d61a6c44790addb4037111d15c0e5ab007bb3e9681f0a9c0631244035955f90",
-      "page": 1
+      "sha256": "f5ca4b38098c68961c631123b1eeeaed9dccfca1310ac8192b68c4f8aba54340"
     },
     {
       "file": "previews/05-2.png",
-      "sha256": "91cb731a394e8adc4952c34c432837f071c40170119d0d73d6a722cae76181e4",
-      "pdf": "05-Ventilazione.pdf",
-      "pdfSha256": "2d61a6c44790addb4037111d15c0e5ab007bb3e9681f0a9c0631244035955f90",
-      "page": 2
+      "sha256": "d71e0544492bc2e5bdad0a049e58559ac8c9c4d74d4b0318e1de44e6703edd90"
     },
     {
       "file": "previews/06-1.png",
-      "sha256": "b8fe447a0adae5d4b5aa4b2b3e24c57036c35ff14eca24cb62fe8c3a80ee458e",
-      "pdf": "06-Illuminazione-e-impianti-elettrici.pdf",
-      "pdfSha256": "195e5b2cbcbb479c3f6243d2c6361207b856757e717100ab3e003e6600a09008",
-      "page": 1
+      "sha256": "c691f2b6f25f887d513508c0efd6b5105dd307880edb5b3ffadeef2a2a8614c7"
     },
     {
       "file": "previews/06-2.png",
-      "sha256": "962f8b08fc014dfee3ca8417d06c3a17834a5c70945ac3000ca10f85b19039f3",
-      "pdf": "06-Illuminazione-e-impianti-elettrici.pdf",
-      "pdfSha256": "195e5b2cbcbb479c3f6243d2c6361207b856757e717100ab3e003e6600a09008",
-      "page": 2
+      "sha256": "6343bd0326a62f3e02a3c8225a71b4a9909597dd90f6c8cf4809f22f8d93c7db"
     },
     {
       "file": "previews/07-1.png",
-      "sha256": "e31ea3c158dfa251a5f471e6470a860296e28fd1ebdfc153ca6536dc6e3d24fa",
-      "pdf": "07-Rete-idrica-e-scarichi.pdf",
-      "pdfSha256": "e1dac65f0d60f3fa3b942ea7f1dab3281ddff1af9cfd9e8de8efeb74413b5fe4",
-      "page": 1
+      "sha256": "5133035830ea251b9b19c604a430b7b9106f1ec0355dabe6e06fd1bf497fc6ee"
     },
     {
       "file": "previews/07-2.png",
-      "sha256": "40666c0a3bf0097f3116f2667161655cd75c97fae70a4e0717d54f3c3bc89a30",
-      "pdf": "07-Rete-idrica-e-scarichi.pdf",
-      "pdfSha256": "e1dac65f0d60f3fa3b942ea7f1dab3281ddff1af9cfd9e8de8efeb74413b5fe4",
-      "page": 2
+      "sha256": "2a7e4121c5b8f80ab7ce6a2060fca2fe1441459307601fe900161a625f717cf7"
     },
     {
       "file": "previews/08-1.png",
-      "sha256": "f42a6aa9d596cbff7334d8e54cee5f46763fb49c99bb7e35ad99c0a67f0c707d",
-      "pdf": "08-Protezione-antincendio-Esercizio.pdf",
-      "pdfSha256": "c61a8a67781af0a08e765d693aeed906703011521ec66918402365fe74aa7e48",
-      "page": 1
+      "sha256": "3048458001d8c3e4b389dd628f206b801e706c5274f7cf8b49e1335b0ddd6214"
     },
     {
       "file": "previews/08-2.png",
-      "sha256": "a821329d322cba67973353759d3dee9f10edfa43b9ab991e661c9bac799f1718",
-      "pdf": "08-Protezione-antincendio-Esercizio.pdf",
-      "pdfSha256": "c61a8a67781af0a08e765d693aeed906703011521ec66918402365fe74aa7e48",
-      "page": 2
+      "sha256": "9b23fe76be2d61f8df988266af6c80d310d14d349483c417683efed9a02dc76d"
     },
     {
       "file": "previews/09-1.png",
-      "sha256": "b58d42105240c893f01317780f1cbab0af9ca5eb809d651a973678f933753d41",
-      "pdf": "09-Verde-e-spazi-esterni.pdf",
-      "pdfSha256": "554e65c0fbde8c3d3ae0650c9d3ef81dac8fe41377608f075222b954b0e7683c",
-      "page": 1
+      "sha256": "1783d0b4d6715b7159618db199d935f40d248ba86d6164727c05a794291849f0"
     },
     {
       "file": "previews/09-2.png",
-      "sha256": "e0aa48d760f61ef5886c74249beda7b54296864f578e6b301eb8b157101e6089",
-      "pdf": "09-Verde-e-spazi-esterni.pdf",
-      "pdfSha256": "554e65c0fbde8c3d3ae0650c9d3ef81dac8fe41377608f075222b954b0e7683c",
-      "page": 2
+      "sha256": "e01af4bb53ab7b1ebee0f8b8040552052b79dcc48fc38483aeb0303f9d79ecb9"
     },
     {
       "file": "previews/10-1.png",
-      "sha256": "c11e67c6bd761357ddd4f797919c069e581fe0a8d3f4c5113ad797ded4e38dff",
-      "pdf": "10-Finiture-e-arredi.pdf",
-      "pdfSha256": "e406f29075a18001a5c9965991f1573c8f477e2205136bca9f397aae9c9e5dd8",
-      "page": 1
+      "sha256": "bb7b7c8d7112f1be50f7e212e358fe812a8ec3bbaa9def66f14e5c5a827b7071"
     },
     {
       "file": "previews/10-2.png",
-      "sha256": "ab0ca015d0eb5b9286008d64fed052888883993c40b48432a455a8137f6617ca",
-      "pdf": "10-Finiture-e-arredi.pdf",
-      "pdfSha256": "e406f29075a18001a5c9965991f1573c8f477e2205136bca9f397aae9c9e5dd8",
-      "page": 2
+      "sha256": "37b00652e08c57272dac9715bd0e08bb6f541b4e94e5e8b231a4abc29a83988e"
     },
     {
       "file": "previews/11-1.png",
-      "sha256": "518a4c357e642c4e9e4fa980b93c700bce41fd8e362f97afa3cdbe127429c068",
-      "pdf": "11-Coordinamento-e-revisione.pdf",
-      "pdfSha256": "b9f7b47e85236cafcaa99b4d4c0338b25f904bacfa2e87af0314b210ad61060b",
-      "page": 1
+      "sha256": "acf0849cd4a5023bc6638fc324e86e752e71becee7eee794fb601bb0c66adc0c"
     },
     {
       "file": "previews/11-2.png",
-      "sha256": "03bcca7f0b19cf487005bfb2db756bddacddc145bf8e67c07d7f3da6b8242bf2",
-      "pdf": "11-Coordinamento-e-revisione.pdf",
-      "pdfSha256": "b9f7b47e85236cafcaa99b4d4c0338b25f904bacfa2e87af0314b210ad61060b",
-      "page": 2
+      "sha256": "1af0bc77f95d270cdc5de8d38c95e5b3de71ba66c26649d59fe6a032be2ca4d4"
     },
     {
       "file": "previews/12-1.png",
-      "sha256": "2468ad152f27d69c4454e785b17b7d889cf8dbf595827abe9d6ac92a256027ef",
-      "pdf": "12-Tavole-esistenti-scansionate.pdf",
-      "pdfSha256": "517808026c5fd214668ebd7f835e32b1e8a31f35c042339a37f0ccc9a0881ff1",
-      "page": 1
+      "sha256": "bc2548319b01995b8c9ffc3dc56ac86bfe821b644128c405238f13ccc512b317"
     },
     {
       "file": "previews/12-2.png",
-      "sha256": "721f1010779b829b8994da17e07db60db613ad7fe22e6341f87df2ff5556bdef",
-      "pdf": "12-Tavole-esistenti-scansionate.pdf",
-      "pdfSha256": "517808026c5fd214668ebd7f835e32b1e8a31f35c042339a37f0ccc9a0881ff1",
-      "page": 2
+      "sha256": "daa205fa083c1a97222522e66a8780bac854298d13104dcff2be18dc3ace1bfb"
     }
   ],
   "contactSheet": {
     "file": "CONTACT-SHEET.png",
-    "sha256": "b4f710c0fa2541c1742509b2992450307a2049328526c38c77e38e1468b1e493"
+    "sha256": "d30551ea00d6c3bbc600a28ff0eb66e5e67614e3ea5519a243a45ca6c1d26a70"
   }
 }

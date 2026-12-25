@@ -3,126 +3,117 @@
   "locale": "pt-BR",
   "region": "BR",
   "status": "passed",
-  "reviewer": "Codex visual inspection",
-  "manifestSha256": "3cb54720e7a8d52cd3f984cc54a64ee4375239b8e64c4afb1a9d83dea5247cf1",
-  "scope": "All 24 final sheets inspected in contact sheet; twelve full-size previews inspected for Portuguese text expansion, schedules, tags, notes and scan legibility. Editorial draft; no standards certification or native app UI evidence.",
-  "fullSizePages": [
-    "03-2",
-    "06-1",
-    "11-2",
-    "01-1",
-    "04-2",
-    "05-2",
-    "07-2",
-    "08-2",
-    "09-1",
-    "10-2",
-    "12-1",
-    "02-1"
-  ],
+  "reviewer": "AI visual inspection",
+  "manifestSha256": "687a02f384f8294119a48c20857fc91dd9382f9da4a77d5e7099dd194ea4eda4",
+  "scope": "All 24 rendered sheets inspected in the contact sheet. Two rounds of AI discipline review before packaging opened sheets at full size in several languages; every language uses the same geometry. Not a review by a licensed professional and not construction standards certification.",
+  "fullSizePages": [],
   "corrections": [
-    "Shortened slab level label to TOPO DO PISO before final generation to meet the existing nine-point minimum."
+    "Building section mark, section and elevations now agree.",
+    "Supply air, hot and cold water, waste and power are connected from source to outlet.",
+    "Columns moved clear of doors, windows and the corridor; counts and quantities unchanged.",
+    "Site access, paving and service entries match the building plans.",
+    "Trade terms corrected for this language."
   ],
   "previews": [
     {
       "file": "previews/01-1.png",
-      "sha256": "492d48c432fc3ece35d4f704d0625d2995b5e880bf11389bf4366db2d7316cd3"
+      "sha256": "182ea859bf69c156443eeafd0d20dcdab1264c1eda4652157e54b9866fd81637"
     },
     {
       "file": "previews/01-2.png",
-      "sha256": "39ebc260e61a6de4eb6ac76af4760300ced2b1933544de8355d438011a02a5a0"
+      "sha256": "892444de265f012107e04ce485bd036cdaf1911a511e359ac81e85524938e611"
     },
     {
       "file": "previews/02-1.png",
-      "sha256": "728ad393a5d53fccaeda07e4bd305ca4e314193180ddc17d0b14d2ed969d7b73"
+      "sha256": "b3ea7e5e5f408aeb6f15f8f547cc4f05b2242680458d80f005e570de9f04dd43"
     },
     {
       "file": "previews/02-2.png",
-      "sha256": "b9646a33daa52c6c8a24bbff201dacc3ec3a4b43298bd7709798d512e62e8fc9"
+      "sha256": "ffb159778575a3195f7bc1a65488e902da536a4e48706b6fab35eb30c7eba76c"
     },
     {
       "file": "previews/03-1.png",
-      "sha256": "579922730f5f79bd04809af2f330773983c5ad0b1534e14841d69ad03c791df9"
+      "sha256": "b97fd3514f67bb4fd3cd40bc18dea0e18bfea632cd55dbcaf4cb42b6216300cf"
     },
     {
       "file": "previews/03-2.png",
-      "sha256": "281e41be84562bf7464e770fabb5199d87e9f256114270cfb6a2bb264435631f"
+      "sha256": "39eed61b597cc6d4c14e8604b347f4c09873b7c42bcdb76006f118213400911d"
     },
     {
       "file": "previews/04-1.png",
-      "sha256": "01ce2b333236088380ba7aee1db484f67148964f417fb06c20142bf9cad42f0c"
+      "sha256": "c8ff84dab57366e834f924f9b8219863721f423a5abb6b04bc9826016d03e06d"
     },
     {
       "file": "previews/04-2.png",
-      "sha256": "c19e55e7110010f789bc9c7acde25ecf2771e077e0967dbef9448ee209df18bd"
+      "sha256": "c9641d04e9e8fc602ddfc0c89803676501c54f975b9253c71cd7fd36d4ceeea2"
     },
     {
       "file": "previews/05-1.png",
-      "sha256": "d22a6e7af7db2d7278d1063c91531901df09708d55ead047e494e28dcf24a5c4"
+      "sha256": "5e0644895bac48989a8738976a8e0e6c2925bff2b0ad46afdbcec9fb9ead384f"
     },
     {
       "file": "previews/05-2.png",
-      "sha256": "bc44235eeb03c35b059469ba1f683ed3ff90f89c908f2b7857d0acf7152e39f5"
+      "sha256": "6b35467b7f0f9c1bdcfe372b546dd46e6c8e435de3710ffd4c46b9ee146fe5da"
     },
     {
       "file": "previews/06-1.png",
-      "sha256": "b97e0fdc470889a034275a33ebb3e21131123a421304dff303d37e28aac6d512"
+      "sha256": "cea56aefb08068bec703e802f0b52798bf344a27267fbe2f7d08225a33dbed37"
     },
     {
       "file": "previews/06-2.png",
-      "sha256": "64f51bb86269892fbd6ca4c1b8542d153e73740f076879b2a7805f3131b797ec"
+      "sha256": "adcb8b093db70bf50b8b0a24a3aa3675a94a68453aa74d358a45b487979fae9a"
     },
     {
       "file": "previews/07-1.png",
-      "sha256": "5be0431020965d0c05e9956b104e7fd56df7476be56a7aa4f458915762b3b05a"
+      "sha256": "3261fd798bf1734ed29372220673b564ea2437543cc1e32cd5e238c689729b5d"
     },
     {
       "file": "previews/07-2.png",
-      "sha256": "23df9574e61be9be10fd0a2c962fd6416c5303bc6d8349f14a9b80db21a2b628"
+      "sha256": "b849e3163b894ecdc9b4651ebe5d196e2c3e9e9ff10ef89e0d125447dc27f9d4"
     },
     {
       "file": "previews/08-1.png",
-      "sha256": "9b2c081c9aa07e5469ad42a9d7f8661ac66a43a743db7292c383e35e82155626"
+      "sha256": "2a967e416e30af79e7eb19c86ca60e99fa53ef3aa0d0364afaede19c1fc104d8"
     },
     {
       "file": "previews/08-2.png",
-      "sha256": "588c9dc0b72305bc3762ca7d2675760fe3ff156ecfa171b38afff2d858115a47"
+      "sha256": "e2b4eafc62efd8552ba3e6dee5a3530a4373a23081b2890534646dc333203c7e"
     },
     {
       "file": "previews/09-1.png",
-      "sha256": "3e6e4cf82bffefa8c4c15d9e6116d7ebccfb3c8734fe105a7070054c428ba636"
+      "sha256": "571db7fb531f62b3525aa5e1617a10aafed73688c6cdccfc3fe25b91656958f0"
     },
     {
       "file": "previews/09-2.png",
-      "sha256": "26af09dd4e2442c8a03940aac24a8943a2fd937f2a38a168eb6484a189b0b214"
+      "sha256": "4d4d08ec2e615292bb93e61d7e0df608d1cb7b60a6e142fd2398a84d4b01e7db"
     },
     {
       "file": "previews/10-1.png",
-      "sha256": "0506f174c75605a7b958c9a52ed2bba40349566b84cf561eff4904c6ff40b884"
+      "sha256": "5894cdc96a161931e6b6a9c26effdb6bac9652cc5897ad61ee8f861a98de8022"
     },
     {
       "file": "previews/10-2.png",
-      "sha256": "5163efc7eec67b32527152228ee6d8ae5b64a65269a6548f581f91ad7f88c397"
+      "sha256": "2782d0d22b6504635951194e8907e2ad3bf6a2d07dbe3345cb208973c987021d"
     },
     {
       "file": "previews/11-1.png",
-      "sha256": "320e1ff8b9ab42c7e0ae510f82c5c5d15d57a5c0e349661e4021b1ceeec63cde"
+      "sha256": "8342ee2325d25f758c95d1d3c358e088388ee87cd60e42b1389466876763ce9d"
     },
     {
       "file": "previews/11-2.png",
-      "sha256": "de6484e6b089f05dc526762dab534d0001d4a02194cec91ab6b54706288fbecc"
+      "sha256": "eed945b6aaed03be9ebb47ea1667796078510339ea188328c59e900918b3069f"
     },
     {
       "file": "previews/12-1.png",
-      "sha256": "1d1ded98c3126c3074a6fe60941eb272427b50acf0dbb4a082565e4da2c413ed"
+      "sha256": "ac5b8c69ed486381b4387a8c4ccff9931ce9a3d64ff5923966b60515c86cec05"
     },
     {
       "file": "previews/12-2.png",
-      "sha256": "c0868b89ea8f72f5e7cb68a374566d3dfb4c0992a624bcd41034e0970faa69e0"
+      "sha256": "52ebbf7bc126eaf6f3fb0958b00e335816ae85a53d79b647e59290cc6ac639b9"
     }
   ],
   "contactSheet": {
     "file": "CONTACT-SHEET.png",
-    "sha256": "e9b5ae6464796b1265e80dadf5e9983712ebe91208e4e628a33a67d1d31e2476"
+    "sha256": "10529cc6402625bb239d0cccdae5d5eb893bac2d8cd9a58bbf56a531e60250b6"
   }
 }

@@ -3,198 +3,117 @@
   "locale": "nl-NL",
   "region": "NL",
   "status": "passed",
-  "reviewer": "Codex visual inspection",
-  "manifestSha256": "f1663f379c9d518da451f98662f2381b37428706fbcd8f98f56a4ba79e93b99c",
-  "scope": "All 24 final sheets inspected in contact sheet; twelve full-size previews inspected for Dutch text expansion, schedules, tags, notes and scan legibility. Editorial draft; no standards certification or native app UI evidence.",
-  "fullSizePages": [
-    "05-1",
-    "10-1",
-    "06-1",
-    "11-2",
-    "03-2",
-    "01-1",
-    "04-2",
-    "07-2",
-    "08-2",
-    "09-1",
-    "12-1",
-    "02-1"
-  ],
+  "reviewer": "AI visual inspection",
+  "manifestSha256": "e86813dbb800baa06a3e944262d9764c06eecda4fedf0281dab51cc16c4cfeaa",
+  "scope": "All 24 rendered sheets inspected in the contact sheet. Two rounds of AI discipline review before packaging opened sheets at full size in several languages; every language uses the same geometry. Not a review by a licensed professional and not construction standards certification.",
+  "fullSizePages": [],
   "corrections": [
-    "Changed VENTILATIEPLATTEGROND to PLATTEGROND VENTILATIE and VLOERAFWERKINGSPLAN to AFWERKING VAN VLOEREN after the frame-boundary check rejected unbroken titles. Retained font sizes and shared geometry."
+    "Building section mark, section and elevations now agree.",
+    "Supply air, hot and cold water, waste and power are connected from source to outlet.",
+    "Columns moved clear of doors, windows and the corridor; counts and quantities unchanged.",
+    "Site access, paving and service entries match the building plans.",
+    "Trade terms corrected for this language."
   ],
   "previews": [
     {
       "file": "previews/01-1.png",
-      "sha256": "e8eb81cb5721cc2b5aba6ed5ce971b6ddb9fcab745b5e747da4214ba0c55e5d8",
-      "pdf": "01-Situatie-en-terrein.pdf",
-      "pdfSha256": "ed40414ac50b8eca5b258c24253a9fa01b187952b3aaeeb60caf78f1a83edb8e",
-      "page": 1
+      "sha256": "dfcd099b76deebb916f0ffb9f91aef4cc521c001536a281ff52040d4dcba9d93"
     },
     {
       "file": "previews/01-2.png",
-      "sha256": "a7f2a09a8f22a2830737b52b7dcc2864e42caffa52ffd6d6c1afef57fab0e12d",
-      "pdf": "01-Situatie-en-terrein.pdf",
-      "pdfSha256": "ed40414ac50b8eca5b258c24253a9fa01b187952b3aaeeb60caf78f1a83edb8e",
-      "page": 2
+      "sha256": "4200889ac0a201a88101f1e9bf3359493c4dcc501fbb164b32dc07cbb4168ec5"
     },
     {
       "file": "previews/02-1.png",
-      "sha256": "d8bb774912ad22f37765ff48e6988da2c426c346187e5bdcb4dd127ea583d940",
-      "pdf": "02-Bouwkunde-Revisie-A.pdf",
-      "pdfSha256": "1ec1514d4c8d407ac323933af2d23995fe59eaa9afc621797138fc8602db4e29",
-      "page": 1
+      "sha256": "69756ae2bca8bc96a8a03eac2877569ee3dd38ec5785a705c0198cf4e4da8a67"
     },
     {
       "file": "previews/02-2.png",
-      "sha256": "ef9475be4444f0506d80d65991225df4304cb4e6131d316b4f28144df90f91dc",
-      "pdf": "02-Bouwkunde-Revisie-A.pdf",
-      "pdfSha256": "1ec1514d4c8d407ac323933af2d23995fe59eaa9afc621797138fc8602db4e29",
-      "page": 2
+      "sha256": "cb7ae40be93601db2c271861490daba8a3565b3aa06f08a9fbd14485be8e8a9b"
     },
     {
       "file": "previews/03-1.png",
-      "sha256": "ac1a7e52e0f406fe67ece9747010f05d86b376016cc2d642e7a97e65d109c4cd",
-      "pdf": "03-Bouwkunde-Revisie-B.pdf",
-      "pdfSha256": "0afb7097d876966e4afc635c613684fb6ead7135c677685bf8c14e7eab81a289",
-      "page": 1
+      "sha256": "84bced0e6a79c3151e28a755bb4cfa4394c337c33a588bbdee68386803bff136"
     },
     {
       "file": "previews/03-2.png",
-      "sha256": "ea1f9249fab0f69be5eb7c8837db85449ecb91781b9e3f41794b4fa57a0be239",
-      "pdf": "03-Bouwkunde-Revisie-B.pdf",
-      "pdfSha256": "0afb7097d876966e4afc635c613684fb6ead7135c677685bf8c14e7eab81a289",
-      "page": 2
+      "sha256": "b0d48fabdecb27c8e03c1570984a78ccc0bac1a7045188ccf16d1941011c6874"
     },
     {
       "file": "previews/04-1.png",
-      "sha256": "d2ac4e44daf32991ff4368a6599306de4e91e6de288d70351ace0ada7b26d154",
-      "pdf": "04-Fundering-en-constructie.pdf",
-      "pdfSha256": "cf25db69b5fbefa45a4521c7157deae59dc635f7e59bbc7fc547f5ec5f62ad80",
-      "page": 1
+      "sha256": "2ead456fc28e21a572137f3ed8afd11de9eb2a06b4264452c683472d2d1dbfce"
     },
     {
       "file": "previews/04-2.png",
-      "sha256": "9daa7d87bca7ced37fb68cac64f399ce5fa142040223c4f9ac0d9312d1b7a555",
-      "pdf": "04-Fundering-en-constructie.pdf",
-      "pdfSha256": "cf25db69b5fbefa45a4521c7157deae59dc635f7e59bbc7fc547f5ec5f62ad80",
-      "page": 2
+      "sha256": "318d4df3c8372f291ff32f33993325bfc96e985b3b7c95c5bc4f0699127d2318"
     },
     {
       "file": "previews/05-1.png",
-      "sha256": "ae971bcd8c6a7f3558ea9d56b34e78ff62aa86587b37915ce487bb798734c7af",
-      "pdf": "05-Ventilatie.pdf",
-      "pdfSha256": "f05647a6b06ca89352bdfb7a6079766b6d4f92a909a381612d012a2f62f405f7",
-      "page": 1
+      "sha256": "e149c30199c6b156844b7fded09bb0bd621f74805ccaa5a0cbd1197ec46d79b9"
     },
     {
       "file": "previews/05-2.png",
-      "sha256": "cc5782838157d458614bdd534f2cded736d907405592e282a68632aeca88e503",
-      "pdf": "05-Ventilatie.pdf",
-      "pdfSha256": "f05647a6b06ca89352bdfb7a6079766b6d4f92a909a381612d012a2f62f405f7",
-      "page": 2
+      "sha256": "3509c66c80d589b775be81048760f287faf33a5d9225860c730515c886f35f1a"
     },
     {
       "file": "previews/06-1.png",
-      "sha256": "1d0cb20991128043081469fde125504398a449491abeb797588e776dbb1f2662",
-      "pdf": "06-Verlichting-en-elektrotechniek.pdf",
-      "pdfSha256": "cb4e223686651fb8647f10deba63ef92a9b2887486cbaf48aef49f68b7f61d97",
-      "page": 1
+      "sha256": "909898a728c1ac4483dffbf34d1416c456e49174c4ad64b5ff89418a7d046326"
     },
     {
       "file": "previews/06-2.png",
-      "sha256": "8e0ec993434c553fb019f86fe332556a2b08a25e96f4598f64db0168f2021ec0",
-      "pdf": "06-Verlichting-en-elektrotechniek.pdf",
-      "pdfSha256": "cb4e223686651fb8647f10deba63ef92a9b2887486cbaf48aef49f68b7f61d97",
-      "page": 2
+      "sha256": "401f92204ccd6db8840fb42833c15a76109967e760a3b70162a41c27092bbe9b"
     },
     {
       "file": "previews/07-1.png",
-      "sha256": "c38e88fec28a0518c50cfd6733c6bf3a0e351ffb1eb2b04fe2ce4a518aef230f",
-      "pdf": "07-Waterleidingen-en-afvoer.pdf",
-      "pdfSha256": "dc790f6babd9a560b5a3d60a0d2ee1d25fc6b30c7d72c1bb5e51d2fd9778c2c1",
-      "page": 1
+      "sha256": "fa50ec074d996e441167f183e3c98e6b44a86e34d0ee4204e39c0e5e03667214"
     },
     {
       "file": "previews/07-2.png",
-      "sha256": "d058979fdef70134466691e09b668fe049c4bdebb096ad9c832f58600c6b0159",
-      "pdf": "07-Waterleidingen-en-afvoer.pdf",
-      "pdfSha256": "dc790f6babd9a560b5a3d60a0d2ee1d25fc6b30c7d72c1bb5e51d2fd9778c2c1",
-      "page": 2
+      "sha256": "979b8b22171531e8ba9e50048f4e1ffd03a7f50f580ee3381772fa4332eec343"
     },
     {
       "file": "previews/08-1.png",
-      "sha256": "f6bf0d34e642d6b918d9703c728dafde664f76419e6eda3ee0b957f8012f0922",
-      "pdf": "08-Brandbeveiliging-Oefening.pdf",
-      "pdfSha256": "11e6ad59f35d1baf6828c91e9aede0c9ca1b7f4220534ba6a82895d68acb4e68",
-      "page": 1
+      "sha256": "139709a7e47cf695c1d28965ccc4002fc459d30213574fd887c06102f540fa34"
     },
     {
       "file": "previews/08-2.png",
-      "sha256": "83dac2cddd43ef76166605676cdd098fdf288f556f02421d12c69935ae665587",
-      "pdf": "08-Brandbeveiliging-Oefening.pdf",
-      "pdfSha256": "11e6ad59f35d1baf6828c91e9aede0c9ca1b7f4220534ba6a82895d68acb4e68",
-      "page": 2
+      "sha256": "6f326bcb3b576a1cbea48a0b70ff4a12b1f37c9b5d571df41c1be2909d3f7aec"
     },
     {
       "file": "previews/09-1.png",
-      "sha256": "a2910f0bb37303234bfb1c92e2d01c6243d47989d3d6b0096efa09dc256d9158",
-      "pdf": "09-Groen-en-buitenruimte.pdf",
-      "pdfSha256": "d80c50cabd1cfd63128d990a604d25aa815e93ef3cdd3cb1031521ca4ddb5987",
-      "page": 1
+      "sha256": "ab6d513cc593eeec8403452b20880f2919a67250980e80af9a15b372269e43dc"
     },
     {
       "file": "previews/09-2.png",
-      "sha256": "39b53c7e47d61b7313b14bf1ea7143eb880f7e3f4f3338e36591b42fb2273054",
-      "pdf": "09-Groen-en-buitenruimte.pdf",
-      "pdfSha256": "d80c50cabd1cfd63128d990a604d25aa815e93ef3cdd3cb1031521ca4ddb5987",
-      "page": 2
+      "sha256": "94839bc305f6383c809b8fdcbcda721e801f28115605d2fc902e8d3211a646f2"
     },
     {
       "file": "previews/10-1.png",
-      "sha256": "638e32f4a064ca3445c732761b25fc6caa07adca405e633f12db21fcfd852328",
-      "pdf": "10-Afwerking-en-meubelwerk.pdf",
-      "pdfSha256": "ff0180afae7fd3cf907c88dc6319d38eaad80c09aa96ea1d906aeebbd74ca3ef",
-      "page": 1
+      "sha256": "9f385626ba703e4ec9844cb0cb27c7e420594fc024f1dafa8d31afe5ec37cd7d"
     },
     {
       "file": "previews/10-2.png",
-      "sha256": "9b7dfc721ac36a209fbdfbfd0583585efc8d71af20119893beea9fbc45e1d935",
-      "pdf": "10-Afwerking-en-meubelwerk.pdf",
-      "pdfSha256": "ff0180afae7fd3cf907c88dc6319d38eaad80c09aa96ea1d906aeebbd74ca3ef",
-      "page": 2
+      "sha256": "9527f96802faf3d4d98a0fea3ac6cc7cdfed08f4d24577ce5f91bc4110d557e3"
     },
     {
       "file": "previews/11-1.png",
-      "sha256": "204a96a7c7f2ad29c34eb63ee909a70416fd5625a4dee4aef9765795a628c2e4",
-      "pdf": "11-Coordinatie-en-controle.pdf",
-      "pdfSha256": "2876a24328a9f93957b9678396ac8bc5f6ee873e017c21b935bcd85bae855d39",
-      "page": 1
+      "sha256": "68572ec501fe92c43f3f801d388108844ccb301bdc6b81f256d6052382968cdf"
     },
     {
       "file": "previews/11-2.png",
-      "sha256": "f5e20dc4ec361296d4d4c3907dd6f5b13a55d22c9002764f06a863f3c99112a3",
-      "pdf": "11-Coordinatie-en-controle.pdf",
-      "pdfSha256": "2876a24328a9f93957b9678396ac8bc5f6ee873e017c21b935bcd85bae855d39",
-      "page": 2
+      "sha256": "b0fdd06adf2d2100f756e54fcab4fb69d9975ad06d382dadfc05a2b0b1d79f5d"
     },
     {
       "file": "previews/12-1.png",
-      "sha256": "6d199e4bde75a71af671dd8e5e65b01615733ce258026f61ab335d07c96c263d",
-      "pdf": "12-Gescande-bestaande-tekeningen.pdf",
-      "pdfSha256": "3155d5465f39035822dff108cc85c36e0611af0a3abffbda67f15a78bb281e1f",
-      "page": 1
+      "sha256": "5e7b80cfc4b0b9c2bbf19443eb2c94a74aa86ec838b89825fe82eedf8f548a33"
     },
     {
       "file": "previews/12-2.png",
-      "sha256": "9156c34ecc6e6421df06669333490ac300fad3ba59229fa3e5dee2745d308949",
-      "pdf": "12-Gescande-bestaande-tekeningen.pdf",
-      "pdfSha256": "3155d5465f39035822dff108cc85c36e0611af0a3abffbda67f15a78bb281e1f",
-      "page": 2
+      "sha256": "a3b2fa2cb6f1e91a788ce327a36209efc32182a6769df38dfb4866532bcd4c6c"
     }
   ],
   "contactSheet": {
     "file": "CONTACT-SHEET.png",
-    "sha256": "84b0c7b29c9b18cda7deca59f681daf7b863fdc27cc797d22cde8b7d459f76ef"
+    "sha256": "ee78319b77f7ebf7572f826e7bf396e61a97974bcecc36e75fd440527fd3e685"
   }
 }

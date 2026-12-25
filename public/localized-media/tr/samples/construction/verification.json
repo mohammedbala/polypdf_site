@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "locale": "tr-TR",
   "region": "TR",
-  "manifestSha256": "13c6c3f82e10352507b78ce0ae4be3f2551134b66a5194d7f761f2040b1a6739",
+  "manifestSha256": "cf42077109d6bd86ac8b2a11235f5416c36693a8a15875b20d221ae18e01c279",
   "automatedStatus": "passed",
   "manualVisualReview": "required; keep a separate source-bound receipt",
   "limits": "Demonstration geometry only. No standards certification or native application workflow validation.",
@@ -10,7 +10,7 @@
     {
       "id": "01",
       "file": "01-Arazi-ve-Altyapi.pdf",
-      "sha256": "b2062e3e8dd7ab35397edc384adfd577299e5bd8a3ec3d98ef6cb589e4805c5a",
+      "sha256": "13285961d1516e40fae030d1f32c0cdf159c4b41e72255fbe5c967b71957cd51",
       "pages": [
         {
           "sheet": "C101",
@@ -19,7 +19,7 @@
           "physicalReferences": 16,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 128,
+            "drawing_operators": 146,
             "text_show_operators": 55,
             "image_xobjects": 0,
             "layer_tags": []
@@ -29,12 +29,12 @@
         {
           "sheet": "C201",
           "page": 2,
-          "textItems": 59,
+          "textItems": 72,
           "physicalReferences": 4,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 163,
-            "text_show_operators": 59,
+            "drawing_operators": 280,
+            "text_show_operators": 72,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -45,17 +45,17 @@
     {
       "id": "02",
       "file": "02-Mimari-Revizyon-A.pdf",
-      "sha256": "6b73b95bc27dc428b2ad1b8e5d641024b437773475f0425b174ccf55f8a07b4c",
+      "sha256": "da92132a0ffda2390422aea4a9c4f003d5e4464524ea76bf906ff0c3c024c500",
       "pages": [
         {
           "sheet": "A101",
           "page": 1,
-          "textItems": 84,
-          "physicalReferences": 60,
+          "textItems": 85,
+          "physicalReferences": 74,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 466,
-            "text_show_operators": 84,
+            "drawing_operators": 559,
+            "text_show_operators": 85,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -64,12 +64,12 @@
         {
           "sheet": "A201",
           "page": 2,
-          "textItems": 59,
-          "physicalReferences": 17,
+          "textItems": 60,
+          "physicalReferences": 20,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 204,
-            "text_show_operators": 59,
+            "drawing_operators": 304,
+            "text_show_operators": 60,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -80,17 +80,17 @@
     {
       "id": "03",
       "file": "03-Mimari-Revizyon-B.pdf",
-      "sha256": "63f93e678ea03957d37d1896f3c1f385b2be7535d22e849f301181c849b9d830",
+      "sha256": "41f0e85ad27463acc4885fee044ab934bdc27662b6120b32fd01082af705de6a",
       "pages": [
         {
           "sheet": "A101",
           "page": 1,
-          "textItems": 86,
-          "physicalReferences": 60,
+          "textItems": 87,
+          "physicalReferences": 74,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 478,
-            "text_show_operators": 86,
+            "drawing_operators": 576,
+            "text_show_operators": 87,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -99,12 +99,12 @@
         {
           "sheet": "A201",
           "page": 2,
-          "textItems": 59,
-          "physicalReferences": 18,
+          "textItems": 60,
+          "physicalReferences": 21,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 209,
-            "text_show_operators": 59,
+            "drawing_operators": 309,
+            "text_show_operators": 60,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -115,17 +115,17 @@
     {
       "id": "04",
       "file": "04-Temel-ve-Tasiyici-Sistem.pdf",
-      "sha256": "29734ca59a58943f9fbf069394b0c167ef8d98a25a7f0fc42dc70ffa5a506884",
+      "sha256": "2931de5ff02d097ed0374f2e30f24c2aa34f985658b8ad06446d8444a137b6ad",
       "pages": [
         {
           "sheet": "S101",
           "page": 1,
-          "textItems": 58,
+          "textItems": 64,
           "physicalReferences": 15,
           "symbolInstances": 12,
           "pdf": {
-            "drawing_operators": 247,
-            "text_show_operators": 58,
+            "drawing_operators": 367,
+            "text_show_operators": 64,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -134,12 +134,12 @@
         {
           "sheet": "S201",
           "page": 2,
-          "textItems": 59,
+          "textItems": 66,
           "physicalReferences": 2,
           "symbolInstances": 12,
           "pdf": {
-            "drawing_operators": 259,
-            "text_show_operators": 59,
+            "drawing_operators": 356,
+            "text_show_operators": 66,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -150,17 +150,17 @@
     {
       "id": "05",
       "file": "05-Havalandirma.pdf",
-      "sha256": "b03d95e94aadabdebdf379d8434e4fd10662984a79d246a71445bcb3b591794b",
+      "sha256": "cc1b40938de3c12c3d53bff40bcfddf1dba1e57a49c9eba31c2664ee9ca8703b",
       "pages": [
         {
           "sheet": "M101",
           "page": 1,
-          "textItems": 73,
+          "textItems": 76,
           "physicalReferences": 5,
           "symbolInstances": 23,
           "pdf": {
-            "drawing_operators": 818,
-            "text_show_operators": 73,
+            "drawing_operators": 841,
+            "text_show_operators": 76,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -169,12 +169,12 @@
         {
           "sheet": "M501",
           "page": 2,
-          "textItems": 54,
+          "textItems": 59,
           "physicalReferences": 3,
-          "symbolInstances": 6,
+          "symbolInstances": 18,
           "pdf": {
-            "drawing_operators": 242,
-            "text_show_operators": 54,
+            "drawing_operators": 478,
+            "text_show_operators": 59,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -185,17 +185,17 @@
     {
       "id": "06",
       "file": "06-Aydinlatma-ve-Elektrik.pdf",
-      "sha256": "f1fd501edbb70675f293f2ed64012dba91195e2aace9370f9fcf9119d1ffa8f7",
+      "sha256": "9d1a154b995743ef0d8bcc4b73f8fc25fda5571c62ed03149c0d2db68e05bd97",
       "pages": [
         {
           "sheet": "E101",
           "page": 1,
-          "textItems": 98,
+          "textItems": 105,
           "physicalReferences": 5,
           "symbolInstances": 47,
           "pdf": {
-            "drawing_operators": 885,
-            "text_show_operators": 98,
+            "drawing_operators": 920,
+            "text_show_operators": 105,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -204,12 +204,12 @@
         {
           "sheet": "E501",
           "page": 2,
-          "textItems": 56,
+          "textItems": 57,
           "physicalReferences": 2,
           "symbolInstances": 9,
           "pdf": {
-            "drawing_operators": 214,
-            "text_show_operators": 56,
+            "drawing_operators": 217,
+            "text_show_operators": 57,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -220,17 +220,17 @@
     {
       "id": "07",
       "file": "07-Su-ve-Atik-Su.pdf",
-      "sha256": "3888b72d486f715540e9eccf22c803dc60675a551c45a8fdccb7152eac445e57",
+      "sha256": "234203ec29767b6f680c5f636f19032b2572eb9d64312ebc601c7c6edcbf8ebc",
       "pages": [
         {
           "sheet": "P101",
           "page": 1,
-          "textItems": 65,
+          "textItems": 70,
           "physicalReferences": 7,
           "symbolInstances": 15,
           "pdf": {
-            "drawing_operators": 540,
-            "text_show_operators": 65,
+            "drawing_operators": 672,
+            "text_show_operators": 70,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -239,12 +239,12 @@
         {
           "sheet": "P501",
           "page": 2,
-          "textItems": 57,
+          "textItems": 60,
           "physicalReferences": 0,
-          "symbolInstances": 9,
+          "symbolInstances": 10,
           "pdf": {
-            "drawing_operators": 183,
-            "text_show_operators": 57,
+            "drawing_operators": 214,
+            "text_show_operators": 60,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -255,17 +255,17 @@
     {
       "id": "08",
       "file": "08-Yangindan-Korunma-Alistirma.pdf",
-      "sha256": "8a0b81c8a1fdc3087cc87bfb4b7e54339c09e1fab04271f2df5e22bc3e0533e2",
+      "sha256": "8229ee2f029c02e99699c530941029a0190945a2f535988e2f068517f9296cee",
       "pages": [
         {
           "sheet": "F101",
           "page": 1,
-          "textItems": 97,
+          "textItems": 100,
           "physicalReferences": 5,
           "symbolInstances": 44,
           "pdf": {
-            "drawing_operators": 986,
-            "text_show_operators": 97,
+            "drawing_operators": 1044,
+            "text_show_operators": 100,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -274,12 +274,12 @@
         {
           "sheet": "F501",
           "page": 2,
-          "textItems": 56,
+          "textItems": 58,
           "physicalReferences": 0,
-          "symbolInstances": 7,
+          "symbolInstances": 6,
           "pdf": {
-            "drawing_operators": 157,
-            "text_show_operators": 56,
+            "drawing_operators": 171,
+            "text_show_operators": 58,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -290,7 +290,7 @@
     {
       "id": "09",
       "file": "09-Peyzaj-ve-Dis-Alanlar.pdf",
-      "sha256": "3db7613ccedfa0484f91de959601d61c2ba29cd86f87d109b3747ecbeaf469a5",
+      "sha256": "9c30524f36b54cad48081e735015d41301ec1a293498d84ff820bce0db2edcb9",
       "pages": [
         {
           "sheet": "L101",
@@ -299,7 +299,7 @@
           "physicalReferences": 13,
           "symbolInstances": 53,
           "pdf": {
-            "drawing_operators": 875,
+            "drawing_operators": 909,
             "text_show_operators": 107,
             "image_xobjects": 0,
             "layer_tags": []
@@ -309,12 +309,12 @@
         {
           "sheet": "L501",
           "page": 2,
-          "textItems": 63,
-          "physicalReferences": 7,
+          "textItems": 68,
+          "physicalReferences": 8,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 125,
-            "text_show_operators": 63,
+            "drawing_operators": 169,
+            "text_show_operators": 68,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -325,17 +325,17 @@
     {
       "id": "10",
       "file": "10-Kaplamalar-ve-Sabit-Mobilya.pdf",
-      "sha256": "cd557cef108f3e0c7e6cb9a85015e8c17d35d6f6367ad17b90e806df81c02035",
+      "sha256": "e403aaaea52b45602946cd335c38b85565be0be76f3a528ec5cefa74bac0a078",
       "pages": [
         {
           "sheet": "I101",
           "page": 1,
-          "textItems": 81,
-          "physicalReferences": 15,
+          "textItems": 82,
+          "physicalReferences": 17,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 458,
-            "text_show_operators": 81,
+            "drawing_operators": 507,
+            "text_show_operators": 82,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -344,12 +344,12 @@
         {
           "sheet": "I501",
           "page": 2,
-          "textItems": 53,
-          "physicalReferences": 14,
+          "textItems": 54,
+          "physicalReferences": 16,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 165,
-            "text_show_operators": 53,
+            "drawing_operators": 217,
+            "text_show_operators": 54,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -360,17 +360,17 @@
     {
       "id": "11",
       "file": "11-Koordinasyon-ve-Inceleme.pdf",
-      "sha256": "e8bea440f6b90a97ffaa99486bd904db9bcfc0bed12b425da68dea48bb698572",
+      "sha256": "325b1857873e6197c96b9f0350d8bd178d3216c504f1c1ef3e20d926f5cb55cb",
       "pages": [
         {
           "sheet": "X101",
           "page": 1,
-          "textItems": 51,
+          "textItems": 58,
           "physicalReferences": 6,
           "symbolInstances": 8,
           "pdf": {
-            "drawing_operators": 454,
-            "text_show_operators": 51,
+            "drawing_operators": 556,
+            "text_show_operators": 58,
             "image_xobjects": 0,
             "layer_tags": [
               "/LARCH",
@@ -388,7 +388,7 @@
           "physicalReferences": 0,
           "symbolInstances": 2,
           "pdf": {
-            "drawing_operators": 115,
+            "drawing_operators": 109,
             "text_show_operators": 66,
             "image_xobjects": 0,
             "layer_tags": []
@@ -400,7 +400,7 @@
     {
       "id": "12",
       "file": "12-Taranmis-Mevcut-Cizimler.pdf",
-      "sha256": "1225a350bf32ccc64c4cd89ec5d645c0a0936350f01f8fd0959a0348d0b45a4c",
+      "sha256": "cdbd8079d8e935aa696e1d62d543f7109e640e6c831bdc58783020bf13335685",
       "pages": [
         {
           "sheet": "A101",
@@ -436,175 +436,175 @@
   "previews": [
     {
       "file": "previews/01-1.png",
-      "sha256": "5cee5dea3a0c172e5456e07beb1af6c9a819f73b81940147ff5ef0b5ed7d5710",
+      "sha256": "4be22599760d0125ea72337b284fcaa1721769da4e394ca5a984e86b296d13bb",
       "pdf": "01-Arazi-ve-Altyapi.pdf",
-      "pdfSha256": "b2062e3e8dd7ab35397edc384adfd577299e5bd8a3ec3d98ef6cb589e4805c5a",
+      "pdfSha256": "13285961d1516e40fae030d1f32c0cdf159c4b41e72255fbe5c967b71957cd51",
       "page": 1
     },
     {
       "file": "previews/01-2.png",
-      "sha256": "4dce9b2113b3579985b8aa7f7bb1de1ecdd9f7552f531bdede1bbb70b255c7d7",
+      "sha256": "f97cacdadb7e2843edf1e00c676f12339da8aeea04f3203f4d7afcdbd7bf4dd0",
       "pdf": "01-Arazi-ve-Altyapi.pdf",
-      "pdfSha256": "b2062e3e8dd7ab35397edc384adfd577299e5bd8a3ec3d98ef6cb589e4805c5a",
+      "pdfSha256": "13285961d1516e40fae030d1f32c0cdf159c4b41e72255fbe5c967b71957cd51",
       "page": 2
     },
     {
       "file": "previews/02-1.png",
-      "sha256": "f3b7b35fedab626dd0380fc11ec50efaefa1e180189bcbd36b8068c9d1c2aa8f",
+      "sha256": "6fcaf8af80e1639d627cb7030c92a1197a7ff033af81d68bf1633f299ff3b3de",
       "pdf": "02-Mimari-Revizyon-A.pdf",
-      "pdfSha256": "6b73b95bc27dc428b2ad1b8e5d641024b437773475f0425b174ccf55f8a07b4c",
+      "pdfSha256": "da92132a0ffda2390422aea4a9c4f003d5e4464524ea76bf906ff0c3c024c500",
       "page": 1
     },
     {
       "file": "previews/02-2.png",
-      "sha256": "c7ffb4f5a33421dcff3a8e71e4dde40d62c9e2ef0d07d2b82907a8941dd5f3cb",
+      "sha256": "41fb126cca486d0f154b7d5407abd95ac2d524d106591bcd801af41a8779d95e",
       "pdf": "02-Mimari-Revizyon-A.pdf",
-      "pdfSha256": "6b73b95bc27dc428b2ad1b8e5d641024b437773475f0425b174ccf55f8a07b4c",
+      "pdfSha256": "da92132a0ffda2390422aea4a9c4f003d5e4464524ea76bf906ff0c3c024c500",
       "page": 2
     },
     {
       "file": "previews/03-1.png",
-      "sha256": "781cad0db39763ba805bb1129e403c551996dd7cb43bc0c0b28790fbdb9dbfb6",
+      "sha256": "d81f192ccb4e0fac014a032640c14fb22f34f41da95088cb0f38c76fd3e2790c",
       "pdf": "03-Mimari-Revizyon-B.pdf",
-      "pdfSha256": "63f93e678ea03957d37d1896f3c1f385b2be7535d22e849f301181c849b9d830",
+      "pdfSha256": "41f0e85ad27463acc4885fee044ab934bdc27662b6120b32fd01082af705de6a",
       "page": 1
     },
     {
       "file": "previews/03-2.png",
-      "sha256": "44ce3254b0b5d8540bb8fab914d6d8c076b2fc8524ff2fc570caaa5b9d1c62da",
+      "sha256": "209d1741a6eb17658d68e09b72c6a6e6115be6f382d7bf0e18eb71fc3a38d3ff",
       "pdf": "03-Mimari-Revizyon-B.pdf",
-      "pdfSha256": "63f93e678ea03957d37d1896f3c1f385b2be7535d22e849f301181c849b9d830",
+      "pdfSha256": "41f0e85ad27463acc4885fee044ab934bdc27662b6120b32fd01082af705de6a",
       "page": 2
     },
     {
       "file": "previews/04-1.png",
-      "sha256": "bf80f4e3bfc8968e774d9d86aed3366793b1fe206038d07de06835c9bdedae95",
+      "sha256": "6e2f1a564dd5b847849953b10a2a7c8fee455a6707c88863bb217a6f6effb14d",
       "pdf": "04-Temel-ve-Tasiyici-Sistem.pdf",
-      "pdfSha256": "29734ca59a58943f9fbf069394b0c167ef8d98a25a7f0fc42dc70ffa5a506884",
+      "pdfSha256": "2931de5ff02d097ed0374f2e30f24c2aa34f985658b8ad06446d8444a137b6ad",
       "page": 1
     },
     {
       "file": "previews/04-2.png",
-      "sha256": "9e9be399d575049cdc93fe2a8b325624bca69f006072776ee85b253005eb54ba",
+      "sha256": "62f89c04d63da3b0f71e63f8baf128772864d9559f8dde6301b7b2684616766c",
       "pdf": "04-Temel-ve-Tasiyici-Sistem.pdf",
-      "pdfSha256": "29734ca59a58943f9fbf069394b0c167ef8d98a25a7f0fc42dc70ffa5a506884",
+      "pdfSha256": "2931de5ff02d097ed0374f2e30f24c2aa34f985658b8ad06446d8444a137b6ad",
       "page": 2
     },
     {
       "file": "previews/05-1.png",
-      "sha256": "339aaac3ee1c66190f1d97b980ea0e5095e19ecbf5fb0d22b678a7f849d8a834",
+      "sha256": "b547b80438ee3c8ddd87a72b691223225f0742b914439e1a000071bf449ebc93",
       "pdf": "05-Havalandirma.pdf",
-      "pdfSha256": "b03d95e94aadabdebdf379d8434e4fd10662984a79d246a71445bcb3b591794b",
+      "pdfSha256": "cc1b40938de3c12c3d53bff40bcfddf1dba1e57a49c9eba31c2664ee9ca8703b",
       "page": 1
     },
     {
       "file": "previews/05-2.png",
-      "sha256": "0d7a0ae44d181c0df3416ee29ff5aa86a1bd57a526d1f5f7ecb392eeea6438ef",
+      "sha256": "ab8da075b393b790cd9cad980787930f183ba134ecb2d4c4c76e8672f986604c",
       "pdf": "05-Havalandirma.pdf",
-      "pdfSha256": "b03d95e94aadabdebdf379d8434e4fd10662984a79d246a71445bcb3b591794b",
+      "pdfSha256": "cc1b40938de3c12c3d53bff40bcfddf1dba1e57a49c9eba31c2664ee9ca8703b",
       "page": 2
     },
     {
       "file": "previews/06-1.png",
-      "sha256": "30eeca01dba5aca607b86dc75203cb46e306ed06d6db3e3eaf9f5ba630bdba74",
+      "sha256": "a98404b5e9fcff1533c579ecbadd963348d73e98a31314e11524f01c7dfe67ff",
       "pdf": "06-Aydinlatma-ve-Elektrik.pdf",
-      "pdfSha256": "f1fd501edbb70675f293f2ed64012dba91195e2aace9370f9fcf9119d1ffa8f7",
+      "pdfSha256": "9d1a154b995743ef0d8bcc4b73f8fc25fda5571c62ed03149c0d2db68e05bd97",
       "page": 1
     },
     {
       "file": "previews/06-2.png",
-      "sha256": "e8e2aff7b690e12f061b7f4b0f408ecdaf038094914ada590b609e390e7b498b",
+      "sha256": "57bb4d097b0d451f8cb29416682a7f5e329125bc0e38428b590c7f9b8e180c74",
       "pdf": "06-Aydinlatma-ve-Elektrik.pdf",
-      "pdfSha256": "f1fd501edbb70675f293f2ed64012dba91195e2aace9370f9fcf9119d1ffa8f7",
+      "pdfSha256": "9d1a154b995743ef0d8bcc4b73f8fc25fda5571c62ed03149c0d2db68e05bd97",
       "page": 2
     },
     {
       "file": "previews/07-1.png",
-      "sha256": "1766b64b9ad1550d847659b2963bae0347f7582c394ba589c6927d2bbbb074c0",
+      "sha256": "05e896ccd5706dd31664481a00facbd3ef131375283dbe189e3f76cb47c9eb0c",
       "pdf": "07-Su-ve-Atik-Su.pdf",
-      "pdfSha256": "3888b72d486f715540e9eccf22c803dc60675a551c45a8fdccb7152eac445e57",
+      "pdfSha256": "234203ec29767b6f680c5f636f19032b2572eb9d64312ebc601c7c6edcbf8ebc",
       "page": 1
     },
     {
       "file": "previews/07-2.png",
-      "sha256": "14c4d8de0ad6f3039d696c259f9f775737eb799636d154397f187010c4ff3cfa",
+      "sha256": "9feefb135de98a16f68ca05f284eccdfda765c86b3b113765984c8f74043df7a",
       "pdf": "07-Su-ve-Atik-Su.pdf",
-      "pdfSha256": "3888b72d486f715540e9eccf22c803dc60675a551c45a8fdccb7152eac445e57",
+      "pdfSha256": "234203ec29767b6f680c5f636f19032b2572eb9d64312ebc601c7c6edcbf8ebc",
       "page": 2
     },
     {
       "file": "previews/08-1.png",
-      "sha256": "b0932c97717d90ada7016944290bf7f8daad50b37b39e33ec826100aaafd0a3c",
+      "sha256": "6e4d292c6b8c8e9548592ced9c534a76e2aee3ca336978eb7e3ce2ab8fc737f9",
       "pdf": "08-Yangindan-Korunma-Alistirma.pdf",
-      "pdfSha256": "8a0b81c8a1fdc3087cc87bfb4b7e54339c09e1fab04271f2df5e22bc3e0533e2",
+      "pdfSha256": "8229ee2f029c02e99699c530941029a0190945a2f535988e2f068517f9296cee",
       "page": 1
     },
     {
       "file": "previews/08-2.png",
-      "sha256": "6b36e17a84991f1abe1fc40243170a6ae39da7f92f83309a4320c01bb0512909",
+      "sha256": "4e8943612ac4662df62e7320b5dcab35376a36ab8336274d21856f1ef68674e4",
       "pdf": "08-Yangindan-Korunma-Alistirma.pdf",
-      "pdfSha256": "8a0b81c8a1fdc3087cc87bfb4b7e54339c09e1fab04271f2df5e22bc3e0533e2",
+      "pdfSha256": "8229ee2f029c02e99699c530941029a0190945a2f535988e2f068517f9296cee",
       "page": 2
     },
     {
       "file": "previews/09-1.png",
-      "sha256": "d5e14a8226b8ecb63e6783bf1ff78d2cc8910710ed0a34a25cb3fe37e42f73d6",
+      "sha256": "2fa414b8adca38a0f0bd69f19fb247917039959b965df423ca5ce5f413be4264",
       "pdf": "09-Peyzaj-ve-Dis-Alanlar.pdf",
-      "pdfSha256": "3db7613ccedfa0484f91de959601d61c2ba29cd86f87d109b3747ecbeaf469a5",
+      "pdfSha256": "9c30524f36b54cad48081e735015d41301ec1a293498d84ff820bce0db2edcb9",
       "page": 1
     },
     {
       "file": "previews/09-2.png",
-      "sha256": "e0f4e955818ab66289ab30a4d3cd37152ac5d504c1200db90dae3ec30a97c5f5",
+      "sha256": "a1212d3b69d2537c6203ce6632cc45fec23ffb6878eb37f7a3bcf404f418030c",
       "pdf": "09-Peyzaj-ve-Dis-Alanlar.pdf",
-      "pdfSha256": "3db7613ccedfa0484f91de959601d61c2ba29cd86f87d109b3747ecbeaf469a5",
+      "pdfSha256": "9c30524f36b54cad48081e735015d41301ec1a293498d84ff820bce0db2edcb9",
       "page": 2
     },
     {
       "file": "previews/10-1.png",
-      "sha256": "bad671846a4a77ff058597f88646875d6da7fe5e0af10b8dc61b5264e712aabf",
+      "sha256": "15a0869273b3495a7ed40c894d40d7e9faa36651a626b28e4761d4466496e5f6",
       "pdf": "10-Kaplamalar-ve-Sabit-Mobilya.pdf",
-      "pdfSha256": "cd557cef108f3e0c7e6cb9a85015e8c17d35d6f6367ad17b90e806df81c02035",
+      "pdfSha256": "e403aaaea52b45602946cd335c38b85565be0be76f3a528ec5cefa74bac0a078",
       "page": 1
     },
     {
       "file": "previews/10-2.png",
-      "sha256": "d5a5b57f8cc9f2d7b39f06305892ac9937573780d35a7d3b04079f81037a69a9",
+      "sha256": "854f2ac2c962aa82b18444e5a3a7e7340f01baba1c0eeaa32955a6568bc9f876",
       "pdf": "10-Kaplamalar-ve-Sabit-Mobilya.pdf",
-      "pdfSha256": "cd557cef108f3e0c7e6cb9a85015e8c17d35d6f6367ad17b90e806df81c02035",
+      "pdfSha256": "e403aaaea52b45602946cd335c38b85565be0be76f3a528ec5cefa74bac0a078",
       "page": 2
     },
     {
       "file": "previews/11-1.png",
-      "sha256": "12f23633a272b6ede431fc43dbba45199379f87f547c407b4a00ecf7527200ce",
+      "sha256": "0f88e501285f089089efdeb2b117221554b131fe3127214e006b0143850adfc1",
       "pdf": "11-Koordinasyon-ve-Inceleme.pdf",
-      "pdfSha256": "e8bea440f6b90a97ffaa99486bd904db9bcfc0bed12b425da68dea48bb698572",
+      "pdfSha256": "325b1857873e6197c96b9f0350d8bd178d3216c504f1c1ef3e20d926f5cb55cb",
       "page": 1
     },
     {
       "file": "previews/11-2.png",
-      "sha256": "d52c112067027e77681be8f5f25954836c5f1c24c4fffb2238eeb89fb4ba82f7",
+      "sha256": "8ef41303329af159e04b83758a5fa93255ef5fdf2b6b7dd940f2362508f8b636",
       "pdf": "11-Koordinasyon-ve-Inceleme.pdf",
-      "pdfSha256": "e8bea440f6b90a97ffaa99486bd904db9bcfc0bed12b425da68dea48bb698572",
+      "pdfSha256": "325b1857873e6197c96b9f0350d8bd178d3216c504f1c1ef3e20d926f5cb55cb",
       "page": 2
     },
     {
       "file": "previews/12-1.png",
-      "sha256": "9e449592c26778dcaed1384457de10d67d0a39ac4459b61fa01c4c08afd6af4a",
+      "sha256": "ff61710cb56014a860b6f81ebd4c168663da511661e07837381b59cebceced6c",
       "pdf": "12-Taranmis-Mevcut-Cizimler.pdf",
-      "pdfSha256": "1225a350bf32ccc64c4cd89ec5d645c0a0936350f01f8fd0959a0348d0b45a4c",
+      "pdfSha256": "cdbd8079d8e935aa696e1d62d543f7109e640e6c831bdc58783020bf13335685",
       "page": 1
     },
     {
       "file": "previews/12-2.png",
-      "sha256": "6d056d507bb3dfd878b6d11b2ea7eb8eaf9c15a394cb2ae8cd171e14e9dd44d6",
+      "sha256": "d205ef4fb7afa41fce6e1e0d5afef5451fcebd91e30e65d915c3fefa9b978642",
       "pdf": "12-Taranmis-Mevcut-Cizimler.pdf",
-      "pdfSha256": "1225a350bf32ccc64c4cd89ec5d645c0a0936350f01f8fd0959a0348d0b45a4c",
+      "pdfSha256": "cdbd8079d8e935aa696e1d62d543f7109e640e6c831bdc58783020bf13335685",
       "page": 2
     }
   ],
   "contactSheet": {
     "file": "CONTACT-SHEET.png",
-    "sha256": "30321815f483961718634453e786a5ddac478b6bd0e83f82d9095ccc7ca14c15"
+    "sha256": "70f35fd0c0ead72f7316c3a7d881d0ba3bc8cd3b3577099ab41ef6ebd0e97e84"
   }
 }

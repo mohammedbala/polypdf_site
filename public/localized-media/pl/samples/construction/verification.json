@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "locale": "pl-PL",
   "region": "PL",
-  "manifestSha256": "04b166af3891d2b84f55c8964541b93a39f4ba63e9107037b108a17e4d239208",
+  "manifestSha256": "cb3360aa2248043b8e46c1198bfea5e1b52a01ad138771f3e5f8721b114d02da",
   "automatedStatus": "passed",
   "manualVisualReview": "required; keep a separate source-bound receipt",
   "limits": "Demonstration geometry only. No standards certification or native application workflow validation.",
@@ -10,17 +10,17 @@
     {
       "id": "01",
       "file": "01-Teren-i-sieci.pdf",
-      "sha256": "22bc6cd5b3de9091db738f2626dfe9e455eb0e77214117056b399dc1370a1e8c",
+      "sha256": "81b2dc2db7c6845256a90c88cb696d61dfa4c24a5238d5d7cf6e3550e2154f5b",
       "pages": [
         {
           "sheet": "C101",
           "page": 1,
-          "textItems": 57,
+          "textItems": 59,
           "physicalReferences": 16,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 128,
-            "text_show_operators": 57,
+            "drawing_operators": 146,
+            "text_show_operators": 59,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -29,12 +29,12 @@
         {
           "sheet": "C201",
           "page": 2,
-          "textItems": 61,
+          "textItems": 73,
           "physicalReferences": 4,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 163,
-            "text_show_operators": 61,
+            "drawing_operators": 280,
+            "text_show_operators": 73,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -45,17 +45,17 @@
     {
       "id": "02",
       "file": "02-Architektura-Rewizja-A.pdf",
-      "sha256": "cf84e36d6c5da335e494eb952ddc37340fac9d80fa99812df30a7c7007017d7a",
+      "sha256": "b4e029dcbbfdc3e455eceedeef20eb7775d97c872603b1854906cf3fb4f78390",
       "pages": [
         {
           "sheet": "A101",
           "page": 1,
-          "textItems": 88,
-          "physicalReferences": 60,
+          "textItems": 89,
+          "physicalReferences": 74,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 466,
-            "text_show_operators": 88,
+            "drawing_operators": 559,
+            "text_show_operators": 89,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -65,10 +65,10 @@
           "sheet": "A201",
           "page": 2,
           "textItems": 61,
-          "physicalReferences": 17,
+          "physicalReferences": 20,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 204,
+            "drawing_operators": 304,
             "text_show_operators": 61,
             "image_xobjects": 0,
             "layer_tags": []
@@ -80,17 +80,17 @@
     {
       "id": "03",
       "file": "03-Architektura-Rewizja-B.pdf",
-      "sha256": "5616cb6e40b1d6ef2c137fd00a532295ccecf934bcad6a21653162e4efc83dd8",
+      "sha256": "1da737b2f271e2e6ff40b1b6c73e05505bd2d2abd079ac36fbae49343654875d",
       "pages": [
         {
           "sheet": "A101",
           "page": 1,
-          "textItems": 90,
-          "physicalReferences": 60,
+          "textItems": 91,
+          "physicalReferences": 74,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 478,
-            "text_show_operators": 90,
+            "drawing_operators": 576,
+            "text_show_operators": 91,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -100,10 +100,10 @@
           "sheet": "A201",
           "page": 2,
           "textItems": 61,
-          "physicalReferences": 18,
+          "physicalReferences": 21,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 209,
+            "drawing_operators": 309,
             "text_show_operators": 61,
             "image_xobjects": 0,
             "layer_tags": []
@@ -115,17 +115,17 @@
     {
       "id": "04",
       "file": "04-Fundamenty-i-konstrukcja.pdf",
-      "sha256": "3d62d8eb25739df87de28c6e5b4822126695f9df054538e8486cca28967773ee",
+      "sha256": "be1ec09dfbd58b03a2ce55c18a580d75d753b84006fbae2eddb39c1511103e09",
       "pages": [
         {
           "sheet": "S101",
           "page": 1,
-          "textItems": 60,
+          "textItems": 66,
           "physicalReferences": 15,
           "symbolInstances": 12,
           "pdf": {
-            "drawing_operators": 247,
-            "text_show_operators": 60,
+            "drawing_operators": 367,
+            "text_show_operators": 66,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -134,12 +134,12 @@
         {
           "sheet": "S201",
           "page": 2,
-          "textItems": 62,
+          "textItems": 68,
           "physicalReferences": 2,
           "symbolInstances": 12,
           "pdf": {
-            "drawing_operators": 259,
-            "text_show_operators": 62,
+            "drawing_operators": 356,
+            "text_show_operators": 68,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -150,17 +150,17 @@
     {
       "id": "05",
       "file": "05-Wentylacja.pdf",
-      "sha256": "a68c80766b26166e212b97bf5410615ac4d4bbf03dccf749a1869cad1eb6e1e8",
+      "sha256": "1d5a66c008a38e1779d9f2d78076e3f0cef7332dd40a38aacce360f95e3921e0",
       "pages": [
         {
           "sheet": "M101",
           "page": 1,
-          "textItems": 75,
+          "textItems": 78,
           "physicalReferences": 5,
           "symbolInstances": 23,
           "pdf": {
-            "drawing_operators": 818,
-            "text_show_operators": 75,
+            "drawing_operators": 841,
+            "text_show_operators": 78,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -169,12 +169,12 @@
         {
           "sheet": "M501",
           "page": 2,
-          "textItems": 57,
+          "textItems": 61,
           "physicalReferences": 3,
-          "symbolInstances": 6,
+          "symbolInstances": 18,
           "pdf": {
-            "drawing_operators": 242,
-            "text_show_operators": 57,
+            "drawing_operators": 478,
+            "text_show_operators": 61,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -185,17 +185,17 @@
     {
       "id": "06",
       "file": "06-Oswietlenie-i-instalacje-elektryczne.pdf",
-      "sha256": "4e8c82e1fb9207ae2ed9ce13aa39b1320c7642cf2baa8f09a67eb2937190a110",
+      "sha256": "c7405a76cfb3c13b08081e1ec67be4f1694a461dc5460a56c14b00f7dcb8e444",
       "pages": [
         {
           "sheet": "E101",
           "page": 1,
-          "textItems": 100,
+          "textItems": 107,
           "physicalReferences": 5,
           "symbolInstances": 47,
           "pdf": {
-            "drawing_operators": 885,
-            "text_show_operators": 100,
+            "drawing_operators": 920,
+            "text_show_operators": 107,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -204,12 +204,12 @@
         {
           "sheet": "E501",
           "page": 2,
-          "textItems": 59,
+          "textItems": 60,
           "physicalReferences": 2,
           "symbolInstances": 9,
           "pdf": {
-            "drawing_operators": 214,
-            "text_show_operators": 59,
+            "drawing_operators": 217,
+            "text_show_operators": 60,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -220,17 +220,17 @@
     {
       "id": "07",
       "file": "07-Wodociag-i-kanalizacja.pdf",
-      "sha256": "4158995b5596b2d176f46242d2ae0798ddf3101dc5325aa344b2e3a77755980e",
+      "sha256": "ca249974e889ea369851485ba741ee1408fc2831338ff064d63b48a5ee8ef487",
       "pages": [
         {
           "sheet": "P101",
           "page": 1,
-          "textItems": 68,
+          "textItems": 73,
           "physicalReferences": 7,
           "symbolInstances": 15,
           "pdf": {
-            "drawing_operators": 540,
-            "text_show_operators": 68,
+            "drawing_operators": 672,
+            "text_show_operators": 73,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -239,12 +239,12 @@
         {
           "sheet": "P501",
           "page": 2,
-          "textItems": 60,
+          "textItems": 61,
           "physicalReferences": 0,
-          "symbolInstances": 9,
+          "symbolInstances": 10,
           "pdf": {
-            "drawing_operators": 183,
-            "text_show_operators": 60,
+            "drawing_operators": 214,
+            "text_show_operators": 61,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -255,17 +255,17 @@
     {
       "id": "08",
       "file": "08-Ochrona-przeciwpozarowa-Cwiczenie.pdf",
-      "sha256": "2f913907730ef17fb1527733f5bb820a4244f61f3f246a7d1ae25a8abef27e99",
+      "sha256": "3a822ec2fae7c13ff3673746d278f46e01d9a268a5fdcf407d1e8497be46aa61",
       "pages": [
         {
           "sheet": "F101",
           "page": 1,
-          "textItems": 100,
+          "textItems": 103,
           "physicalReferences": 5,
           "symbolInstances": 44,
           "pdf": {
-            "drawing_operators": 986,
-            "text_show_operators": 100,
+            "drawing_operators": 1044,
+            "text_show_operators": 103,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -274,12 +274,12 @@
         {
           "sheet": "F501",
           "page": 2,
-          "textItems": 59,
+          "textItems": 60,
           "physicalReferences": 0,
-          "symbolInstances": 7,
+          "symbolInstances": 6,
           "pdf": {
-            "drawing_operators": 157,
-            "text_show_operators": 59,
+            "drawing_operators": 171,
+            "text_show_operators": 60,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -290,7 +290,7 @@
     {
       "id": "09",
       "file": "09-Zielen-i-teren-zewnetrzny.pdf",
-      "sha256": "29da8a28b8589c9102b4fd5563d2116533e94bb87483b31080fc30c5218d43db",
+      "sha256": "6a86f58b35e3b7540db270dd0d964d7e9678d3bd64f1ecd74cf74fd21041c47a",
       "pages": [
         {
           "sheet": "L101",
@@ -299,7 +299,7 @@
           "physicalReferences": 13,
           "symbolInstances": 53,
           "pdf": {
-            "drawing_operators": 875,
+            "drawing_operators": 909,
             "text_show_operators": 111,
             "image_xobjects": 0,
             "layer_tags": []
@@ -309,12 +309,12 @@
         {
           "sheet": "L501",
           "page": 2,
-          "textItems": 66,
-          "physicalReferences": 7,
+          "textItems": 70,
+          "physicalReferences": 8,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 125,
-            "text_show_operators": 66,
+            "drawing_operators": 169,
+            "text_show_operators": 70,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -325,17 +325,17 @@
     {
       "id": "10",
       "file": "10-Wykonczenie-i-zabudowa-meblowa.pdf",
-      "sha256": "5c6b6db037f4bad174a597761d95d188383f6a9764949321d1c1f84325b7bbad",
+      "sha256": "7f4aeaf6f43a2fbd13af2c976b027e754992538302b55bac951e99eea350c7a5",
       "pages": [
         {
           "sheet": "I101",
           "page": 1,
-          "textItems": 84,
-          "physicalReferences": 15,
+          "textItems": 85,
+          "physicalReferences": 17,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 458,
-            "text_show_operators": 84,
+            "drawing_operators": 507,
+            "text_show_operators": 85,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -345,10 +345,10 @@
           "sheet": "I501",
           "page": 2,
           "textItems": 54,
-          "physicalReferences": 14,
+          "physicalReferences": 16,
           "symbolInstances": 0,
           "pdf": {
-            "drawing_operators": 165,
+            "drawing_operators": 217,
             "text_show_operators": 54,
             "image_xobjects": 0,
             "layer_tags": []
@@ -360,17 +360,17 @@
     {
       "id": "11",
       "file": "11-Koordynacja-i-przeglad.pdf",
-      "sha256": "3ba05dfdba2d6f9ec0894a28515c137b2a74692f25342b7e008775face06c447",
+      "sha256": "049756cabcbd7245286f599380099c9dae276bfcdde65e75494ff544db36a256",
       "pages": [
         {
           "sheet": "X101",
           "page": 1,
-          "textItems": 55,
+          "textItems": 61,
           "physicalReferences": 6,
           "symbolInstances": 8,
           "pdf": {
-            "drawing_operators": 454,
-            "text_show_operators": 55,
+            "drawing_operators": 556,
+            "text_show_operators": 61,
             "image_xobjects": 0,
             "layer_tags": [
               "/LARCH",
@@ -384,12 +384,12 @@
         {
           "sheet": "X102",
           "page": 2,
-          "textItems": 68,
+          "textItems": 67,
           "physicalReferences": 0,
           "symbolInstances": 2,
           "pdf": {
-            "drawing_operators": 115,
-            "text_show_operators": 68,
+            "drawing_operators": 109,
+            "text_show_operators": 67,
             "image_xobjects": 0,
             "layer_tags": []
           },
@@ -400,7 +400,7 @@
     {
       "id": "12",
       "file": "12-Skany-rysunkow-istniejacych.pdf",
-      "sha256": "4c42af65752ab893bace28355e9c9212a6dc5f522e8a34d60db8d045a4f024ef",
+      "sha256": "e50273bddfaf76b68d11b329655b415f8d833daef33d138220a34e6daaf9c56d",
       "pages": [
         {
           "sheet": "A101",
@@ -436,175 +436,175 @@
   "previews": [
     {
       "file": "previews/01-1.png",
-      "sha256": "8b0093cb16d5a2a78bb6db06d03546ed45f8fa34c1d23b01548dbe280a950aaa",
+      "sha256": "62623409543c0284fcaa592d49709ecb89e9f56d94168e5f4cca71ab86f5b5bc",
       "pdf": "01-Teren-i-sieci.pdf",
-      "pdfSha256": "22bc6cd5b3de9091db738f2626dfe9e455eb0e77214117056b399dc1370a1e8c",
+      "pdfSha256": "81b2dc2db7c6845256a90c88cb696d61dfa4c24a5238d5d7cf6e3550e2154f5b",
       "page": 1
     },
     {
       "file": "previews/01-2.png",
-      "sha256": "a22ee037b0656d7d8c6c866c3e0068c6d01a9eb2a627fec2d2729aa9ae6297a5",
+      "sha256": "dff60552a336b801ef32379c20f14222976baca2da207ead028a4293a5389ddb",
       "pdf": "01-Teren-i-sieci.pdf",
-      "pdfSha256": "22bc6cd5b3de9091db738f2626dfe9e455eb0e77214117056b399dc1370a1e8c",
+      "pdfSha256": "81b2dc2db7c6845256a90c88cb696d61dfa4c24a5238d5d7cf6e3550e2154f5b",
       "page": 2
     },
     {
       "file": "previews/02-1.png",
-      "sha256": "add18ada0e9b3dd02839b85bdebf520e72cb3dd0cf9d13078e8c331725c6b1d8",
+      "sha256": "6f636412bf5f54f724a8ecb42e0e8a4caa395accfebf7f66a077cbe43a9b7c0d",
       "pdf": "02-Architektura-Rewizja-A.pdf",
-      "pdfSha256": "cf84e36d6c5da335e494eb952ddc37340fac9d80fa99812df30a7c7007017d7a",
+      "pdfSha256": "b4e029dcbbfdc3e455eceedeef20eb7775d97c872603b1854906cf3fb4f78390",
       "page": 1
     },
     {
       "file": "previews/02-2.png",
-      "sha256": "ebfb74ba8e4d8d22ef2d9fb4e2fc57563dc14b547b432d7e9c8403b9ef8b358b",
+      "sha256": "5ac718214895433ed0f93ab6dd5db9d29a4036b29c893673d9451ae24b888571",
       "pdf": "02-Architektura-Rewizja-A.pdf",
-      "pdfSha256": "cf84e36d6c5da335e494eb952ddc37340fac9d80fa99812df30a7c7007017d7a",
+      "pdfSha256": "b4e029dcbbfdc3e455eceedeef20eb7775d97c872603b1854906cf3fb4f78390",
       "page": 2
     },
     {
       "file": "previews/03-1.png",
-      "sha256": "30bdb845f807ad0fa24a8c297f56bf4ed544493c49b048f9746215df17242e12",
+      "sha256": "02bbdd48cdf392f43f72d60e7c4721f7239dceefccc01d4ca0879c2ce1c09564",
       "pdf": "03-Architektura-Rewizja-B.pdf",
-      "pdfSha256": "5616cb6e40b1d6ef2c137fd00a532295ccecf934bcad6a21653162e4efc83dd8",
+      "pdfSha256": "1da737b2f271e2e6ff40b1b6c73e05505bd2d2abd079ac36fbae49343654875d",
       "page": 1
     },
     {
       "file": "previews/03-2.png",
-      "sha256": "1cbadcef194f211aacef47288dbd3bd7a98552fcefe8f62b4e1a3feb84cfb127",
+      "sha256": "a42dc228e3f9a48e1201c5cc178f6da1940a0ca1c10c62351c2fe9d2f528693d",
       "pdf": "03-Architektura-Rewizja-B.pdf",
-      "pdfSha256": "5616cb6e40b1d6ef2c137fd00a532295ccecf934bcad6a21653162e4efc83dd8",
+      "pdfSha256": "1da737b2f271e2e6ff40b1b6c73e05505bd2d2abd079ac36fbae49343654875d",
       "page": 2
     },
     {
       "file": "previews/04-1.png",
-      "sha256": "d1d05d7ff6a27b531a285ee25c8d12705b0b54a3f49dd234224e7dbbb3900856",
+      "sha256": "e7c3bbde0cb817dd47e8b354e97fedf0f12773f7749a6628bf2148b08b70b82f",
       "pdf": "04-Fundamenty-i-konstrukcja.pdf",
-      "pdfSha256": "3d62d8eb25739df87de28c6e5b4822126695f9df054538e8486cca28967773ee",
+      "pdfSha256": "be1ec09dfbd58b03a2ce55c18a580d75d753b84006fbae2eddb39c1511103e09",
       "page": 1
     },
     {
       "file": "previews/04-2.png",
-      "sha256": "71854be63db43f131ab0e3168ba425f40b4648b5c955c94bc4f6b5218bc802ab",
+      "sha256": "d14939008739f0db5be85fdccf66ef7d817a49549e4670c0eac8c98ec40c5920",
       "pdf": "04-Fundamenty-i-konstrukcja.pdf",
-      "pdfSha256": "3d62d8eb25739df87de28c6e5b4822126695f9df054538e8486cca28967773ee",
+      "pdfSha256": "be1ec09dfbd58b03a2ce55c18a580d75d753b84006fbae2eddb39c1511103e09",
       "page": 2
     },
     {
       "file": "previews/05-1.png",
-      "sha256": "6e18744aba72fa93b90ffa57df1dd4608555aafb52c0fb809e85ceca4718a765",
+      "sha256": "daec50c12af4e340076031d072025c9553779e08fabdf6af11fbc4c470a08c7b",
       "pdf": "05-Wentylacja.pdf",
-      "pdfSha256": "a68c80766b26166e212b97bf5410615ac4d4bbf03dccf749a1869cad1eb6e1e8",
+      "pdfSha256": "1d5a66c008a38e1779d9f2d78076e3f0cef7332dd40a38aacce360f95e3921e0",
       "page": 1
     },
     {
       "file": "previews/05-2.png",
-      "sha256": "b6fc8576ef234cf408b26cb16a9b17c06797e7b4001b97118a2a21af824673cb",
+      "sha256": "e7e39c6e527a7fadbd2dcaff01275917b721b19ae6f2919fb50895efc509e131",
       "pdf": "05-Wentylacja.pdf",
-      "pdfSha256": "a68c80766b26166e212b97bf5410615ac4d4bbf03dccf749a1869cad1eb6e1e8",
+      "pdfSha256": "1d5a66c008a38e1779d9f2d78076e3f0cef7332dd40a38aacce360f95e3921e0",
       "page": 2
     },
     {
       "file": "previews/06-1.png",
-      "sha256": "ddd2390de40eedbf30960024b0ace37f5b6eff9a7e5fe24ac7d97ea3a005dd49",
+      "sha256": "4aa89459dc0b221a3c4fe3c635707ec97b84768130fdb6e3dd912797f9672ced",
       "pdf": "06-Oswietlenie-i-instalacje-elektryczne.pdf",
-      "pdfSha256": "4e8c82e1fb9207ae2ed9ce13aa39b1320c7642cf2baa8f09a67eb2937190a110",
+      "pdfSha256": "c7405a76cfb3c13b08081e1ec67be4f1694a461dc5460a56c14b00f7dcb8e444",
       "page": 1
     },
     {
       "file": "previews/06-2.png",
-      "sha256": "809abfc1d7af7893bb4103cf6839657ed99e1451aa45a553a4bb15fb6e19f862",
+      "sha256": "6da10a797d17737c428497dc14a4fd74613c6ec1acb50c08c881cdf6aca807e7",
       "pdf": "06-Oswietlenie-i-instalacje-elektryczne.pdf",
-      "pdfSha256": "4e8c82e1fb9207ae2ed9ce13aa39b1320c7642cf2baa8f09a67eb2937190a110",
+      "pdfSha256": "c7405a76cfb3c13b08081e1ec67be4f1694a461dc5460a56c14b00f7dcb8e444",
       "page": 2
     },
     {
       "file": "previews/07-1.png",
-      "sha256": "ff7b273e2c0d674cfcfe2d93f6d4e03dc551e2a69269ab8a3f7d2aca8b8da896",
+      "sha256": "900f653e00deb3411673b9da32ac88ed2735a87efb4365739ee8b4aea0e55cef",
       "pdf": "07-Wodociag-i-kanalizacja.pdf",
-      "pdfSha256": "4158995b5596b2d176f46242d2ae0798ddf3101dc5325aa344b2e3a77755980e",
+      "pdfSha256": "ca249974e889ea369851485ba741ee1408fc2831338ff064d63b48a5ee8ef487",
       "page": 1
     },
     {
       "file": "previews/07-2.png",
-      "sha256": "7827cc1587e31aafdf17f6e2fe3e2d4156bc70a39adf597bf8fbf8a5d27ee6b5",
+      "sha256": "3c531a6596cbc691e537eadcc8c10394b00db9c59ee67b57de3fce81cb5f1620",
       "pdf": "07-Wodociag-i-kanalizacja.pdf",
-      "pdfSha256": "4158995b5596b2d176f46242d2ae0798ddf3101dc5325aa344b2e3a77755980e",
+      "pdfSha256": "ca249974e889ea369851485ba741ee1408fc2831338ff064d63b48a5ee8ef487",
       "page": 2
     },
     {
       "file": "previews/08-1.png",
-      "sha256": "d9e20c18379a8a70756ceb72c521d87b8cf7568222d13ac5b0e03ff5f01158c9",
+      "sha256": "8d8818791b2d738bc4343239a4b901539380b2905e01fdc3660ac6809d6a1aef",
       "pdf": "08-Ochrona-przeciwpozarowa-Cwiczenie.pdf",
-      "pdfSha256": "2f913907730ef17fb1527733f5bb820a4244f61f3f246a7d1ae25a8abef27e99",
+      "pdfSha256": "3a822ec2fae7c13ff3673746d278f46e01d9a268a5fdcf407d1e8497be46aa61",
       "page": 1
     },
     {
       "file": "previews/08-2.png",
-      "sha256": "116be62dbb9b91e01ee51dd239626dd43e4cea23f8f38a34b779976dfe6abdb9",
+      "sha256": "41c0eda6c36cc6ad503db6e60f5bf868069cf57d432a2fe137c8a3d18d74eb30",
       "pdf": "08-Ochrona-przeciwpozarowa-Cwiczenie.pdf",
-      "pdfSha256": "2f913907730ef17fb1527733f5bb820a4244f61f3f246a7d1ae25a8abef27e99",
+      "pdfSha256": "3a822ec2fae7c13ff3673746d278f46e01d9a268a5fdcf407d1e8497be46aa61",
       "page": 2
     },
     {
       "file": "previews/09-1.png",
-      "sha256": "042b113efd7cd68d07b7de68affe8b53d2ed88b7bafe594f674470b201134b27",
+      "sha256": "5fea51b6dd326571f09f226a214650cd8c2152b55a39c58747b08534666fbeb7",
       "pdf": "09-Zielen-i-teren-zewnetrzny.pdf",
-      "pdfSha256": "29da8a28b8589c9102b4fd5563d2116533e94bb87483b31080fc30c5218d43db",
+      "pdfSha256": "6a86f58b35e3b7540db270dd0d964d7e9678d3bd64f1ecd74cf74fd21041c47a",
       "page": 1
     },
     {
       "file": "previews/09-2.png",
-      "sha256": "0268f6bc0296ed6b27b96ff30e6370818c33a04d9f96591d96ba83815148a04f",
+      "sha256": "1dae6cacf10f61c173188a1906ceb1dc5f1a315de6ab8e283e3c05ea81d2bbe7",
       "pdf": "09-Zielen-i-teren-zewnetrzny.pdf",
-      "pdfSha256": "29da8a28b8589c9102b4fd5563d2116533e94bb87483b31080fc30c5218d43db",
+      "pdfSha256": "6a86f58b35e3b7540db270dd0d964d7e9678d3bd64f1ecd74cf74fd21041c47a",
       "page": 2
     },
     {
       "file": "previews/10-1.png",
-      "sha256": "e0099c58896807eecbc75ec5d42c1fdd769e60be09d161e1b47aee6182edc620",
+      "sha256": "01b490b1c6d65359886839a5b1bac554046618041a604a4abf1d45a972eacb28",
       "pdf": "10-Wykonczenie-i-zabudowa-meblowa.pdf",
-      "pdfSha256": "5c6b6db037f4bad174a597761d95d188383f6a9764949321d1c1f84325b7bbad",
+      "pdfSha256": "7f4aeaf6f43a2fbd13af2c976b027e754992538302b55bac951e99eea350c7a5",
       "page": 1
     },
     {
       "file": "previews/10-2.png",
-      "sha256": "575631cc5a94242146a2b24accdb1e11bc71207164b33e29808787d7fc44381e",
+      "sha256": "739cbf24344d218807ac06148b65f008906a824d1a785ab4806ce9a4bf43e4e9",
       "pdf": "10-Wykonczenie-i-zabudowa-meblowa.pdf",
-      "pdfSha256": "5c6b6db037f4bad174a597761d95d188383f6a9764949321d1c1f84325b7bbad",
+      "pdfSha256": "7f4aeaf6f43a2fbd13af2c976b027e754992538302b55bac951e99eea350c7a5",
       "page": 2
     },
     {
       "file": "previews/11-1.png",
-      "sha256": "a0faf1043206d06a532195be0448ae02851837fb237bde5f7a46a02670911acb",
+      "sha256": "a861bb071289af9e41ca7e9cb5fb1d880564429a0aa9378892d023b773365150",
       "pdf": "11-Koordynacja-i-przeglad.pdf",
-      "pdfSha256": "3ba05dfdba2d6f9ec0894a28515c137b2a74692f25342b7e008775face06c447",
+      "pdfSha256": "049756cabcbd7245286f599380099c9dae276bfcdde65e75494ff544db36a256",
       "page": 1
     },
     {
       "file": "previews/11-2.png",
-      "sha256": "c68f124ba8f2735f43413aa2c736f764afc6f69886b190ee5b81f5cbef654d06",
+      "sha256": "7384ac0b855e4f7112bc84e83774d8b9abc4c0c56f05b83c29d0f5fd75fd56e1",
       "pdf": "11-Koordynacja-i-przeglad.pdf",
-      "pdfSha256": "3ba05dfdba2d6f9ec0894a28515c137b2a74692f25342b7e008775face06c447",
+      "pdfSha256": "049756cabcbd7245286f599380099c9dae276bfcdde65e75494ff544db36a256",
       "page": 2
     },
     {
       "file": "previews/12-1.png",
-      "sha256": "38d831e37687d1ecbdfd4d97d6b8e8bc6057815488bdbc4e9940a9ac3a865231",
+      "sha256": "ca674b52c1cf45cd29e542f2416a849732d3edd673638b95c5073a1bd1e347c0",
       "pdf": "12-Skany-rysunkow-istniejacych.pdf",
-      "pdfSha256": "4c42af65752ab893bace28355e9c9212a6dc5f522e8a34d60db8d045a4f024ef",
+      "pdfSha256": "e50273bddfaf76b68d11b329655b415f8d833daef33d138220a34e6daaf9c56d",
       "page": 1
     },
     {
       "file": "previews/12-2.png",
-      "sha256": "ac79dbeef9d3e7503a4afeb501374937e78f5e65b71686d24408e07e34234d61",
+      "sha256": "64cc3d620fe20efabce660f183a861c33f8123de33e55bc296ef374de948cf7d",
       "pdf": "12-Skany-rysunkow-istniejacych.pdf",
-      "pdfSha256": "4c42af65752ab893bace28355e9c9212a6dc5f522e8a34d60db8d045a4f024ef",
+      "pdfSha256": "e50273bddfaf76b68d11b329655b415f8d833daef33d138220a34e6daaf9c56d",
       "page": 2
     }
   ],
   "contactSheet": {
     "file": "CONTACT-SHEET.png",
-    "sha256": "670625d8d34ea08cc5fa880fc3d8c81648516923a859580c574971dbbdf9ec47"
+    "sha256": "f1c597f0301416f094b7044c17c4d7606fff1dbc89fa8ae8b11b43dcfdb421f5"
   }
 }

@@ -1,184 +1,185 @@
 {
   "locale": "it-IT",
   "region": "IT",
-  "manifestSha256": "1f07d29187e6de7c87a438ce4f9079d6d3de581b4d0a174f85dd53740e57372b",
-  "appBuild": "1.6.17+84",
+  "manifestSha256": "971d8e5ced980da8242fd3e6d30081def5614f21832629e37c5625db43d058ab",
+  "appBuild": "1.7.1+130",
   "sourceFiles": {
-    "packages/pdf/src/native-annotation-import.ts": "3304419799a45e123163cc19f17e2b8bda1833a6608fab7bdeec1567f86f0fcd",
-    "packages/pdf-node/src/native-annotation-export.ts": "eeed63abe04852cca326021e8724f8787ac5e0bffac164a95cc83427389b1b8b",
-    "packages/core/src/measurement.ts": "7439822b8ee91291aed366fec95b918e7814d8a9ce70233210f6795432f641b7",
-    "packages/core/src/workspace.ts": "f90862aa6440b51a34ef692db74dbd188ce5806dd4f97866ea5b81c9420afb57",
-    "tests/pdf-node/regional-library-roundtrip.test.ts": "dab84e0b0efb2813e27a764a0ea6272f39aafbc0cca2f74b66229d319f1da574"
+    "packages/pdf/src/native-annotation-import.ts": "4179e262ef4030f18e1f10158a8102a23698937e0bdcab525b402e06fe34e8c2",
+    "packages/pdf-node/src/native-annotation-export.ts": "6470c8a22a651549581234e99853ee13fe27a1f64ad664fb00ca4e67229ad2ea",
+    "packages/core/src/measurement.ts": "831624ae56e196545864747aee5d7c92e5432bd598ec280dc95956da76321991",
+    "packages/core/src/workspace.ts": "09349646f262b2321026d709ba97a514a996d95f2c84c596a8f17b5b99f90698",
+    "tests/pdf-node/regional-library-roundtrip.test.ts": "9f83878927a5dca8d9bf2ec5225e453b1f4cd3e1a2ebc9bdb497568842ab4ddb"
   },
   "status": "passed",
+  "layerEncodingChecks": 2,
   "scope": "Actual PolyPDF annotation writer/importer and measurement service; not native UI interaction or platform qualification",
   "cases": [
     {
       "file": "01-Planimetria-e-terreno.pdf",
-      "sourceSha256": "b63eb88b5d6fca15f5d1d3e51a69867a399031b542c035f64dc0bb2db3e0dfaa",
+      "sourceSha256": "a54d7ce87142614761b29de384fae77c2f13b08d8a99840f3dbc8e39d7f2b2ed",
       "mode": "ordinary",
-      "outputSha256": "93e5774d81f1acb1c00d24dce69ff30e0b6762c298b2aab642cc48336370881c",
+      "outputSha256": "33ea80fc9cc02b2c197363ffd27498b5699ab4f74bdf516101a206391d927102",
       "quantityMetres": 10.000000000030557
     },
     {
       "file": "01-Planimetria-e-terreno.pdf",
-      "sourceSha256": "b63eb88b5d6fca15f5d1d3e51a69867a399031b542c035f64dc0bb2db3e0dfaa",
+      "sourceSha256": "a54d7ce87142614761b29de384fae77c2f13b08d8a99840f3dbc8e39d7f2b2ed",
       "mode": "append-only",
-      "outputSha256": "c42d0ab64cc832a1c8c03d9d5f1bda1bd86ffe9aaa33fc5020291890e6ec1486",
+      "outputSha256": "ce1ad5d01bb1bcb8eb093401ae7fa72dea5980a42a3a7f7b7dddb5e9e2f2b013",
       "quantityMetres": 10.000000000030557
     },
     {
       "file": "02-Architettura-Revisione-A.pdf",
-      "sourceSha256": "9361ed4e7988cc82ff248abbb73f740eaaee4233139d3ec46f05d3fac2e06edb",
+      "sourceSha256": "df88ac5a668b615830f3b1dc24320550b4c86f6a1cc327ad2b73701332e02845",
       "mode": "ordinary",
-      "outputSha256": "9da902f89d6d0c203a8f7993efa7c48c46d6e411063ba065d7f8a972047733e9",
+      "outputSha256": "84a39d0d3e9ba7f27762aa2fef97bfa0b71a8a6e0e7443aa01d35c7035b42880",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "02-Architettura-Revisione-A.pdf",
-      "sourceSha256": "9361ed4e7988cc82ff248abbb73f740eaaee4233139d3ec46f05d3fac2e06edb",
+      "sourceSha256": "df88ac5a668b615830f3b1dc24320550b4c86f6a1cc327ad2b73701332e02845",
       "mode": "append-only",
-      "outputSha256": "4bc1fad677612ea5f9e4093d6a8635fbfbc9d268906ece5b164f19d507c8ad99",
+      "outputSha256": "93e2a85fe32e4ff7515e7c9ea44b4b708510beeef9848820968c22c6bf8d25f0",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "03-Architettura-Revisione-B.pdf",
-      "sourceSha256": "37c93ed8ab68857c5dcdb763295143a3294045683e1be5b30d378f144b311d11",
+      "sourceSha256": "88345b217b6ddaaabaaa659fccbb8ef14317d3667ab23358d63be4819ef0109d",
       "mode": "ordinary",
-      "outputSha256": "5d7ca6652b80bbd76d2ee3de21635f66ba7f4f9f8793805923fb6ead6dcf14a9",
+      "outputSha256": "410886cc162be7c1d596f6a3136758bd24576207c6bdadb5523c75f32a12aad8",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "03-Architettura-Revisione-B.pdf",
-      "sourceSha256": "37c93ed8ab68857c5dcdb763295143a3294045683e1be5b30d378f144b311d11",
+      "sourceSha256": "88345b217b6ddaaabaaa659fccbb8ef14317d3667ab23358d63be4819ef0109d",
       "mode": "append-only",
-      "outputSha256": "0f458d758bfbc77d555e7985b95641fc0fca33352b6032872c7464152e1c96f5",
+      "outputSha256": "9ac67734a1fb5c56582c833b61c6f5614932192baf2a0181201003981a5c47e5",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "04-Fondazioni-e-strutture.pdf",
-      "sourceSha256": "0c7082748a8f8500e90c836b4f04764c70fd617e2d56f254d66f81b824c8b124",
+      "sourceSha256": "3b1b9989851682727d3e6c76b3eb8dbcece3a7ca5ca9867926cf9ec2d7535f2e",
       "mode": "ordinary",
-      "outputSha256": "5512839e3d0d050c5f6d364f7068fa295a2973491b5811b4a8c0099834d9642e",
+      "outputSha256": "d904b60b4972e8e92bea6b96193c5eb4199fee98ddf7b42d9443caa97034987e",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "04-Fondazioni-e-strutture.pdf",
-      "sourceSha256": "0c7082748a8f8500e90c836b4f04764c70fd617e2d56f254d66f81b824c8b124",
+      "sourceSha256": "3b1b9989851682727d3e6c76b3eb8dbcece3a7ca5ca9867926cf9ec2d7535f2e",
       "mode": "append-only",
-      "outputSha256": "93abf250e6c0ee0fd30d781e24506f0a0c452b2ac652c778a4412423c47bec8a",
+      "outputSha256": "0689bff8723d177f36bb33c4d3d59bb5dc6b1b8492c4a23998fe75d6f1a88504",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "05-Ventilazione.pdf",
-      "sourceSha256": "2d61a6c44790addb4037111d15c0e5ab007bb3e9681f0a9c0631244035955f90",
+      "sourceSha256": "ec4537ca9843d646a3e7da2a27fca5219b0cb991197a59bc2dd948cd95db2a6b",
       "mode": "ordinary",
-      "outputSha256": "073e904694bfb7778b241218b9300736cfdf99a7424378751b02f6db8ca1ca9f",
+      "outputSha256": "b9ff6d9742c5caa3c54bbd83d692928d90c97097b7c782b210010dc831a29e25",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "05-Ventilazione.pdf",
-      "sourceSha256": "2d61a6c44790addb4037111d15c0e5ab007bb3e9681f0a9c0631244035955f90",
+      "sourceSha256": "ec4537ca9843d646a3e7da2a27fca5219b0cb991197a59bc2dd948cd95db2a6b",
       "mode": "append-only",
-      "outputSha256": "62fa8c6e147ed149cb866813b460dfaa314a06b1ced793dd4b6c2daac1a181b7",
+      "outputSha256": "b741c6b8d1f91ae7fbd54b8d6d36cf34d3f20e4e565a2920142cfb2ca4bccb97",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "06-Illuminazione-e-impianti-elettrici.pdf",
-      "sourceSha256": "195e5b2cbcbb479c3f6243d2c6361207b856757e717100ab3e003e6600a09008",
+      "sourceSha256": "a37a39657dbb9947f70206b7f51e2f7b670d6977dbc77ae0db783cd22ddf038e",
       "mode": "ordinary",
-      "outputSha256": "d87bc1fcc476815efe49a61de39e7c371e19cefbc452cbe1af7254d4d93361fe",
+      "outputSha256": "6d367c40eba465019ffbbeb266f4a6a9fcb167b6e6709ddfc77f873af3132190",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "06-Illuminazione-e-impianti-elettrici.pdf",
-      "sourceSha256": "195e5b2cbcbb479c3f6243d2c6361207b856757e717100ab3e003e6600a09008",
+      "sourceSha256": "a37a39657dbb9947f70206b7f51e2f7b670d6977dbc77ae0db783cd22ddf038e",
       "mode": "append-only",
-      "outputSha256": "4d04d6dc81e2700bea8ad2c5c1ef61f55559b22dc247542bd243b0a61cc8976b",
+      "outputSha256": "ac07d9309c580d07889b66ec28b19b5a383e0dae54028e81eeaa56a306dfe358",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "07-Rete-idrica-e-scarichi.pdf",
-      "sourceSha256": "e1dac65f0d60f3fa3b942ea7f1dab3281ddff1af9cfd9e8de8efeb74413b5fe4",
+      "sourceSha256": "3352a80928c0537ec0b31d8cb52f368c5357e16c1291f7398068287d76036ef1",
       "mode": "ordinary",
-      "outputSha256": "d7f9b9b330c500d11120cd01b2b5dab4278d2b1d605a7166a63e3d8b75ad9bb8",
+      "outputSha256": "be604cdb2501e05983f891dd4b34e49619da711d7a992c81c8c54e0f6c3fa668",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "07-Rete-idrica-e-scarichi.pdf",
-      "sourceSha256": "e1dac65f0d60f3fa3b942ea7f1dab3281ddff1af9cfd9e8de8efeb74413b5fe4",
+      "sourceSha256": "3352a80928c0537ec0b31d8cb52f368c5357e16c1291f7398068287d76036ef1",
       "mode": "append-only",
-      "outputSha256": "e6543bc97971b3618bb517dc4ed9ea7cd89d4511147d49eb0ece66b8fe548267",
+      "outputSha256": "b2be0096e2e629174576e9fb0f6e7a1def7672a2718f2e0bc10c52f7ece9aa2b",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "08-Protezione-antincendio-Esercizio.pdf",
-      "sourceSha256": "c61a8a67781af0a08e765d693aeed906703011521ec66918402365fe74aa7e48",
+      "sourceSha256": "7bfb39e18f156a6cba5c0cb4f0e97765bbc905b33966e8f98a1d40713f7e3b83",
       "mode": "ordinary",
-      "outputSha256": "d231b4c26cbd02613a815063382cb39d98fe6283ce0bb3a7df95571706499afe",
+      "outputSha256": "c2ef4d5840d4af241eacf425bd3ef51851c79acd6b23ce23db9813769d2ddd6f",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "08-Protezione-antincendio-Esercizio.pdf",
-      "sourceSha256": "c61a8a67781af0a08e765d693aeed906703011521ec66918402365fe74aa7e48",
+      "sourceSha256": "7bfb39e18f156a6cba5c0cb4f0e97765bbc905b33966e8f98a1d40713f7e3b83",
       "mode": "append-only",
-      "outputSha256": "28d446d61effc1ff150a9cecad82e5629bdc9e434d4067ce2f3ce23a1937672c",
+      "outputSha256": "82a002cbcf24da266ace21cf9b9e679edc8dfff7104e2fff3eb1b143f8e76bc3",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "09-Verde-e-spazi-esterni.pdf",
-      "sourceSha256": "554e65c0fbde8c3d3ae0650c9d3ef81dac8fe41377608f075222b954b0e7683c",
+      "sourceSha256": "1230bebbc48aa3f8c9c0ee3320e891c85cd99eaf101f2ab01aef73777b5b5efc",
       "mode": "ordinary",
-      "outputSha256": "e5ed6e775e36b7514a64d5167bffdeec96f4743be9bfc205cbae3674752f92e1",
+      "outputSha256": "4ac90867a1a9ea53b69ad420a14dffe8b5e8db5302ce5db544055f37fd3759a6",
       "quantityMetres": 10.000000000030557
     },
     {
       "file": "09-Verde-e-spazi-esterni.pdf",
-      "sourceSha256": "554e65c0fbde8c3d3ae0650c9d3ef81dac8fe41377608f075222b954b0e7683c",
+      "sourceSha256": "1230bebbc48aa3f8c9c0ee3320e891c85cd99eaf101f2ab01aef73777b5b5efc",
       "mode": "append-only",
-      "outputSha256": "e1af709c71e471c2a14d8749ccb5c2ea5e527603035c887a37ade2155fbaff93",
+      "outputSha256": "33ac404936960c648cdcfbfc015786f83b44992f6e0f5f4ee86c3d8b0514f2e4",
       "quantityMetres": 10.000000000030557
     },
     {
       "file": "10-Finiture-e-arredi.pdf",
-      "sourceSha256": "e406f29075a18001a5c9965991f1573c8f477e2205136bca9f397aae9c9e5dd8",
+      "sourceSha256": "1ea7e56d922096eb68d9e7ca1d2f8829146d1750e48cad37dad9ed2d0cdca8ec",
       "mode": "ordinary",
-      "outputSha256": "83199ee2351f60524e4932a762f8e81cbb028f70b65458be7e21372566781b0b",
+      "outputSha256": "a90c618700db335ba4937db3a7a80b79faeb9e07ff9b11508678960eb47a04fa",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "10-Finiture-e-arredi.pdf",
-      "sourceSha256": "e406f29075a18001a5c9965991f1573c8f477e2205136bca9f397aae9c9e5dd8",
+      "sourceSha256": "1ea7e56d922096eb68d9e7ca1d2f8829146d1750e48cad37dad9ed2d0cdca8ec",
       "mode": "append-only",
-      "outputSha256": "ecaea51e704a3f3589ebc6fda8cf324266cbfacc3f56133764c7c8578140f135",
+      "outputSha256": "b03485c3fcf4018b095ef5725921b6420cd92d711e3b02df1b3881aa7b9f63fb",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "11-Coordinamento-e-revisione.pdf",
-      "sourceSha256": "b9f7b47e85236cafcaa99b4d4c0338b25f904bacfa2e87af0314b210ad61060b",
+      "sourceSha256": "813f7b9477bb2c72369349b0402cfc1828c85a49ebb33e487c3930c9eaa145b1",
       "mode": "ordinary",
-      "outputSha256": "b44f99b042a0741f3159ecbf8da68a0c4423d1b46241a796a04956517b98cf5b",
+      "outputSha256": "58bfddef8f34798b0e0b93b52ad052097cad0ffafce70cc2fc69e6f6c269031c",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "11-Coordinamento-e-revisione.pdf",
-      "sourceSha256": "b9f7b47e85236cafcaa99b4d4c0338b25f904bacfa2e87af0314b210ad61060b",
+      "sourceSha256": "813f7b9477bb2c72369349b0402cfc1828c85a49ebb33e487c3930c9eaa145b1",
       "mode": "append-only",
-      "outputSha256": "bb80d7b2ab9cdc66f30f55a1e01ff69cdb21e4f2924b6293b00d3772523ee69c",
+      "outputSha256": "f716842f86ce79b823d4c62908bfe12d4f94ff8a15c527978a936bf3390e777a",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "12-Tavole-esistenti-scansionate.pdf",
-      "sourceSha256": "517808026c5fd214668ebd7f835e32b1e8a31f35c042339a37f0ccc9a0881ff1",
+      "sourceSha256": "98ff984adbd8df01ed04313fd8bf03a7de8a229629f26219c13a5da36f0260e8",
       "mode": "ordinary",
-      "outputSha256": "4c99a0310b094cf66766e4ac1436595265ff450ba026acee578bc6266104c54e",
+      "outputSha256": "944b898390778564186e6a73a7ec7f8655f84cf93ab1790c58271b753a534ded",
       "quantityMetres": 4.999999999997638
     },
     {
       "file": "12-Tavole-esistenti-scansionate.pdf",
-      "sourceSha256": "517808026c5fd214668ebd7f835e32b1e8a31f35c042339a37f0ccc9a0881ff1",
+      "sourceSha256": "98ff984adbd8df01ed04313fd8bf03a7de8a229629f26219c13a5da36f0260e8",
       "mode": "append-only",
-      "outputSha256": "ea0367f311332e07451dd50d72cc0a0ccdd174d7b627431497dc6ee4d206309c",
+      "outputSha256": "7c2e39f3106e7b15b209bd02fe5ef8b46c711e9e17f88ddfad85e38e9aa97dfd",
       "quantityMetres": 4.999999999997638
     }
   ]
