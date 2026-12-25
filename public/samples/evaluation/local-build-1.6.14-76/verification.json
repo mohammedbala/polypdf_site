@@ -25,6 +25,13 @@
     "referenceDepthFt": 60,
     "referenceGrossAreaSqFt": 5760
   },
+  "correctedDrawing": {
+    "correctedAt": "2026-12-25",
+    "file": "/samples/construction/02-Architectural-Revision-A.pdf",
+    "sha256": "72eba5cbca8b6d3cd060246eb63fed7dff93e945b527297b33956f39c2f6ced6",
+    "measuredInApp": false,
+    "note": "The drawing was corrected on December 25, 2026, after this test. The measured dimensions did not change, but the corrected file has not been measured in the app again."
+  },
   "history": "Measurements were created in the desktop app in 1.6.13 build 74, then saved and retested in local 1.6.14 build 76. These files preserve the actual app output bytes. No new measurements were created in build 76.",
   "checks": [
     {

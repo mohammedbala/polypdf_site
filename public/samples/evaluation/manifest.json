@@ -1,6 +1,6 @@
 {
   "hashScope": "Paths and file hashes describe entries inside polypdf-construction-evaluation-kit.zip; the online guide uses web-relative drawing links.",
-  "preparedAt": "2026-10-17",
+  "preparedAt": "2026-12-25",
   "referenceOnly": true,
   "runtimeVerification": "not_performed",
   "sourceProject": {
@@ -408,8 +408,8 @@
   "files": [
     {
       "path": "START-HERE.html",
-      "bytes": 8847,
-      "sha256": "27ef1c51fb49fa085dda29a76e8e9338464dc47d3cde41894fd1cd7998a7b0ff"
+      "bytes": 9042,
+      "sha256": "35ff3235f3b4ac2c0944b61a29ecd4b4a94b00267edaaf52654875d4b5cc8c77"
     },
     {
       "path": "reference-quantities.csv",

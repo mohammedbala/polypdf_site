@@ -10,6 +10,13 @@
   "installerSha256": "503c0ce8b995b20640e30989fff9bb78a676b9880356ca19fa76dfc726d696ac",
   "sourceUrl": "https://www.polypdf.com/samples/construction/02-Architectural-Revision-A.pdf",
   "sourceSha256": "0a05c64b7074e55576952ccc493fcc3f07761fe038c53f3ec0ac73562bcebe51",
+  "correctedDrawing": {
+    "correctedAt": "2026-12-25",
+    "file": "/samples/construction/02-Architectural-Revision-A.pdf",
+    "sha256": "72eba5cbca8b6d3cd060246eb63fed7dff93e945b527297b33956f39c2f6ced6",
+    "measuredInApp": false,
+    "note": "The drawing was corrected on December 25, 2026, after this test. The measured dimensions did not change, but the corrected file has not been measured in the app again."
+  },
   "calibration": {
     "referenceFeet": 20,
     "referencePdfPoints": 360,
@@ -98,6 +105,13 @@
         "adobeAcrobat": "not checked"
       },
       "source": "https://www.polypdf.com/samples/construction/10-Interiors-Finishes-and-Millwork.pdf",
+      "correctedDrawing": {
+        "correctedAt": "2026-12-25",
+        "file": "/samples/construction/10-Interiors-Finishes-and-Millwork.pdf",
+        "sha256": "dcbf3c7ecfb5a4c371b1bc1a2ca05e731a44b5d4f2fb58ae1284ad0a70ace5d4",
+        "measuredInApp": false,
+        "note": "The drawing was corrected on December 25, 2026, after this test. The measured dimensions did not change, but the corrected file has not been measured in the app again."
+      },
       "results": {
         "f1ResilientSquareFeet": 5184,
         "f2PorcelainTileSquareFeet": 576,
@@ -129,6 +143,13 @@
         "adobeAcrobat": "not checked"
       },
       "source": "https://www.polypdf.com/samples/construction/06-Electrical-Lighting-and-Power.pdf",
+      "correctedDrawing": {
+        "correctedAt": "2026-12-25",
+        "file": "/samples/construction/06-Electrical-Lighting-and-Power.pdf",
+        "sha256": "643f171f737344594fab12bfed5eac22e24e8dca4fad48d7bccb26421b5858c7",
+        "measuredInApp": false,
+        "note": "The drawing was corrected on December 25, 2026, after this test. The measured dimensions did not change, but the corrected file has not been measured in the app again."
+      },
       "results": {
         "drawnRouteFeet": 46,
         "segmentsFeet": [

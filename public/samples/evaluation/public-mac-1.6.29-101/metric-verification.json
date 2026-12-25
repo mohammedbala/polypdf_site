@@ -9,6 +9,11 @@
   "distribution": "Unmodified public Mac DMG; read-only mounted app; isolated user profile; no license key entered",
   "installerUrl": "https://www.polypdf.com/downloads/PolyPDFMac-v1.6.29-101.dmg",
   "installerSha256": "33c4cfc0216525aafeeed5d3060d0f77c516c428b997bbe211ed4acc20e755b3",
+  "drawingCorrection": {
+    "correctedAt": "2026-12-25",
+    "measuredInApp": false,
+    "note": "All nine drawings were corrected on December 25, 2026, after this test. In each plan, sha256 is the file that was measured and correctedFileSha256 is the file published now. The measured dimensions did not change, but the corrected files have not been measured in the app again."
+  },
   "plans": [
     {
       "id": "en",
@@ -23,7 +28,8 @@
       "floor_label": "Two F2 rooms",
       "floor": "85.00",
       "url": "https://www.polypdf.com/samples/metric/polypdf-metric-practice-plan-en.pdf",
-      "sha256": "30955f76c8ce2a120847b03e3917ddd7030dc3000562f7ad2cee0258d187cfd9"
+      "sha256": "30955f76c8ce2a120847b03e3917ddd7030dc3000562f7ad2cee0258d187cfd9",
+      "correctedFileSha256": "aafce80bf7c2b401a15f7c1515b29baf97b673dee802a35e7f1d37585e08d0bc"
     },
     {
       "id": "de",
@@ -38,7 +44,8 @@
       "floor_label": "Finish B2, inner wall faces",
       "floor": "25.13",
       "url": "https://www.polypdf.com/samples/metric/polypdf-metric-practice-plan-de.pdf",
-      "sha256": "77759ddfb0dd7b10adb694022d001fb985c43eb35276346c64b91622f677d1ae"
+      "sha256": "77759ddfb0dd7b10adb694022d001fb985c43eb35276346c64b91622f677d1ae",
+      "correctedFileSha256": "f7d356f55e6a50b47eff16a471f3c0a26f23edcc6eb8d566be39c8a427236767"
     },
     {
       "id": "fr",
@@ -53,7 +60,8 @@
       "floor_label": "Parquet, inner wall faces",
       "floor": "199.25",
       "url": "https://www.polypdf.com/samples/metric/polypdf-metric-practice-plan-fr.pdf",
-      "sha256": "702e30f263dabe7119336f9b957e696aa12e733ce7d47cec08b3e2d11e66ae17"
+      "sha256": "702e30f263dabe7119336f9b957e696aa12e733ce7d47cec08b3e2d11e66ae17",
+      "correctedFileSha256": "982e534ba295c093b8b106087f822c27b903d0a85cccddbf04ff535f7a8eff38"
     },
     {
       "id": "es",
@@ -68,7 +76,8 @@
       "floor_label": "Parquet PQ, inner wall faces",
       "floor": "129.36",
       "url": "https://www.polypdf.com/samples/metric/polypdf-metric-practice-plan-es.pdf",
-      "sha256": "2cf0711ff0f19e8a189a7d8272f9a3c30bb187e20fa91934355bcd8cfea5fd33"
+      "sha256": "2cf0711ff0f19e8a189a7d8272f9a3c30bb187e20fa91934355bcd8cfea5fd33",
+      "correctedFileSha256": "1daf088c10d66bb60f7a45ec1a771e185970e634d2d234aafe61da69ee9dc71d"
     },
     {
       "id": "pt-br",
@@ -83,7 +92,8 @@
       "floor_label": "Finish GA, blue outline",
       "floor": "45.04",
       "url": "https://www.polypdf.com/samples/metric/polypdf-metric-practice-plan-pt-br.pdf",
-      "sha256": "253cc9b1396c303bd0d3cb7f6a9273896fb88eb591a72232ebe0ec87844076e4"
+      "sha256": "253cc9b1396c303bd0d3cb7f6a9273896fb88eb591a72232ebe0ec87844076e4",
+      "correctedFileSha256": "fe4260ea1a6871861344c4bfd508d8b3e74a98543b148b49e747db40433d9094"
     },
     {
       "id": "ja",
@@ -98,7 +108,8 @@
       "floor_label": "Meeting room, wall centres",
       "floor": "59.62",
       "url": "https://www.polypdf.com/samples/metric/polypdf-metric-practice-plan-ja.pdf",
-      "sha256": "322271a055bdb8947c35c30fb20a96e9ae1b0a840479e7d3c83010703cd6fca0"
+      "sha256": "322271a055bdb8947c35c30fb20a96e9ae1b0a840479e7d3c83010703cd6fca0",
+      "correctedFileSha256": "c9b26aba976cac3ab1bef8d5e20c466b5aa07f0c5c0193a5a00fc63e34e40f7c"
     },
     {
       "id": "zh-cn",
@@ -113,7 +124,8 @@
       "floor_label": "Finish 地1, zone outline",
       "floor": "112.32",
       "url": "https://www.polypdf.com/samples/metric/polypdf-metric-practice-plan-zh-cn.pdf",
-      "sha256": "327c8461643d93df82e40a5f69246c12a9295f36117ef3889db759ec89ab03a5"
+      "sha256": "327c8461643d93df82e40a5f69246c12a9295f36117ef3889db759ec89ab03a5",
+      "correctedFileSha256": "c1335e6f9468c4026b5fe14a3c8d6ea06dd48064f5836aadf492395f6dd9002a"
     },
     {
       "id": "hi",
@@ -128,7 +140,8 @@
       "floor_label": "Kota stone, grid crossings",
       "floor": "34.74",
       "url": "https://www.polypdf.com/samples/metric/polypdf-metric-practice-plan-hi.pdf",
-      "sha256": "7c16a8566230c8d0194b715173360dc32e6ae9a554d7f7656dd8458822127398"
+      "sha256": "7c16a8566230c8d0194b715173360dc32e6ae9a554d7f7656dd8458822127398",
+      "correctedFileSha256": "16842c6e46d0efa37df5aecefc045710df745cc6998aac522643c85bdf219633"
     },
     {
       "id": "ar",
@@ -143,7 +156,8 @@
       "floor_label": "Granite lobby, drawn lines",
       "floor": "32.20",
       "url": "https://www.polypdf.com/samples/metric/polypdf-metric-practice-plan-ar.pdf",
-      "sha256": "70337c5239a72c476c549de3baa27eade3e2da7be1b19fc589bbbf4d6e23fa46"
+      "sha256": "70337c5239a72c476c549de3baa27eade3e2da7be1b19fc589bbbf4d6e23fa46",
+      "correctedFileSha256": "117de962e8e3a6562371cbd20dff2f68247b63b4c39cd930ef77125708b43708"
     }
   ],
   "reopened": {

@@ -11,7 +11,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'public/samples/construction'
 OUT = ROOT / 'public/samples/evaluation'
-DATE = '2026-10-17'
+DATE = '2026-12-25'
 FILES = ['02-Architectural-Revision-A.pdf', '03-Architectural-Revision-B.pdf',
          '06-Electrical-Lighting-and-Power.pdf', '10-Interiors-Finishes-and-Millwork.pdf',
          '11-Coordination-and-Review.pdf', '12-Scanned-Legacy-Drawings.pdf']
@@ -62,9 +62,10 @@ rows=''.join('<tr><th scope="row">'+html.escape(r[3])+'</th><td>'+html.escape(st
 filelinks=''.join('<li>'+link('drawings/'+f,f)+'</li>' for f in FILES)
 guide='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, follow"><title>PolyPDF construction evaluation kit</title><style>
 *{box-sizing:border-box}body{margin:0 auto;max-width:1000px;padding:40px 24px 80px;color:#182431;background:#fff;font:17px/1.6 system-ui,sans-serif}h1{font-size:clamp(32px,5vw,48px);line-height:1.1}h2{margin-top:40px;font-size:25px}h3{font-size:20px}a{color:#184b75;text-underline-offset:3px}p,li{max-width:78ch}.note{padding:16px 20px;border-left:3px solid #527d89;background:#f3f7f8}.table{overflow:auto}table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}th,td{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid #d5dce0}th{font-weight:600}code{font-family:monospace}img{width:100%;height:auto;border:1px solid #d5dce0}@media print{body{padding:0;font-size:10pt}h1{font-size:26pt}table{min-width:0;font-size:9pt}tr{break-inside:avoid}.table{overflow:visible}}
-</style></head><body><main><p>PolyPDF · Evaluation resources · October 17, 2026</p><h1>Test the drawing, the quantities and the handoff.</h1>
+</style></head><body><main><p>PolyPDF · Evaluation resources · Revised December 25, 2026</p><h1>Test the drawing, the quantities and the handoff.</h1>
 <p>Use six original Willow Creek PDFs (12 construction sheets), 14 drawing references and a blank 22-check Mac/Windows results sheet to evaluate PolyPDF or compare it with your current PDF workflow. No account or email is needed for these resources.</p>
 <p class="note">These are fictional source drawings and authored reference quantities, not app exports or completed test results. The results sheet starts with NOT RUN. This package does not establish current Mac or Windows compatibility. Demonstration only—not for construction.</p>
+<p>The drawings were corrected on December 25, 2026. The reference quantities did not change. If you saved an earlier kit, use the drawings from one version when you compare sheets.</p>
 <h2>Start with the Free measurement exercise</h2><ol><li>Download the app from <a href="https://www.polypdf.com/product-facts/#download">PolyPDF’s product-facts page</a>. Record its version/build, your OS and Free/Pro edition in <a href="evaluation-results.csv">evaluation-results.csv</a>.</li>
 <li>Open drawings/02-Architectural-Revision-A.pdf, page A101. Keep the original unchanged and save a working copy. Calibrate the printed 20 ft reference (360 PDF points).</li>
 <li>Check the independent outside width of 96 ft and depth of 60 ft. Trace the outside boundary: 5760 sq ft gross. These two length checks and one area use three hand-created measurements.</li>
@@ -94,6 +95,6 @@ for name in ['reference-quantities.csv','evaluation-results.csv','manifest.json'
 (OUT/'START-HERE.html').write_text(webguide)
 with zipfile.ZipFile(OUT/'polypdf-construction-evaluation-kit.zip','w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
     for name,data in sorted(payloads.items()):
-        info=zipfile.ZipInfo(name,date_time=(2026,10,17,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=0o100644<<16
+        info=zipfile.ZipInfo(name,date_time=(2026,12,25,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=0o100644<<16
         z.writestr(info,data)
 print('Evaluation kit: 6 PDFs / 12 sheets, 14 references, 22 blank platform checks; no runtime result claimed.')
