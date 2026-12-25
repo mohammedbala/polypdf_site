@@ -64,8 +64,11 @@ def create(kind):
         c.line(b, y+ph+16, b, y+ph+34)
         c.setFont('Helvetica', 12)
         c.drawCentredString((a+b)/2, y+ph+31, label)
+    c.line(x-12, y, x-12, y+ph)
+    for edge in (y, y+ph):
+        c.line(x-21, edge, x-3, edge)
     c.saveState()
-    c.translate(x-20, y+ph/2)
+    c.translate(x-18, y+ph/2)
     c.rotate(90)
     c.drawCentredString(0, 0, '12,00 m')
     c.restoreState()
@@ -83,10 +86,15 @@ def create(kind):
     c.setFont('Helvetica-Bold', 18)
     c.drawString(800, 580, TOKEN)
     c.setFont('Helvetica', 11)
-    for i, text in enumerate(['Nur diese Kennung ist das Schwärzungsziel.',
-                              'Sie liegt als auswählbarer Seitentext vor.',
-                              'Rasterdetails und Planlinien bleiben erhalten.',
-                              'Die Quelle bleibt als separate Datei erhalten.']):
+    lines = ['Nur diese Kennung ist das Schwärzungsziel.',
+             'Sie liegt als auswählbarer Seitentext vor.',
+             'Rasterdetails und Planlinien bleiben erhalten.',
+             'Die Quelle bleibt als separate Datei erhalten.'] if kind == 'redaction' else [
+             'Diese Kennung bleibt bei der Bereinigung erhalten.',
+             'Metadaten und JavaScript werden entfernt.',
+             'Seitentext, Bilder und Planlinien bleiben erhalten.',
+             'Den Seitenanhang gesondert prüfen.']
+    for i, text in enumerate(lines):
         c.drawString(800, 542-i*20, text)
     c.drawImage(ImageReader(raster()), 65, 120, width=240, height=110)
     c.drawString(65, 103, 'Rasterdetail: schematische Fassade')

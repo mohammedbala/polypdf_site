@@ -346,7 +346,7 @@ endobj
 /Keywords ()
 /ModDate (D\07220261016102930Z)
 /Producer (PolyPDF \057 PolyPDF 1\0566\0566)
-/Subject (Republished derivative\072 October 17 drawing background with unchanged October 16 Mac measurement annotations\056 Not a new app export\056)
+/Subject (Republished derivative\072 December 24\054 2026 drawing background with unchanged October 16 Mac measurement annotations\056 Not a new app export\056)
 /Title (Northline Studio Annex \174 Electrical measured example)
 /Trapped /False
 >>
@@ -390,7 +390,7 @@ endobj
 endobj
 18 0 obj
 <<
-/Length 13682
+/Length 14074
 >>
 stream
 q
@@ -490,11 +490,11 @@ n 399 340 4 145 re B*
 .55 w
 .12549 .14902 .160784 RG
 .933333 .933333 .933333 rg
-n 70 336 280 4 re B*
+n 70 336 282 4 re B*
 .55 w
 .12549 .14902 .160784 RG
 .933333 .933333 .933333 rg
-n 401 336 169 4 re B*
+n 399 336 171 4 re B*
 0 w
 .12549 .14902 .160784 RG
 1 1 1 rg
@@ -578,7 +578,7 @@ BT /F1 6.5 Tf 7.8 TL ET
 BT 1 0 0 1 188.9715 278 Tm (CIRCULATION) Tj T* ET
 .12549 .14902 .160784 rg
 BT /F1 5.5 Tf 6.6 TL ET
-BT 1 0 0 1 367.596 459 Tm (RISER) Tj T* ET
+BT 1 0 0 1 356.1313 459 Tm (ELEC. ALCOVE) Tj T* ET
 .12549 .14902 .160784 RG
 .65 w
 n
@@ -829,47 +829,61 @@ BT /F2 8 Tf 9.6 TL ET
 BT 1 0 0 1 50.776 204 Tm (1) Tj T* ET
 .12549 .14902 .160784 rg
 BT /F2 9 Tf 10.8 TL ET
-BT 1 0 0 1 69 207 Tm (LIGHTING / ROUTE PLAN) Tj T* ET
+BT 1 0 0 1 69 207 Tm (LIGHTING / ROUTE PLAN - AREA B) Tj T* ET
 .12549 .14902 .160784 RG
 .5 w
 n 69 202 m 566 202 l S
 .12549 .14902 .160784 rg
+BT /F1 6.8 Tf 8.16 TL ET
+BT 1 0 0 1 69 194 Tm (PART PLAN. BUILDING ENTRANCE IS OUTSIDE THIS AREA.) Tj T* ET
+.12549 .14902 .160784 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 548.112 248 Tm (N) Tj T* ET
+.5 w
+.12549 .14902 .160784 RG
+.12549 .14902 .160784 rg
+n 551 238 m 546 221 l 551 225 l 556 221 l h
+B*
+.12549 .14902 .160784 RG
+.7 w
+n 551 225 m 551 209 l S
+.12549 .14902 .160784 rg
 BT /F2 6 Tf 7.2 TL ET
-BT 1 0 0 1 64 184 Tm (GRAPHIC SCALE / FEET) Tj T* ET
+BT 1 0 0 1 64 176 Tm (GRAPHIC SCALE / FEET) Tj T* ET
 .35 w
 .12549 .14902 .160784 RG
 .12549 .14902 .160784 rg
-n 64 169 22.5 5 re B*
-.35 w
-.12549 .14902 .160784 RG
-1 1 1 rg
-n 86.5 169 22.5 5 re B*
-.35 w
-.12549 .14902 .160784 RG
-.12549 .14902 .160784 rg
-n 109 169 22.5 5 re B*
+n 64 161 22.5 5 re B*
 .35 w
 .12549 .14902 .160784 RG
 1 1 1 rg
-n 131.5 169 22.5 5 re B*
+n 86.5 161 22.5 5 re B*
+.35 w
+.12549 .14902 .160784 RG
+.12549 .14902 .160784 rg
+n 109 161 22.5 5 re B*
+.35 w
+.12549 .14902 .160784 RG
+1 1 1 rg
+n 131.5 161 22.5 5 re B*
 .12549 .14902 .160784 rg
 BT /F1 6 Tf 7.2 TL ET
-BT 1 0 0 1 62.332 158 Tm (0) Tj T* ET
+BT 1 0 0 1 62.332 150 Tm (0) Tj T* ET
 .12549 .14902 .160784 rg
 BT /F1 6 Tf 7.2 TL ET
-BT 1 0 0 1 82.33 158 Tm (2.5) Tj T* ET
+BT 1 0 0 1 82.33 150 Tm (2.5) Tj T* ET
 .12549 .14902 .160784 rg
 BT /F1 6 Tf 7.2 TL ET
-BT 1 0 0 1 107.332 158 Tm (5) Tj T* ET
+BT 1 0 0 1 107.332 150 Tm (5) Tj T* ET
 .12549 .14902 .160784 rg
 BT /F1 6 Tf 7.2 TL ET
-BT 1 0 0 1 127.33 158 Tm (7.5) Tj T* ET
+BT 1 0 0 1 127.33 150 Tm (7.5) Tj T* ET
 .12549 .14902 .160784 rg
 BT /F1 6 Tf 7.2 TL ET
-BT 1 0 0 1 150.664 158 Tm (10) Tj T* ET
+BT 1 0 0 1 150.664 150 Tm (10) Tj T* ET
 .12549 .14902 .160784 rg
 BT /F1 6 Tf 7.2 TL ET
-BT 1 0 0 1 64 145 Tm (9 PDF points = 1 foot. Calibrate before measuring.) Tj T* ET
+BT 1 0 0 1 64 137 Tm (9 PDF points = 1 foot. Calibrate before measuring.) Tj T* ET
 .12549 .14902 .160784 rg
 BT /F2 7.5 Tf 9 TL ET
 BT 1 0 0 1 310 174 Tm (SCOPE / ROUTE ONLY) Tj T* ET
@@ -971,7 +985,7 @@ endstream
 endobj
 19 0 obj
 <<
-/Length 337
+/Length 338
 >>
 stream
 q
@@ -990,7 +1004,7 @@ BT
 ET
 BT
 1 0 0 1 38 88 Tm
-(Republished example\072 original Mac 1\0566\0566 b38 annotations\073 drawing background updated October 17\054 2026\056) Tj
+(Republished example\072 original Mac 1\0566\0566 b38 annotations\073 drawing background updated December 24\054 2026\056) Tj
 T*
 ET
 Q
@@ -1012,13 +1026,13 @@ xref
 0000011018 00000 n 
 0000011135 00000 n 
 0000035800 00000 n 
-0000036225 00000 n 
-0000036259 00000 n 
-0000036316 00000 n 
-0000036424 00000 n 
-0000036537 00000 n 
-0000036645 00000 n 
-0000050381 00000 n 
+0000036235 00000 n 
+0000036269 00000 n 
+0000036326 00000 n 
+0000036434 00000 n 
+0000036547 00000 n 
+0000036655 00000 n 
+0000050783 00000 n 
 trailer
 <<
 /Size 20
@@ -1027,5 +1041,5 @@ trailer
 /ID [ (\2176\046Y\001\207\021\312R\326\212N\275\264\371\001) (\314\351\257x\351\316\220\044f\266\361M\215\371\100p) ]
 >>
 startxref
-50770
+51173
 %%EOF

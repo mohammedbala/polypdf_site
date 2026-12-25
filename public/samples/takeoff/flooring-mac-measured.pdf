@@ -511,7 +511,7 @@ endobj
 /Keywords ()
 /ModDate (D\07220261016102738Z)
 /Producer (PolyPDF \057 PolyPDF 1\0566\0566)
-/Subject (Republished derivative\072 October 17 drawing background with unchanged October 16 Mac measurement annotations\056 Not a new app export\056)
+/Subject (Republished derivative\072 December 24\054 2026 drawing background with unchanged October 16 Mac measurement annotations\056 Not a new app export\056)
 /Title (Northline Studio Annex \174 Flooring measured example)
 /Trapped /False
 >>
@@ -555,7 +555,7 @@ endobj
 endobj
 20 0 obj
 <<
-/Length 32448
+/Length 32696
 >>
 stream
 q
@@ -939,6 +939,9 @@ n 790 0 m 1402 612 l S
 Q
 .75 w
 .12549 .14902 .160784 RG
+n 390 290 135 108 re S
+.75 w
+.12549 .14902 .160784 RG
 .886275 .898039 .898039 rg
 n 234 371 36 27 re B*
 q
@@ -1271,6 +1274,9 @@ n 788 0 m 1400 612 l S
 n 792 0 m 1404 612 l S
 n 796 0 m 1408 612 l S
 Q
+.75 w
+.12549 .14902 .160784 RG
+n 234 371 36 27 re S
 .12549 .14902 .160784 rg
 BT /F2 5.5 Tf 6.6 TL ET
 BT 1 0 0 1 241.8342 384 Tm (SHAFT) Tj T* ET
@@ -1567,47 +1573,50 @@ BT /F2 8 Tf 9.6 TL ET
 BT 1 0 0 1 50.776 195 Tm (1) Tj T* ET
 .12549 .14902 .160784 rg
 BT /F2 9 Tf 10.8 TL ET
-BT 1 0 0 1 69 198 Tm (FLOOR FINISH PLAN) Tj T* ET
+BT 1 0 0 1 69 198 Tm (FLOOR FINISH PLAN - AREA A) Tj T* ET
 .12549 .14902 .160784 RG
 .5 w
 n 69 193 m 566 193 l S
 .12549 .14902 .160784 rg
+BT /F1 6.8 Tf 8.16 TL ET
+BT 1 0 0 1 69 185 Tm (PART PLAN. BUILDING ENTRANCE IS OUTSIDE THIS AREA.) Tj T* ET
+.12549 .14902 .160784 rg
 BT /F2 6 Tf 7.2 TL ET
-BT 1 0 0 1 64 176 Tm (GRAPHIC SCALE / FEET) Tj T* ET
+BT 1 0 0 1 64 168 Tm (GRAPHIC SCALE / FEET) Tj T* ET
 .35 w
 .12549 .14902 .160784 RG
 .12549 .14902 .160784 rg
-n 64 161 22.5 5 re B*
-.35 w
-.12549 .14902 .160784 RG
-1 1 1 rg
-n 86.5 161 22.5 5 re B*
-.35 w
-.12549 .14902 .160784 RG
-.12549 .14902 .160784 rg
-n 109 161 22.5 5 re B*
+n 64 153 22.5 5 re B*
 .35 w
 .12549 .14902 .160784 RG
 1 1 1 rg
-n 131.5 161 22.5 5 re B*
+n 86.5 153 22.5 5 re B*
+.35 w
+.12549 .14902 .160784 RG
+.12549 .14902 .160784 rg
+n 109 153 22.5 5 re B*
+.35 w
+.12549 .14902 .160784 RG
+1 1 1 rg
+n 131.5 153 22.5 5 re B*
 .12549 .14902 .160784 rg
 BT /F1 6 Tf 7.2 TL ET
-BT 1 0 0 1 62.332 150 Tm (0) Tj T* ET
+BT 1 0 0 1 62.332 142 Tm (0) Tj T* ET
 .12549 .14902 .160784 rg
 BT /F1 6 Tf 7.2 TL ET
-BT 1 0 0 1 82.33 150 Tm (2.5) Tj T* ET
+BT 1 0 0 1 82.33 142 Tm (2.5) Tj T* ET
 .12549 .14902 .160784 rg
 BT /F1 6 Tf 7.2 TL ET
-BT 1 0 0 1 107.332 150 Tm (5) Tj T* ET
+BT 1 0 0 1 107.332 142 Tm (5) Tj T* ET
 .12549 .14902 .160784 rg
 BT /F1 6 Tf 7.2 TL ET
-BT 1 0 0 1 127.33 150 Tm (7.5) Tj T* ET
+BT 1 0 0 1 127.33 142 Tm (7.5) Tj T* ET
 .12549 .14902 .160784 rg
 BT /F1 6 Tf 7.2 TL ET
-BT 1 0 0 1 150.664 150 Tm (10) Tj T* ET
+BT 1 0 0 1 150.664 142 Tm (10) Tj T* ET
 .12549 .14902 .160784 rg
 BT /F1 6 Tf 7.2 TL ET
-BT 1 0 0 1 64 137 Tm (9 PDF points = 1 foot. Calibrate before measuring.) Tj T* ET
+BT 1 0 0 1 64 129 Tm (9 PDF points = 1 foot. Calibrate before measuring.) Tj T* ET
 .12549 .14902 .160784 rg
 BT /F2 7.5 Tf 9 TL ET
 BT 1 0 0 1 312 176 Tm (2 / TYPICAL FINISH TRANSITION) Tj T* ET
@@ -1975,7 +1984,7 @@ endstream
 endobj
 21 0 obj
 <<
-/Length 337
+/Length 338
 >>
 stream
 q
@@ -1994,7 +2003,7 @@ BT
 ET
 BT
 1 0 0 1 38 88 Tm
-(Republished example\072 original Mac 1\0566\0566 b38 annotations\073 drawing background updated October 17\054 2026\056) Tj
+(Republished example\072 original Mac 1\0566\0566 b38 annotations\073 drawing background updated December 24\054 2026\056) Tj
 T*
 ET
 Q
@@ -2018,13 +2027,13 @@ xref
 0000017643 00000 n 
 0000017760 00000 n 
 0000043724 00000 n 
-0000044147 00000 n 
-0000044181 00000 n 
-0000044238 00000 n 
-0000044346 00000 n 
-0000044459 00000 n 
-0000044567 00000 n 
-0000077069 00000 n 
+0000044157 00000 n 
+0000044191 00000 n 
+0000044248 00000 n 
+0000044356 00000 n 
+0000044469 00000 n 
+0000044577 00000 n 
+0000077327 00000 n 
 trailer
 <<
 /Size 22
@@ -2033,5 +2042,5 @@ trailer
 /ID [ (\205\14015\367i\357\134\011\134l\133 \302\301\351) (\057\175\272\202\327\076\010\3632\004\224\266V\230\133\220) ]
 >>
 startxref
-77458
+77717
 %%EOF

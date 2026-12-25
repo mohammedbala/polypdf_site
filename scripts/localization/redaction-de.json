@@ -132,7 +132,7 @@
       "url": "/localized-media/de/samples/redaction/pruefplan-schwaerzen.pdf",
       "label": "Deutsche Schwärzungsquelle herunterladen (PDF)",
       "note": "Fiktiver A3-Plan mit einer suchbaren Kennung und einem separaten Rasterdetail.",
-      "sha256": "31e37ad6f9db7f10db3f733a0cd5da2f47d1dc06865def5629ce785122a657d8"
+      "sha256": "0c06d0cb5913d56dd6c16dba929a9bc0d3c57159e7fd6922dd51ed58cb20a1f5"
     },
     {
       "url": "/localized-media/de/samples/redaction/pruefplan-geschwaerzt.pdf",
@@ -144,7 +144,7 @@
       "url": "/localized-media/de/samples/redaction/pruefplan-bereinigen.pdf",
       "label": "Deutsche Bereinigungsquelle herunterladen (PDF)",
       "note": "Fiktiver A3-Plan mit Metadaten, harmlosem Skripteintrag, Seitenanhang und zwei Rasterdetails.",
-      "sha256": "c1fd5aa3f350db7d30d67667ecbfd857f7170b3e6d7145bfdcc1e14b3be80e89"
+      "sha256": "a6cd7a3048ec4ec948b282c94a872a54c0e9315447bf802b1815b6b4374752ae"
     },
     {
       "url": "/localized-media/de/samples/redaction/pruefplan-bereinigt.pdf",

@@ -49,6 +49,15 @@ def number(value):
     return format(Decimal(str(value)), "f").rstrip("0").rstrip(".").replace(".", ",") if "." in str(value) else str(value)
 
 
+def sheet_number(value, unit):
+    # Sheets print areas and lengths to at least two decimals, as in the basis column.
+    text = number(value)
+    if unit not in ("m²", "m"):
+        return text
+    whole, _, decimals = text.partition(",")
+    return f"{whole},{decimals:0<2}"
+
+
 def translated(value):
     if value in PROFILE["copy"]:
         used_copy.add(value)
@@ -94,8 +103,12 @@ def regional_dim(c, x1, y1, x2, y2, label, vertical=False):
     if vertical:
         c.rotate(90)
     width = c.stringWidth(label, "Helvetica", 7)
-    g.rect(c, -width / 2 - 3, -2, width + 6, 10, 0, g.white)
-    base_text(c, 0, 1, label, 7, align="center")
+    if vertical and abs(y2 - y1) < width + 12:
+        # A short span keeps its line and ticks; the label stands beside it.
+        base_text(c, 0, -8, label, 7, align="center")
+    else:
+        g.rect(c, -width / 2 - 3, -2, width + 6, 10, 0, g.white)
+        base_text(c, 0, 1, label, 7, align="center")
     c.restoreState()
 
 
@@ -231,7 +244,7 @@ def references(kind, rows):
             g.rect(c, 42, y, 708, height, 0, g.HexColor("#f5f6f6"))
         g.line(c, 42, y, 750, y, .3, g.MUTED)
         fit_text(c, 51, y + 9, title, 8, max_width=184)
-        fit_text(c, 254, y + 9, f"{number(value)} {unit}", 8, True, max_width=94)
+        fit_text(c, 254, y + 9, f"{sheet_number(value, unit)} {unit}", 8, True, max_width=94)
         fit_text(c, 367, y + 9, basis, 7.4, max_width=374)
     for x in [42, 245, 358, 750]:
         g.line(c, x, top, x, top - 24 - len(rows) * height, .4)
@@ -239,7 +252,8 @@ def references(kind, rows):
         "01  Maßstab 1:50 auf A2; einen getrennten bekannten Abstand prüfen.",
         "02  Umfang, Position, Einheit und Formel vor der Preiszuordnung prüfen.",
         "03  Einzelwerte, Zwischensummen und Gesamtsummen nicht gemeinsam addieren.",
-        "04  Verschnitt und Packungsgröße sind getrennte Übungsannahmen, keine Produktvorgaben.",
+        "04  Verschnitt und Packungsgröße sind getrennte Übungsannahmen, keine Produktvorgaben." if kind == "flooring"
+        else "04  Steigstrecken, Zuschläge und Formstücke gesondert ermitteln; sie sind nicht enthalten.",
     ]
     y = top - 24 - len(rows) * height - 29
     for index, note in enumerate(notes):

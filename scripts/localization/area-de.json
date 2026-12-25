@@ -126,14 +126,14 @@
       "source": "#practice-net-area",
       "url": "/localized-media/de/samples/area/bodenplatte-aussparungen-uebung.pdf",
       "label": "Deutschen S-102-Übungsplan herunterladen (PDF)",
-      "sha256": "1dbc83474ca321a686720e159f007d7401899a71e781b9e009b8b415bbe323c4"
+      "sha256": "34b02824862bf7ac742796c6591811aec60979815ae717b1ad727fd261638236"
     },
     {
       "selector": ".blog-sources li:nth-child(3) a",
       "source": "https://www.loc.gov/item/ca3441/",
       "url": "/localized-media/de/samples/area/bodenplatte-aussparungen-uebung.pdf",
       "label": "S-102: Deutsche A3-Bodenplatte herunterladen (PDF)",
-      "sha256": "1dbc83474ca321a686720e159f007d7401899a71e781b9e009b8b415bbe323c4"
+      "sha256": "34b02824862bf7ac742796c6591811aec60979815ae717b1ad727fd261638236"
     },
     {
       "selector": ".blog-sources li:nth-child(4) a",
@@ -147,7 +147,7 @@
       "source": "https://guides.loc.gov/p-and-p-rights-and-restrictions/rights#114_habs.html",
       "url": "/localized-media/de/samples/area/verification.json",
       "label": "S-102: Geometrie-Prüfprotokoll (JSON)",
-      "sha256": "adaffd07c9ba1e4169234df6a465f0a1684cd01a6db2a1befcdded6e5c53ef82"
+      "sha256": "e444bac87326450b9741111606f8315c013847a9477ad397d5c951d43d961a58"
     }
   ],
   "text": {
