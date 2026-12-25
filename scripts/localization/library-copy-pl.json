@@ -26,7 +26,7 @@
     },
     "library.scope": {
       "source": "These are original demonstration drawings, not permit documents or verified PolyPDF outputs. The main building plans use 1/4 inch = 1 foot; site and detail scales vary. Calibrate each view before measuring. Use the sheet-specific examples below. The earlier F-101 and E-101 exercises use different drawings and quantities.",
-      "target": "Te autorskie rysunki służą demonstracji; nie są dokumentacją do pozwolenia na budowę ani zweryfikowanymi wynikami PolyPDF. Główne rzuty mają skalę 1:50, a plany terenu 1:200; detale mają własne skale. Skalibruj każdy widok przed pomiarem i skorzystaj z ćwiczeń poniżej. Wcześniejsze amerykańskie ćwiczenia F-101 i E-101 wykorzystują inne rysunki i ilości."
+      "target": "Te autorskie rysunki służą demonstracji; nie są dokumentacją do pozwolenia na budowę ani zweryfikowanymi wynikami PolyPDF. Główne rzuty mają skalę 1:50, a plany zagospodarowania terenu 1:200; detale mają własne skale. Skalibruj każdy widok przed pomiarem i skorzystaj z ćwiczeń poniżej. Wcześniejsze amerykańskie ćwiczenia F-101 i E-101 wykorzystują inne rysunki i ilości."
     },
     "library.nav.takeoff": {
       "source": "Measurement",
@@ -61,8 +61,8 @@
       "target": "C101 · C201 · 2 arkusze"
     },
     "library.01.description": {
-      "source": "Site layout, grading, parking, drainage, pavement and curb details.",
-      "target": "Układ terenu, wysokości, parking, sieci, nawierzchnie i detale obrzeży."
+      "source": "Site layout, grading, parking, drainage, pavement and catch basin details.",
+      "target": "Układ terenu, wysokości, parking, sieci, przekrój terenu i przekrój nawierzchni."
     },
     "library.02.title": {
       "source": "Architecture · Revision A · PDF",
@@ -122,11 +122,11 @@
     },
     "library.06.description": {
       "source": "Lighting, receptacles, electrical diagrams and fixture schedules.",
-      "target": "Oprawy, gniazda, schemat elektryczny i zestawienie opraw."
+      "target": "Oprawy, gniazda, schemat elektryczny i zestawienie elementów."
     },
     "library.07.title": {
       "source": "Plumbing water and drainage · PDF",
-      "target": "Wodociąg i kanalizacja · PDF"
+      "target": "Instalacja wodno-kanalizacyjna · PDF"
     },
     "library.07.sheets": {
       "source": "P101 · P501 · 2 sheets",
@@ -194,7 +194,7 @@
     },
     "library.12.description": {
       "source": "Image-only architectural and site sheets for OCR practice.",
-      "target": "Rzut architektoniczny i plan terenu bez warstwy tekstowej do ćwiczeń OCR."
+      "target": "Rzut architektoniczny i plan zagospodarowania terenu bez warstwy tekstowej do ćwiczeń OCR."
     },
     "library.handoff": {
       "source": "Keep an untouched master and mark up a copy. Check the drawing scope, units, exported quantities, and saved-file handoff in your own workflow. All projects and coordination issues are fictional; no customer drawing or professional seal is included.",
@@ -294,7 +294,7 @@
     },
     "exercise.electrical.step3": {
       "source": "Calibrate the 20 ft reference. Trace the LP-1 / CKTS 1, 3, 5, 7 diagram from the panel, then north and east: 8 + 38 = 46 ft.",
-      "target": "Skalibruj odcinek wzorcowy 5,00 m. Zmierz schematyczną trasę na E101 i porównaj wynik z 34,50 m. E501 zawiera schemat elektryczny i zestawienie opraw."
+      "target": "Skalibruj odcinek wzorcowy 5,00 m. Zmierz schematyczną trasę na E101 i porównaj wynik z 34,50 m. E501 zawiera schemat elektryczny i zestawienie elementów."
     },
     "exercise.electrical.scope": {
       "source": "The dashed wiring is a circuit diagram, not a conduit takeoff. Pro is required for Symbol Search; review every candidate. The 24 fixtures and 46 ft are drawing references, not app results.",
@@ -342,7 +342,7 @@
     },
     "exercise.review.title": {
       "source": "Review the Willow Creek coordination sheets",
-      "target": "Sprawdź koordynację branżową Domu Sąsiedzkiego Lipowy"
+      "target": "Sprawdź koordynację międzybranżową Domu Sąsiedzkiego Lipowy"
     },
     "exercise.review.sheets": {
       "source": "X101 · X102",
@@ -382,7 +382,7 @@
     },
     "exercise.ocr.step2": {
       "source": "Run OCR on a working copy. Search for COMMUNITY ROOM on A101 and SITE PLAN on C101, then inspect the recognized text.",
-      "target": "Wykonaj OCR na kopii roboczej. Wyszukaj SALA WIELOFUNKCYJNA na A101 i PLAN TERENU I SIECI na C101, a następnie sprawdź rozpoznany tekst."
+      "target": "Wykonaj OCR na kopii roboczej. Wyszukaj SALA WIELOFUNKCYJNA na A101 i PLAN ZAGOSPODAROWANIA TERENU na C101, a następnie sprawdź rozpoznany tekst."
     },
     "exercise.ocr.step3": {
       "source": "Save and reopen the result. Repeat the searches and visually check dimensions before measuring the scanned drawing.",
@@ -410,7 +410,7 @@
     }
   },
   "previews": {
-    "/samples/construction/previews/01-Civil-Site-and-Grading--page-01.png": "PLAN TERENU I SIECI - C101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
+    "/samples/construction/previews/01-Civil-Site-and-Grading--page-01.png": "PLAN ZAGOSPODAROWANIA TERENU - C101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
     "/samples/construction/previews/01-Civil-Site-and-Grading--page-02.png": "TEREN, PRZEKROJE I NAWIERZCHNIE - C201, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
     "/samples/construction/previews/02-Architectural-Revision-A--page-01.png": "RZUT PARTERU - A101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
     "/samples/construction/previews/02-Architectural-Revision-A--page-02.png": "ELEWACJE, PRZEKRÓJ I DETAL ŚCIANY - A201, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
@@ -421,8 +421,8 @@
     "/samples/construction/previews/05-Mechanical-HVAC--page-01.png": "RZUT WENTYLACJI - M101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
     "/samples/construction/previews/05-Mechanical-HVAC--page-02.png": "SCHEMAT I ZESTAWIENIE WENTYLACJI - M501, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
     "/samples/construction/previews/06-Electrical-Lighting-and-Power--page-01.png": "OŚWIETLENIE I GNIAZDA - E101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
-    "/samples/construction/previews/06-Electrical-Lighting-and-Power--page-02.png": "SCHEMAT ELEKTRYCZNY I OPRAWY - E501, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
-    "/samples/construction/previews/07-Plumbing-Water-and-Drainage--page-01.png": "WODOCIĄG I KANALIZACJA - P101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
+    "/samples/construction/previews/06-Electrical-Lighting-and-Power--page-02.png": "SCHEMAT ELEKTRYCZNY I ZESTAWIENIE ELEMENTÓW - E501, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
+    "/samples/construction/previews/07-Plumbing-Water-and-Drainage--page-01.png": "INSTALACJA WODNO-KANALIZACYJNA - P101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
     "/samples/construction/previews/07-Plumbing-Water-and-Drainage--page-02.png": "SCHEMAT PIONÓW I DETALE SANITARNE - P501, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
     "/samples/construction/previews/08-Fire-Protection-and-Life-Safety--page-01.png": "OCHRONA PPOŻ. - ĆWICZENIE - F101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
     "/samples/construction/previews/08-Fire-Protection-and-Life-Safety--page-02.png": "SCHEMAT EWAKUACJI I LEGENDA - F501, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
@@ -433,7 +433,7 @@
     "/samples/construction/previews/11-Coordination-and-Review--page-01.png": "KOORDYNACJA INSTALACJI - X101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
     "/samples/construction/previews/11-Coordination-and-Review--page-02.png": "REJESTR UWAG I DETALE - X102, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
     "/samples/construction/previews/12-Scanned-Legacy-Drawings--page-01.png": "ZESKANOWANY RZUT PARTERU - A101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń",
-    "/samples/construction/previews/12-Scanned-Legacy-Drawings--page-02.png": "ZESKANOWANY PLAN TERENU - C101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń"
+    "/samples/construction/previews/12-Scanned-Legacy-Drawings--page-02.png": "ZESKANOWANY PLAN ZAGOSPODAROWANIA TERENU - C101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń"
   },
   "preview": {
     "title": "Polska biblioteka rysunków",

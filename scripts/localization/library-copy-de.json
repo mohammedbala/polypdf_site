@@ -61,8 +61,8 @@
       "target": "C101 · C201 · 2 Blätter"
     },
     "library.01.description": {
-      "source": "Site layout, grading, parking, drainage, pavement and curb details.",
-      "target": "Geländeaufteilung, Erschließung, Stellplätze, Entwässerung, Beläge und Randdetails."
+      "source": "Site layout, grading, parking, drainage, pavement and catch basin details.",
+      "target": "Geländeaufteilung, Erschließung, Stellplätze, Entwässerung, Geländeschnitt und Wegeaufbau."
     },
     "library.02.title": {
       "source": "Architecture · Revision A · PDF",
@@ -110,7 +110,7 @@
     },
     "library.05.description": {
       "source": "Ductwork, terminals, equipment, controls and mechanical details.",
-      "target": "Luftkanäle, Auslässe, Geräte, Regelung und Lüftungsdetails."
+      "target": "Luftkanäle, Zu- und Abluftdurchlässe, Lüftungsgeräte, Lüftungsschema und Bauteilliste."
     },
     "library.06.title": {
       "source": "Electrical lighting and power · PDF",
@@ -122,7 +122,7 @@
     },
     "library.06.description": {
       "source": "Lighting, receptacles, electrical diagrams and fixture schedules.",
-      "target": "Beleuchtung, Steckdosen, Stromlaufschema und Leuchtenliste."
+      "target": "Beleuchtung, Steckdosen, einpoliger Übersichtsplan und Bauteilliste."
     },
     "library.07.title": {
       "source": "Plumbing water and drainage · PDF",
@@ -146,7 +146,7 @@
     },
     "library.08.description": {
       "source": "Sprinkler and life-safety symbols, risers, details and schedules.",
-      "target": "Beispielsymbole für Sprinkler und Sicherheit, Strangschema, Details und Listen; kein Brandschutznachweis."
+      "target": "Beispielsymbole für Sprinkler und Sicherheit, Fluchtwegschema und Symbolliste; kein Brandschutznachweis."
     },
     "library.09.title": {
       "source": "Landscape and external works · PDF",
@@ -222,11 +222,11 @@
     },
     "exercise.takeoff.step3": {
       "source": "Compare the gross area with 5,760 sq ft. Keep sheet, revision, subject, unit, and total with the exported record.",
-      "target": "Vergleichen Sie die Brutto-Grundfläche mit 360,00 m². Halten Sie Plan, Revision, Betreff, Einheit und Summe im exportierten Datensatz fest."
+      "target": "Vergleichen Sie die Bruttogrundfläche mit 360,00 m². Halten Sie Plan, Revision, Betreff, Einheit und Summe im exportierten Datensatz fest."
     },
     "exercise.takeoff.scope": {
       "source": "This is a gross footprint exercise. It does not measure net flooring or subtract walls. The two length checks and one area use three manual measurements.",
-      "target": "Diese Übung ermittelt die Brutto-Grundfläche, keine Netto-Bodenbelagsfläche und keine Wandabzüge. Die beiden Längenkontrollen und eine Flächenmessung sind drei manuelle Messungen."
+      "target": "Diese Übung ermittelt die Bruttogrundfläche, keine Netto-Bodenbelagsfläche und keine Wandabzüge. Die beiden Längenkontrollen und eine Flächenmessung sind drei manuelle Messungen."
     },
     "exercise.provenance": {
       "source": "Drawing reference values, not new app test results. Work on a copy and check your own saved output.",
@@ -294,7 +294,7 @@
     },
     "exercise.electrical.step3": {
       "source": "Calibrate the 20 ft reference. Trace the LP-1 / CKTS 1, 3, 5, 7 diagram from the panel, then north and east: 8 + 38 = 46 ft.",
-      "target": "Kalibrieren Sie die 5,00-m-Referenz. Zeichnen Sie den schematischen Leitungsweg auf E101 nach und vergleichen Sie ihn mit 34,50 m. E501 enthält das Stromlaufschema und die Leuchtenliste."
+      "target": "Kalibrieren Sie die 5,00-m-Referenz. Zeichnen Sie den schematischen Leitungsweg auf E101 nach und vergleichen Sie ihn mit 34,50 m. E501 enthält den einpoligen Übersichtsplan und die Bauteilliste."
     },
     "exercise.electrical.scope": {
       "source": "The dashed wiring is a circuit diagram, not a conduit takeoff. Pro is required for Symbol Search; review every candidate. The 24 fixtures and 46 ft are drawing references, not app results.",
@@ -330,7 +330,7 @@
     },
     "exercise.compare.scope": {
       "source": "Room 103 changes from 576 to 720 sq ft; room 104 changes from 576 to 432 sq ft. The gross footprint stays 5,760 sq ft. These are authored changes, not a promised detection count.",
-      "target": "Raum 103 wächst von 36,00 auf 45,00 m²; Raum 104 verkleinert sich von 36,00 auf 27,00 m². Die Bruttofläche bleibt 360,00 m². Dies sind vorbereitete Planänderungen, keine zugesagte Zahl erkannter Unterschiede."
+      "target": "Raum 103 wächst von 36,00 auf 45,00 m²; Raum 104 verkleinert sich von 36,00 auf 27,00 m². Die Bruttogrundfläche bleibt 360,00 m². Dies sind vorbereitete Planänderungen, keine zugesagte Zahl erkannter Unterschiede."
     },
     "exercise.download.B": {
       "source": "Download Revision B · PDF",

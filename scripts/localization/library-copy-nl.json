@@ -61,8 +61,8 @@
       "target": "C101 · C201 · 2 bladen"
     },
     "library.01.description": {
-      "source": "Site layout, grading, parking, drainage, pavement and curb details.",
-      "target": "Terreinindeling, hoogten, parkeren, nutsleidingen, verharding en banddetails."
+      "source": "Site layout, grading, parking, drainage, pavement and catch basin details.",
+      "target": "Terreinindeling, hoogten, parkeren, nutsleidingen, terreinprofiel en verhardingsdoorsnede."
     },
     "library.02.title": {
       "source": "Architecture · Revision A · PDF",
@@ -122,7 +122,7 @@
     },
     "library.06.description": {
       "source": "Lighting, receptacles, electrical diagrams and fixture schedules.",
-      "target": "Armaturen, wandcontactdozen, elektrisch schema en armaturenstaat."
+      "target": "Armaturen, wandcontactdozen, elektrisch schema en componentenstaat."
     },
     "library.07.title": {
       "source": "Plumbing water and drainage · PDF",
@@ -262,7 +262,7 @@
     },
     "exercise.flooring.step3": {
       "source": "Compare F2 tile with 576 sq ft and F1 resilient flooring with 5,184 sq ft. Apply any waste allowance separately.",
-      "target": "Vergelijk tegelvloer F2 met 36,00 m² en veerkrachtige vloer F1 met 324,00 m². Pas eventuele toeslagen voor snijverlies afzonderlijk toe."
+      "target": "Vergelijk tegelvloer F2 met 36,00 m² en veerkrachtige vloerbedekking F1 met 324,00 m². Pas eventuele toeslagen voor snijverlies afzonderlijk toe."
     },
     "exercise.flooring.scope": {
       "source": "The authored finish schedule uses room dimension boundaries without wall-thickness deductions. These exercise areas are not net installed quantities; I501 details use different scales.",
@@ -294,7 +294,7 @@
     },
     "exercise.electrical.step3": {
       "source": "Calibrate the 20 ft reference. Trace the LP-1 / CKTS 1, 3, 5, 7 diagram from the panel, then north and east: 8 + 38 = 46 ft.",
-      "target": "Kalibreer de referentie van 5,00 m. Trek het schematische tracé op E101 na en vergelijk het met 34,50 m. E501 bevat het elektrische schema en de armaturenstaat."
+      "target": "Kalibreer de referentie van 5,00 m. Trek het schematische tracé op E101 na en vergelijk het met 34,50 m. E501 bevat het elektrische schema en de componentenstaat."
     },
     "exercise.electrical.scope": {
       "source": "The dashed wiring is a circuit diagram, not a conduit takeoff. Pro is required for Symbol Search; review every candidate. The 24 fixtures and 46 ft are drawing references, not app results.",
@@ -421,7 +421,7 @@
     "/samples/construction/previews/05-Mechanical-HVAC--page-01.png": "PLATTEGROND VENTILATIE - M101, WIJKCENTRUM DE LINDE, A1-oefentekening",
     "/samples/construction/previews/05-Mechanical-HVAC--page-02.png": "VENTILATIESCHEMA EN ELEMENTENSTAAT - M501, WIJKCENTRUM DE LINDE, A1-oefentekening",
     "/samples/construction/previews/06-Electrical-Lighting-and-Power--page-01.png": "VERLICHTING EN WANDCONTACTDOZEN - E101, WIJKCENTRUM DE LINDE, A1-oefentekening",
-    "/samples/construction/previews/06-Electrical-Lighting-and-Power--page-02.png": "ELEKTRISCH SCHEMA EN ARMATURENSTAAT - E501, WIJKCENTRUM DE LINDE, A1-oefentekening",
+    "/samples/construction/previews/06-Electrical-Lighting-and-Power--page-02.png": "ELEKTRISCH SCHEMA EN COMPONENTENSTAAT - E501, WIJKCENTRUM DE LINDE, A1-oefentekening",
     "/samples/construction/previews/07-Plumbing-Water-and-Drainage--page-01.png": "WATERLEIDINGEN EN AFVOER - P101, WIJKCENTRUM DE LINDE, A1-oefentekening",
     "/samples/construction/previews/07-Plumbing-Water-and-Drainage--page-02.png": "STIJGLEIDINGSCHEMA EN SANITAIRE DETAILS - P501, WIJKCENTRUM DE LINDE, A1-oefentekening",
     "/samples/construction/previews/08-Fire-Protection-and-Life-Safety--page-01.png": "BRANDBEVEILIGING - OEFENING - F101, WIJKCENTRUM DE LINDE, A1-oefentekening",

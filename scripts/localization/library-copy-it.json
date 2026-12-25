@@ -61,8 +61,8 @@
       "target": "C101 · C201 · 2 tavole"
     },
     "library.01.description": {
-      "source": "Site layout, grading, parking, drainage, pavement and curb details.",
-      "target": "Sistemazione del lotto, terreno, parcheggi, reti, pavimentazioni e dettagli dei cordoli."
+      "source": "Site layout, grading, parking, drainage, pavement and catch basin details.",
+      "target": "Sistemazione del lotto, terreno, parcheggi, reti, sezione del terreno e sezione della pavimentazione."
     },
     "library.02.title": {
       "source": "Architecture · Revision A · PDF",
@@ -122,7 +122,7 @@
     },
     "library.06.description": {
       "source": "Lighting, receptacles, electrical diagrams and fixture schedules.",
-      "target": "Apparecchi illuminanti, prese, schema elettrico e abaco degli apparecchi."
+      "target": "Apparecchi illuminanti, prese, schema elettrico e abaco degli elementi."
     },
     "library.07.title": {
       "source": "Plumbing water and drainage · PDF",
@@ -294,7 +294,7 @@
     },
     "exercise.electrical.step3": {
       "source": "Calibrate the 20 ft reference. Trace the LP-1 / CKTS 1, 3, 5, 7 diagram from the panel, then north and east: 8 + 38 = 46 ft.",
-      "target": "Calibra il riferimento di 5,00 m. Traccia il percorso schematico di E101 e confrontalo con 34,50 m. E501 contiene lo schema elettrico e l'abaco degli apparecchi."
+      "target": "Calibra il riferimento di 5,00 m. Traccia il percorso schematico di E101 e confrontalo con 34,50 m. E501 contiene lo schema elettrico e l'abaco degli elementi."
     },
     "exercise.electrical.scope": {
       "source": "The dashed wiring is a circuit diagram, not a conduit takeoff. Pro is required for Symbol Search; review every candidate. The 24 fixtures and 46 ft are drawing references, not app results.",
@@ -416,12 +416,12 @@
     "/samples/construction/previews/02-Architectural-Revision-A--page-02.png": "PROSPETTI, SEZIONE E DETTAGLIO PARETE - A201, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni",
     "/samples/construction/previews/03-Architectural-Revision-B--page-01.png": "PIANTA DEL PIANO TERRA - A101, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni",
     "/samples/construction/previews/03-Architectural-Revision-B--page-02.png": "PROSPETTI, SEZIONE E DETTAGLIO PARETE - A201, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni",
-    "/samples/construction/previews/04-Structural-Foundation-and-Framing--page-01.png": "PIANTA DELLE FONDAZIONI E DELLA SOLETTA - S101, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni",
+    "/samples/construction/previews/04-Structural-Foundation-and-Framing--page-01.png": "PIANTA DELLE FONDAZIONI E DELLA SOLETTA CONTROTERRA - S101, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni",
     "/samples/construction/previews/04-Structural-Foundation-and-Framing--page-02.png": "SCHEMA STRUTTURALE E DETTAGLI - S201, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni",
     "/samples/construction/previews/05-Mechanical-HVAC--page-01.png": "PIANTA DELLA VENTILAZIONE - M101, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni",
     "/samples/construction/previews/05-Mechanical-HVAC--page-02.png": "SCHEMA E ABACO DELLA VENTILAZIONE - M501, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni",
     "/samples/construction/previews/06-Electrical-Lighting-and-Power--page-01.png": "ILLUMINAZIONE E PRESE - E101, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni",
-    "/samples/construction/previews/06-Electrical-Lighting-and-Power--page-02.png": "SCHEMA ELETTRICO E ABACO APPARECCHI - E501, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni",
+    "/samples/construction/previews/06-Electrical-Lighting-and-Power--page-02.png": "SCHEMA ELETTRICO E ABACO DEGLI ELEMENTI - E501, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni",
     "/samples/construction/previews/07-Plumbing-Water-and-Drainage--page-01.png": "RETE IDRICA E SCARICHI - P101, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni",
     "/samples/construction/previews/07-Plumbing-Water-and-Drainage--page-02.png": "SCHEMA DELLE COLONNE E DETTAGLI SANITARI - P501, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni",
     "/samples/construction/previews/08-Fire-Protection-and-Life-Safety--page-01.png": "PROTEZIONE ANTINCENDIO - ESERCIZIO - F101, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni",

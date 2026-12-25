@@ -4,7 +4,7 @@
     "steps": [
       "Kalibrieren Sie A101, Revision A, anhand einer beschrifteten Referenzstrecke.",
       "Prüfen Sie unabhängig die Breite von 24,00 m und die Tiefe von 15,00 m. Bei Abweichungen zuerst die Kalibrierung korrigieren.",
-      "Messen Sie die äußere Begrenzung: 360,00 m² Bruttofläche. Prüfen und exportieren Sie die Tabelle, speichern Sie eine Kopie und öffnen Sie die PDF erneut."
+      "Messen Sie die äußere Begrenzung: 360,00 m² Bruttogrundfläche. Prüfen und exportieren Sie die Tabelle, speichern Sie eine Kopie und öffnen Sie die PDF erneut."
     ],
     "scope": "Die Maße sind Sollwerte des Übungsplans. Prüfen Sie Ihre eigenen Messungen in der installierten Version; die deutsche Anleitung bezeichnet ihre Aufnahmen und Testgrenzen.",
     "guide": "Deutsche Anleitung und Prüfgrenzen ansehen",
