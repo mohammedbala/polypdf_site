@@ -20,7 +20,7 @@ FOOT = [(0, 0), (3.64, 0), (3.64, 1.82), (7.28, 1.82), (7.28, 0), (14.56, 0), (1
 HALL = [(7.28, 0), (14.56, 0), (14.56, 8.19), (7.28, 8.19)]
 FIN = {'tile': '磁器質タイル貼り(100角)', 'anti': '防滑性ビニル床シート貼り t=2', 'fs': '複層ビニル床シート(FS)貼り t=2',
        'floor': '複合フローリング貼り t=13', 'tatami': '畳敷き', 'ply': '合板張り'}
-# 記号, 室名, x, y, width, depth, finish
+# 番号, 室名, x, y, width, depth, finish
 ROOMS = [('1', '玄関', 3.64, 1.82, 3.64, 1.82, 'tile'),
          ('2', 'ホール', 3.64, 3.64, 1.82, 2.73, 'anti'),
          ('3', '事務室', 5.46, 3.64, 1.82, 2.73, 'anti'),
@@ -109,6 +109,8 @@ a, w = bay(3.64, 5.46); B.door('v', a, w, wx(3.64, it), kind='bislide')         
 a, w = bay(11.83, 13.65); B.door('h', a, w, W8, kind='bislide')                  # WD-4 倉庫
 B.door('h', 0.09, 1.82 - it - 0.09, wx(5.46, it), kind='bislide')                # WD-5 押入
 a, w = bay(1.82, 3.64); B.door('h', a, w, wx(5.46, it), kind='bislide')
+for o in B.openings:             # 右前: from either side the right-hand leaf is the near one, so an east-west wall takes its tracks in reverse
+    if o.get('kind') == 'bislide' and o['axis'] == 'h': o['wall'] = o['wall'][::-1]
 
 POSTS = sorted({*[(0, y) for y in (0, 1.82, 3.64, 5.46, 6.37, 8.19, 10.01, 10.92)],
                 *[(x, 0) for x in (0.91, 2.73, 3.64, 7.28, 8.19, 10.01, 10.92, 12.74, 13.65, 14.56)],
@@ -181,8 +183,8 @@ for x, y0, y1 in ((2.73, 8.19, 10.92), (5.46, 8.19, 10.92), (8.19, 8.19, 10.92),
 v.draw(B, None, lw=WALL_LW, door_lw=0.2, arc_lw=0.09)
 v._door(WD1, 0.2, 0.09, INK)
 def draw_win(view, axis, at, wid, wall, lw=0.25):
-    """引違い窓: the wall lines stop; two offset sashes with a short tick at the meet."""
-    w0, w1 = wall; t = (w1 - w0) / 3
+    """引違い窓: the wall lines stop; two offset sashes with a short tick at the meet. 右前, as for the doors."""
+    w0, w1 = wall if axis == 'v' else wall[::-1]; t = (w1 - w0) / 3
     view._seg(axis, at, w0, at, w1, 0.18); view._seg(axis, at + wid, w0, at + wid, w1, 0.18)
     view._seg(axis, at, w0 + t, at + wid * 0.53, w0 + t, lw)
     view._seg(axis, at + wid * 0.47, w1 - t, at + wid, w1 - t, lw)
@@ -292,7 +294,7 @@ tag(12.74, 9.30, '倉庫', ar('12'))
 tag(5.46, 0.56, '玄関ポーチ', '+400', 2.0, 1.9)
 # small fixture and level words
 d.text(v.X(3.64 + it + 0.20) + 0.75, v.Y(2.74), '下足入', 1.6, align='center', angle=90)
-d.text(v.X(9.55), v.Y(10.46), '流し台', 1.6, align='center')
+d.text(v.X(9.56), v.Y(10.46), '流し台', 1.4, align='center')
 d.text(v.X(12.74), v.Y(10.55), '棚', 1.6, align='center')
 d.text(v.X(6.37), v.Y(3.14), '受付窓', 1.6, align='center')
 d.text(v.X(6.62), v.Y(2.20), '+400', 1.9, align='center')
@@ -302,7 +304,7 @@ d.text(v.X(7.45), v.Y(-0.75) + 0.8, 'スロープ 勾配1/12 有効巾900', 1.7)
 d.text(v.X(12.22), v.Y(-0.75) - 0.9, 'GL±0', 1.9)
 d.line(v.X(5.46), v.Y(-1.76), v.X(5.46), v.Y(-1.28), 0.13)
 d.poly([v.P(5.46, -1.24), (v.X(5.46) + 0.45, v.Y(-1.24) - 1.5), (v.X(5.46) - 0.45, v.Y(-1.24) - 1.5)], True, 0, fill=INK)
-d.text(v.X(5.46) + 1.4, v.Y(-1.70), '上', 1.8)
+d.text(v.X(5.46) + 1.4, v.Y(-1.46), '上', 1.6)
 # 建具符号
 def dt(x, y, s, align='center'): d.text(v.X(x), v.Y(y), s, 1.7, align=align)
 for x, y in ((1.82, -0.34), (9.10, 0.24), (11.83, 0.24), (13.195, 0.24)): dt(x, y, 'AW-1' if x != 13.195 else 'AW-2')
@@ -367,7 +369,7 @@ def sample_wall(px, py, kind, wid=0.5):
     if kind == 'single': b.door('h', a0, wid, (w0, w1), 'a', 1)
     elif kind == 'double': b.door('h', a0, wid, (w0, w1), 'both', 1)
     elif kind == 'slide': b.door('h', a0, wid, (w0, w1), kind='slide')
-    elif kind == 'bislide': b.door('h', a0, wid, (w0, w1), kind='bislide')
+    elif kind == 'bislide': b.door('h', a0, wid, (w1, w0), kind='bislide')
     elif kind == 'win': b.gap('h', a0, wid, (w0, w1))
     q = lv(px, py); q.draw(b, None, lw=WALL_LW, door_lw=0.2, arc_lw=0.09)
     if kind == 'win': draw_win(q, 'h', a0, wid, (w0, w1))
@@ -431,7 +433,7 @@ y -= 3.6
 head(y, '面積表(床面積求積表)')
 y -= 7.2
 TW = [10, 34, 33, 21, 68]
-rows = [['記号', '室名', '計算式(m)', '面積(㎡)', '床仕上']]
+rows = [['番号', '室名', '計算式(m)', '面積(㎡)', '床仕上']]
 for r in ROOMS:
     rows.append([r[0], r[1], f'{m3(r[4])} × {m3(r[5])}', f4(AREA[r[0]]), FIN[r[6]]])
 y = d.table(LX, y, TW, rows, 2.0, 4.8, aligns=['center', 'left', 'left', 'right', 'left'])

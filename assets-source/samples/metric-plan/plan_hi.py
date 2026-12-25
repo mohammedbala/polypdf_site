@@ -411,8 +411,8 @@ v.chain('t', SX, OFF_T[0], DP, mm_, 2.0, 'tick')
 v.chain('t', [0, W], OFF_T[1], DP, mm_, 2.2, 'tick', labels=[f'{mm_(W)} [{ft_in(W)}]'], ext_from=OFF_T[0] + 3)
 v.chain('l', SY, OFF_L[0], 0, mm_, 2.0, 'tick')
 v.chain('l', [0, DP], OFF_L[1], 0, mm_, 2.2, 'tick', labels=[f'{mm_(DP)} [{ft_in(DP)}]'], ext_from=OFF_L[0] + 3)
-v.chain('r', [3.3, 5.3, 7.3, 9.3], 10.5, 13.9, mm_, 1.9, 'tick', labels=['', '2000', '2000'])    # 10.5 keeps its tick and extension 5 mm clear of F3
-d.text(v.X(13.9) + 10.5 - 0.7, v.Y(4.72), '2000', 1.9, align='center', angle=90)    # lifted clear of the plinth protection line
+v.chain('r', [3.3, 5.3, 7.3, 9.3], 10.5, 13.9, mm_, 1.9, 'tick', labels=['', '', ''])    # 10.5 keeps its tick and extension 5 mm clear of F3
+for m_ in (4.72, 6.3, 8.3): d.text(v.X(13.9) + 10.5 + 2.7, v.Y(m_), '2000', 1.9, align='center', angle=90)    # outer side, clear of the plinth protection line; the lowest is lifted over its return
 _low = 25.5
 v.chain('b', [3.9, 6.0, 8.1, 10.2, 11.7, 17.1], _low, 0, mm_, 1.9, 'tick', ext_from=_low - 3.5)
 
