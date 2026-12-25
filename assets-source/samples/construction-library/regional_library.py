@@ -13,6 +13,7 @@ import hashlib
 import html
 import json
 import math
+import re
 from pathlib import Path
 import subprocess
 import zipfile
@@ -41,6 +42,9 @@ SOURCE_FILES = [
     "09-Landscape-and-External-Works.pdf", "10-Interiors-Finishes-and-Millwork.pdf",
     "11-Coordination-and-Review.pdf", "12-Scanned-Legacy-Drawings.pdf",
 ]
+# Keep numbers with their units, codes with their values and French punctuation with its word.
+UNBROKEN = re.compile(r"(?<=\d) (?=(?:m²|m³|mm|m|%)(?!\w)|\d{3}(?!\d))|(?<=F[12]) (?=\+)| (?=[:;](?:\s|$))")
+COLUMN_X, COLUMN_Y = (0, 6, 18, 24), (0, 9, 15)  # Shared by the structural sheets and floor plans.
 ROOMS = [
     ("101", 0, 9, 6, 6), ("102", 6, 9, 6, 6), ("103", 12, 9, 6, 6), ("104", 18, 9, 6, 6),
     ("105", 0, 0, 6, 6), ("106", 6, 0, 6, 6), ("107", 12, 0, 3, 6), ("108", 15, 0, 3, 6),
@@ -53,6 +57,7 @@ class Region:
         self.data = json.loads((Path(__file__).parent / "regional" / f"{locale}.json").read_text())
         self.locale, self.region = self.data["locale"], self.data["region"]
         self.project = self.data["project"]
+        self.colon = self.data.get("colon", ": ")  # French sets a no-break space before the colon.
         family = self.data.get("fontFamily", "Vera")
         if family == "Vera":
             font_dir = Path(reportlab.__file__).parent / "fonts"
@@ -166,21 +171,21 @@ class Sheet:
         c.restoreState()
 
     def notes(self, x, y, title, lines, width=450, size=17, bottom=160):
-        self.line(x, y + 21, x + width, y + 21, 1.5)
+        self.line(x, y + 27, x + width, y + 27, 1.5)  # Clears dotted and accented capitals.
         self.text(x, y, self.r.t(title), 21, True, width=width)
         y -= 38
         for value in lines:
-            words, row = str(value).split(), ""
+            words, row = UNBROKEN.sub("\u00a0", str(value)).split(" "), ""
             for word in words:
                 test = f"{row} {word}".strip()
                 if pdfmetrics.stringWidth(test, self.r.font, size) > width and row:
-                    self.text(x, y, row, size)
+                    self.text(x, y, row.replace("\u00a0", " "), size, width=width)
                     y -= size * 1.45
                     row = word
                 else:
                     row = test
             if row:
-                self.text(x, y, row, size)
+                self.text(x, y, row.replace("\u00a0", " "), size, width=width)
                 y -= size * 1.45
             y -= 15
         if y < bottom:
@@ -188,8 +193,8 @@ class Sheet:
         return y
 
     def table(self, x, y, widths, headers, rows, row_h=48, size=16):
-        self.rect(x, y - row_h * (len(rows) + 1), sum(widths), row_h * (len(rows) + 1))
         self.rect(x, y - row_h, sum(widths), row_h, 0, fill=LIGHT)
+        self.rect(x, y - row_h * (len(rows) + 1), sum(widths), row_h * (len(rows) + 1))
         for index, row in enumerate([headers] + rows):
             xx = x
             for width, value in zip(widths, row):
@@ -203,11 +208,22 @@ class Sheet:
             self.line(xx, y, xx, y - row_h * (len(rows) + 1), .6, GRAY)
 
     def view_title(self, x, y, number, title, ratio=None, width=950):
-        self.circle(x + 19, y + 18, 19, 1.4)
-        self.text(x + 19, y + 12, number, 17, True, align="center")
+        if number:
+            self.circle(x + 19, y + 18, 19, 1.4)
+            self.text(x + 19, y + 12, number, 17, True, align="center")
+        else:  # A register is not a numbered view.
+            x, width = x - 53, width + 53
         self.text(x + 53, y + 22, self.r.t(title), 20, True, width=width - 55)
         self.line(x + 53, y + 10, x + width, y + 10)
         self.text(x + 53, y - 11, f"{self.r.t('scale')} 1:{ratio}" if ratio else self.r.t("notToScale"), 14, color=GRAY)
+
+    def leader(self, x1, y1, x2, y2):
+        self.line(x1, y1, x2, y2, .7, GRAY)
+        self.circle(x2, y2, 2.4, 0, fill=INK)
+
+    def north(self, x, y):
+        self.text(x, y, "N", 22, True, align="center")
+        self.poly([(x, y-22), (x-14, y-70), (x, y-60), (x+14, y-70)], 1, close=True)
 
     def frame(self, title, discipline, ratio, revision):
         r = self.r
@@ -220,14 +236,14 @@ class Sheet:
         self.text(bx - 24, H - 66, self.code, 30, True, align="right")
         self.text(bx - 24, H - 95, r.t("demoOnly"), 13, True, align="right")
         self.text(bx + 18, H - 70, "POLYPDF", 27, True, color=BLUE)
-        self.notes(bx + 18, H - 138, "project", [r.project["name"], r.project["number"], r.t("oneStorey")], 180, 13)
+        self.notes(bx + 18, H - 144, "project", [r.project["name"], r.project["number"], r.t("oneStorey")], 180, 13)
         self.notes(bx + 18, 1235, "drawing", [r.t(title)], 180, 16)
         self.notes(bx + 18, 1030, "discipline", [r.t(discipline)], 180, 14)
         date = r.project["revisionBDate"] if revision == "B" else r.project["date"]
         self.notes(bx + 18, 865, "issue", [f"{r.t('revision')} {revision}", date, r.t("checked")], 180, 13)
         self.notes(bx + 18, 640, "sheetData",
-                   [f"{r.t('scale')}: 1:{ratio}" if ratio else r.t("asNoted"),
-                    f"{r.t('original')}: A1", r.t("units")], 180, 13)
+                   [f"{r.t('scale')}{r.colon}" + (f"1:{ratio}" if ratio else r.t("asNoted")),
+                    f"{r.t('original')}{r.colon}A1", r.t("units")], 180, 13)
         self.notes(bx + 18, 400, "notice", [r.t("notForConstruction"), r.t("noCompliance")], 180, 12, bottom=100)
         self.text(bx + 108, 73, self.code, 34, True, align="center")
         self.text(58, 57, f"{r.t('fictional')} | {r.t('demoOnly')} | {r.t('notForConstruction')}", 13, True, color=GRAY, width=1800)
@@ -268,7 +284,10 @@ class Sheet:
                 for xx in (-a/3, a/3):
                     self.line(xx, -a*1.25, xx, a*1.25)
             elif kind in ("tree", "shrub"):
-                self.poly([(-a*.7, 0), (0, a*.7), (a*.7, 0), (0, -a*.7)], .8, close=True)
+                if kind == "tree":
+                    self.poly([(-a*.7, 0), (0, a*.7), (a*.7, 0), (0, -a*.7)], .8, close=True)
+                else:
+                    self.circle(0, 0, a*.35, 0, fill=INK)
             else:
                 self.circle(0, 0, a/3, 1)
         elif kind == "wc":
@@ -364,7 +383,7 @@ class View:
         self.s.line(*a, *b, 1.5)
         for p in (a, b):
             self.s.line(p[0], p[1]-8, p[0], p[1]+8, 1.5)
-        self.s.text(a[0], a[1]+22, f"{self.s.r.t('reference')}: {self.s.r.length(length)}", 15, True)
+        self.s.text(a[0], a[1]+22, f"{self.s.r.t('reference')}{self.s.r.colon}{self.s.r.length(length)}", 15, True)
         self.s.record["references"].append({"id": "calibration", "kind": "line", "points": [a, b],
                                            "metres": length, "scaleRatio": self.ratio})
 
@@ -382,10 +401,46 @@ class View:
         self.s.c.arc(xx-radius, yy-radius, xx+radius, yy+radius, 270 if down else 0, 90)
         self.s.c.restoreState()
 
+    def opening(self, x, y, length, side, color=INK, glazed=False):
+        """Cut both faces of the 0.20 m outside wall; (x, y) starts the opening on the outer face."""
+        dx, dy = {"south": (0, .2), "north": (0, -.2), "west": (.2, 0)}[side]
+        ex, ey = (0, length) if side == "west" else (length, 0)
+        px, py = self.point(x, min(y, y+dy))
+        mx, my = (1.5, 0) if side == "west" else (0, 1.5)
+        self.s.rect(px-mx, py-my, (dx+ex)*self.ppm+2*mx, (abs(dy)+ey)*self.ppm+2*my, 0, fill="#ffffff")
+        for xx, yy in ((x, y), (x+ex, y+ey)):
+            self.line(xx, yy, xx+dx, yy+dy, width=1, color=color)
+        for part in (0, .5, 1) if glazed else ():
+            self.line(x+dx*part, y+dy*part, x+ex+dx*part, y+ey+dy*part, width=.7, color=color)
+
+    def exit_door(self, x, y, side, width=.9, color=INK):
+        """Outside door hinged at (x, y) and swinging out in the direction of escape."""
+        self.opening(x, y, width, side, color)
+        (xx, yy), radius = self.point(x, y), width * self.ppm
+        lx, ly, start = (0, -radius, 270) if side == "south" else (-radius, 0, 90)
+        self.s.line(xx, yy, xx+lx, yy+ly, 1.2)
+        self.s.c.saveState()
+        self.s.c.setStrokeColor(HexColor(GRAY))
+        self.s.c.setLineWidth(.65)
+        self.s.c.arc(xx-radius, yy-radius, xx+radius, yy+radius, start, 90)
+        self.s.c.restoreState()
+
+    def break_line(self, x, y, length, vertical=False):
+        """Zigzag through a cut end, centred on (x, y) with the given length in metres."""
+        half, step = length*self.ppm/2, 6
+        points = [(-half, 0), (-step, 0), (-step/2, step), (step/2, -step), (step, 0), (half, 0)]
+        px, py = self.point(x, y)
+        self.s.poly([(px+b, py+a) if vertical else (px+a, py+b) for a, b in points], 1)
+
+    def reception(self):
+        """L-shaped counter in room 106: two 3.60 m legs, the 7.20 m developed on I501."""
+        self.rect(6.2, 4, 3.6, .6, width=1, fill="#ffffff")
+        self.rect(9.8, 1, .6, 3.6, width=1, fill="#ffffff")
+
     def building(self, revision="A", labels=True, dimensions=True, faint=False):
         color = GRAY if faint else INK
         self.rect(0, 0, 24, 15, width=2.8, color=color)
-        self.rect(.15, .15, 23.7, 14.7, width=.65, color=color)
+        self.rect(.2, .2, 23.6, 14.6, width=.65, color=color)
         self.s.record["references"].append({"id": "building-footprint", "kind": "rectangle",
             "points": [self.point(0, 0), self.point(24, 15)], "widthMetres": 24, "heightMetres": 15,
             "areaSquareMetres": 360, "perimeterMetres": 78, "scaleRatio": self.ratio})
@@ -399,16 +454,13 @@ class View:
             self.door(xx, 9)
         for xx in (2.25, 8.25, 13, 16, 19, 22):
             self.door(xx, 6, down=True)
-        self.door(11.25, 0)
-        self.door(0, 7)
+        self.exit_door(10.95, 0, "south", color=color)
+        self.exit_door(0, 7, "west", color=color)
         for xx in (2, 8, 14, 20):
-            self.line(xx, 15, xx+2, 15, width=7, color="#ffffff")
-            for offset in (-.05, 0, .05):
-                self.line(xx, 15+offset, xx+2, 15+offset, width=.7, color=color)
+            self.opening(xx, 15, 2, "north", color, glazed=True)
         for xx, length in [(1.25, 2), (7, 2)] + ([(4.25, 1.5)] if revision == "B" else []):
-            self.line(xx, 0, xx+length, 0, width=7, color="#ffffff")
-            for offset in (-.05, 0, .05):
-                self.line(xx, offset, xx+length, offset, width=.7, color=color)
+            self.opening(xx, 0, length, "south", color, glazed=True)
+        self.s.north(1400, 345)
         if labels:
             for code, x, y, width, height in ROOMS:
                 if revision == "B" and code == "103":
@@ -416,12 +468,18 @@ class View:
                 if revision == "B" and code == "104":
                     x, width = 19.5, 4.5
                 px, py = self.point(x+width/2, y+height/2)
-                self.s.text(px, py+16, self.s.r.t("room"+code), 16, True, align="center", width=width*self.ppm-25)
+                if code in ("101", "102", "103", "104"):
+                    py += 15  # Between the two rows of chairs.
+                if code == "106":
+                    px, width_pt = self.point(8, 0)[0], 3.4*self.ppm  # Beside the counter.
+                else:
+                    width_pt = width*self.ppm-25
+                self.s.text(px, py+16, self.s.r.t("room"+code), 16, True, align="center", width=width_pt)
                 self.s.text(px, py-7, code, 14, align="center")
                 self.s.text(px, py-29, self.s.r.n(width*height)+" m²", 13, color=GRAY, align="center")
         if dimensions:
             self.dimension((0, 15), (24, 15), 62)
-            self.dimension((0, 0), (0, 15), 48)
+            self.dimension((0, 0), (0, 15), 75)  # Outside the swing of the west door.
             self.dimension((0, 0), (6, 0), -55)
             self.dimension((6, 0), (12, 0), -55)
             self.dimension((12, 0), (24, 0), -55)
@@ -476,13 +534,22 @@ def architectural(region, out, revision):
     view = View(sh)
     view.building(revision)
     for x in (1.5, 7.5, 13.5, 20):
-        for y in (10.3, 13.3):
+        for y in (10.45, 13.4):
             view.rect(x, y, 2.1, .8, width=.7, fill="#f4f5f6")
             for dx in (.3, 1, 1.7):
                 for dy in (-.35, 1.05):
                     view.rect(x+dx-.15, y+dy-.13, .3, .26, width=.5)
-    for x in (1, 23):
-        px, py = view.point(x, 7.5)
+    for x in COLUMN_X:
+        for y in COLUMN_Y:
+            view.rect(x-.15, y-.15, .3, .3, width=.9, fill="#c5cdd1")
+    view.reception()
+    # Section 3 cuts across the building at x = 4.10 m and looks west, so south is on its left.
+    for y, face, end in ((1, .2, .63), (14, 14.8, 14.37)):
+        px, py = view.point(4.1, y)
+        view.line(4.1, face, 4.1, end, width=2.6)
+        ax, ay = view.point(4.1, (face+end)/2)
+        sh.line(ax, ay, ax-13, ay, 1.4)
+        sh.poly([(ax-20, ay), (ax-11, ay+4.5), (ax-11, ay-4.5)], .5, close=True, fill=INK)
         sh.circle(px, py, 21, fill="#ffffff")
         sh.line(px-21, py, px+21, py, .8)
         sh.text(px, py+5, "3", 12, True, align="center")
@@ -495,32 +562,47 @@ def architectural(region, out, revision):
         sh.view_title(x, 1450, "2" if south else "1", title, 100, 940)
         v = View(sh, x+40, 1090, 100)
         v.rect(0, 0, 24, 3, width=1.5)
-        sh.poly([v.point(-.4, 3), v.point(12, 4.5), v.point(24.4, 3)], 1.5)
+        # The ridge runs along the 24 m side, so both long elevations show the eaves side.
+        sh.poly([v.point(-.4, 3), v.point(-.4, 4.5), v.point(24.4, 4.5), v.point(24.4, 3)], 1.5, close=True)
         for wx, length in ([(1.25, 2), (7, 2)] if south else [(2, 2), (8, 2), (14, 2), (20, 2)]) + ([(4.25, 1.5)] if south and revision == "B" else []):
             v.rect(wx, .8, length, 1.5, width=.9)
             v.line(wx+length/2, .8, wx+length/2, 2.3, width=.6)
         if south:
-            v.rect(11.25, 0, .9, 2.1, width=1)
+            v.rect(10.95, 0, .9, 2.1, width=1)
         v.dimension((0, 0), (24, 0), -42)
-        for yy, key in ((0, "slabTop"), (3, "wallTop"), (4.5, "ridge")):
-            sh.text(x+770, 1090+yy*v.ppm+8, f"{region.t(key)} +{region.n(yy)} m", 12, width=170)
+        levels = [(yy, f"{region.t(key)} {'+' if yy else '±'}{region.n(yy)} m")
+                  for yy, key in ((0, "slabTop"), (3, "wallTop"), (4.5, "ridge"))]
+        # One size for the group, set by the longest label.
+        size = min(12, 12*178/max(pdfmetrics.stringWidth(label, region.font, 12) for _, label in levels))
+        for yy, label in levels:
+            level = 1090+yy*v.ppm
+            sh.line(x+735, level, x+940, level, .7)
+            sh.poly([(x+748, level), (x+742, level+9), (x+754, level+9)], .8, close=True, fill=INK)
+            sh.text(x+762, level+5, label, size)
     sh.view_title(100, 820, "3", "section", 50, 940)
     v = View(sh, 140, 395, 50)
+    for xx in (-.2, 14.6):
+        v.rect(xx, -.6, .6, .45, fill=LIGHT)
     v.rect(0, -.15, 15, .15, fill=LIGHT)
-    for xx in (0, 6, 9, 15):
-        v.rect(xx, 0, .15, 3, fill=LIGHT)
+    for xx, width in ((0, .2), (5.925, .15), (8.925, .15), (14.8, .2)):
+        v.rect(xx, 0, width, 3, fill=LIGHT)
     sh.poly([v.point(-.3, 3), v.point(7.5, 4.5), v.point(15.3, 3)], 2)
-    v.dimension((0, 0), (15, 0), -55)
+    v.dimension((0, -.6), (15, -.6), -40)
     v.dimension((15, 0), (15, 3), -40)
     v.text(7.5, 4.9, region.t("roof"), size=15, align="center")
     sh.view_title(1150, 820, "4", "wallDetail", 10, 940)
     v = View(sh, 1230, 410, 10)
     v.rect(0, -.45, .6, .45, fill=LIGHT)
-    v.rect(.2, 0, .2, 1.1, fill=LIGHT)
-    v.rect(.4, 0, 1.8, .15, fill=LIGHT)
-    v.line(.4, -.07, 2.2, -.07, dash=[5, 4])
+    v.rect(.6, -.15, 1.6, .15, fill="#f0eee7")
+    v.rect(.2, 0, 2, .15, fill=LIGHT)
+    v.rect(.2, .15, .2, .95, fill=LIGHT)
+    v.line(.2, 0, 2.2, 0, width=2.5, color=BLUE, dash=[9, 5])
+    v.break_line(.3, 1.1, .3)
+    v.break_line(2.2, .06, .5, vertical=True)
     v.dimension((0, -.45), (.6, -.45), -45)
-    for y, key in ((700, "wall200"), (615, "slab150"), (530, "membrane"), (270, "footing600")):
+    for y, key, target in ((700, "wall200", (.4, .8)), (530, "slab150", (1.2, .12)),
+                           (320, "membrane", (1.4, 0)), (270, "footing600", (.6, -.3))):
+        sh.leader(1692, y+5, *v.point(*target))
         sh.text(1700, y, region.t(key), 15, width=385)
     d.facts = {"buildingMetres": [24, 15], "areaSquareMetres": 360, "perimeterMetres": 78,
                "room103SquareMetres": 45 if revision == "B" else 36,
@@ -539,12 +621,15 @@ def site_base(sh, landscape=False):
                                    "perimeterMetres": 200, "scaleRatio": 200})
     v.rect(18, 16, 24, 15, width=1.5, fill=LIGHT)
     v.text(30, 23.5, r.t("building"), size=17, bold=True, align="center")
-    v.rect(12, 10, 36, 4, width=.8, fill="#f4efe5")
-    v.text(30, 9 if landscape else 11.6, r.t("paving"), size=13, align="center")
+    v.rect(12, 12, 36, 4, width=.8, fill="#f4efe5")
+    v.text(38 if landscape else 22, 10.7 if landscape else 13.6, r.t("paving"), size=13, align="center")
     for i in range(8):
-        v.rect(7+i*2.5, 2, 2.5, 5, width=.8)
-    v.text(17, 8, r.t("parking"), size=13, align="center")
-    v.line(-4, -3, 64, -3, width=2)
+        v.rect(7+i*2.5, 7, 2.5, 5, width=.8)
+    v.text(17, 3.5, r.t("parking"), size=13, align="center")
+    for x in (7, 27):  # Forecourt between the road and the parking bays.
+        v.line(x, 7, x, -3, width=.8)
+    v.line(-4, -3, 7, -3, width=2)
+    v.line(27, -3, 64, -3, width=2)
     v.line(-4, -9, 64, -9, width=2)
     v.line(-4, -6, 64, -6, width=.7, dash=[18, 10])
     v.text(36, -5.5, r.t("street"), size=16, bold=True, align="center")
@@ -552,17 +637,30 @@ def site_base(sh, landscape=False):
     v.dimension((0, 0), (0, 40), 45)
     v.reference(0, -18, 10)
     if not landscape:
-        for points, key, color in [
-            ([(2, -3), (2, 12), (22, 12), (22, 16)], "water", BLUE),
-            ([(55, -3), (55, 14), (40, 14), (40, 16)], "drainage", RED),
-            ([(58, -3), (58, 33), (42, 33), (42, 28)], "power", GOLD),
-        ]:
-            length = v.route(points, key, color)
-            sh.text(1200, 1210 - ["water", "drainage", "power"].index(key)*66,
-                    f"{r.t(key)}: {r.length(length)}", 17, color=color, width=350)
-    sh.text(1135, 1350, "N", 22, True, align="center")
-    sh.poly([(1135, 1328), (1121, 1280), (1135, 1290), (1149, 1280)], 1, close=True)
+        # Water and drainage enter where P101 shows them: local x = 19.50 m and 16.40 m.
+        for index, (points, key, color, dash) in enumerate((
+            ([(57.5, -3), (57.5, 11), (37.5, 11), (37.5, 16)], "water", BLUE, None),
+            ([(49.4, -3), (49.4, 14), (34.4, 14), (34.4, 16)], "drainage", RED, [14, 5]),
+            ([(59, -3), (59, 33), (40, 33), (40, 31)], "power", GOLD, [12, 4, 2, 4]),
+        )):
+            length = v.route(points, key, color, dash)
+            y = 1210 - index*66
+            sh.line(1140, y+6, 1190, y+6, 2.4, color, dash)
+            sh.text(1200, y, f"{r.t(key)}{r.colon}{r.length(length)}", 17, color=color, width=350)
+    sh.north(1135, 1350)
     return v
+
+
+def paving_layers(v, width):
+    """The same build-up on C201 and L501: 80 mm surface, 40 mm bedding, 200 mm base."""
+    layers = [(0, .08, "#c5cbd0", "pavingSurface"), (-.04, .04, "#e4ded3", "pavingBedding"),
+              (-.24, .20, "#f0eee7", "pavingBase")]
+    for yy, depth, fill, _ in layers:
+        v.rect(0, yy, width, depth, fill=fill)
+    for index, (yy, depth, _, key) in enumerate(layers):
+        x, y = v.x+380, v.y+170-index*33
+        v.s.leader(x-8, y+5, x-140+index*48, v.y+(yy+depth/2)*v.ppm)
+        v.s.text(x, y, v.s.r.t(key), 15, width=350)
 
 
 def civil(region, out):
@@ -573,32 +671,49 @@ def civil(region, out):
     sidebar(sh, ["siteDimensions", "siteDatum", "calibrate", "checkSecond", "newCopy"])
     sh = d.sheet("C201", "grading", "civil")
     sh.view_title(100, 1440, "1", "grading", 200, 1450)
-    v = View(sh, 200, 900, 200)
-    v.rect(0, 0, 60, 30, width=1.3)
-    for i in range(5):
+    v = View(sh, 200, 790, 200)
+    v.rect(0, 0, 60, 40, width=1.3)
+    for i in range(9):
         points = [(0, 4+i*4), (15, 5+i*4), (30, 3+i*4), (45, 5+i*4), (60, 4+i*4)]
         sh.poly([v.point(*p) for p in points], .9, GRAY)
         v.text(61, 4+i*4, region.n(99+i*.25)+" m", size=13)
     v.dimension((0, 0), (60, 0), -40)
+    v.dimension((0, 0), (0, 40), 45)
+    sh.poly([v.point(*p) for p in ((18, 16), (42, 16), (42, 31), (18, 31))], 1.2, close=True, dash=[8, 5])
+    v.text(30, 24.6, region.t("building"), size=13, align="center")
+    for x, inward in ((14, 1), (46, -1)):  # Section 2 runs 32 m west to east and looks north.
+        px, py = v.point(x, 12)
+        sh.line(px, py, px+inward*34, py, 2.4)
+        sh.line(px, py, px, py+27, 1.4)
+        sh.poly([(px, py+34), (px-5, py+24), (px+5, py+24)], .5, close=True, fill=INK)
+        sh.circle(px, py, 14, 1.2, fill="#ffffff")
+        sh.text(px, py-5, "2", 14, True, align="center")
     sh.view_title(100, 680, "2", "crossSection", 100, 1000)
     v = View(sh, 180, 440, 100)
-    profile = [(0, .4), (8, .55), (16, .8), (24, .6), (32, .45)]
+    profile = [(0, .44), (8, .50), (16, .56), (24, .50), (32, .44)]  # Read from the contours at y = 12 m.
     sh.poly([v.point(*p) for p in profile], 2)
     v.line(0, 0, 32, 0, width=.7, dash=[6, 4])
+    v.text(32.4, -.15, region.n(99)+" m", size=13)
     for xx, yy in profile:
         v.line(xx, 0, xx, yy, width=.6)
         v.text(xx, yy+.45, region.n(99+yy)+" m", size=13, align="center")
     v.dimension((0, 0), (32, 0), -45)
     sh.view_title(1250, 680, "3", "pavingSection", 10, 800)
     v = View(sh, 1320, 440, 10)
-    for yy, thickness, fill in [(0, .08, "#c5cbd0"), (-.04, .04, "#e4ded3"), (-.24, .20, "#f0eee7")]:
-        v.rect(0, yy, 2.4, thickness, fill=fill)
+    paving_layers(v, 2.4)
+    for x in (0, 2.4):
+        v.break_line(x, -.08, .42, vertical=True)
     v.dimension((0, -.24), (2.4, -.24), -45)
     sh.notes(1635, 1385, "notes", [region.t("siteDatum"), region.t("regionScale"), region.t("assumptions")], 450, 17)
     d.facts = {"siteMetres": [60, 40], "siteAreaSquareMetres": 2400, "sitePerimeterMetres": 200,
                "parkingStalls": 8, "pavingSquareMetres": 144, "waterRouteMetres": 39,
                "drainageRouteMetres": 34, "powerRouteMetres": 57}
     return d.finish()
+
+
+def column_bays(v, offset, top=False):
+    for a, b in zip(COLUMN_X, COLUMN_X[1:]):
+        v.dimension((a, 15 if top else 0), (b, 15 if top else 0), offset)
 
 
 def structure(region, out):
@@ -610,12 +725,28 @@ def structure(region, out):
                                    "widthMetres": 24, "heightMetres": 15, "areaSquareMetres": 360,
                                    "depthMetres": .15, "volumeCubicMetres": 54, "scaleRatio": 50})
     index = 0
-    for y in (0, 7.5, 15):
-        for x in (0, 8, 16, 24):
+    for y in COLUMN_Y:
+        for x in COLUMN_X:
             index += 1
             v.rect(x-.9, y-.9, 1.8, 1.8, width=1.3)
-            v.symbol("column", x, y, region.tag("column", index), size=22)
+            v.symbol("column", x, y, size=17)
+            tag, (px, py) = region.tag("column", index), v.point(x, y)
+            sh.record["symbols"][-1]["tag"] = tag
+            sh.text(px+4, py-24, tag, 12)  # Inside the pad and clear of both slab edges.
+    # Strip footing: 0.20 m outside and 0.40 m inside the slab edge, between the pads.
+    edge = {"width": 1, "color": GRAY, "dash": [7, 4]}
+    for a, b in ((.9, 5.1), (6.9, 17.1), (18.9, 23.1)):
+        for y in (-.2, .4, 14.6, 15.2):
+            v.line(a, y, b, y, **edge)
+    for a, b in ((.9, 8.1), (9.9, 14.1)):
+        for x in (-.2, .4, 23.6, 24.2):
+            v.line(x, a, x, b, **edge)
+    sh.leader(v.point(8, 0)[0]-8, v.point(0, 1.2)[1]+5, *v.point(7.6, .4))
+    v.text(8, 1.2, region.t("footing600"), size=15)
     v.dimension((0, 15), (24, 15), 100)
+    column_bays(v, 62, True)
+    for a, b in zip(COLUMN_Y, COLUMN_Y[1:]):
+        v.dimension((24, a), (24, b), -62)
     v.dimension((0, 0), (0, 15), 80)
     v.reference(0, -3, 5)
     sh.view_title(100, 1460, "1", "foundation", 50, 1450)
@@ -623,18 +754,23 @@ def structure(region, out):
     sh = d.sheet("S201", "framing", "structure")
     sh.view_title(100, 1440, "1", "roofFraming", 100, 950)
     v = View(sh, 160, 900, 100)
-    for y in (0, 7.5, 15):
+    for y in COLUMN_Y:
         v.line(0, y, 24, y, width=3)
-    for x in (0, 8, 16, 24):
+    for x in COLUMN_X:
         v.line(x, 0, x, 15, width=2)
-        for y in (0, 7.5, 15):
-            v.symbol("column", x, y, size=14)
-    v.dimension((0, 0), (24, 0), -45)
+        for y in COLUMN_Y:
+            v.symbol("column", x, y, size=8.5)
+    column_bays(v, -45)
+    v.dimension((0, 0), (24, 0), -80)
+    for a, b in zip(COLUMN_Y, COLUMN_Y[1:]):
+        v.dimension((24, a), (24, b), -45)
     sh.notes(1200, 1410, "notes", [region.t("structureNote"), region.t("regionScale"), region.t("noCompliance")], 850, 18)
     sh.view_title(100, 680, "2", "foundationDetail", 10, 1050)
     v = View(sh, 200, 320, 10)
     v.rect(0, 0, 1.8, .45, fill=LIGHT)
     v.rect(.75, .45, .3, .75, fill="#d4dce0")
+    v.break_line(.9, 1.2, .4)
+    v.dimension((.75, 1.2), (1.05, 1.2), -90)
     v.dimension((0, 0), (1.8, 0), -50)
     v.dimension((0, 0), (0, .45), 50)
     sh.table(1250, 640, [300, 260, 260], [region.t("type"), region.t("quantity"), region.t("unit")],
@@ -780,27 +916,28 @@ def landscape(region, out):
     sh.view_title(100, 1440, "1", "landscapePlan", 200, 1450)
     v = site_base(sh, True)
     for i, (x, y) in enumerate((x, y) for y in (35, 38) for x in (4, 10, 16, 22, 28, 34, 40, 46, 52)):
-        v.symbol("tree", x, y, region.tag("tree", i+1), size=20)
+        v.symbol("tree", x, y, region.tag("tree", i+1), size=20, tag_side="right")
     for i, (x, y) in enumerate((x, y) for x in (3, 57) for y in range(4, 28, 2)):
         v.symbol("shrub", x, y, region.tag("shrub", i+1), size=12, tag_side="right" if x == 3 else "left")
     for i, x in enumerate((9, 15, 21, 27, 33, 39, 45, 51)):
-        v.symbol("bench", x, 13, region.tag("bench", i+1), size=17)
+        v.symbol("bench", x, 14.5, region.tag("bench", i+1), size=17)
     sidebar(sh, ["plantNote", "siteDimensions", "calibrate"], [("tree", 18), ("shrub", 24), ("bench", 8)])
     sh = d.sheet("L501", "landscapeDetails", "landscape")
     sh.view_title(100, 1440, "1", "treePit", 20, 950)
     v = View(sh, 200, 1030, 20)
     v.rect(0, -.8, 1.8, .8, fill="#eee9dd")
-    v.rect(.7, 0, .4, 1.5, width=1)
+    v.rect(.5, -.6, .8, .6, fill="#cbbfa6")  # Root ball
+    v.rect(.86, 0, .08, 1.065, width=1)
     sh.circle(*v.point(.9, 1.7), 90, 1.2)
     v.line(-.5, 0, 2.3, 0)
     v.dimension((0, -.8), (1.8, -.8), -45)
-    sh.view_title(1150, 1440, "2", "pathDetail", 10, 930)
-    v = View(sh, 1220, 1000, 10)
-    for yy, depth, fill in [(0, .06, "#d4d9db"), (-.04, .04, "#e6e0d5"), (-.24, .2, "#f0eee7")]:
-        v.rect(0, yy, 2, depth, fill=fill)
-    for x in (-.1, 2):
+    v.dimension((0, -.8), (0, 0), 45)
+    sh.view_title(1150, 1440, "2", "pathDetail", 20, 930)
+    v = View(sh, 1220, 1000, 20)
+    paving_layers(v, 4)
+    for x in (-.1, 4):
         v.rect(x, -.1, .1, .2, fill=LIGHT)
-    v.dimension((0, -.24), (2, -.24), -45)
+    v.dimension((0, -.24), (4, -.24), -45)
     sh.table(150, 670, [340, 300, 300, 400], [region.t("type"), region.t("quantity"), region.t("unit"), region.t("description")],
              [[region.t("tree"), "18", "-", region.t("treePit")], [region.t("shrub"), "24", "-", region.t("plantBed")],
               [region.t("bench"), "8", "-", region.t("demoOnly")], [region.t("paving"), region.n(144), "m²", region.t("pathDetail")]], 58)
@@ -824,40 +961,50 @@ def interiors(region, out):
             for i in range(1, int(height/.6)):
                 v.line(x, y+i*.6, x+width, y+i*.6, width=.35, color=GRAY)
     v.building(labels=False)
+    v.reception()
     for code, x, y, width, height in ROOMS:
-        px, py = v.point(x+width/2, y+height/2)
-        sh.rect(px-78, py-36, 156, 86, 0, fill="#ffffff")
-        sh.text(px, py+25, region.t("room"+code), 15, True, align="center", width=150)
+        px, py = v.point(8 if code == "106" else x+width/2, y+height/2)
+        box = 180 if code == "106" else min(width*v.ppm-26, 230)
+        sh.rect(px-box/2, py-36, box, 86, 0, fill="#ffffff")
+        sh.text(px, py+25, region.t("room"+code), 15, True, align="center", width=box-6)
         sh.text(px, py+1, code+" / "+("F2" if code in ("107", "108") else "F1"), 14, align="center")
         sh.text(px, py-23, region.n(width*height)+" m²", 14, align="center")
     sidebar(sh, ["finishNote", "tileNote", "wasteNote", "assumptions"])
     sh = d.sheet("I501", "interiorDetails", "interiors")
-    sh.view_title(100, 1440, "1", "caseworkElevation", 20, 1250)
+    sh.view_title(100, 1440, "1", "caseworkDeveloped", 20, 1250)
     v = View(sh, 180, 1110, 20)
     v.rect(0, 0, 7.2, .9, width=1.5)
     for i in range(6):
-        v.rect(i*1.2+.02, .05, 1.16, .8, width=.9)
-        v.line(i*1.2+.6, .05, i*1.2+.6, .85, width=.6)
+        v.rect(i*1.2+.02, .12, 1.16, .76, width=.9)
+        v.line(i*1.2+.6, .12, i*1.2+.6, .88, width=.6)
+    v.line(0, .1, 7.2, .1, width=.9)
     v.rect(0, .9, 7.2, .03, fill=LIGHT)
+    v.line(3.6, 0, 3.6, .93, width=2.6)  # Corner between the two legs
     v.dimension((0, 0), (7.2, 0), -55)
     sh.notes(1500, 1390, "notes", [region.t("cabinetNote"), region.t("regionScale")], 570, 18)
     sh.view_title(100, 770, "2", "caseworkSection", 5, 950)
     v = View(sh, 200, 200, 5)
-    v.rect(0, 0, .6, .9, width=1.3)
+    v.line(-.04, 0, .75, 0, width=2)
+    v.rect(0, .1, .6, .8, width=1.3)
     v.rect(0, .9, .6, .03, fill=LIGHT)
     v.line(.02, .6, .58, .6, width=1)
-    v.rect(.05, 0, .5, .1, width=.8)
+    v.rect(.075, 0, .525, .1, width=.8, fill=LIGHT)
     v.dimension((0, 0), (.6, 0), -45)
-    v.dimension((.6, 0), (.6, .9), -45)
-    sh.text(660, 650, region.t("countertop"), 17, width=360)
-    sh.text(660, 520, region.t("shelf"), 17, width=360)
-    sh.text(660, 330, region.t("toeKick"), 17, width=360)
+    v.dimension((0, 0), (0, .9), 45)
+    for y, key, target in ((650, "countertop", (.6, .915)), (520, "shelf", (.58, .6)), (330, "toeKick", (.6, .05))):
+        sh.leader(652, y+6, *v.point(*target))
+        sh.text(660, y, region.t(key), 17, width=360)
     sh.view_title(1150, 770, "3", "finishTransition", 5, 930)
     v = View(sh, 1230, 410, 5)
     v.rect(0, 0, 1.2, .15, fill=LIGHT)
     v.rect(0, .15, .6, .015, width=.8)
-    v.rect(.6, .15, .6, .005, width=.8)
-    v.dimension((0, 0), (1.2, 0), -55)
+    v.rect(.6, .15, .6, .01, width=.8, fill="#d8d2c4")
+    v.rect(.6, .16, .6, .005, width=.8)
+    v.rect(.597, .15, .006, .015, width=.5, fill=INK)  # Transition strip, flush on both sides
+    sh.leader(1340, 592, *v.point(.3, .158))
+    sh.leader(1640, 592, *v.point(.7, .1625))
+    sh.leader(1752, 561, *v.point(.83, .155))
+    sh.text(1760, 556, region.t("levellingLayer"), 14, width=340)
     sh.text(1230, 600, "F2 / "+region.t("tile"), 16, width=350)
     sh.text(1630, 600, "F1 / "+region.t("resilient"), 16, width=440)
     d.facts = {"resilientSquareMetres": 324, "tileSquareMetres": 36, "totalFinishSquareMetres": 360,
@@ -896,6 +1043,13 @@ def add_layers_and_notes(path, region, issues):
     temporary.replace(path)
 
 
+def opening_mark(sh, x, y, half):
+    """Gap with jamb ticks across a wall drawn vertically on the sheet."""
+    sh.line(x, y-half, x, y+half, 4, "#ffffff")
+    for yy in (y-half, y+half):
+        sh.line(x-7, yy, x+7, yy, 1.6)
+
+
 def coordination(region, out):
     d = Document(region, out, 11)
     sh = d.sheet("X101", "coordinationPlan", "coordination", 50)
@@ -903,12 +1057,18 @@ def coordination(region, out):
     v = View(sh)
     with sh.layer("LARCH"):
         v.building(labels=False, faint=True)
+        for x in (6, 12, 18):  # Openings already provided for the duct
+            opening_mark(sh, *v.point(x, 10.5), v.ppm/4)
+        for x in (22.25, 22.75):  # Provided above the door
+            v.line(x, 5.88, x, 6.12, width=1.6)
     with sh.layer("LMECH"):
         v.route([(1.5, 10.5), (22.5, 10.5), (22.5, 3)], "ductRoute", BLUE)
         for x in (3, 9, 15, 21):
             v.symbol("diffuser", x, 10.5, size=25)
     with sh.layer("LELEC"):
         v.route([(10.5, 3), (10.5, 7.5), (22.5, 7.5)], "trayRoute", GOLD, [8, 4])
+        v.line(22.15, 7.5, 22.46, 7.5, width=5, color="#ffffff")  # The tray stops before the duct.
+        v.line(22.15, 7.38, 22.15, 7.62, width=1.6, color=GOLD)
         for x in (3, 9, 15, 21):
             v.symbol("light", x+.25 if x == 15 else x, 10.5 if x == 15 else 11.5, size=25, backing=False)
     issues = []
@@ -918,14 +1078,24 @@ def coordination(region, out):
             sh.circle(px, py, 42, 2.2, RED)
             sh.text(px+50, py+22, f"{number:02}", 18, True, color=RED)
             issues.append((number, px, py))
-    sidebar(sh, ["coordinationNote", "reviewWorkflow", "newCopy"])
+    y = sh.notes(1635, 1385, "notes", [region.t(key) for key in ("coordinationNote", "coordinationExercise",
+                 "reviewWorkflow", "newCopy")], 450, 17, bottom=640) - 30
+    sh.text(1635, y, region.t("legend"), 21, True)
+    for index, key in enumerate(("duct", "cableTray", "openingProvided")):
+        yy = y - 50 - index*50
+        if index < 2:
+            sh.line(1638, yy+5, 1692, yy+5, 2.4, (BLUE, GOLD)[index], [8, 4] if index else None)
+        else:
+            sh.line(1665, yy-12, 1665, yy+22, 1.5, GRAY)
+            opening_mark(sh, 1665, yy+5, 9)
+        sh.text(1708, yy, region.t(key), 15, width=375)
     sh = d.sheet("X102", "issueRegister", "coordination")
-    sh.view_title(100, 1440, "1", "issueRegister", None, 1950)
+    sh.view_title(100, 1440, None, "issueRegister", None, 1950)
     sh.table(100, 1340, [70, 650, 150, 1050],
              [region.t("id"), region.t("location"), region.t("status"), region.t("response")],
              [[f"{n:02}", region.t("issue"+str(n)), region.t("open"), region.t("response"+str(n))] for n in range(1, 4)], 65, 18)
     for number, x in enumerate((100, 800, 1500), 1):
-        sh.view_title(x, 970, str(number), "review", None, 600)
+        sh.view_title(x, 970, f"{number:02}", "review", None, 600)
         if number == 2:
             sh.symbol("diffuser", x+275, 620, size=110)
             sh.symbol("light", x+310, 620, size=110, backing=False)
@@ -1000,8 +1170,8 @@ def display_fact(region, key, value):
     if isinstance(value, bool):
         return region.t("yes" if value else "no")
     if isinstance(value, dict):
-        return " / ".join(f"{region.data['labels'].get(name, name)}: "
-                          + (region.n(amount * 100) + " %" if key == "wasteAssumptions" else display_fact(region, name, amount))
+        return " / ".join(f"{region.data['labels'].get(name, name)}{region.colon}"
+                          + (region.data.get("percent", "{} %").format(region.n(amount * 100, 0)) if key == "wasteAssumptions" else display_fact(region, name, amount))
                           for name, amount in value.items())
     if isinstance(value, list):
         return " / ".join(display_fact(region, key, item) for item in value)

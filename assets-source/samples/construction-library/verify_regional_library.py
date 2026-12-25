@@ -13,13 +13,15 @@ import hashlib
 import json
 import math
 from pathlib import Path
+import re
 import subprocess
 
 from PIL import Image, ImageDraw, ImageFont, ImageStat
 from pypdf import PdfReader
 from pypdf.generic import ContentStream
+import reportlab
 
-from regional_library import ROOT, Region, W, H, package_library
+from regional_library import COLUMN_X, COLUMN_Y, ROOT, Region, W, H, package_library
 from verify_library import destination_page, outlines_flat, reference_key, stream_stats
 
 
@@ -134,9 +136,8 @@ def verify_counts(record, paths, extracted):
     legends = Counter(s["kind"] for s in record["symbols"] if not s["plan"])
     tags = [s["tag"] for s in record["symbols"] if s["tag"]]
     assert len(set(tags)) == len(tags), "Duplicate symbol tags"
-    lines = [line.strip() for line in extracted.splitlines()]
-    for tag in tags:
-        assert lines.count(tag) == 1, f"Tag not drawn exactly once: {tag}"
+    for tag in tags:  # Tags in one row can be extracted as one line, with or without spaces.
+        assert len(re.findall(rf"(?<![^\W\d_]){re.escape(tag)}(?!\d)", extracted)) == 1, f"Tag not drawn exactly once: {tag}"
     # Every symbol paints a translated white backing rectangle. Checking its center
     # in actual PDF paths also catches a missing symbol despite a retained manifest tag.
     for symbol in record["symbols"]:
@@ -205,7 +206,7 @@ def verify_document(record, region, folder):
         assert near(24*15*.15, record["facts"]["slabVolumeCubicMetres"])
         ppm = 72000/25.4/100
         p = lambda x, y: (160+x*ppm, 900+y*ppm)
-        beams = [(p(0, y), p(24, y)) for y in (0, 7.5, 15)]+[(p(x, 0), p(x, 15)) for x in (0, 8, 16, 24)]
+        beams = [(p(0, y), p(24, y)) for y in COLUMN_Y]+[(p(x, 0), p(x, 15)) for x in COLUMN_X]
         assert all(has_segment(actual_paths[1], a, b) for a, b in beams)
         assert near(sum(math.dist(a, b)/ppm for a, b in beams), record["facts"]["beamLengthMetres"])
     if record["id"] == "10":
@@ -248,7 +249,10 @@ def render(folder, documents):
             thumbs.append((image.copy(), document["id"]+" / "+page["sheet"]))
     contact = Image.new("RGB", (4*600, 6*455), "#e8edef")
     draw = ImageDraw.Draw(contact)
-    font = ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial.ttf", 20)
+    try:
+        font = ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial.ttf", 20)
+    except OSError:  # Not on macOS
+        font = ImageFont.truetype(str(Path(reportlab.__file__).parent/"fonts/Vera.ttf"), 20)
     for i, (image, caption) in enumerate(thumbs):
         x, y = (i % 4)*600+10, (i//4)*455+10
         contact.paste(image, (x, y))
