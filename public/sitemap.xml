@@ -3,7 +3,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.polypdf.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -60,29 +60,29 @@
   </url>
   <url>
     <loc>https://www.polypdf.com/blog/how-to-read-blueprints/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://www.polypdf.com/guides/how-to-read-blueprints.png?v=guides-20261221</image:loc>
       <image:title>PolyPDF showing Willow Creek sheet A101, the first-floor plan, beside the architectural page thumbnails</image:title>
-      <image:caption>Open Revision A and select the first floor in Thumbnails. Check A101 in the title block before looking for the two north rooms.</image:caption>
+      <image:caption>Open Revision A and select the first floor in Thumbnails. Check A101 in the title block before looking for the two north rooms. This screenshot shows the sheet before it was corrected on December 25, 2026. Section marks and some room names have moved, so use the downloaded PDF for the exercise.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://www.polypdf.com/blog/quantity-takeoff/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://www.polypdf.com/guides/quantity-takeoff.png?v=guides-20261221</image:loc>
       <image:title>PolyPDF Records worksheet showing the two floor areas on F-101 and a total of 408 square feet</image:title>
-      <image:caption>Trace the notch at the edge of the larger room. The two floor finishes measure 228 and 180 sq ft. Open Measurements › Records to check the combined 408 sq ft before adding waste.</image:caption>
+      <image:caption>Trace the notch at the edge of the larger room. The two floor finishes measure 228 and 180 sq ft. Open Measurements › Records to check the combined 408 sq ft before adding waste. The drawing was corrected on December 25, 2026, after this capture. The room sizes did not change.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://www.polypdf.com/blog/create-interactive-pdf-stamps/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -93,7 +93,7 @@
   </url>
   <url>
     <loc>https://www.polypdf.com/blog/calibrate-pdf-drawing-scale/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -104,7 +104,7 @@
   </url>
   <url>
     <loc>https://www.polypdf.com/blog/why-pdf-measurements-are-wrong/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -115,7 +115,7 @@
   </url>
   <url>
     <loc>https://www.polypdf.com/blog/measure-pdf-area-cutouts-depth/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -126,7 +126,7 @@
   </url>
   <url>
     <loc>https://www.polypdf.com/blog/pdf-takeoff-worked-example/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -137,7 +137,7 @@
   </url>
   <url>
     <loc>https://www.polypdf.com/blog/count-pdf-symbols/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -148,7 +148,7 @@
   </url>
   <url>
     <loc>https://www.polypdf.com/blog/pdf-markup-table-rfi-punch-list/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -159,7 +159,7 @@
   </url>
   <url>
     <loc>https://www.polypdf.com/blog/compare-pdf-drawing-revisions/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -214,7 +214,7 @@
   </url>
   <url>
     <loc>https://www.polypdf.com/blog/prepare-issued-pdf-set/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -236,7 +236,7 @@
   </url>
   <url>
     <loc>https://www.polypdf.com/blog/introducing-polypdf-plugins/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -295,31 +295,31 @@
   </url>
   <url>
     <loc>https://www.polypdf.com/pdf-takeoff-software/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.polypdf.com/measure-pdf-on-mac/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.polypdf.com/construction-pdf-markup/</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.polypdf.com/visual-search-pdf-count/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.polypdf.com/compare-pdf-drawings/</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -349,19 +349,19 @@
   </url>
   <url>
     <loc>https://www.polypdf.com/pdf-measuring-tool/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.polypdf.com/electrical-takeoff-software/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.polypdf.com/flooring-takeoff-software/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -373,7 +373,7 @@
   </url>
   <url>
     <loc>https://www.polypdf.com/samples/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -391,7 +391,7 @@
   </url>
   <url>
     <loc>https://www.polypdf.com/product-facts/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -973,25 +973,25 @@
   </url>
   <url>
     <loc>https://www.polypdf.com/samples/evaluation/public-mac-1.6.27-99/verification.html</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.polypdf.com/samples/evaluation/public-mac-1.6.27-99/flooring-verification.html</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.polypdf.com/samples/evaluation/public-mac-1.6.27-99/electrical-verification.html</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.polypdf.com/samples/evaluation/public-mac-1.6.29-101/metric-verification.html</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>

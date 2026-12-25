@@ -1,4 +1,5 @@
 import React from 'react';
+import DrawingCorrectionNote from './DrawingCorrectionNote';
 
 export default function PublicMacTakeoffCheck({ metricHref = '/pdf-takeoff-software/#metric-plan' }) {
   return <div className="public-mac-takeoff-check">
@@ -8,5 +9,6 @@ export default function PublicMacTakeoffCheck({ metricHref = '/pdf-takeoff-softw
     <p><a href={metricHref}>Try the plan drawn in metres →</a></p>
     <p><a href="/samples/evaluation/public-mac-1.6.27-99/verification.html" hrefLang="en">Read the test method and download the Mac CSV (English)</a></p>
     <p className="takeoff-small">Windows, Pro workflows, and other PDF viewers were not verified in this check.</p>
+    <DrawingCorrectionNote />
   </div>;
 }

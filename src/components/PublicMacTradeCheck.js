@@ -1,4 +1,5 @@
 import React from 'react';
+import DrawingCorrectionNote from './DrawingCorrectionNote';
 import SampleLink from './SampleLink';
 import './TakeoffEvaluation.css';
 
@@ -50,6 +51,7 @@ export default function PublicMacTradeCheck({ kind }) {
         <p><SampleLink href={`${BASE}/${check.pdf}`} source={source} feature="saved_measured_pdf">Download the saved {check.label} drawing (PDF)</SampleLink> · <SampleLink href={`${BASE}/${check.csv}`} source={source} feature="worksheet_csv">Download the worksheet export (CSV)</SampleLink></p>
         <p><a href={`${BASE}/${check.record}`}>{check.recordLabel}</a></p>
         <p className="takeoff-small">{check.limits}</p>
+        <DrawingCorrectionNote />
       </div>
     </div>
   </section>;

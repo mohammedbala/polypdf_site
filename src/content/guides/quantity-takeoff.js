@@ -1,6 +1,6 @@
 import screenshot from '../../assets/screenshots/guide-quantity-1643.png';
 const post = {
- slug:'quantity-takeoff',title:'What Is a Quantity Takeoff? From Drawing to Checked Quantities',date:'2026-10-16',dateLabel:'October 16, 2026',dateModified: '2026-12-21',author:'The PolyPDF team',readingTime:'8 min read',tag:'Measure & Takeoff',
+ slug:'quantity-takeoff',title:'What Is a Quantity Takeoff? From Drawing to Checked Quantities',date:'2026-10-16',dateLabel:'October 16, 2026',dateModified: '2026-12-25',author:'The PolyPDF team',readingTime:'8 min read',tag:'Measure & Takeoff',
  excerpt:'Separate measured quantities from waste and pricing. Follow a practical area, length, and count workflow with downloadable practice files.',
  metaTitle:'Quantity Takeoff: Process, Examples & Checks | PolyPDF',
  metaDescription:'Learn how quantity takeoff turns drawings into checked areas, lengths, and counts. Separate waste and pricing, and practice with downloadable PDFs.',
@@ -13,7 +13,7 @@ const post = {
  heroImage: {
    src: screenshot,
    alt: 'PolyPDF Records worksheet showing the two floor areas on F-101 and a total of 408 square feet',
-   caption: 'Trace the notch at the edge of the larger room. The two floor finishes measure 228 and 180 sq ft. Open Measurements › Records to check the combined 408 sq ft before adding waste.',
+   caption: 'Trace the notch at the edge of the larger room. The two floor finishes measure 228 and 180 sq ft. Open Measurements › Records to check the combined 408 sq ft before adding waste. The drawing was corrected on December 25, 2026, after this capture. The room sizes did not change.',
    width: 1920,
    height: 1050
  },

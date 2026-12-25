@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import DrawingCorrectionNote from './DrawingCorrectionNote';
 import { Reveal } from './SiteMotion';
 import { Link } from 'react-router';
 import { FaArrowRight, FaCheck, FaInfinity } from 'react-icons/fa';
@@ -138,6 +139,7 @@ const WorkflowLanding = ({ page, children }) => {
               <h2>From source PDF to a result you can review.</h2>
             </div>
             {page.workflowNote && <p className="workflow-step-note">{page.workflowNote}</p>}
+            {(demo || page.workflow.some(([, , image]) => image)) && <DrawingCorrectionNote kind="images" className="workflow-step-note" />}
             <ol className={page.workflowNote ? 'workflow-step-list workflow-step-list--illustrated' : 'workflow-step-list'}>
               {page.workflow.map(([title, description, image], index) => (
                 <Reveal as="li"

@@ -2,7 +2,7 @@ import React from 'react';
 import SampleLink from './SampleLink';
 import './ConstructionLibrary.css';
 const drawings = [
-  ['01-Civil-Site-and-Grading','Civil site and grading','C101 · C501','Site layout, grading, parking, drainage, pavement and curb details.'],
+  ['01-Civil-Site-and-Grading','Civil site and grading','C101 · C501','Site layout, grading, parking, drainage, pavement and catch basin details.'],
   ['02-Architectural-Revision-A','Architecture · Revision A','A101 · A201','Dimensioned floor plan, elevations, building section and wall detail.'],
   ['03-Architectural-Revision-B','Architecture · Revision B','A101 · A201','A matching revised set for comparison with Revision A.'],
   ['04-Structural-Foundation-and-Framing','Structural foundation and framing','S101 · S501','Footings, columns, roof framing, connection details and schedules.'],

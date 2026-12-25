@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import DrawingCorrectionNote from './DrawingCorrectionNote';
 import { Link } from 'react-router';
 import { ArrowRight, DownloadSimple } from '@phosphor-icons/react';
 import { useSiteMotion } from './SiteMotion';
@@ -127,6 +128,7 @@ export default function WorkflowDemos() {
           <span className="section-kicker">From drawing to decision</span>
           <h2 id="workflow-demos-title">See the work. Then try it on your plans.</h2>
           <p>Three short demos, captured in PolyPDF with sample construction drawings.</p>
+          <DrawingCorrectionNote kind="images" className={undefined} />
         </div>
         <div className="workflow-demo-grid">
           {workflowDemos.map((demo, index) => (

@@ -1,4 +1,5 @@
 import React from 'react';
+import DrawingCorrectionNote from './DrawingCorrectionNote';
 import { trackEvent } from '../lib/analytics';
 import { DOWNLOADS } from '../lib/platform';
 import SampleLink from './SampleLink';
@@ -33,6 +34,7 @@ export default function DownloadEvaluation({ detailsRef, requestedPlatform, sour
         </ol>
         <p>Two length checks and one area use the three-measurement Free allowance. Gross area includes walls; it is not net flooring or a complete estimate.</p>
         <p className="dl-evaluation-scope">These are drawing reference values. The saved example below comes from public Mac 1.6.27 build 99; check your own result on the version you install.</p>
+        <DrawingCorrectionNote className="dl-evaluation-scope" />
         <div className="dl-evaluation-links">
           <a href="/product-facts/#verified-construction-example" data-evaluation-target="evidence" onClick={() => guideClick('evidence')}>Inspect the saved example and test scope</a>
           <a href="/pdf-takeoff-software/#free-vs-pro" data-evaluation-target="plans" onClick={() => guideClick('plans')}>Compare Free and Pro</a>

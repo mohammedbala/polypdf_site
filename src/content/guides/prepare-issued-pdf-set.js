@@ -10,7 +10,7 @@ const post = {
   title: 'How to Prepare an Issued PDF Set',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-25',
   author: 'The PolyPDF team',
   readingTime: '10 min read',
   tag: 'Document Production',
@@ -28,6 +28,7 @@ const post = {
   imageCacheToken: 'guides-20261221',
   platforms: 'macOS',
   practiceFiles: ['issued-set.pdf'],
+  drawingsCorrected: true,
   heroImage: {
     src: issuedFinalScreenshot,
     alt: 'PolyPDF showing a five-sheet issue set with the Bates identifier ISSUED-IFC-0101 printed on sheet G-001',

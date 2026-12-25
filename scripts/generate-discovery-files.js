@@ -163,6 +163,8 @@ const buildRouteMetadata = () => {
   for (const route of ['/', '/buy', '/windows', '/samples', '/product-facts', '/pdf-takeoff-software', '/measure-pdf-on-mac', '/pdf-measuring-tool', '/visual-search-pdf-count', '/tools/construction-takeoff-spreadsheet']) next[route].dateModified = '2026-11-06';
   for (const route of ['/electrical-takeoff-software', '/flooring-takeoff-software']) next[route].dateModified = '2026-11-06';
   for (const route of ['/privacy', '/cookies']) next[route].dateModified = '2026-11-01';
+  // The sample drawings on these pages were corrected, and the pages say so.
+  for (const route of ['/', '/samples', '/product-facts', '/pdf-takeoff-software', '/measure-pdf-on-mac', '/pdf-measuring-tool', '/electrical-takeoff-software', '/flooring-takeoff-software', '/visual-search-pdf-count', '/compare-pdf-drawings', '/construction-pdf-markup']) next[route].dateModified = '2026-12-25';
   // These pages display the published desktop build or its release notes.
   for (const route of ['/', '/windows', '/support', '/versions', '/product-facts', '/teams/guide', '/build-a-plugin']) {
     next[route].dateModified = [next[route].dateModified, siteRelease.releaseDate].filter(Boolean).sort().at(-1);
@@ -220,10 +222,10 @@ const sitemapSettings = (route) => {
 
 // Dated publisher test records. They are static pages outside the route registry, so they are listed here.
 const EVIDENCE_RECORDS = [
-  ['/samples/evaluation/public-mac-1.6.27-99/verification.html', '2026-11-06'],
-  ['/samples/evaluation/public-mac-1.6.27-99/flooring-verification.html', '2026-11-06'],
-  ['/samples/evaluation/public-mac-1.6.27-99/electrical-verification.html', '2026-11-06'],
-  ['/samples/evaluation/public-mac-1.6.29-101/metric-verification.html', '2026-11-06']
+  ['/samples/evaluation/public-mac-1.6.27-99/verification.html', '2026-12-25'],
+  ['/samples/evaluation/public-mac-1.6.27-99/flooring-verification.html', '2026-12-25'],
+  ['/samples/evaluation/public-mac-1.6.27-99/electrical-verification.html', '2026-12-25'],
+  ['/samples/evaluation/public-mac-1.6.29-101/metric-verification.html', '2026-12-25']
 ];
 const evidenceRecordUrls = EVIDENCE_RECORDS.map(([file, lastmod]) => [
   '  <url>',
@@ -366,7 +368,7 @@ const buildLlmsText = () => {
     '',
     '## Verified examples',
     '',
-    'Publisher tests of the public Mac 1.6.27 build 99 app on synthetic drawings, with downloadable saved PDFs and native CSV exports. Windows and Pro workflows were not covered by these records.',
+    'Publisher tests of the public Mac 1.6.27 build 99 app on synthetic drawings, with downloadable saved PDFs and native CSV exports. Windows and Pro workflows were not covered by these records. The drawings were corrected on December 25, 2026, after these tests. The measured dimensions did not change, but the corrected files have not been measured in the app again.',
     '',
     `${markdownLink('Architectural takeoff check', '/samples/evaluation/public-mac-1.6.27-99/verification.html')}: 96 ft and 60 ft independent dimensions and 5,760 sq ft gross footprint on sheet A101, including walls; not net flooring`,
     `${markdownLink('Flooring takeoff check', '/samples/evaluation/public-mac-1.6.27-99/flooring-verification.html')}: F1 5,184 sq ft and F2 576 sq ft on sheet I101, to dimension boundaries with no wall deductions or waste`,

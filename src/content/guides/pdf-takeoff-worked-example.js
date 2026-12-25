@@ -8,7 +8,7 @@ const post = {
   title: 'PDF Takeoff Worked Example: Scale, Area, Length, and Count',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-25',
   author: 'The PolyPDF team',
   readingTime: '10 min read',
   tag: 'Measure & Takeoff',
@@ -26,6 +26,7 @@ const post = {
   imageCacheToken: 'guides-20261221',
   platforms: 'macOS',
   practiceFiles: ['takeoff-demo.pdf', 'takeoff-review.pdf'],
+  drawingsCorrected: true,
   heroImage: {
     src: screenshot,
     alt: 'PolyPDF dark-mode takeoff with a 540 square foot area, 30 foot length, 12 count markers, Records panel, and Markup Table',

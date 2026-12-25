@@ -325,7 +325,7 @@ export const landingPages = Object.freeze({
     workflow: [
       ['Confirm the two source sheets', 'Open revision A of A-401. Check the sheet number, page size, orientation and scale against revision B.'],
       ['Run the drawing comparison', 'Choose Document → Compare Documents. Check Current File, choose Browse under Revised File and select revision B. Choose Compare and wait for the result to open in a new tab.'],
-      ['Inspect each marked region', 'Show the Markup Table. On the A-401 example, select each of the four cloud rows and inspect the page. Check the title-block change separately from the plan changes.', stepScreenshot(shotRevisionCompare768, shotRevisionCompare1536, 'Comparison of A-401 revisions with four violet clouds and four rows in the Markup Table')],
+      ['Inspect each marked region', 'Show the Markup Table. On the A-401 example, select each cloud row and inspect the page. Check the title-block change separately from the plan changes.', stepScreenshot(shotRevisionCompare768, shotRevisionCompare1536, 'Comparison of A-401 revisions with four violet clouds and four rows in the Markup Table')],
       ['Record the required response', 'Add comments to the clouds that need clarification. Save the comparison under a new name and open it again to check the comments.']
     ],
     outcomeTitle: 'Move from “something changed” to a reviewable action.',

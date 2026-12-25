@@ -1,4 +1,5 @@
 import React from 'react';
+import DrawingCorrectionNote from './DrawingCorrectionNote';
 import SampleLink from './SampleLink';
 import './TakeoffEvaluation.css';
 
@@ -24,6 +25,7 @@ export default function MetricPracticePlan({ source }) {
         </ol>
         <p>Calibrating does not use up a measurement, so these three fit the Free allowance. The worksheet adds the two areas into one total, so read each on its own label. Neither area deducts walls or adds waste.</p>
         <p>On November 6, 2026, the PolyPDF publisher followed these steps in public Mac 1.6.29 build 101 on this sheet. The readings were 40.00 m, 800.00 sq m, and 85.00 sq m. A saved copy of the German sheet kept its values after restarting the app with Unit system on Metric.</p>
+        <DrawingCorrectionNote />
       </div>
       <div className="takeoff-practice-files">
         <h3>Download the metric sheet</h3>

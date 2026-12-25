@@ -8,7 +8,7 @@ const post = {
   title: 'Why PDF Measurements Are Wrong (and How to Fix Them)',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-25',
   author: 'The PolyPDF team',
   readingTime: '9 min read',
   tag: 'Measure & Takeoff',
@@ -26,6 +26,7 @@ const post = {
   imageCacheToken: 'guides-20261221',
   platforms: 'macOS',
   practiceFiles: ['measurement-diagnostics.pdf'],
+  drawingsCorrected: true,
   heroImage: {
     src: screenshot,
     alt: 'PolyPDF dark mode showing Scale Not set and a 360.00 PDF-point line over a printed 20-foot reference',

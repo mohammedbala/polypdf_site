@@ -7,7 +7,7 @@ const post = {
   title: 'How to Calibrate a PDF Drawing Scale',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-25',
   author: 'The PolyPDF team',
   readingTime: '8 min read',
   tag: 'Measure & Takeoff',
@@ -25,6 +25,7 @@ const post = {
   imageCacheToken: 'guides-20261221',
   platforms: 'macOS',
   practiceFiles: ['measurement-diagnostics.pdf'],
+  drawingsCorrected: true,
   heroImage: {
     src: calibratedVerificationScreenshot,
     alt: 'PolyPDF dark-mode window showing an 18 PDF point per foot calibration and selected 12-foot verification measurement',

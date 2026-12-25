@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from 'react';
+import DrawingCorrectionNote from './DrawingCorrectionNote';
 import { Link, Navigate, useParams } from 'react-router';
 import { Reveal } from './SiteMotion';
 import {
@@ -385,6 +386,8 @@ const BlogPost = () => {
                       </li>
                     ))}
                   </ul>
+                  {entry.drawingsCorrected && <DrawingCorrectionNote kind="images" className="blog-practice-note" />}
+                  {entry.practiceNote && <p className="blog-practice-note">{entry.practiceNote}</p>}
                 </div>
               )}
               {entry.lede && <p className="legal-subtitle blog-lede">{entry.lede}</p>}

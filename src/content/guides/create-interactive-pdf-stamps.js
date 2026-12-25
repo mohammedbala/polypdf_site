@@ -10,7 +10,7 @@ const interactiveStampGuide = {
   title: 'Create Interactive PDF Review Stamps',
   date: '2026-09-07',
   dateLabel: 'September 7, 2026',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-25',
   author: 'The PolyPDF team',
   readingTime: '6 min read',
   tag: 'Markup & Review',
@@ -25,6 +25,7 @@ const interactiveStampGuide = {
   imageCacheToken: 'guides-20261221',
   platforms: 'macOS',
   practiceFiles: ['measurement-diagnostics.pdf'],
+  drawingsCorrected: true,
   heroImage: { src: builderImage, alt: 'PolyPDF interactive stamp builder showing a REVIEWED heading, Morgan Lee reviewer, automatic date, and checked Add to toolset option', caption: 'Drawing Review uses a 180 × 84 pt canvas and three fields. REVIEWED is fixed, Reviewer is prompted, and Review date uses Current date. Morgan Lee is fictional sample data.', width: 1920, height: 1050 },
   sections: [
     {

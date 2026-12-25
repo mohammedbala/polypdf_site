@@ -330,7 +330,7 @@ const productPosts = Object.freeze([
     title: 'Introducing PolyPDF Plugins',
     date: '2026-08-07',
     dateLabel: 'August 7, 2026',
-    dateModified: '2026-12-21',
+    dateModified: '2026-12-25',
     author: 'The PolyPDF team',
     readingTime: '9 min read',
     tag: 'Product',
@@ -355,6 +355,7 @@ const productPosts = Object.freeze([
     imageCacheToken: 'guides-20261221',
     platforms: 'macOS',
     practiceFiles: ['plugin-reference-sheet.pdf', 'mutcd-r1-1-reference-sheet.pdf'],
+    drawingsCorrected: true,
     heroImage: {
       src: pluginSidebarScreenshot,
       alt: 'The PolyPDF Plugins sidebar listing AISC Steel Sections, PDF Maps, and Professional Seal Maker beside a blank sample sheet',

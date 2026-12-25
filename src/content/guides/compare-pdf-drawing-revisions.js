@@ -5,7 +5,7 @@ const comparePdfDrawingRevisionsGuide = {
   title: 'How to Compare PDF Drawing Revisions',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-25',
   author: 'The PolyPDF team',
   readingTime: '9 min read',
   tag: 'Review & Markup',
@@ -23,6 +23,9 @@ const comparePdfDrawingRevisionsGuide = {
   imageCacheToken: 'guides-20261221',
   platforms: 'macOS',
   practiceFiles: ['compare-rev-a.pdf', 'compare-rev-b.pdf'],
+  drawingsCorrected: true,
+  practiceNote:
+    'In the corrected Revision B, a door moves, the wall between the office and the pantry is removed, and a counter with a sink is added. The change note and title block also differ. The four-cloud result in this guide comes from the earlier pair, so your result can show a different number of clouds.',
   heroImage: {
     src: compareEditableCloudsImage,
     alt: 'Dark-mode PolyPDF comparison result with four violet revision clouds, one selected cloud, full cloud style controls, and four visible Markup Table rows',

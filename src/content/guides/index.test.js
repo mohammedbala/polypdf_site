@@ -87,7 +87,7 @@ test('current guides use full desktop captures and keep the separate test cases 
       productVersion: 'PolyPDF 1.6.43',
       platforms: 'macOS',
       lastVerified: '2026-12-21',
-      dateModified: '2026-12-21',
+      dateModified: expect.stringMatching(/^2026-12-2[15]$/),
       heroImage: { width: 1920, height: 1050 }
     });
     expect(guide.releaseReviewed).toBeUndefined();

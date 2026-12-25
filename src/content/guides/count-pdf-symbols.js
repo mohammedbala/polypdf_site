@@ -9,7 +9,7 @@ const countPdfSymbolsGuide = {
   title: 'How to Count Symbols in a PDF Drawing',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-25',
   author: 'The PolyPDF team',
   readingTime: '9 min read',
   tag: 'Review & Markup',
@@ -27,6 +27,7 @@ const countPdfSymbolsGuide = {
   imageCacheToken: 'guides-20261221',
   platforms: 'macOS',
   practiceFiles: ['symbol-count-demo.pdf'],
+  drawingsCorrected: true,
   heroImage: {
     src: symbolSearchReviewImage,
     alt: 'M-201 in Symbol Search with 13 matches, 12 selected, the legend excluded and Count 12 ready',

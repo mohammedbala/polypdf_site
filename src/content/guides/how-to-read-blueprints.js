@@ -10,7 +10,7 @@ const post = {
   title: 'How to Read Blueprints with a Free Construction Drawing Set',
   date: '2026-12-18',
   dateLabel: 'December 18, 2026',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-25',
   author: 'The PolyPDF team',
   readingTime: '6 min read',
   tag: 'Measure & Takeoff',
@@ -27,7 +27,7 @@ const post = {
   heroImage: {
     src: blueprintScreenshot,
     alt: 'PolyPDF showing Willow Creek sheet A101, the first-floor plan, beside the architectural page thumbnails',
-    caption: 'Open Revision A and select the first floor in Thumbnails. Check A101 in the title block before looking for the two north rooms.',
+    caption: 'Open Revision A and select the first floor in Thumbnails. Check A101 in the title block before looking for the two north rooms. This screenshot shows the sheet before it was corrected on December 25, 2026. Section marks and some room names have moved, so use the downloaded PDF for the exercise.',
     provenance: 'Willow Creek Community Center practice set, architectural Revision A.',
     width: 1920,
     height: 1050
@@ -60,9 +60,9 @@ const post = {
       body: [
         { kind: 'figure', src: library + 'previews/' + architecture + '--page-01.png', width: 1440, height: 960,
           alt: 'Willow Creek ground floor plan A101 with a central corridor and two restrooms on the south side',
-          caption: 'Start at corridor 111. The north arrow points up, and the two restrooms sit below the corridor between the admin office and the mechanical room.' },
-        { kind: 'p', text: 'A floor plan gives a view from above. Find the north arrow near the upper right of A101. Trace corridor 111 east from the lobby end. On its south side, look for the curved door swings into Restroom A and Restroom B. Write down their room numbers, 107 and 108.' },
-        { kind: 'p', text: 'Now find a split circle near the end of the corridor. Its top number is 1 and its lower half says A201. Turn to sheet A201 and look for view 1. The title under that view reads North Elevation. An elevation shows a face of the building. View 3 is a section, a cut through the building that shows the spaces under the roof.' },
+          caption: 'Start at corridor 111. The north arrow points up, and the two restrooms sit below the corridor between the lobby and the mechanical room.' },
+        { kind: 'p', text: 'A floor plan gives a view from above. Find the north arrow near the upper right of A101. Start at the exterior door at the west end of corridor 111 and trace the corridor east. On its south side, pass the admin office and the lobby. The next two doors open into Restroom A and Restroom B. Write down their room numbers, 107 and 108.' },
+        { kind: 'p', text: 'Now find the two split circles, one above the plan and one below it. In each circle the top number is 3 and the lower half says A201. The broken line between them shows where the building is cut, and the black arrows show which way you are looking, here east. Turn to sheet A201 and find view 3. The title under it reads Transverse Building Section. A section is a cut through the building that shows the spaces under the roof. View 1 on the same sheet is the North Elevation. An elevation shows one outside face of the building.' },
         { kind: 'p', text: 'For a floor finish, go back to the plan. Use the elevation or section when you need vertical information, such as the height of a wall.' }
       ]
     },
@@ -119,7 +119,7 @@ const post = {
   ],
   faqs: [
     { question: 'Which blueprint should a beginner read first?', answer: 'Start with the drawing index if the set has one, then use the floor plan to locate a single room. Follow that room number to the drawing that answers your question, such as a floor finish plan.' },
-    { question: 'How do I read 1 over A201 on a blueprint?', answer: 'In this example, 1 identifies the view and A201 identifies the sheet. On A201, find view 1 and read its title and scale. Check the project legend for the symbols used on your own set.' },
+    { question: 'How do I read 3 over A201 on a blueprint?', answer: 'In this example, 3 identifies the view and A201 identifies the sheet. The arrow beside the circle shows the viewing direction. On A201, find view 3 and read its title and scale. Check the project legend for the symbols used on your own set.' },
     { question: 'Can I read a construction plan without measuring software?', answer: 'Yes. The room labels, notes, dimensions and schedules provide enough information to solve this exercise. A calibrated PDF tool lets you check drawn distances separately.' }
   ],
   relatedSlugs: ['quantity-takeoff', 'calibrate-pdf-drawing-scale', 'compare-pdf-drawing-revisions'],

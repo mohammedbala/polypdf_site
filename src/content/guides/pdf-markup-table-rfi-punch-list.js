@@ -5,7 +5,7 @@ const pdfMarkupTableGuide = {
   title: 'Use a PDF Markup Table for RFI and Punch-List Review',
   date: '2026-08-19',
   dateLabel: 'August 19, 2026',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-25',
   author: 'The PolyPDF team',
   readingTime: '9 min read',
   tag: 'Review & Markup',
@@ -23,6 +23,7 @@ const pdfMarkupTableGuide = {
   imageCacheToken: 'guides-20261221',
   platforms: 'macOS',
   practiceFiles: ['markup-coordination-demo.pdf', 'markup-review.pdf'],
+  drawingsCorrected: true,
   heroImage: {
     src: markupReviewImage,
     alt: 'A PolyPDF drawing review with an RFI callout, a revision cloud, a completed-work rectangle, and three matching Markup Table rows',
