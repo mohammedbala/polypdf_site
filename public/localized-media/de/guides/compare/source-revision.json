@@ -1,0 +1,20 @@
+{
+  "locale": "de-DE",
+  "correctedAt": "2026-12-25",
+  "receipt": "verification.json",
+  "receiptSha256": "3069245a4fda10a808d3b9d1284455b44252405d4634760a051730916bec16a0",
+  "sources": [
+    {
+      "url": "/localized-media/de/samples/compare/architektur-revision-a.pdf",
+      "recordedSha256": "a70c762fbdade60284bb9bb7340b0355b2392551daacf3d06b03546316adcb30",
+      "currentSha256": "e4f1771a667f853404ae46ee8ccc4228888f5483f2753e143c5ae5bd158f41a3"
+    },
+    {
+      "url": "/localized-media/de/samples/compare/architektur-revision-b.pdf",
+      "recordedSha256": "423a0dc9282933056d3b40d6878a9e8e786fc7096c6e9c65eddd1c9f2d08248f",
+      "currentSha256": "396c3569256683ca57a68f520fcd220e28b8a8adab0d24081aa5017f85a9c0c3"
+    }
+  ],
+  "currentSourcesTestedInApp": false,
+  "note": "The drawings were corrected after the recorded run. The receipt, screenshots and exports show the earlier files. The corrected files have not been tested in the app again."
+}

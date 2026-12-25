@@ -1,11 +1,13 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
 const {JSDOM}=require('jsdom'),{assetPath,needsLocalization}=require('./media.cjs');
+const {checkSourceRevision}=require('./source-revision.cjs');
 const root=path.resolve(__dirname,'../..'),read=f=>fs.readFileSync(path.join(root,f)),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 const route='/blog/redact-and-sanitize-pdf',bytes=read(`build/de${route}/index.html`),d=new JSDOM(bytes.toString()).window.document;
 const manifest=JSON.parse(read('src/localization/walkthrough-media.json')),profile=JSON.parse(read('scripts/localization/redaction-de.json')),receipt=JSON.parse(read('public/localized-media/de/guides/redaction/verification.json'));
 assert.deepEqual(manifest.locales.de.pages[route],profile);assert.equal(manifest.locales.de.status,'pilot');assert.equal(d.documentElement.lang,'de');
-assert.equal(receipt.profileSha256,hash(read('scripts/localization/redaction-de.json')));assert.equal(receipt.runnerSha256,hash(read('scripts/localization/capture-redaction-de.mjs')));
+// The page text notes the drawing correction, so the page is no longer bound to the profile hash of the recorded run.
+checkSourceRevision('redaction');assert.equal(receipt.runnerSha256,hash(read('scripts/localization/capture-redaction-de.mjs')));
 assert.equal(receipt.exportVerificationSha256,hash(read('public/localized-media/de/samples/redaction/export-verification.json')));
 for(const shot of receipt.shots)assert.equal(hash(read(`build/localized-media/de/guides/redaction/${shot.file}`)),shot.sha256);
 const neutral=new Set(manifest.languageNeutralAssets),images=[...d.querySelectorAll('img')].filter(n=>!neutral.has(assetPath(n.src)));

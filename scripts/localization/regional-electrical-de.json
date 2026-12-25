@@ -14,11 +14,11 @@
     },
     "electrical.counts": {
       "source": "Count only the E101 plan boundary, then compare with the E601 fixture and device schedule. The plan contains 24 luminaires, including 4 emergency units, and 18 receptacles, including 2 GFCI devices. The categories below separate those subsets so each item appears once.",
-      "target": "Zählen Sie nur die gekennzeichneten Plansymbole auf E101 und vergleichen Sie sie mit der Liste auf E501. Der Grundriss enthält 24 Leuchten, 12 Steckdosen und 8 Schalter. Jede Kategorie wird getrennt erfasst; Legende und Stromlaufschema zählen nicht mit."
+      "target": "Zählen Sie nur die gekennzeichneten Plansymbole auf E101 und vergleichen Sie sie mit der Liste auf E501. Der Grundriss enthält 24 Leuchten, 12 Steckdosen und 8 Schalter. Jede Kategorie wird getrennt erfasst; Legende und Übersichtsplan zählen nicht mit."
     },
     "electrical.exclude": {
       "source": "E101 has one extra luminaire and one extra receptacle in its legend. E601 contains details and schedules, not another floor of installed devices.",
-      "target": "Die Legende auf E101 enthält jeweils eine zusätzliche Leuchte, Steckdose und einen Schalter. Die Symbole im Stromlaufschema auf E501 stellen keine weiteren installierten Geräte dar."
+      "target": "Die Legende auf E101 enthält jeweils eine zusätzliche Leuchte, Steckdose und einen Schalter. Die Symbole im Übersichtsplan auf E501 stellen keine weiteren installierten Geräte dar."
     },
     "electrical.classify": {
       "source": "Similar base symbols can have different tags or battery markers. Inspect those marks yourself; do not assume one Symbol Search capture understands the E or G classification.",
@@ -50,7 +50,7 @@
     },
     "electrical.detail": {
       "source": "Keep E601 diagrams and schedules out of scaled measurements: they are not to scale.",
-      "target": "Das Stromlaufschema auf E501 ist ohne Maßstab. Das gesonderte Leuchtendetail hat einen eigenen Maßstab 1:5 und eine 0,50-m-Referenz."
+      "target": "Der Übersichtsplan auf E501 ist ohne Maßstab. Das gesonderte Leuchtendetail hat einen eigenen Maßstab 1:5 und eine 0,50-m-Referenz."
     }
   },
   "tables": {

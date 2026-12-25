@@ -230,4 +230,14 @@ function verifyMediaFiles(manifest, productLocales, readAsset, localeIds = Objec
   }
 }
 
-module.exports = { assetPath, needsLocalization, resolveAsset, localizeWalkthroughMedia, localizeRegionalCopy, inventoryWalkthroughMedia, verifyMediaFiles };
+// One sample pack is registered at a time, so check its own files only. The complete manifest is
+// checked by the site build and test/localized-walkthrough-media.test.cjs.
+function verifySamplePack(manifest, productLocales, readAsset, localeId, prefix) {
+  const pack = manifest.locales[localeId];
+  const assets = Object.fromEntries(Object.entries(pack.assets).filter(([source]) => source.startsWith(prefix)));
+  if (!Object.keys(assets).length) throw new Error(`No registered sample files: ${localeId} ${prefix}`);
+  const { regionalForm, ...rest } = pack;
+  verifyMediaFiles({ ...manifest, locales: { [localeId]: { ...rest, assets } } }, productLocales, readAsset, [localeId]);
+}
+
+module.exports = { verifySamplePack, assetPath, needsLocalization, resolveAsset, localizeWalkthroughMedia, localizeRegionalCopy, inventoryWalkthroughMedia, verifyMediaFiles };

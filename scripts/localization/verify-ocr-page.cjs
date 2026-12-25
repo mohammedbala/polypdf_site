@@ -1,15 +1,16 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
 const {JSDOM}=require('jsdom'),{assetPath,needsLocalization}=require('./media.cjs');
+const {checkSourceRevision}=require('./source-revision.cjs');
 const root=path.resolve(__dirname,'../..'),read=f=>fs.readFileSync(path.join(root,f));
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex'),route='/blog/ocr-scanned-pdf-drawings';
 const bytes=read(`build/de${route}/index.html`),d=new JSDOM(bytes.toString()).window.document;
 const manifest=JSON.parse(read('src/localization/walkthrough-media.json')),profile=JSON.parse(read('scripts/localization/ocr-de.json'));
 const receipt=JSON.parse(read('public/localized-media/de/guides/ocr/verification.json'));
 assert.deepEqual(manifest.locales.de.pages[route],profile);assert.equal(manifest.locales.de.status,'pilot');assert.equal(d.documentElement.lang,'de');
-assert.equal(receipt.profileSha256,hash(read('scripts/localization/ocr-de.json')));
+// The page text notes the drawing correction, so the page is no longer bound to the profile hash of the recorded run.
 assert.equal(receipt.captureScriptSha256,hash(read('scripts/localization/capture-ocr-de.mjs')));
-assert.equal(receipt.sourceHash,hash(read('public/localized-media/de/samples/ocr/bestandsplaene-a101-c101.pdf')));
+checkSourceRevision('ocr');
 assert.equal(receipt.exportVerificationSha256,hash(read('public/localized-media/de/samples/ocr/export-verification.json')));
 assert.deepEqual(receipt.searches.reopen,receipt.searches.walkthrough);
 for(const shot of receipt.shots)assert.equal(hash(read(`build/localized-media/de/guides/ocr/${shot.file}`)),shot.sha256);
@@ -41,5 +42,5 @@ for(const prefix of ['']){
 }
 const files=['scripts/localization/ocr-de.json','scripts/localization/prepare-ocr-de.py','scripts/localization/capture-ocr-de.mjs','scripts/localization/register-ocr-de.cjs','scripts/localization/verify-ocr-de.py','scripts/localization/verify-ocr-page.cjs','src/content/guides/ocr-scanned-pdf-drawings.js','src/localization/walkthrough-media.json'];
 fs.mkdirSync(path.join(root,'public/localized-media/de/guides114'),{recursive:true});
-fs.writeFileSync(path.join(root,'public/localized-media/de/guides114/ocr-page-verification.json'),JSON.stringify({status:'passed',route:'/de'+route+'/',htmlSha256:hash(bytes),localizedImages:images.length,localizedPdfDownloads:2,sourceFiles:Object.fromEntries(files.map(f=>[f,hash(read(f))])),checks:['German actual app images and regional drawing preview','Original image-only scan and saved searchable PDF verified by hash','One search hit on each page survives a full app restart','Recognition errors, faint OCR rendering and incomplete Office localization disclosed','English source retained; new regional guides validated separately'],evidenceScope:'Historical native captures and output receipts retain their original version and scope; this check validates website integration.',limitations:['No new end-to-end qualification of every historical German workflow','No new Windows or native iPad qualification']},null,2)+'\n');
+fs.writeFileSync(path.join(root,'public/localized-media/de/guides114/ocr-page-verification.json'),JSON.stringify({status:'passed',route:'/de'+route+'/',htmlSha256:hash(bytes),localizedImages:images.length,localizedPdfDownloads:2,sourceFiles:Object.fromEntries(files.map(f=>[f,hash(read(f))])),checks:['German actual app images and regional drawing preview','Corrected image-only scan and earlier saved searchable PDF verified by separate hashes','One search hit on each page survives a full app restart','Recognition errors, faint OCR rendering and incomplete Office localization disclosed','English source retained; new regional guides validated separately'],evidenceScope:'Historical native captures and output receipts retain their original version and scope; this check validates website integration.',limitations:['No new end-to-end qualification of every historical German workflow','No new Windows or native iPad qualification']},null,2)+'\n');
 console.log('German OCR page verified: four images, two PDF downloads, actual search/reopen counts and regional copy.');

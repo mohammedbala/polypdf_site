@@ -82,7 +82,7 @@ def references(documents):
         ["A01", a["file"], "A101", "Gedruckte Referenzstrecke", calibration["metres"], "m", "5 m bei 1:50; anschließend unabhängige Maße prüfen."],
         ["A02", a["file"], "A101", "Äußere Gebäudebreite", af["buildingMetres"][0], "m", "Nach der Kalibrierung unabhängig messen."],
         ["A03", a["file"], "A101", "Äußere Gebäudetiefe", af["buildingMetres"][1], "m", "Nach der Kalibrierung unabhängig messen."],
-        ["A04", a["file"], "A101", "Brutto-Grundfläche", af["areaSquareMetres"], "m²", "24 × 15 m; keine Netto-Raumfläche und keine Wandabzüge."],
+        ["A04", a["file"], "A101", "Bruttogrundfläche", af["areaSquareMetres"], "m²", "24 × 15 m; keine Netto-Raumfläche und keine Wandabzüge."],
         ["F01", finishes["file"], "I101", "Fliesenbelag F2", ff["tileSquareMetres"], "m²", "Raum 107 und 108 jeweils 18 m²; Zuschläge separat erfassen."],
         ["F02", finishes["file"], "I101", "Elastischer Belag F1", ff["resilientSquareMetres"], "m²", "Zonen gemäß Planbegrenzung; keine Wandabzüge oder Zuschläge."],
         ["E01", electrical["file"], "E101", "Leuchten im Grundriss", ef["planCounts"]["light"], "Stück", "Legende und Details nicht mitzählen; jeder Suchtreffer ist zu prüfen."],
@@ -121,14 +121,14 @@ def guide(documents, rows):
     drawings = "".join(f'<li><a href="zeichnungen/{doc["file"]}">{html.escape(doc["file"])} · 2 Blätter</a></li>' for doc in documents)
     table = "".join("<tr>" + "".join(f"<td>{html.escape(german_number(value))}</td>" for value in [row[0], row[3], f"{german_number(row[4])} {row[5]}", row[2], row[6]]) + "</tr>" for row in rows)
     return page("Bauzeichnungen prüfen", f"""
-<p>PolyPDF · Übungsmaterial für Deutschland · 20.10.2026</p>
+<p>PolyPDF · Übungsmaterial für Deutschland · 20.10.2026 · Zeichnungen korrigiert am 25.12.2026</p>
 <h1>Zeichnung, Aufmaß und Weitergabe prüfen</h1>
 <p>Das Bürgerhaus am Lindenpark ist ein fiktives Bauprojekt in Musterstadt. Dieses Paket enthält sechs PDFs mit zwölf A1-Blättern, vierzehn Referenzwerten und eine leere Ergebnisliste mit 33 Prüfschritten für Mac, Windows und iPad.</p>
 <p class="note">Die Zeichnungen und Referenzwerte sind Übungsmaterial. Sie sind keine Bauunterlagen oder abgeschlossenen App-Prüfungen. Alle Ergebniszeilen beginnen mit NICHT AUSGEFÜHRT. Die Plattformspalten dienen der eigenen Prüfung und belegen keine Funktionsgleichheit.</p>
 <h2>Mit dem Aufmaß beginnen</h2>
 <ol><li>Öffnen Sie <a href="evaluation-results.csv">die Ergebnisliste</a> und tragen Sie Version, Build, Betriebssystem und Lizenzumfang ein. Aktuelle Funktionen und Voraussetzungen finden Sie auf der <a href="https://www.polypdf.com/product-facts/">Produktseite</a>.</li>
 <li>Öffnen Sie <a href="zeichnungen/{documents[0]["file"]}">A101, Revision A</a>, und speichern Sie eine Arbeitskopie. Kalibrieren Sie die gedruckte 5-m-Referenz bei 1:50.</li>
-<li>Prüfen Sie unabhängig 24 m Gebäudebreite und 15 m Tiefe. Umfahren Sie die äußere Begrenzung: 360 m² Brutto-Grundfläche.</li>
+<li>Prüfen Sie unabhängig 24 m Gebäudebreite und 15 m Tiefe. Umfahren Sie die äußere Begrenzung: 360 m² Bruttogrundfläche.</li>
 <li>Speichern und öffnen Sie die PDF-Kopie erneut. Exportieren Sie das Aufmaß und prüfen Sie Blatt, Revision, Bezeichnung, Einheit und Zahlenwert. Erfassen Sie das tatsächliche Ergebnis und die Ausgabedatei.</li></ol>
 <h2>Weitere Übungen</h2><ul>
 <li><strong>Bodenbeläge:</strong> I101 enthält 36 m² Fliesenbelag in den Räumen 107/108 und 324 m² elastischen Belag. Die Maße folgen den eingezeichneten Zonen. Zuschläge bleiben getrennt; die Details auf I501 haben eigene Maßstäbe.</li>
@@ -158,7 +158,7 @@ def build(source, output):
     for document in documents:
         payloads["zeichnungen/" + document["file"]] = (source / document["file"]).read_bytes()
     record = {
-        "locale": "de-DE", "region": "DE", "preparedAt": DATE, "referenceOnly": True,
+        "locale": "de-DE", "region": "DE", "preparedAt": DATE, "drawingsCorrectedAt": "2026-12-25", "referenceOnly": True,
         "runtimeVerification": "not_performed", "sourceProject": manifest["project"],
         "sourceManifestSha256": source_hash, "documents": documents,
         "referenceCount": len(rows), "blankChecks": len(results)-1, "platforms": list(PLATFORMS),

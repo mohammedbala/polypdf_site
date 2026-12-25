@@ -2,7 +2,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
-const { verifyMediaFiles } = require('./media.cjs');
+const { verifySamplePack } = require('./media.cjs');
 const root = path.resolve(__dirname, '../..');
 const base = '/localized-media/de/samples/evaluation';
 const folder = path.join(root, 'public', base);
@@ -55,7 +55,7 @@ pack.regionalText = { ...pack.regionalText,
   },
   'evaluation.dimensions': {
     source: 'Check the independent 96 ft width and 60 ft depth, then measure the outside boundary: 5,760 sq ft gross. These are two length checks and one area.',
-    target: 'Prüfen Sie unabhängig 24 m Breite und 15 m Tiefe. Messen Sie anschließend die äußere Begrenzung: 360 m² Brutto-Grundfläche. Das sind zwei Längenprüfungen und eine Flächenmessung.'
+    target: 'Prüfen Sie unabhängig 24 m Breite und 15 m Tiefe. Messen Sie anschließend die äußere Begrenzung: 360 m² Bruttogrundfläche. Das sind zwei Längenprüfungen und eine Flächenmessung.'
   },
   'evaluation.results': {
     source: 'The kit contains original source drawings and authored references, not completed app tests. The 22 platform checks start as NOT RUN. Record your own results, including misses and unexpected differences. Historical app exports elsewhere on this site use separate drawings and keep their original version labels.',
@@ -63,9 +63,9 @@ pack.regionalText = { ...pack.regionalText,
   }
 };
 const registry = JSON.parse(fs.readFileSync(path.join(root, 'src/localization/product-locales.json'))).locales;
-verifyMediaFiles(media, registry, asset => {
+verifySamplePack(media, registry, asset => {
   const publicFile = path.join(root, 'public', asset);
   return fs.readFileSync(fs.existsSync(publicFile) ? publicFile : path.join(root, 'build', asset));
-}, ['de']);
+}, 'de', '/samples/evaluation/');
 fs.writeFileSync(mediaPath, JSON.stringify(media, null, 2)+'\n');
 console.log(`Registered German evaluation kit, references, blank results and regional exercise text. Pack status: ${pack.status}.`);

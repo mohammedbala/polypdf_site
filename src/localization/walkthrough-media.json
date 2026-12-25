@@ -10,10 +10,10 @@
           "url": "/localized-media/de/samples/construction/01-Lageplan-und-Gelaende.pdf",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "177f25d51559feef89a776ac7f88a928afa49da16ea0e9fbf972a7bfc1db8009",
-          "sha256": "3752ed88a9b8a9b3927d82bfe6291348b1db71ea96f60217632c8dd3620ae3bb",
+          "sourceSha256": "d569b42cd8df84599295c321e97f37c8f406585db38cbb8ee701794843577b41",
+          "sha256": "ea98ad1bd8f31195126dfeb2d535cbeee9cde79f2fb76774e6b0e8c0f4ac0825",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json"
@@ -22,10 +22,10 @@
           "url": "/localized-media/de/samples/construction/previews/01-1.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "a2ed10f739868367fca03444dc534c2744cf0ab391d1478a992de349d8415f13",
-          "sha256": "16e81128955d3a00305bee95f1e7615321d4f2ae0051e81a6864867aa569304a",
+          "sourceSha256": "7cc1f47e172a98a4a2357548a8d67aa65de94be5ad99044e062077d26d6f9a2f",
+          "sha256": "8c6a70cf63f3fc845c73168f3e93f3e7ec3142deaaee17c7fcf1eca16c9bc5b3",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -37,10 +37,10 @@
           "url": "/localized-media/de/samples/construction/previews/01-2.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "550fa0f5c9972f995b2da371e05bba579527bdc4eaaad3efdd4180e764946150",
-          "sha256": "b0254b40d942e14756a7e8aff81f51e85a3a0800d5d4e0652f08bac82da289bd",
+          "sourceSha256": "b98166805ff2b55295e7812bc1ebaa6e28a0b1ae1c59443cade8711cda4782f2",
+          "sha256": "b308e7c9c7b969c732b40c4744ca16cfb825d72e0f6de3a7831c636d42851efe",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -52,10 +52,10 @@
           "url": "/localized-media/de/samples/construction/02-Architektur-Revision-A.pdf",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "0a05c64b7074e55576952ccc493fcc3f07761fe038c53f3ec0ac73562bcebe51",
-          "sha256": "6d091b9d34967e55fc413a7828cc47dcc5662acd2818d768238ad9fa6efc13ed",
+          "sourceSha256": "72eba5cbca8b6d3cd060246eb63fed7dff93e945b527297b33956f39c2f6ced6",
+          "sha256": "c30d5ed0b9f8a516b4ee09b45959f7c5ada50347862015f5a123f01f0cf4ae7c",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json"
@@ -64,10 +64,10 @@
           "url": "/localized-media/de/samples/construction/previews/02-1.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "a21009b0fd505b447f2cab643fb9f23969be960a50ae5c3cc52fb56cc0566328",
-          "sha256": "795e4ec07257f8b91157f3d832f2255f76b78b3461180d84239639b67e1f85c7",
+          "sourceSha256": "3cc9759945adede034c7bc19dcc6cb870f917584445d63a26fbb2c5c896db988",
+          "sha256": "294ba9942b2bbf95c8e578750c4fbc6f0a1b1c05c6d70564ad8f0e129c61de36",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -79,10 +79,10 @@
           "url": "/localized-media/de/samples/construction/previews/02-2.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "b95780325b18ed72d2b7af2fb626dab7ab38be94e5636f75ed775d5121197453",
-          "sha256": "9d9b2bd548fb04cd8604a3c6187d4377f99db618bd69b3795e5f27f9f2720af2",
+          "sourceSha256": "d12e0348eb87c15c387845be8fff125ce644ee68ecc50b4c864b62844fe09461",
+          "sha256": "cab0c3fd4fd3322a36771fefe959e4747da8fbf916b90a6b7b5ff13168e8ccc1",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -94,10 +94,10 @@
           "url": "/localized-media/de/samples/construction/03-Architektur-Revision-B.pdf",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "546ea7eac41a9451f28b236a836bec95d9df0b3ce01b9b6c33d25547ff2c5647",
-          "sha256": "4231ebda5b97e3749863a86f931693c1c5d9aba06c210058cfe9237da5d47f46",
+          "sourceSha256": "00fb47e1d417d69ee88f4362dfbca40d5e9912846a66505d2beef4bf193aeda9",
+          "sha256": "f342266ccb33919b3efe4671a112fd898df7636fa6f11a8244b71a8463372ec3",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json"
@@ -106,10 +106,10 @@
           "url": "/localized-media/de/samples/construction/previews/03-1.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "2937fd2ee591aa38d958d4ed01ef6e60a847fb201220d1e690c6d309fee8f5b7",
-          "sha256": "e084de66eb2b2d91f6c183a68775e3dd36f41fa67434b787eac08921f5846ff7",
+          "sourceSha256": "e5f111dc1c7f5c8a16f9df75ee39f12dea59d9a0d36ed25f2541387961079f7f",
+          "sha256": "be3fd0f7a766c0734f285909ad4b8fe0fcdd7e3d156f4df4c8242a0e0d28c43e",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -121,10 +121,10 @@
           "url": "/localized-media/de/samples/construction/previews/03-2.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "8f70df42dc9ce25b60bd6034c03f1b879c5e5974ce5551276257166f5ae2fe4a",
-          "sha256": "3b5ff2802474af6944900c4f63aeb13a4a7fad6264074e9f63a12ba7fa88d983",
+          "sourceSha256": "1cc78a75cc3ab3a51bf3caa3dc36e9f90f298960e19364a7f4125a3c56e4d63c",
+          "sha256": "d6ebf93a0bab3946ac6ec05967abd854fb8e64793ac8e5ec1974ec5dde5af2c8",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -136,10 +136,10 @@
           "url": "/localized-media/de/samples/construction/04-Fundamente-und-Tragwerk.pdf",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "e2cd6fd0ad13ef82a2e27a6a6770f769b707a43d534a7260b71c0763e3aa0a23",
-          "sha256": "330f8c66e34a576cc04298bb0e7670bac9e6efebc3b2434a5675cf637a3217ee",
+          "sourceSha256": "aa6a98625dea1240b1ff74737367532d08127564c64637fc01a08fa322d6fe57",
+          "sha256": "c172722ab1aa26521f6e6b78ce1c215223f18e963a289ade56b8bdb3e360b7ad",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json"
@@ -148,10 +148,10 @@
           "url": "/localized-media/de/samples/construction/previews/04-1.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "0abc91fdde1f507fe8d342882172efecf960dee726fdaf3a892494149188473a",
-          "sha256": "b1732c3e9ff3f5cfa0aa5c25fe944fcc3867c82fe853cd12e1736e4878c7970e",
+          "sourceSha256": "77888a912074ed01f2e0f9592d12401f68040028d59d7c079de316a2725d6621",
+          "sha256": "c6f67d9ab82f645466d7b5005573a7ce24254785f8cba172fe97ddc0d47807cb",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -163,10 +163,10 @@
           "url": "/localized-media/de/samples/construction/previews/04-2.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "9ee366ffa7fd57640cd88c56ca8231364f5e6202ee390e17b7ef29e28163504a",
-          "sha256": "c879b85f16dd85ef8d43fc900b732e91a8ddd648bd01192858b2cc2382d13ffc",
+          "sourceSha256": "a9bd7ea58e558763f22f7199e3c882380c89fa59c74eec8d1fd430bc1ce1698d",
+          "sha256": "9d0162cef42c14bb73af95c6d9c78310f0f69dd8dfb19d8bf7911b7f3a3419f3",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -178,10 +178,10 @@
           "url": "/localized-media/de/samples/construction/05-Lueftung.pdf",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "9fab23b2ac3cceee1153e42c197c045ecfd351c2706071c7293bf4fe31a4b6d3",
-          "sha256": "36c180a01d8709f99848a30165fb445d07b8041bc842d09d1e25aa6f3bb9f096",
+          "sourceSha256": "849b6ddec653ca5269eebd0882d1f8b5309a84db302fdb196e9bc3ef08cf84f0",
+          "sha256": "9efa876bc96e11341402e94a9a1f60b822f2dd955ca5bb5b88b6f4228902a3b0",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json"
@@ -190,10 +190,10 @@
           "url": "/localized-media/de/samples/construction/previews/05-1.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "04a4534339ccfbd483bc41e0e64cf1580cd794cdd388d2e90a591b4efcfe07f7",
-          "sha256": "d2dcdb11ddc67c9acce33cbcc30157ab4fb26c53ffa504c57ee8aef65bba1e42",
+          "sourceSha256": "431a0970dde3041ff7ed6f9ba69e2a996fafbef9befcf1497c097832f99d8e64",
+          "sha256": "e0463ebcb91658628970a15942618800574bd25af7fbfc75c6086ac84143307b",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -205,10 +205,10 @@
           "url": "/localized-media/de/samples/construction/previews/05-2.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "53a0cdf08ea3e1ef4cc48396fa37ef487b1914394f08e7d882907abe16e2a163",
-          "sha256": "b54b07ef793fbdbbe4f27e4dc4c943bac8933b7f654242ca2173854ca636cce5",
+          "sourceSha256": "40823d95af06ea7b2bf2cac7e4f7fbafff7677d990a6dbe31ffb024b64d68a58",
+          "sha256": "dd9ae1b6d2debf30918c508252ee47cf9859ff25a4ca7ef44032bed5c72041b5",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -220,10 +220,10 @@
           "url": "/localized-media/de/samples/construction/06-Beleuchtung-und-Elektro.pdf",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "7cf37860e4da7a744fb4e66f594c6e3f6e4cdc4d37f932a6c0155267223a6e60",
-          "sha256": "3ea5b1fda02a1042cb6dd7578dd1e104da97da8a781c193c59093d7448f7c68a",
+          "sourceSha256": "643f171f737344594fab12bfed5eac22e24e8dca4fad48d7bccb26421b5858c7",
+          "sha256": "e9683e409c554a1843d923050da96aaa75aa6afd326d2d2f9fa5c88708782079",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json"
@@ -232,10 +232,10 @@
           "url": "/localized-media/de/samples/construction/previews/06-1.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "268fe5b1c28551a1c1fbce905f0118a8681b92efdb41ed8a7bee870ea5709db0",
-          "sha256": "2e02a7bce843f12938a56a473882ed2c285b91693461ebab75238e9162397a38",
+          "sourceSha256": "3efe0a536a9e30ea11d6fbc6f82baa23e8b1d47e3a867b12aed34421d9e111b4",
+          "sha256": "d90860745545353bf710c5148ab40a2381bdf19ea890d90b5760a3b70c33a8b4",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -247,10 +247,10 @@
           "url": "/localized-media/de/samples/construction/previews/06-2.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "902032729c4fb2e8a664d63891c343c33a484d1e2d0bf8abde32c7f917b77a8e",
-          "sha256": "f9ee88cc1996df2f64c3808737af014baa90a628b328721d503a549ecba39647",
+          "sourceSha256": "beebe5afd2507018d93705c4dadeda32e14b1a7484c9ff3d5c0ec245e59da0ef",
+          "sha256": "9fff9737a3ba37f6cb7a113674b6972a8fb18df60c612a9b743246785e302ccf",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -262,10 +262,10 @@
           "url": "/localized-media/de/samples/construction/07-Trinkwasser-und-Entwaesserung.pdf",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "d1454428f316d5f293cf6a3514cb60571c59a3483ca7aa0e74a9a5424ee9b518",
-          "sha256": "99299d1259276f3af8196c15162300596fbc9eeeca660d5dad1fcc67067448ef",
+          "sourceSha256": "191b67229ab0456b48ee73dcb083bcbbfbe01d84ee8a64e7365ca4c82b147940",
+          "sha256": "f8975515d5fcd6e0ea2d8e7b9b9a2871178cfec51e16a701f657133b7a58abd1",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json"
@@ -274,10 +274,10 @@
           "url": "/localized-media/de/samples/construction/previews/07-1.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "2d68d2925c8c0ce84a3fc8db011a25a2e1c39b4ab4ccf2447e2db62a5581b038",
-          "sha256": "ff39380b9566edff18d28b7ffbcd50e490aca3ad27b87bffbbf037e5c9043117",
+          "sourceSha256": "4654b2566de8991460e979b7db163cbdccf4292309f43ef41c13017228460b20",
+          "sha256": "cd794d434fd9530447e40ad1904733963739ba16af8ab883d6c7541c499fdf01",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -289,10 +289,10 @@
           "url": "/localized-media/de/samples/construction/previews/07-2.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "74719c10b254cedfc4957b31ad3363fc0c2f1ea6a1c62de6ece8f27c1da35d49",
-          "sha256": "54fdd6ae4813ae2ade9eeca2a4a3156b5337e5c3e711a34dd8f0adb4a847ac16",
+          "sourceSha256": "fcc5e55a4524240e5c14f1541c63bb7a61c3738d75a33ac6a771553c877605ae",
+          "sha256": "b10d889ff1a33c0dc472f8642a6855b5e6471cf4355c593916609d564b69c44d",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -304,10 +304,10 @@
           "url": "/localized-media/de/samples/construction/08-Brandschutz-Uebungsplan.pdf",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "27952ec9097c89734f80610387f02002a7776e35ad18c83e8de66ee7c0b3356c",
-          "sha256": "0afd2f95a3617a66fdb046586f3b1824096c1ef20a667b612e32a738da895a6a",
+          "sourceSha256": "31bf156dcd5ee2f7872e1d13dee3f85f058a31ebd986b7db33628abbe2b441b7",
+          "sha256": "28d4da06aae07dd68d753a7cad71decb3406f7ea9caf6f1dceb6e7b83fcb8c13",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json"
@@ -316,10 +316,10 @@
           "url": "/localized-media/de/samples/construction/previews/08-1.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "8026bf80b4acf7a3b0fb793417a614b30a1cd48341777fa6c5af462494e19f7c",
-          "sha256": "356d19db732f9a7ab9cc3603d5684425f0e3389c94928087e56c2063abb25d18",
+          "sourceSha256": "746c2c62462906b790e966dfb4c8d5501f95eb68ef60287ec16c78e5758915a7",
+          "sha256": "48f5a53067701013829efd5ebb5312eb34fdaeb3b2c33886a3ffbcffdbc5b679",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -331,10 +331,10 @@
           "url": "/localized-media/de/samples/construction/previews/08-2.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "aec1127265ac0e50c62043be9aaf602155d41b26471fc3059111307519f61ffd",
-          "sha256": "3cf893ac4c22a82261301fb05bee77daf2ef2cc233d0e9ad2c8f89a8dee5de34",
+          "sourceSha256": "9dd0d8e7731da762c7afce12b27ae1fc260df79e9bc64ed9ef3535a8237d80a2",
+          "sha256": "d8355239bd88531f168d3e19c05581180b052ef74295119c07af30bae2d1b3d3",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -346,10 +346,10 @@
           "url": "/localized-media/de/samples/construction/09-Landschaft-und-Aussenanlagen.pdf",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "31c51d17aa835875e80169af8e357a92dcea861aa38236c00159c8cc3971ee03",
-          "sha256": "c8416556f5962bf975a5a7584e55677847e0066cac108dbdc9d754bd42e493ff",
+          "sourceSha256": "350218e95b39f23ecbb04722f3acaedb5a89b9b0bd6cd31081e459aca504eaa5",
+          "sha256": "75cbecfd365df428883187f16a63ad1605cd285080e5705ee9e5ffc954a7079f",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json"
@@ -358,10 +358,10 @@
           "url": "/localized-media/de/samples/construction/previews/09-1.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "d9dcab07240598b0bc6ab969338e987c17b534c109013892e11a425cd3561c5e",
-          "sha256": "9d0628d7fc3bb80d63a00eba949caa28adcd80be33fb4c6140d35bf29b6da4ee",
+          "sourceSha256": "23fc65843dd59b7a9082479c299dbed78b203207a0d47e97594ea0cd3e9dd26c",
+          "sha256": "528cf073087a9a1ac62195461a98126b7d1a813dd88f73e5335c6db4e439d242",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -373,10 +373,10 @@
           "url": "/localized-media/de/samples/construction/previews/09-2.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "3704ab1d24cbe1df0b8ac06495d8a73df4fe49fdfce5af7e34e453735f5c3593",
-          "sha256": "4b9f87785c8dfb2fed9390e98b0291cb10a23b37cecb14ec4ee8e3da63914901",
+          "sourceSha256": "44d0a88e794eab992f57d9fc14cd77659424e8383d0a8661fcfe2e9a025ffa2c",
+          "sha256": "6892fbe56d3773f75a40cc2454f2c0f4a613abb3a738295cb6b87aacc6c9ed90",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -388,10 +388,10 @@
           "url": "/localized-media/de/samples/construction/10-Innenausbau-und-Einbaumoebel.pdf",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "b9d65475168417b3257c6e91d860f66812bef26fa7ff89f20bacb871559e1c74",
-          "sha256": "2d4d2f51a61e14aeceef5f9e0e00639249f8b2bd5eeb1c5b876368dfab45e6b1",
+          "sourceSha256": "dcbf3c7ecfb5a4c371b1bc1a2ca05e731a44b5d4f2fb58ae1284ad0a70ace5d4",
+          "sha256": "02a28ec8d147878f31825b36180021b366efc154d2270782a89d4040b653a451",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json"
@@ -400,10 +400,10 @@
           "url": "/localized-media/de/samples/construction/previews/10-1.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "98072a62400c056b6e6b8c5ca3764466554ab72507dd2ae15ab2047643b2ab76",
-          "sha256": "1148d172cb818f16bb51d6a3f65e1ee5dd8324a6c09b87826c25d4dd41d9bb42",
+          "sourceSha256": "90944de7080bd3c731091b4a8240b5fde50b236514146f0d374a2d2ad63e4699",
+          "sha256": "642f1f050ddd9410f47514d2271a57a28d23e966c9c5c09e68c9d6b22bb859ec",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -415,10 +415,10 @@
           "url": "/localized-media/de/samples/construction/previews/10-2.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "72dfeee23c28b8208277feca4703c6b5b87baadb16bf97f4728ca40789e52067",
-          "sha256": "f821bfaa14c87fe08d98fade394bff3a2e3adc37ced0245472e96d0d33dd771c",
+          "sourceSha256": "14386c8b8781a5b335bd6fc6fc0e3bce297703151247d3dd0484f6c7f2aee1f8",
+          "sha256": "9578e80f5a6d53e8a6a18ed40f0a3fb83f08075a29b10d7cf6ea5d3d8d36cf29",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -430,10 +430,10 @@
           "url": "/localized-media/de/samples/construction/11-Koordination-und-Pruefung.pdf",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "ca941a1691d9ba9d2debfb5fa0e0c757c92d50106a90362d0747f88a31121681",
-          "sha256": "30792bd11c6221326ab85047d9cc76e4ce1d9f0f1ce410516dc0cf0b277b3e54",
+          "sourceSha256": "db6110e7be55d297dfc2f4ab7d5076e904a64f3bd32ce7cf9564e08eb05b2ef8",
+          "sha256": "7ba05472761213f929feb47da19363d040807ee08653633f12344867c3185563",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json"
@@ -442,10 +442,10 @@
           "url": "/localized-media/de/samples/construction/previews/11-1.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "a5753b05311b46ae461796b0f6e92db4871381825ca62e275d4b7828e7782f15",
-          "sha256": "c0d7ce6b7048dd4b4a7b8c8a4825b8f09ffc099a1c428dcce503b43ff302ac76",
+          "sourceSha256": "8d50380ba44ebbdbac7fbbab45269e81bb877c1e8aedd8d8977769629e629125",
+          "sha256": "b6bff11d0eed9d40b8cadfd8a35816c1a944c8f9788118ded680084e054ff920",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -457,10 +457,10 @@
           "url": "/localized-media/de/samples/construction/previews/11-2.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "fd6a5e1d53a0fc3f84a40c03acca9b7375f99e4b433224abc696bc89516cfaee",
-          "sha256": "3644c4982e3143aa4aae1136fa0925ec74d48c211d8c164bfd153f85b8cca986",
+          "sourceSha256": "41d494592949794aaa55b140ac3e2847751ae04f8355ada912e87096bc3b74c0",
+          "sha256": "9fbbc284de8d8dc2b442544494f13e31c0b2396e5216ca5ed74eb638bf2c2acd",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -472,10 +472,10 @@
           "url": "/localized-media/de/samples/construction/12-Gescannte-Bestandsplaene.pdf",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "234887c9b7b3be62e6f120acb1a9b9e1adce5da515b6582c92eb96df9685cec0",
-          "sha256": "7874c1a5cfcbde14899540e08220be4678c47f678264d559bc9d87f97474d82f",
+          "sourceSha256": "66b5a22cb80ceb482a8622bde329514f724007d157bdd12e148ebfa118d15571",
+          "sha256": "73fd001a8b483fb9a5a8582e8625cf3e3ca7f79d723a86ef669b91461118eb50",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json"
@@ -484,10 +484,10 @@
           "url": "/localized-media/de/samples/construction/previews/12-1.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "a12f2196d3fed32ea8bd4aa224ee5993403e4961a3b7dfa94efda42a21fb7290",
-          "sha256": "87ff696f658de3db39a6a983231ece68e1ba236d5b93a3ee0669035b09bfdff0",
+          "sourceSha256": "32d231f7baeec36b881ac04b967df366b77168568c6885434d5695f2772885ba",
+          "sha256": "4014798cea743aa7c429278e124f3a8d6a754031c190321736821691c2a025be",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -499,10 +499,10 @@
           "url": "/localized-media/de/samples/construction/previews/12-2.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "e1385fc9d7814996a6f36184c22a460235e8e5672b338008a1827c94fc2db94f",
-          "sha256": "ce3e3561787f8149ddd8bc3a67db122e91f2ef89247d32aad0b7c3975ed1ffd0",
+          "sourceSha256": "c501758860043b56b214bb4015f4171806835a05100e174f92926e351bc52ffb",
+          "sha256": "cc93a72cab353979c2d4bb19f84c2735eefd711fa777d862e8d1450dad4e60c3",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -514,10 +514,10 @@
           "url": "/localized-media/de/samples/construction/CONTACT-SHEET.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "d83054fd9fe747aa2e68cee7733945e5cdb1cdef870e0100c6a7f2fb10a70b0c",
-          "sha256": "6763d300e0c96f860bf5a125ef6d47bc489636796a44fb76cb354eeed9c03877",
+          "sourceSha256": "e03f5fc9f749214cc512cc3b7bb12c1787aef37350f730a88ae1262d01803529",
+          "sha256": "ec2a9333ab536264224cbd65bccf3f4f844d98026a9ad39f59ecbee5ef2045df",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json",
@@ -528,10 +528,10 @@
           "url": "/localized-media/de/samples/construction/PolyPDF-Bauzeichnungen-de-DE.zip",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "de9d6fe62d79bbb58c867a1a0e5d241a02479e048e738d4b66140b17bfef64ee",
-          "sha256": "6047a81bd0dd3d2b94a606c66620615d1c539cde841ac82f3eaf870ad7f45051",
+          "sourceSha256": "db3df84f8edd53bc6b76f6ae51eade286f809ae8554ea82dccf1fc1bf0b21c84",
+          "sha256": "0a13aea6522f01897ed9f1e8f67773c6e453af5bb8496e8bebf9d6c7198645ad",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json"
@@ -540,10 +540,10 @@
           "url": "/localized-media/de/samples/construction/DEMO-GUIDE.html",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "ef5ad4382bb7c8c7855d139cefc57fcaed7506784c6063dcd4a6499887199504",
-          "sha256": "2b06ef401f320de125efc2ff50410d93bfce2387f9936e15de7ef26a656d9641",
+          "sourceSha256": "77d56750fa824c894b90ef0d3bba9f030b88ae69be87834a20f7129fd643d380",
+          "sha256": "a031b7e9980c4fa0d08f60a06b2ede84aa8f4c2ef9943ceaed2f2dd0a7d3f8bf",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json"
@@ -552,10 +552,10 @@
           "url": "/localized-media/de/samples/construction/DEMO-MANIFEST.json",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "23ea5c1fe033437b402d55905d11c2a63f9bed22e7a459ee66d44d41bb426559",
-          "sha256": "cd65ee35ca1fb682c90bb5a0b6d3608599054b247fea77d97cdc444a4fb43603",
+          "sourceSha256": "1bc122e6ad7ef01e44ca1b233529c006ce06b4c0935f175f27414e3d915b82fc",
+          "sha256": "c0fbf40556b2d5c0dc87fa647084de81edaf82126102e71752a8a43e0e95703e",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json"
@@ -564,10 +564,10 @@
           "url": "/localized-media/de/samples/construction/SHA256SUMS.txt",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "7357e6ec0ac885062f536334740a71bf15877fb04bec38cf30ac9a5a9b2cad2e",
-          "sha256": "085547dde20cf6ec0c2007e28ce19d623f4cf84eed97434e1a23abfb5adafac9",
+          "sourceSha256": "f4b7d9f606db2b9ce714e4c452de2ba960f6939c8bacee84a8d5fe3881cee03a",
+          "sha256": "0621f4f248a52d1181870572917b3e897c5cdcb30680ed6afb231b872a57cfa8",
           "verification": "/localized-media/de/samples/construction/verification.json",
           "visualReview": "/localized-media/de/samples/construction/visual-review.json",
           "appPersistence": "/localized-media/de/samples/construction/native-roundtrip.json"
@@ -612,10 +612,10 @@
           "url": "/localized-media/de/samples/evaluation/PolyPDF-Pruefpaket-de-DE.zip",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "12d291510717b1948219ba3c1b831c82175fff6a68c9ea0f08343e56bee85950",
-          "sha256": "293589e58d0625c3c2154e6da871a7863a9f82eba626baa8de4c17603afffe95",
+          "sourceSha256": "9f3785a322c33d2bbde1a36e59da2c205f25d0b509903fce3c13ed792da67cb6",
+          "sha256": "81bb2f1a3b04374165f0bf39e213cb301977032b772c04294bef42b843fda968",
           "verification": "/localized-media/de/samples/evaluation/verification.json",
           "visualReview": "/localized-media/de/samples/evaluation/visual-review.json",
           "sourceLibrary": "/localized-media/de/samples/construction/DEMO-MANIFEST.json"
@@ -624,10 +624,10 @@
           "url": "/localized-media/de/samples/evaluation/START-HERE.html",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "61af8f92e5bc79684f6196e3de1e4f96e531a1bc0db7b3e6d87a064b8bbf89ea",
-          "sha256": "42e02d2dd12918d4603fdf2848ffa5615f9f2ee9a9f1537f596d1d853180bed8",
+          "sourceSha256": "bb50480a5d484d55138b496b5cf06ef046951ee13f7d62a4dc536279402446dd",
+          "sha256": "e9237e17cc526b0cd03c48afb74956534a9512317feec500ad5b4b9e7bd4c148",
           "verification": "/localized-media/de/samples/evaluation/verification.json",
           "visualReview": "/localized-media/de/samples/evaluation/visual-review.json",
           "sourceLibrary": "/localized-media/de/samples/construction/DEMO-MANIFEST.json"
@@ -636,10 +636,10 @@
           "url": "/localized-media/de/samples/evaluation/reference-quantities.csv",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
           "sourceSha256": "794c39a5227f6815ad051ec5bcb4bf0a3094a34eab7e87dac359fd226cf15cf0",
-          "sha256": "5eed5fea20136685c7d8b1b4fea80f9ea02adfb00335802facaecb9ed134c9ae",
+          "sha256": "352863e69e62d90031f1da47fe4dce0152a2998ca1e1aa8a4b6fe48ef562256e",
           "verification": "/localized-media/de/samples/evaluation/verification.json",
           "visualReview": "/localized-media/de/samples/evaluation/visual-review.json",
           "sourceLibrary": "/localized-media/de/samples/construction/DEMO-MANIFEST.json"
@@ -648,7 +648,7 @@
           "url": "/localized-media/de/samples/evaluation/evaluation-results.csv",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
           "sourceSha256": "3b9c73ee10980e2c4a11be714bde87cefd3637f0cec3305e246c79725423e82c",
           "sha256": "9f4f809efb80ee145c61dfd32fee8603c54024915974832943c5e6935ab781ba",
@@ -660,10 +660,10 @@
           "url": "/localized-media/de/samples/evaluation/manifest.json",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "358708021ea982a0d546b1314c3d30daf41eae4c256e8c8336bfb26937c93e9a",
-          "sha256": "8c682f76c5d01f6f5387ed9c909bbb49c719834e2957e1154fcf6fe5e2be598a",
+          "sourceSha256": "531bc5e0d947f33bf1676cc94fa74707d58b4eec0ed746f0112e25b2c6c9b281",
+          "sha256": "4576456ed7af3286832f3b232561558cdfc3cbb6ea990646da6836e7942dc5d5",
           "verification": "/localized-media/de/samples/evaluation/verification.json",
           "visualReview": "/localized-media/de/samples/evaluation/visual-review.json",
           "sourceLibrary": "/localized-media/de/samples/construction/DEMO-MANIFEST.json"
@@ -672,10 +672,10 @@
           "url": "/localized-media/de/samples/evaluation/SHA256SUMS.txt",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "3ad024c8b89ded42167ee69ca75d44c8e1507218ff0f9386f0619e6838ea7ff0",
-          "sha256": "b6565c02f697334c6c7f59d47dfac42df604d0f02748ffe459d648048d65be80",
+          "sourceSha256": "9d8efdb883564987fe237a4e84a3ce0eb683c461cc02e7dd37ab68afde58cf72",
+          "sha256": "45d47942b8f6956272663b1624aedba0406b852b3e5b6f097c3bb09426aad913",
           "verification": "/localized-media/de/samples/evaluation/verification.json",
           "visualReview": "/localized-media/de/samples/evaluation/visual-review.json",
           "sourceLibrary": "/localized-media/de/samples/construction/DEMO-MANIFEST.json"
@@ -684,7 +684,7 @@
           "url": "/localized-media/de/samples/electrical/electrical-count-review.csv",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
           "sourceSha256": "387a005ab3fe678d9d1fae7ce0cf96df7d719e1050b5a638bba643bce4b2fbca",
           "sha256": "8194f172c136357ffa055e674d3cafcca6022a0db28e5678d6d1ae03cf07b004",
@@ -696,10 +696,10 @@
           "url": "/localized-media/de/samples/electrical/README.html",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
           "sourceSha256": "c26ffeba5fc6aba13319e24cc6420ea81a57068f2c4e08fe7c430db259cf773b",
-          "sha256": "a086b99565d3a06339674fd836aea6a6209e4d3fbf6e2a6eaa73a2531bb336c8",
+          "sha256": "86417fc69db2f8a826097ecbc5ce4a00e7ae406213757f874bbebe53eed199bd",
           "verification": "/localized-media/de/samples/electrical/verification.json",
           "visualReview": "/localized-media/de/samples/electrical/visual-review.json",
           "sourceLibrary": "/localized-media/de/samples/construction/DEMO-MANIFEST.json"
@@ -708,10 +708,10 @@
           "url": "/localized-media/de/samples/electrical/manifest.json",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "5c6efd5027bcde543c0f59e81e957c59d7eda707e45eee13784135dd0642a23c",
-          "sha256": "5f9fc3d4d26c75176c525b6db810943787573e056b3679bc5335d6928e501d1c",
+          "sourceSha256": "cd5fe34fa03b5dc71ff278370422e4147182d68c8b0c7ef35fd4f904f4445e9a",
+          "sha256": "05b562b76d1ad18d3594da332d63c9e15404dddd08799383d4a99f5d16cd667f",
           "verification": "/localized-media/de/samples/electrical/verification.json",
           "visualReview": "/localized-media/de/samples/electrical/visual-review.json",
           "sourceLibrary": "/localized-media/de/samples/construction/DEMO-MANIFEST.json"
@@ -720,7 +720,7 @@
           "url": "/localized-media/de/samples/takeoff/bodenbelag-uebung.pdf",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
           "sourceSha256": "3f2813f2fd273d826bcd68a889d1319019ade947d6573e5c06e16ea14e29f609",
           "sha256": "97598bb512781f2a9ed8277d166b7112b68628583b207591f1d70046d61eb13c",
@@ -732,7 +732,7 @@
           "url": "/localized-media/de/samples/takeoff/elektro-uebung.pdf",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
           "sourceSha256": "6113c2cdcc9a8c77cd336c1b5c744f960d60d5b6226660c655792bb06fd35113",
           "sha256": "045f03ce0484dd45945a57fa6cede0dd3c3b58430942601a5ef87f90adca6caa",
@@ -744,7 +744,7 @@
           "url": "/localized-media/de/samples/takeoff/bodenbelag-referenz.pdf",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
           "sourceSha256": "f644daf6722e34f343ecb4df7583b4b244f31375ffb922f5f32ebe3375352265",
           "sha256": "660a68622646b6045e27e2e4a53e50f43c7bd31125c25fa4716c8dabdf603e7b",
@@ -756,7 +756,7 @@
           "url": "/localized-media/de/samples/takeoff/elektro-referenz.pdf",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
           "sourceSha256": "4b8bba8aed56d3bc919e3115a192d9bded14e1f916e890d2bd186b8f37083d52",
           "sha256": "9a3b8f99dcfd3f6bd0ffdfcd29550a493c3ef0cdbf91c23bc3820b96b94e45cf",
@@ -768,7 +768,7 @@
           "url": "/localized-media/de/samples/takeoff/bodenbelag-referenz.csv",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
           "sourceSha256": "83023dd21f449af55ace548567b6ac499c7eaaff5d396952d05eb8b95a9aeb58",
           "sha256": "1b78cad54428d9f2580cc3e073561c714697af9d07a07833f02bd8d3bb7036f6",
@@ -780,7 +780,7 @@
           "url": "/localized-media/de/samples/takeoff/elektro-referenz.csv",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
           "sourceSha256": "43454bb6d09d735ecf7f27401bd5cbe1a55f160a5e21ec3711232447fabffd01",
           "sha256": "6e4163e6d4398a204a95e5dad2be8d14641a8ca6594bf4cebfbcedd0dc9a121a",
@@ -792,7 +792,7 @@
           "url": "/localized-media/de/samples/takeoff/bodenbelag-uebung.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
           "sourceSha256": "48a208e656bd85f4b9143617dd5fd279ed6a08d2699cd29a1927d2d88b1fc541",
           "sha256": "ec542a4e4deac2966e8444bf471dd9eb3280f71d3c3158dfd282d05078e7cc70",
@@ -807,7 +807,7 @@
           "url": "/localized-media/de/samples/takeoff/elektro-uebung.png",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
           "sourceSha256": "2e0625fa02023312e831a3af7ab9e65734736caf1984345d3a62d173f11096e3",
           "sha256": "46c77efb1fad93c5f3f7650c293ce3c966bcfa17cb60c64e8122ce2491ac9211",
@@ -822,7 +822,7 @@
           "url": "/localized-media/de/samples/takeoff/README.html",
           "locale": "de-DE",
           "region": "DE",
-          "appBuild": "1.6.17+84",
+          "appBuild": "1.7.1+130",
           "status": "verified",
           "sourceSha256": "3491c7b871e77b4816883c683cce5eeaeeae11a7749ea3cda8511eb2d5b42557",
           "sha256": "8e928b6228af40527fe28d797a8a08c5b158264defb969cefe1387a50e21e52c",
@@ -1340,7 +1340,7 @@
         },
         "evaluation.dimensions": {
           "source": "Check the independent 96 ft width and 60 ft depth, then measure the outside boundary: 5,760 sq ft gross. These are two length checks and one area.",
-          "target": "Prüfen Sie unabhängig 24 m Breite und 15 m Tiefe. Messen Sie anschließend die äußere Begrenzung: 360 m² Brutto-Grundfläche. Das sind zwei Längenprüfungen und eine Flächenmessung."
+          "target": "Prüfen Sie unabhängig 24 m Breite und 15 m Tiefe. Messen Sie anschließend die äußere Begrenzung: 360 m² Bruttogrundfläche. Das sind zwei Längenprüfungen und eine Flächenmessung."
         },
         "evaluation.results": {
           "source": "The kit contains original source drawings and authored references, not completed app tests. The 22 platform checks start as NOT RUN. Record your own results, including misses and unexpected differences. Historical app exports elsewhere on this site use separate drawings and keep their original version labels.",
@@ -1360,11 +1360,11 @@
         },
         "electrical.counts": {
           "source": "Count only the E101 plan boundary, then compare with the E601 fixture and device schedule. The plan contains 24 luminaires, including 4 emergency units, and 18 receptacles, including 2 GFCI devices. The categories below separate those subsets so each item appears once.",
-          "target": "Zählen Sie nur die gekennzeichneten Plansymbole auf E101 und vergleichen Sie sie mit der Liste auf E501. Der Grundriss enthält 24 Leuchten, 12 Steckdosen und 8 Schalter. Jede Kategorie wird getrennt erfasst; Legende und Stromlaufschema zählen nicht mit."
+          "target": "Zählen Sie nur die gekennzeichneten Plansymbole auf E101 und vergleichen Sie sie mit der Liste auf E501. Der Grundriss enthält 24 Leuchten, 12 Steckdosen und 8 Schalter. Jede Kategorie wird getrennt erfasst; Legende und Übersichtsplan zählen nicht mit."
         },
         "electrical.exclude": {
           "source": "E101 has one extra luminaire and one extra receptacle in its legend. E601 contains details and schedules, not another floor of installed devices.",
-          "target": "Die Legende auf E101 enthält jeweils eine zusätzliche Leuchte, Steckdose und einen Schalter. Die Symbole im Stromlaufschema auf E501 stellen keine weiteren installierten Geräte dar."
+          "target": "Die Legende auf E101 enthält jeweils eine zusätzliche Leuchte, Steckdose und einen Schalter. Die Symbole im Übersichtsplan auf E501 stellen keine weiteren installierten Geräte dar."
         },
         "electrical.classify": {
           "source": "Similar base symbols can have different tags or battery markers. Inspect those marks yourself; do not assume one Symbol Search capture understands the E or G classification.",
@@ -1396,10 +1396,10 @@
         },
         "electrical.detail": {
           "source": "Keep E601 diagrams and schedules out of scaled measurements: they are not to scale.",
-          "target": "Das Stromlaufschema auf E501 ist ohne Maßstab. Das gesonderte Leuchtendetail hat einen eigenen Maßstab 1:5 und eine 0,50-m-Referenz."
+          "target": "Der Übersichtsplan auf E501 ist ohne Maßstab. Das gesonderte Leuchtendetail hat einen eigenen Maßstab 1:5 und eine 0,50-m-Referenz."
         },
         "takeoff.area.source": {
-          "source": "Use the separate F-101 flooring practice sheet: Room 1 is 20 ft × 12 ft with a 4 ft × 3 ft corner exclusion. Room 2 is 15 ft × 12 ft. The source uses 9 PDF points per foot. The paving screenshot uses a separate survey.",
+          "source": "Use the separate F-101 flooring practice sheet: Room 1 is 20 ft × 12 ft with a 4 ft × 3 ft corner exclusion. Room 2 is 15 ft × 12 ft. The source uses 9 PDF points per foot; the historical screenshots in this guide use a different drawing.",
           "target": "Nutzen Sie für diese zusätzliche Übung den deutschen Bodenbelagsplan F-101, Übungsausgabe B: Raum 1 misst 6,00 m × 3,60 m mit einer randverbundenen Aussparung von 1,20 m × 0,90 m. Raum 2 misst 4,50 m × 3,60 m. Der Plan hat Maßstab 1:50 auf A2. Die deutsche App-Aufnahme am Seitenanfang zeigt dagegen S-102 mit zwei inneren Öffnungen."
         },
         "takeoff.area.free": {
@@ -1427,7 +1427,7 @@
           "target": "Dieser Download verwendet bei 1:50 rund 56,692913 PDF-Punkte pro Meter."
         },
         "takeoff.calibration.older": {
-          "source": "The M-101 screenshot uses 18 PDF points per foot. Check which plan you have open before you calibrate.",
+          "source": " The older screenshots in this guide use a different drawing at 18 PDF points per foot. Use the scale and dimensions of the file you actually open.",
           "target": " Die deutschen Screenshots zeigen denselben F-101-Übungsplan. Der zusätzlich verlinkte Architekturplan A101 ist eine eigene Übung mit anderen Abmessungen."
         },
         "takeoff.calibration.width": {
@@ -1559,8 +1559,8 @@
           "target": "C101 · C201 · 2 Blätter"
         },
         "library.01.description": {
-          "source": "Site layout, grading, parking, drainage, pavement and curb details.",
-          "target": "Geländeaufteilung, Erschließung, Stellplätze, Entwässerung, Beläge und Randdetails."
+          "source": "Site layout, grading, parking, drainage, pavement and catch basin details.",
+          "target": "Geländeaufteilung, Erschließung, Stellplätze, Entwässerung, Geländeschnitt und Wegeaufbau."
         },
         "library.02.title": {
           "source": "Architecture · Revision A · PDF",
@@ -1608,7 +1608,7 @@
         },
         "library.05.description": {
           "source": "Ductwork, terminals, equipment, controls and mechanical details.",
-          "target": "Luftkanäle, Auslässe, Geräte, Regelung und Lüftungsdetails."
+          "target": "Luftkanäle, Zu- und Abluftdurchlässe, Lüftungsgeräte, Lüftungsschema und Bauteilliste."
         },
         "library.06.title": {
           "source": "Electrical lighting and power · PDF",
@@ -1620,7 +1620,7 @@
         },
         "library.06.description": {
           "source": "Lighting, receptacles, electrical diagrams and fixture schedules.",
-          "target": "Beleuchtung, Steckdosen, Stromlaufschema und Leuchtenliste."
+          "target": "Beleuchtung, Steckdosen, einpoliger Übersichtsplan und Bauteilliste."
         },
         "library.07.title": {
           "source": "Plumbing water and drainage · PDF",
@@ -1644,7 +1644,7 @@
         },
         "library.08.description": {
           "source": "Sprinkler and life-safety symbols, risers, details and schedules.",
-          "target": "Beispielsymbole für Sprinkler und Sicherheit, Strangschema, Details und Listen; kein Brandschutznachweis."
+          "target": "Beispielsymbole für Sprinkler und Sicherheit, Fluchtwegschema und Symbolliste; kein Brandschutznachweis."
         },
         "library.09.title": {
           "source": "Landscape and external works · PDF",
@@ -1720,11 +1720,11 @@
         },
         "exercise.takeoff.step3": {
           "source": "Compare the gross area with 5,760 sq ft. Keep sheet, revision, subject, unit, and total with the exported record.",
-          "target": "Vergleichen Sie die Brutto-Grundfläche mit 360,00 m². Halten Sie Plan, Revision, Betreff, Einheit und Summe im exportierten Datensatz fest."
+          "target": "Vergleichen Sie die Bruttogrundfläche mit 360,00 m². Halten Sie Plan, Revision, Betreff, Einheit und Summe im exportierten Datensatz fest."
         },
         "exercise.takeoff.scope": {
           "source": "This is a gross footprint exercise. It does not measure net flooring or subtract walls. The two length checks and one area use three manual measurements.",
-          "target": "Diese Übung ermittelt die Brutto-Grundfläche, keine Netto-Bodenbelagsfläche und keine Wandabzüge. Die beiden Längenkontrollen und eine Flächenmessung sind drei manuelle Messungen."
+          "target": "Diese Übung ermittelt die Bruttogrundfläche, keine Netto-Bodenbelagsfläche und keine Wandabzüge. Die beiden Längenkontrollen und eine Flächenmessung sind drei manuelle Messungen."
         },
         "exercise.provenance": {
           "source": "Drawing reference values, not new app test results. Work on a copy and check your own saved output.",
@@ -1792,7 +1792,7 @@
         },
         "exercise.electrical.step3": {
           "source": "Calibrate the 20 ft reference. Trace the LP-1 / CKTS 1, 3, 5, 7 diagram from the panel, then north and east: 8 + 38 = 46 ft.",
-          "target": "Kalibrieren Sie die 5,00-m-Referenz. Zeichnen Sie den schematischen Leitungsweg auf E101 nach und vergleichen Sie ihn mit 34,50 m. E501 enthält das Stromlaufschema und die Leuchtenliste."
+          "target": "Kalibrieren Sie die 5,00-m-Referenz. Zeichnen Sie den schematischen Leitungsweg auf E101 nach und vergleichen Sie ihn mit 34,50 m. E501 enthält den einpoligen Übersichtsplan und die Bauteilliste."
         },
         "exercise.electrical.scope": {
           "source": "The dashed wiring is a circuit diagram, not a conduit takeoff. Pro is required for Symbol Search; review every candidate. The 24 fixtures and 46 ft are drawing references, not app results.",
@@ -1828,7 +1828,7 @@
         },
         "exercise.compare.scope": {
           "source": "Room 103 changes from 576 to 720 sq ft; room 104 changes from 576 to 432 sq ft. The gross footprint stays 5,760 sq ft. These are authored changes, not a promised detection count.",
-          "target": "Raum 103 wächst von 36,00 auf 45,00 m²; Raum 104 verkleinert sich von 36,00 auf 27,00 m². Die Bruttofläche bleibt 360,00 m². Dies sind vorbereitete Planänderungen, keine zugesagte Zahl erkannter Unterschiede."
+          "target": "Raum 103 wächst von 36,00 auf 45,00 m²; Raum 104 verkleinert sich von 36,00 auf 27,00 m². Die Bruttogrundfläche bleibt 360,00 m². Dies sind vorbereitete Planänderungen, keine zugesagte Zahl erkannter Unterschiede."
         },
         "exercise.download.B": {
           "source": "Download Revision B · PDF",
@@ -2126,7 +2126,7 @@
             "Measure the Willow Creek architectural plan": "Zusätzliche Übung: Architekturplan Bürgerhaus am Lindenpark",
             "Open A101, Revision A. Calibrate the printed 20 ft reference; it spans 360 PDF points.": "Öffnen Sie den deutschen Plan A101, Revision A. Kalibrieren Sie die gedruckte 5,00-m-Referenz; sie umfasst bei 1:50 rund 283,46457 PDF-Punkte.",
             "Check the independent 96 ft width and 60 ft depth, then trace the outside building boundary.": "Prüfen Sie unabhängig die Breite von 24,00 m und die Tiefe von 15,00 m. Zeichnen Sie anschließend die äußere Gebäudegrenze nach.",
-            "Compare the gross area with 5,760 sq ft. Keep sheet, revision, subject, unit, and total with the exported record.": "Vergleichen Sie die Brutto-Grundfläche mit 360,00 m². Halten Sie Plan, Revision, Betreff, Einheit und Summe im exportierten Datensatz fest.",
+            "Compare the gross area with 5,760 sq ft. Keep sheet, revision, subject, unit, and total with the exported record.": "Vergleichen Sie die Bruttogrundfläche mit 360,00 m². Halten Sie Plan, Revision, Betreff, Einheit und Summe im exportierten Datensatz fest.",
             "Inspect the saved Mac example and its test record →": "Zum historischen englischen Mac-Beispiel; kein Nachweis für diese deutsche Zeichnung →",
             "Translated from the English edition. Screenshots and app control names may remain in English. Original example units and verification dates are preserved. Prices are in USD; checkout, account, release feeds, and policies are in English.": "Diese Seite verwendet deutsche App-Aufnahmen und metrische deutsche Übungspläne. Der Kalibrierungsdurchlauf wurde im lokalen Mac-Entwicklungsstand geprüft. Windows und natives iPad wurden dafür nicht geprüft. Preise sind in USD; Checkout, Konto, Release-Feeds und Richtlinien sind auf Englisch.",
             "Do not mix values from calibrated and uncalibrated pages. In PolyPDF, an uncalibrated page reports physical PDF points or square points rather than inventing a real-world scale.": "Mischen Sie keine Werte von kalibrierten und unkalibrierten Seiten. Ohne festgelegten Maßstab gibt PolyPDF physische PDF-Punkte beziehungsweise Quadratpunkte aus.",
@@ -2135,7 +2135,8 @@
             "Scrollable image: PolyPDF dark-mode window showing Scale not set beside printed 20-foot and 12-foot plan dimensions": "Scrollbares Bild: Deutscher F-101-Plan mit 6,00-m-Breite und 3,60-m-Höhe neben dem Status Maßstab nicht gesetzt",
             "Scrollable image: PolyPDF Calibrate Page Scale dialog showing 360 captured PDF points and a known distance of 20 feet": "Scrollbares Bild: Deutscher Kalibrierungsdialog mit erfassten 340,158 PDF-Punkten und eingegebener bekannter Distanz 6 m",
             "Walkthrough verified": "Ablauf geprüft",
-            "A green “Calibrated” state means a scale was saved. It does not mean the line or the typed distance was right, which is why the second known dimension matters.": "Der grüne Status „Kalibriert“ bestätigt, dass ein Maßstab gespeichert wurde. Er bestätigt nicht, dass die gewählte Strecke oder der eingegebene Wert richtig war. Deshalb ist die unabhängige Kontrollmessung erforderlich."
+            "A green “Calibrated” state means a scale was saved. It does not mean the line or the typed distance was right, which is why the second known dimension matters.": "Der grüne Status „Kalibriert“ bestätigt, dass ein Maßstab gespeichert wurde. Er bestätigt nicht, dass die gewählte Strecke oder der eingegebene Wert richtig war. Deshalb ist die unabhängige Kontrollmessung erforderlich.",
+            "The sample drawings were corrected on December 25, 2026. App screenshots, videos and saved review files show the earlier versions.": "Der Plan F-101 wurde am 25. Dezember 2026 korrigiert. Die gemessenen Maße sind unverändert, die korrigierte Datei wurde aber nicht erneut in der App gemessen. Die App-Aufnahmen zeigen die frühere Fassung."
           }
         },
         "/blog/measure-pdf-area-cutouts-depth": {
@@ -2242,7 +2243,7 @@
             {
               "selector": ".blog-sources li:nth-child(3) span",
               "source": "— Historic American Landscapes Survey HALS CA-2, the collection record for the drawing used in this guide.",
-              "target": "— Deutsche A3-Übungszeichnung S-102 mit zwei inneren Öffnungen. Die PDF-Geometrie wurde unabhängig geprüft und danach in der deutschen Mac-App nachgezeichnet."
+              "target": "— Deutsche A3-Übungszeichnung S-102 mit zwei inneren Öffnungen. Die PDF-Geometrie wurde unabhängig geprüft. Der App-Durchlauf verwendete die frühere Fassung des Plans."
             },
             {
               "selector": ".blog-sources li:nth-child(4) span",
@@ -2313,7 +2314,7 @@
             "Open I101 and calibrate its 20 ft reference. Read the F1 and F2 finish key before measuring.": "Öffnen Sie den deutschen Innenausbauplan I101 und kalibrieren Sie dessen 5,00-m-Referenz. Lesen Sie vor dem Messen die Belagslegende für F1 und F2.",
             "Trace the dimension-boundary zones for tiled rooms 107 and 108 separately: 288 sq ft each, or 576 sq ft together.": "Zeichnen Sie die bemaßten Belagszonen der gefliesten Räume 107 und 108 getrennt nach: je 18,00 m², zusammen 36,00 m².",
             "Compare F2 tile with 576 sq ft and F1 resilient flooring with 5,184 sq ft. Apply any waste allowance separately.": "Vergleichen Sie F2-Fliesen mit 36,00 m² und den elastischen F1-Belag mit 324,00 m². Berechnen Sie einen Verschnittzuschlag getrennt.",
-            "The Willow Creek exercise uses separate files. Check the sheet number before comparing quantities with the walkthrough.": "Die Zusatzübung oben verwendet den deutschen Innenausbauplan I101. Der nachfolgende F-101-Plan erläutert eine Randkerbe und getrennt geprüfte Exporte. Die Aufnahme am Seitenanfang zeigt die Bodenplatte S-102 mit inneren Öffnungen. Jeder Plan hat seine eigenen Maße und muss separat kalibriert werden.",
+            "The Willow Creek exercise uses separate files. Check the sheet number before comparing quantities with the walkthrough.": "Die Zusatzübung oben verwendet den deutschen Innenausbauplan I101. Der nachfolgende F-101-Plan erläutert eine Randkerbe und getrennt geprüfte Exporte. Die Aufnahme am Seitenanfang zeigt die Bodenplatte S-102 mit inneren Öffnungen. Jeder Plan hat seine eigenen Maße und muss separat kalibriert werden. Die Pläne wurden am 25. Dezember 2026 korrigiert. Die gemessenen Maße sind unverändert, die korrigierten Dateien wurden aber nicht erneut in der App gemessen.",
             "Worked net-area example": "Rechenbeispiel für die Nettofläche",
             "Add depth only when volume is the intended quantity": "Tiefe für die Volumenberechnung eingeben",
             "Hatch scale is visual, not mathematical": "Schraffurskalierung ändert nur die Darstellung",
@@ -2403,7 +2404,7 @@
             "Count the Willow Creek lighting plan": "Zusätzliche Übung: Beleuchtungsplan Bürgerhaus am Lindenpark",
             "Open E101 and identify the luminaire symbol in the legend. Count only the plan, excluding legend and detail examples.": "Öffnen Sie den deutschen Elektroplan E101 und identifizieren Sie das Leuchtensymbol in der Legende. Zählen Sie nur den Grundriss; schließen Sie Legenden- und Detailkopien aus.",
             "Review 24 plan luminaires, including 4 emergency luminaires. The emergency subset is included in 24, not added to it.": "Die Referenz für E101 umfasst 24 Leuchten, 12 Steckdosen und 8 Schalter. Halten Sie diese drei Symbolarten als getrennte Mengen fest.",
-            "Calibrate the 20 ft reference. Trace the LP-1 / CKTS 1, 3, 5, 7 diagram from the panel, then north and east: 8 + 38 = 46 ft.": "Kalibrieren Sie die 5,00-m-Referenz und prüfen Sie den im deutschen Plan angegebenen schematischen Leitungsweg von 34,50 m. E501 ergänzt das Stromlaufschema und die Leuchtenliste.",
+            "Calibrate the 20 ft reference. Trace the LP-1 / CKTS 1, 3, 5, 7 diagram from the panel, then north and east: 8 + 38 = 46 ft.": "Kalibrieren Sie die 5,00-m-Referenz und prüfen Sie den im deutschen Plan angegebenen schematischen Leitungsweg von 34,50 m. E501 ergänzt den einpoligen Übersichtsplan und die Bauteilliste.",
             "The dashed wiring is a circuit diagram, not a conduit takeoff. Pro is required for Symbol Search; review every candidate. The 24 fixtures and 46 ft are drawing references, not app results.": "Die gestrichelte Verbindung ist ein schematischer Leitungsweg, keine ausführungsreife Kabellänge. Die 24 Leuchten, 12 Steckdosen, 8 Schalter und 34,50 m sind Zeichnungsreferenzen. Der oben gezeigte App-Durchlauf prüft ausschließlich die 16 Zuluftauslässe auf Q-101.",
             "Drawing reference values, not new app test results. Work on a copy and check your own saved output.": "Diese Zusatzübung enthält Zeichnungsreferenzen und keine neuen App-Ergebnisse für E101. Arbeiten Sie auf einer Kopie und prüfen Sie die gespeicherte Ausgabe gesondert.",
             "Sources and further reading": "Quellen und Downloads",
@@ -2450,7 +2451,8 @@
             "No. Search results are candidates in a review overlay. The document changes only after you choose Count to commit the selected candidates.": "Nein. Die Treffer erscheinen zunächst nur in einer vorübergehenden Prüfansicht. Erst das Übernehmen mit Zähle fügt die ausgewählten Markierungen zur Zeichnung hinzu.",
             "No. PolyPDF proposes visual matches, but a person must decide whether each match belongs in the requested scope. Legends and similar graphics are common reasons to exclude a candidate.": "Nein. PolyPDF schlägt visuelle Treffer vor. Sie entscheiden, welche davon zum gefragten Umfang gehören. Legendenkopien und ähnliche Symbole müssen häufig ausgeschlossen werden.",
             "No. Symbol Search requires PolyPDF Pro in the current release. Free still includes markup, review, calibration, and up to three hand-created measurements per document.": "Nein. Die Symbolsuche erfordert PolyPDF Pro. Die kostenlose Version enthält Anmerkungen, Planprüfung, Kalibrierung und bis zu drei von Hand erstellte Messungen pro Dokument.",
-            "The sample box, page scope, confidence, rotation setting, scale tolerance, scan quality, and surrounding linework all affect the candidate set. Capture a cleaner sample and review the matching controls one at a time.": "Musterrahmen, Seitenbereich, Schwellenwert, Drehungen, Größentoleranz, Scanqualität und umgebende Linien beeinflussen die Treffer. Wählen Sie ein sauberes Muster und ändern Sie jeweils nur eine Einstellung, bevor Sie die Ergebnisse erneut prüfen."
+            "The sample box, page scope, confidence, rotation setting, scale tolerance, scan quality, and surrounding linework all affect the candidate set. Capture a cleaner sample and review the matching controls one at a time.": "Musterrahmen, Seitenbereich, Schwellenwert, Drehungen, Größentoleranz, Scanqualität und umgebende Linien beeinflussen die Treffer. Wählen Sie ein sauberes Muster und ändern Sie jeweils nur eine Einstellung, bevor Sie die Ergebnisse erneut prüfen.",
+            "The sample drawings were corrected on December 25, 2026. App screenshots, videos and saved review files show the earlier versions.": "Der Elektroplan E101 der Zusatzübung wurde am 25. Dezember 2026 korrigiert. Der Plan Q-101 aus den App-Aufnahmen ist unverändert."
           },
           "links": [
             {
@@ -2500,16 +2502,16 @@
               "source": "PolyPDF Compare Documents and Revision Packages — The current distinction between a focused two-document comparison and the issue-wide Revision Package workflow, plus the comparison output paths and completion status described in this guide.",
               "url": "/localized-media/de/samples/compare/architektur-revision-a.pdf",
               "label": "Architektur Revision A herunterladen (PDF)",
-              "note": "Fiktives Bürgerhaus am Lindenpark, deutsche A1-Blätter A101 und A201. Exakt die Ausgangsdatei aus dem gezeigten Vergleich; Maße in Metern, Flächen in Quadratmetern.",
-              "sha256": "a70c762fbdade60284bb9bb7340b0355b2392551daacf3d06b03546316adcb30"
+              "note": "Fiktives Bürgerhaus am Lindenpark, deutsche A1-Blätter A101 und A201. Am 25. Dezember 2026 korrigiert; der gezeigte Vergleich verwendet die frühere Fassung. Maße in Metern, Flächen in Quadratmetern.",
+              "sha256": "e4f1771a667f853404ae46ee8ccc4228888f5483f2753e143c5ae5bd158f41a3"
             },
             {
               "selector": ".blog-sources li:nth-child(2)",
               "source": "Sample revision pair used for the walkthrough — Compare detected four regions and wrote four editable revision clouds, each with its own Markup Table row when the saved result was reopened.",
               "url": "/localized-media/de/samples/compare/architektur-revision-b.pdf",
               "label": "Architektur Revision B herunterladen (PDF)",
-              "note": "Fiktives Bürgerhaus am Lindenpark, deutsche A1-Blätter A101 und A201. Exakt die überarbeitete Datei aus dem gezeigten Vergleich; Maße in Metern, Flächen in Quadratmetern.",
-              "sha256": "423a0dc9282933056d3b40d6878a9e8e786fc7096c6e9c65eddd1c9f2d08248f"
+              "note": "Fiktives Bürgerhaus am Lindenpark, deutsche A1-Blätter A101 und A201. Am 25. Dezember 2026 korrigiert; der gezeigte Vergleich verwendet die frühere Fassung. Maße in Metern, Flächen in Quadratmetern.",
+              "sha256": "396c3569256683ca57a68f520fcd220e28b8a8adab0d24081aa5017f85a9c0c3"
             }
           ],
           "text": {
@@ -2553,7 +2555,7 @@
             "Follow the package steps to reconcile sheets, review carried markups and impacts, check references and publish the issue.": "Der Ablauf umfasst Import, Blattabgleich, Übernahme bisheriger Prüfungen, Auswirkungsprüfung, Referenzen und Veröffentlichung.",
             "See the Revision Package workflow": "Arbeitsablauf für Revisionspakete ansehen",
             "Worked use case: four changes between two revisions": "Beispiel: zwölf Revisionswolken auf zwei Blättern",
-            "The example above compares a sample drawing against a revision containing four changes. Compare returned a one-page result carrying four editable revision clouds, and reopening that saved file in PolyPDF showed the same four clouds as selectable markups with four matching rows in the Markup Table.": "Die deutschen Revisionen A und B des Bürgerhauses am Lindenpark enthalten dieselben A1-Blätter A101 und A201. Der tatsächliche Vergleich erzeugt neun bearbeitbare Wolken auf A101 und drei auf A201. Nach Speichern und einem vollständigen App-Neustart stimmen alle zwölf Wolken in Kennung, Position, Geometrie, deutschem Betreff und Autor überein. Beide vorhandenen Verknüpfungen von A101 zu A201 bleiben erhalten.",
+            "The example above compares a sample drawing against a revision containing four changes. Compare returned a one-page result carrying four editable revision clouds, and reopening that saved file in PolyPDF showed the same four clouds as selectable markups with four matching rows in the Markup Table.": "Die deutschen Revisionen A und B des Bürgerhauses am Lindenpark enthalten dieselben A1-Blätter A101 und A201. Der Vergleich der früheren Fassung erzeugte neun bearbeitbare Wolken auf A101 und drei auf A201. Nach Speichern und einem vollständigen App-Neustart stimmen alle zwölf Wolken in Kennung, Position, Geometrie, deutschem Betreff und Autor überein. Beide vorhandenen Verknüpfungen von A101 zu A201 bleiben erhalten.",
             "For your own practice, the separate Northline A/B downloads contain three authored source changes: a meeting-room partition and seating update, a moved doorway, and a Material Library conversion. They are not the four-cloud fixture shown above and do not establish an expected detected-cloud count.": "Die Quelldateien unten enthalten drei geplante Änderungen: eine um 1,50 m nach Osten verschobene Trennwand, eine um 0,75 m nach Osten versetzte Tür und eine zusätzliche 1,50 m breite Südverglasung. Angepasste Raumflächen, Hinweise und Ausgabefelder erzeugen weitere Bildunterschiede. Zwölf erkannte Bereiche entsprechen deshalb nicht zwölf Planungsentscheidungen.",
             "A comparison result opens its tab before its markups finish loading, and the status line says so while annotations are still importing. On a large sheet set, wait for the Markup Table to fill before judging whether a run produced editable clouds.": "Die neue Registerkarte öffnet sich, bevor alle Anmerkungen geladen sind. Warten Sie auf den Abschluss des Imports und prüfen Sie die Anmerkungstabelle. Im Beispiel sind es 14 Elemente: zwölf Revisionswolken und zwei vorhandene Blattverknüpfungen.",
             "In a project review, use the same method with a baseline and revised issue set. Open each cloud, look at the underlying geometry or text, and write a concise comment or status only after deciding what changed. A detected hatch, line, or label movement may be important; it may also be a plotting or alignment artifact.": "Wählen Sie jede Wolke einzeln und prüfen Sie die darunterliegende Geometrie oder Beschriftung. Vergeben Sie erst danach einen Kommentar oder Status. Verschobene Linien, Schraffuren oder Texte können echte Änderungen, aber auch Darstellungs- oder Ausrichtungsfehler sein.",
@@ -2603,12 +2605,14 @@
             "Open Revision A and Revision B. Pair A101 with A101 and A201 with A201; keep the full sheet extents aligned.": "Öffnen Sie Revision A und Revision B. Vergleichen Sie A101 mit A101 und A201 mit A201; beide A1-Blätter haben dieselben Seitenabmessungen und dieselbe Ausrichtung.",
             "On A101, review the 6 ft partition shift between rooms 103 and 104 and the 3 ft movement of the room 104 door.": "Prüfen Sie auf A101 die um 1,50 m nach Osten versetzte Trennwand zwischen Raum 103 und 104 sowie die um 0,75 m nach Osten verschobene Tür von Raum 104.",
             "Review the added 6 ft south glazing on A101 and A201, then check the revised issue fields and notes.": "Prüfen Sie die zusätzliche 1,50 m breite Südverglasung auf A101 und A201 sowie die angepassten Ausgabefelder und Hinweise.",
-            "Room 103 changes from 576 to 720 sq ft; room 104 changes from 576 to 432 sq ft. The gross footprint stays 5,760 sq ft. These are authored changes, not a promised detection count.": "Raum 103 wächst von 36,00 auf 45,00 m²; Raum 104 verkleinert sich von 36,00 auf 27,00 m². Die Bruttofläche bleibt 360,00 m². Diese Planänderungen sind von der Zahl der erkannten Bildbereiche zu unterscheiden.",
+            "Room 103 changes from 576 to 720 sq ft; room 104 changes from 576 to 432 sq ft. The gross footprint stays 5,760 sq ft. These are authored changes, not a promised detection count.": "Raum 103 wächst von 36,00 auf 45,00 m²; Raum 104 verkleinert sich von 36,00 auf 27,00 m². Die Bruttogrundfläche bleibt 360,00 m². Diese Planänderungen sind von der Zahl der erkannten Bildbereiche zu unterscheiden.",
             "Drawing reference values, not new app test results. Work on a copy and check your own saved output.": "Fiktive Demonstrationspläne, keine Ausführungsplanung und kein Normennachweis. Der dokumentierte Mac-Durchlauf erkannte zwölf bearbeitbare Wolken und prüfte sie nach Speichern und Neustart erneut.",
             "The Willow Creek exercise uses separate files. Check the sheet number before comparing quantities with the walkthrough.": "Die beiden deutschen Beispieldateien zeigen dasselbe Projekt in zwei Revisionen. Die Abbildung zeigt den erneut geöffneten Vergleich.",
             "Translated from the English edition. Screenshots and app control names may remain in English. Original example units and verification dates are preserved. Prices are in USD; checkout, account, release feeds, and policies are in English.": "Diese Seite verwendet deutsche App-Aufnahmen und deutsche A1-Übungspläne. Vergleich, Speichern und Wiederöffnen wurden im lokalen Mac-Entwicklungsstand geprüft. Windows, natives iPad und andere PDF-Viewer wurden für diesen Durchlauf nicht geprüft. Preise sind in USD; Checkout, Konto, Release-Feeds und Richtlinien sind auf Englisch.",
             "Walkthrough verified": "Durchlauf geprüft",
-            "9 min read": "9 Min. Lesezeit"
+            "9 min read": "9 Min. Lesezeit",
+            "The sample drawings were corrected on December 25, 2026. App screenshots, videos and saved review files show the earlier versions.": "Die Übungspläne wurden am 25. Dezember 2026 korrigiert. Die App-Aufnahmen und der gespeicherte Vergleich zeigen die frühere Fassung.",
+            "In the corrected Revision B, a door moves, the wall between the office and the pantry is removed, and a counter with a sink is added. The change note and title block also differ. The four-cloud result in this guide comes from the earlier pair, so your result can show a different number of clouds.": "Die Maße und die drei geplanten Änderungen sind unverändert. Der Vergleich wurde mit den korrigierten Plänen nicht wiederholt; die Zahl der Wolken kann daher abweichen."
           },
           "links": [
             {
@@ -2617,7 +2621,7 @@
               "url": "/localized-media/de/samples/compare/architektur-revision-a.pdf",
               "label": "Architektur Revision A herunterladen (PDF)",
               "labelSelector": "span",
-              "sha256": "a70c762fbdade60284bb9bb7340b0355b2392551daacf3d06b03546316adcb30"
+              "sha256": "e4f1771a667f853404ae46ee8ccc4228888f5483f2753e143c5ae5bd158f41a3"
             },
             {
               "selector": "#construction-example-compare a[href=\"/localized-media/de/samples/construction/03-Architektur-Revision-B.pdf\"]",
@@ -2625,7 +2629,7 @@
               "url": "/localized-media/de/samples/compare/architektur-revision-b.pdf",
               "label": "Architektur Revision B herunterladen (PDF)",
               "labelSelector": "span",
-              "sha256": "423a0dc9282933056d3b40d6878a9e8e786fc7096c6e9c65eddd1c9f2d08248f"
+              "sha256": "396c3569256683ca57a68f520fcd220e28b8a8adab0d24081aa5017f85a9c0c3"
             },
             {
               "selector": "a[href=\"/de/compare-pdf-drawings/#try-drawing-comparison\"]",
@@ -2761,10 +2765,11 @@
             "Save the copy, reopen it, and inspect the annotations and any exported Markup Table before handing it off.": "Speichern Sie eine separate Prüfkopie, öffnen Sie sie erneut und prüfen Sie alle drei Notizen und die exportierten Tabellenangaben.",
             "The source contains three authored issues and four PDF layers. These are fictional coordination exercises; no engineering or code-compliance conclusion is established.": "X101 enthält drei vorbereitete Prüfnotizen und vier PDF-Ebenen. Gezeichnete Abmessungen verwenden Meter und Millimeter. Die Beispiele sind fiktiv und kein Nachweis einer fachlichen Freigabe oder Regelkonformität.",
             "Drawing reference values, not new app test results. Work on a copy and check your own saved output.": "Die Ausgangszeichnung bleibt erhalten. Statusänderungen und Kommentare werden ausschließlich in einer separaten Prüfkopie gespeichert.",
-            "The Willow Creek exercise uses separate files. Check the sheet number before comparing quantities with the walkthrough.": "Die App-Aufnahmen und folgenden Schritte verwenden denselben deutschen X101-Übungsplan. Drei vorhandene Notizen bilden das Register; die ursprünglichen roten Kreise und Nummern sind fest gezeichneter Seiteninhalt.",
+            "The Willow Creek exercise uses separate files. Check the sheet number before comparing quantities with the walkthrough.": "Die folgenden Schritte verwenden den deutschen Übungsplan X101. Drei vorhandene Notizen bilden das Register; die roten Kreise und Nummern sind fest gezeichneter Seiteninhalt.",
             "Walkthrough verified": "Durchlauf geprüft",
             "9 min read": "9 Min. Lesezeit",
-            "Translated from the English edition. Screenshots and app control names may remain in English. Original example units and verification dates are preserved. Prices are in USD; checkout, account, release feeds, and policies are in English.": "Diese Seite verwendet deutsche App-Aufnahmen und einen deutschen A1-Übungsplan. Der Prüfregister-Durchlauf bezieht sich auf den lokalen Mac-Entwicklungsstand. Windows und natives iPad wurden für diesen Durchlauf nicht geprüft. Preise sind in USD; Checkout, Konto, Release-Feeds und Richtlinien sind auf Englisch."
+            "Translated from the English edition. Screenshots and app control names may remain in English. Original example units and verification dates are preserved. Prices are in USD; checkout, account, release feeds, and policies are in English.": "Diese Seite verwendet deutsche App-Aufnahmen und einen deutschen A1-Übungsplan. Der Prüfregister-Durchlauf bezieht sich auf den lokalen Mac-Entwicklungsstand. Windows und natives iPad wurden für diesen Durchlauf nicht geprüft. Preise sind in USD; Checkout, Konto, Release-Feeds und Richtlinien sind auf Englisch.",
+            "The sample drawings were corrected on December 25, 2026. App screenshots, videos and saved review files show the earlier versions.": "Der Übungsplan X101 wurde am 25. Dezember 2026 korrigiert. Die App-Aufnahmen, die gespeicherte Prüfkopie und die Exporte zeigen die frühere Fassung. Die drei Notizen liegen weiterhin an denselben Stellen."
           },
           "links": [
             {
@@ -2773,7 +2778,7 @@
               "labelSelector": "span",
               "url": "/localized-media/de/samples/markup/x101-koordinationspruefung.pdf",
               "label": "X101: Deutschen Übungsplan herunterladen (PDF)",
-              "sha256": "5d1795f69f4f731a6265e376bc7e587f73021afc69c52096c0badfce677c5aef"
+              "sha256": "b62b30af55ae64b02245a381ef2d343472ffde2a53845654cc663848d9030be6"
             }
           ],
           "downloads": [
@@ -2866,7 +2871,7 @@
             "Run OCR on a working copy. Search for COMMUNITY ROOM on A101 and SITE PLAN on C101, then inspect the recognized text.": "Starten Sie Dokument › OCR…. Prüfen Sie danach MEHRZWECKRAUM auf A101 und ENTWÄSSERUNG auf C101. In diesem Durchlauf wurde jeweils ein Treffer gefunden.",
             "Save and reopen the result. Repeat the searches and visually check dimensions before measuring the scanned drawing.": "Speichern Sie eine separate durchsuchbare PDF und öffnen Sie sie nach einem vollständigen Neustart erneut. Wiederholen Sie beide Suchen und prüfen Sie Maße am Scan.",
             "Drawing reference values, not new app test results. Work on a copy and check your own saved output.": "Tatsächlich im deutschen macOS-Entwicklungsstand ausgeführt: OCR, native Exporte und Suche nach vollständigem Neustart. Ihr eigenes Ergebnis kann je nach Erkennung und System abweichen.",
-            "The Willow Creek exercise uses separate files. Check the sheet number before comparing quantities with the walkthrough.": "Diese deutsche Anleitung verwendet durchgehend dieselben regionalen Pläne A101 und C101. Die Bildschirmaufnahmen zeigen den tatsächlichen OCR-Lauf und die nach einem Neustart erneut geöffnete Ergebnisdatei."
+            "The Willow Creek exercise uses separate files. Check the sheet number before comparing quantities with the walkthrough.": "Die Scans A101 und C101 wurden am 25. Dezember 2026 korrigiert. Die Aufnahmen und die gespeicherte Ergebnisdatei zeigen den OCR-Lauf mit der früheren Fassung. Beide Suchbegriffe stehen weiterhin auf den Plänen; der Lauf wurde mit den korrigierten Scans nicht wiederholt."
           },
           "links": [
             {
@@ -2875,14 +2880,14 @@
               "labelSelector": "span",
               "url": "/localized-media/de/samples/ocr/bestandsplaene-a101-c101.pdf",
               "label": "Deutschen Scan A101/C101 herunterladen (PDF)",
-              "sha256": "1ff545884111c602bc82966867f1015257afee466f690491f33d500cff875687"
+              "sha256": "825e5e4d88fa9401bc6727cbecf9b88ba922f29945caaee74a169676caae26d1"
             },
             {
               "selector": ".blog-sources li:nth-child(1) a",
               "source": "https://ntrs.nasa.gov/citations/19930091505",
               "url": "/localized-media/de/samples/ocr/bestandsplaene-a101-c101.pdf",
               "label": "Deutsche Ausgangspläne ohne Textebene (PDF)",
-              "sha256": "1ff545884111c602bc82966867f1015257afee466f690491f33d500cff875687"
+              "sha256": "825e5e4d88fa9401bc6727cbecf9b88ba922f29945caaee74a169676caae26d1"
             }
           ],
           "downloads": [
@@ -3075,7 +3080,8 @@
             "Do I have to save every stamp to a toolset?": "Muss jede Vorlage in einem Werkzeugset gespeichert werden?",
             "Can I use a different reviewer and date for each placement?": "Kann ich bei jeder Platzierung eine neue Person und ein neues Datum verwenden?",
             "Is a review stamp a digital signature?": "Ist ein Prüfstempel eine digitale Signatur?",
-            "— Interactive stamps shipped for Mac and Windows in version 1.5.1, build 23.": "— Historischer Einführungshinweis. Dieser deutsche Durchlauf wurde separat am 21.10.2026 im lokalen macOS-Entwicklungsstand 1.6.43 geprüft."
+            "— Interactive stamps shipped for Mac and Windows in version 1.5.1, build 23.": "— Historischer Einführungshinweis. Dieser deutsche Durchlauf wurde separat am 21.10.2026 im lokalen macOS-Entwicklungsstand 1.6.43 geprüft.",
+            "The sample drawings were corrected on December 25, 2026. App screenshots, videos and saved review files show the earlier versions.": "Die hier gezeigte deutsche Übungszeichnung ist unverändert."
           },
           "extraDownloads": [
             {
@@ -3211,7 +3217,7 @@
             "Should I redact a digitally signed PDF?": "Kann eine digital signierte PDF nachträglich geschwärzt werden?",
             "Changing page content can invalidate a signature or be blocked by the file. Obtain an authorized unsigned source, complete the approved removal workflow, verify the new issue, and sign only after content changes are finished.": "Inhaltsänderungen können Signaturen ungültig machen oder von der Datei verhindert werden. Verwenden Sie eine autorisierte unsignierte Quelle, schließen Sie Bearbeitung und Prüfung ab und signieren Sie erst die fertige Ausgabe.",
             "PolyPDF Redact and Sanitize Document": "PolyPDF 1.6.43: deutscher lokaler Beispieldurchlauf",
-            "— Redaction removes ordinary searchable text under a marked region; pages that draw text through a Form XObject are declined rather than partly redacted. Sanitize Document clears the categories you select and does not traverse every structure in the file.": "— Die deutschen Quellen, nativen Speichervorgänge, vollständigen Neustarts und unabhängigen Ausgabekontrollen wurden am 21.10.2026 geprüft. Die Ergebnisse gelten für diese fiktiven Beispiele; die Dateien und Aufnahmen sind unten verlinkt.",
+            "— Redaction removes ordinary searchable text under a marked region; pages that draw text through a Form XObject are declined rather than partly redacted. Sanitize Document clears the categories you select and does not traverse every structure in the file.": "— Die deutschen Quellen, nativen Speichervorgänge, vollständigen Neustarts und unabhängigen Ausgabekontrollen wurden am 21.10.2026 geprüft. Die Ergebnisse gelten für diese fiktiven Beispiele; die Dateien und Aufnahmen sind unten verlinkt. Die beiden Quellpläne wurden am 25. Dezember 2026 korrigiert; Aufnahmen und gespeicherte Ergebnisse zeigen die frühere Fassung.",
             "Rehearse on a file you can throw away": "Mit den fiktiven Übungsplänen beginnen",
             "Download PolyPDF for macOS or Windows and run text redaction and Sanitize Document on a disposable copy first. Do not make it your only release control when confidentiality depends on complete removal.": "Laden Sie die deutschen Quellen und die gespeicherten Ergebnisse im Abschnitt Quellen und weiterführende Literatur herunter. Üben Sie Schwärzen und Dokument bereinigen auf separaten Kopien und vergleichen Sie anschließend die tatsächlichen PDF-Inhalte."
           },
@@ -3875,8 +3881,8 @@
           "target": "C101 · C201 · 2 feuilles"
         },
         "library.01.description": {
-          "source": "Site layout, grading, parking, drainage, pavement and curb details.",
-          "target": "Implantation, aménagement du terrain, stationnement, réseaux, revêtements et détails de bordures."
+          "source": "Site layout, grading, parking, drainage, pavement and catch basin details.",
+          "target": "Implantation, aménagement du terrain, stationnement, réseaux, coupe du terrain et structure du cheminement."
         },
         "library.02.title": {
           "source": "Architecture · Revision A · PDF",
@@ -3924,7 +3930,7 @@
         },
         "library.05.description": {
           "source": "Ductwork, terminals, equipment, controls and mechanical details.",
-          "target": "Gaines, bouches, équipements, régulation et détails de ventilation."
+          "target": "Gaines, bouches, équipements, schéma de ventilation et nomenclature."
         },
         "library.06.title": {
           "source": "Electrical lighting and power · PDF",
@@ -3936,7 +3942,7 @@
         },
         "library.06.description": {
           "source": "Lighting, receptacles, electrical diagrams and fixture schedules.",
-          "target": "Éclairage, prises de courant, schéma électrique et nomenclature des luminaires."
+          "target": "Éclairage, prises de courant, schéma électrique et nomenclature."
         },
         "library.07.title": {
           "source": "Plumbing water and drainage · PDF",
@@ -3960,7 +3966,7 @@
         },
         "library.08.description": {
           "source": "Sprinkler and life-safety symbols, risers, details and schedules.",
-          "target": "Symboles de sprinklers et de sécurité, colonnes, détails et nomenclatures ; sans attestation de conformité."
+          "target": "Symboles de sprinkleurs et de sécurité, schéma d’évacuation et légende ; sans attestation de conformité."
         },
         "library.09.title": {
           "source": "Landscape and external works · PDF",
@@ -4108,7 +4114,7 @@
         },
         "exercise.electrical.step3": {
           "source": "Calibrate the 20 ft reference. Trace the LP-1 / CKTS 1, 3, 5, 7 diagram from the panel, then north and east: 8 + 38 = 46 ft.",
-          "target": "Étalonnez la référence de 5,00 m. Tracez le cheminement schématique sur E101 et comparez-le à 34,50 m. E501 contient le schéma électrique et la nomenclature des luminaires."
+          "target": "Étalonnez la référence de 5,00 m. Tracez le cheminement schématique sur E101 et comparez-le à 34,50 m. E501 contient le schéma électrique et la nomenclature."
         },
         "exercise.electrical.scope": {
           "source": "The dashed wiring is a circuit diagram, not a conduit takeoff. Pro is required for Symbol Search; review every candidate. The 24 fixtures and 46 ft are drawing references, not app results.",
@@ -4855,8 +4861,8 @@
           "target": "C101 · C201 · 2 hojas"
         },
         "library.01.description": {
-          "source": "Site layout, grading, parking, drainage, pavement and curb details.",
-          "target": "Emplazamiento, terreno, aparcamiento, redes, pavimentos y detalles de bordillo."
+          "source": "Site layout, grading, parking, drainage, pavement and catch basin details.",
+          "target": "Emplazamiento, terreno, aparcamiento, redes, sección del terreno y sección del pavimento."
         },
         "library.02.title": {
           "source": "Architecture · Revision A · PDF",
@@ -4916,7 +4922,7 @@
         },
         "library.06.description": {
           "source": "Lighting, receptacles, electrical diagrams and fixture schedules.",
-          "target": "Alumbrado, tomas de corriente, esquemas eléctricos y cuadro de luminarias."
+          "target": "Alumbrado, tomas de corriente, esquemas eléctricos y cuadro de elementos."
         },
         "library.07.title": {
           "source": "Plumbing water and drainage · PDF",
@@ -4928,7 +4934,7 @@
         },
         "library.07.description": {
           "source": "Water and drainage layouts, risers, fixtures and installation details.",
-          "target": "Redes de abastecimiento y saneamiento, montantes y detalles sanitarios."
+          "target": "Redes de abastecimiento y saneamiento, montantes, bajantes y detalles sanitarios."
         },
         "library.08.title": {
           "source": "Fire protection and life safety · PDF",
@@ -5088,7 +5094,7 @@
         },
         "exercise.electrical.step3": {
           "source": "Calibrate the 20 ft reference. Trace the LP-1 / CKTS 1, 3, 5, 7 diagram from the panel, then north and east: 8 + 38 = 46 ft.",
-          "target": "Calibre la referencia de 5,00 m. Trace el recorrido esquemático de E101 y compárelo con 34,50 m. E501 contiene el esquema eléctrico y el cuadro de luminarias."
+          "target": "Calibre la referencia de 5,00 m. Trace el recorrido esquemático de E101 y compárelo con 34,50 m. E501 contiene el esquema eléctrico y el cuadro de elementos."
         },
         "exercise.electrical.scope": {
           "source": "The dashed wiring is a circuit diagram, not a conduit takeoff. Pro is required for Symbol Search; review every candidate. The 24 fixtures and 46 ft are drawing references, not app results.",
@@ -5234,7 +5240,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "IMPLANTAÇÃO E REDES - C101, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "IMPLANTAÇÃO E REDES - C101, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/previews/01-Civil-Site-and-Grading--page-02.png": {
           "url": "/localized-media/pt-br/samples/construction/previews/01-2.png",
@@ -5249,7 +5255,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "TERRENO, SEÇÕES E PAVIMENTAÇÃO - C201, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "TERRENO, SEÇÕES E PAVIMENTAÇÃO - C201, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/02-Architectural-Revision-A.pdf": {
           "url": "/localized-media/pt-br/samples/construction/02-Arquitetura-Revisao-A.pdf",
@@ -5276,7 +5282,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "PLANTA DO PAVIMENTO TÉRREO - A101, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "PLANTA DO PAVIMENTO TÉRREO - A101, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/previews/02-Architectural-Revision-A--page-02.png": {
           "url": "/localized-media/pt-br/samples/construction/previews/02-2.png",
@@ -5291,7 +5297,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "FACHADAS, CORTE E DETALHE DE PAREDE - A201, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "FACHADAS, CORTE E DETALHE DE PAREDE - A201, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/03-Architectural-Revision-B.pdf": {
           "url": "/localized-media/pt-br/samples/construction/03-Arquitetura-Revisao-B.pdf",
@@ -5318,7 +5324,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "PLANTA DO PAVIMENTO TÉRREO - A101, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "PLANTA DO PAVIMENTO TÉRREO - A101, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/previews/03-Architectural-Revision-B--page-02.png": {
           "url": "/localized-media/pt-br/samples/construction/previews/03-2.png",
@@ -5333,7 +5339,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "FACHADAS, CORTE E DETALHE DE PAREDE - A201, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "FACHADAS, CORTE E DETALHE DE PAREDE - A201, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/04-Structural-Foundation-and-Framing.pdf": {
           "url": "/localized-media/pt-br/samples/construction/04-Fundacoes-e-estrutura.pdf",
@@ -5360,7 +5366,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "PLANTA DE FUNDAÇÕES E PISO - S101, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "PLANTA DE FUNDAÇÕES E PISO - S101, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/previews/04-Structural-Foundation-and-Framing--page-02.png": {
           "url": "/localized-media/pt-br/samples/construction/previews/04-2.png",
@@ -5375,7 +5381,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "ESQUEMA ESTRUTURAL E DETALHES - S201, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "ESQUEMA ESTRUTURAL E DETALHES - S201, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/05-Mechanical-HVAC.pdf": {
           "url": "/localized-media/pt-br/samples/construction/05-Ventilacao.pdf",
@@ -5402,7 +5408,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "PLANTA DE VENTILAÇÃO - M101, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "PLANTA DE VENTILAÇÃO - M101, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/previews/05-Mechanical-HVAC--page-02.png": {
           "url": "/localized-media/pt-br/samples/construction/previews/05-2.png",
@@ -5417,7 +5423,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "ESQUEMA E QUADRO DE VENTILAÇÃO - M501, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "ESQUEMA E QUADRO DE VENTILAÇÃO - M501, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/06-Electrical-Lighting-and-Power.pdf": {
           "url": "/localized-media/pt-br/samples/construction/06-Iluminacao-e-eletrica.pdf",
@@ -5444,7 +5450,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "ILUMINAÇÃO E TOMADAS - E101, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "ILUMINAÇÃO E TOMADAS - E101, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/previews/06-Electrical-Lighting-and-Power--page-02.png": {
           "url": "/localized-media/pt-br/samples/construction/previews/06-2.png",
@@ -5459,7 +5465,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "ESQUEMA ELÉTRICO E QUADRO DE LUMINÁRIAS - E501, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "ESQUEMA ELÉTRICO E QUADRO DE COMPONENTES - E501, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/07-Plumbing-Water-and-Drainage.pdf": {
           "url": "/localized-media/pt-br/samples/construction/07-Agua-e-esgoto.pdf",
@@ -5486,7 +5492,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "ABASTECIMENTO DE ÁGUA E ESGOTO - P101, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "ÁGUA FRIA, ÁGUA QUENTE E ESGOTO - P101, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/previews/07-Plumbing-Water-and-Drainage--page-02.png": {
           "url": "/localized-media/pt-br/samples/construction/previews/07-2.png",
@@ -5501,7 +5507,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "ESQUEMA DE PRUMADAS E DETALHES SANITÁRIOS - P501, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "ESQUEMA DE PRUMADAS E DETALHES SANITÁRIOS - P501, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/08-Fire-Protection-and-Life-Safety.pdf": {
           "url": "/localized-media/pt-br/samples/construction/08-Protecao-contra-incendio-Exercicio.pdf",
@@ -5528,7 +5534,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "PROTEÇÃO CONTRA INCÊNDIO - EXERCÍCIO - F101, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "PROTEÇÃO CONTRA INCÊNDIO - EXERCÍCIO - F101, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/previews/08-Fire-Protection-and-Life-Safety--page-02.png": {
           "url": "/localized-media/pt-br/samples/construction/previews/08-2.png",
@@ -5543,7 +5549,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "ESQUEMA DE ROTAS DE FUGA E LEGENDA - F501, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "ESQUEMA DE ROTAS DE FUGA E LEGENDA - F501, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/09-Landscape-and-External-Works.pdf": {
           "url": "/localized-media/pt-br/samples/construction/09-Paisagismo-e-areas-externas.pdf",
@@ -5570,7 +5576,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "PLANTIO E ÁREAS EXTERNAS - L101, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "PLANTIO E ÁREAS EXTERNAS - L101, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/previews/09-Landscape-and-External-Works--page-02.png": {
           "url": "/localized-media/pt-br/samples/construction/previews/09-2.png",
@@ -5585,7 +5591,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "PLANTIO, CAMINHOS E MOBILIÁRIO - L501, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "PLANTIO, CAMINHOS E MOBILIÁRIO - L501, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/10-Interiors-Finishes-and-Millwork.pdf": {
           "url": "/localized-media/pt-br/samples/construction/10-Acabamentos-e-marcenaria.pdf",
@@ -5612,7 +5618,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "PLANTA DE ACABAMENTOS DE PISO - I101, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "PLANTA DE ACABAMENTOS DE PISO - I101, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/previews/10-Interiors-Finishes-and-Millwork--page-02.png": {
           "url": "/localized-media/pt-br/samples/construction/previews/10-2.png",
@@ -5627,7 +5633,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "MARCENARIA E DETALHES DE PISO - I501, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "MARCENARIA E DETALHES DE PISO - I501, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/11-Coordination-and-Review.pdf": {
           "url": "/localized-media/pt-br/samples/construction/11-Compatibilizacao-e-revisao.pdf",
@@ -5654,7 +5660,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "COMPATIBILIZAÇÃO DE INSTALAÇÕES - X101, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "COMPATIBILIZAÇÃO DE INSTALAÇÕES - X101, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/previews/11-Coordination-and-Review--page-02.png": {
           "url": "/localized-media/pt-br/samples/construction/previews/11-2.png",
@@ -5669,7 +5675,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "REGISTRO DE PENDÊNCIAS E DETALHES - X102, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "REGISTRO DE PENDÊNCIAS E DETALHES - X102, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/12-Scanned-Legacy-Drawings.pdf": {
           "url": "/localized-media/pt-br/samples/construction/12-Plantas-existentes-digitalizadas.pdf",
@@ -5696,7 +5702,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "PLANTA DIGITALIZADA - A101, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "PLANTA DIGITALIZADA - A101, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/previews/12-Scanned-Legacy-Drawings--page-02.png": {
           "url": "/localized-media/pt-br/samples/construction/previews/12-2.png",
@@ -5711,7 +5717,7 @@
           "appPersistence": "/localized-media/pt-br/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "IMPLANTAÇÃO DIGITALIZADA - C101, CENTRO COMUNITÁRIO DOS IPÊS, planta de prática A1"
+          "alt": "IMPLANTAÇÃO DIGITALIZADA - C101, CENTRO COMUNITÁRIO DOS IPÊS, prancha de prática A1"
         },
         "/samples/construction/contact-sheet.png": {
           "url": "/localized-media/pt-br/samples/construction/CONTACT-SHEET.png",
@@ -5835,8 +5841,8 @@
           "target": "C101 · C201 · 2 pranchas"
         },
         "library.01.description": {
-          "source": "Site layout, grading, parking, drainage, pavement and curb details.",
-          "target": "Implantação, terreno, estacionamento, redes, pavimentação e detalhes de meio-fio."
+          "source": "Site layout, grading, parking, drainage, pavement and catch basin details.",
+          "target": "Implantação, terreno, estacionamento, redes, seção do terreno e seção do pavimento."
         },
         "library.02.title": {
           "source": "Architecture · Revision A · PDF",
@@ -5896,7 +5902,7 @@
         },
         "library.06.description": {
           "source": "Lighting, receptacles, electrical diagrams and fixture schedules.",
-          "target": "Iluminação, tomadas, esquemas elétricos e quadro de luminárias."
+          "target": "Iluminação, tomadas, esquemas elétricos e quadro de componentes."
         },
         "library.07.title": {
           "source": "Plumbing water and drainage · PDF",
@@ -6068,7 +6074,7 @@
         },
         "exercise.electrical.step3": {
           "source": "Calibrate the 20 ft reference. Trace the LP-1 / CKTS 1, 3, 5, 7 diagram from the panel, then north and east: 8 + 38 = 46 ft.",
-          "target": "Calibre a referência de 5,00 m. Trace o percurso esquemático de E101 e compare com 34,50 m. E501 contém o esquema elétrico e o quadro de luminárias."
+          "target": "Calibre a referência de 5,00 m. Trace o percurso esquemático de E101 e compare com 34,50 m. E501 contém o esquema elétrico e o quadro de componentes."
         },
         "exercise.electrical.scope": {
           "source": "The dashed wiring is a circuit diagram, not a conduit takeoff. Pro is required for Symbol Search; review every candidate. The 24 fixtures and 46 ft are drawing references, not app results.",
@@ -6340,7 +6346,7 @@
           "appPersistence": "/localized-media/it/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "PIANTA DELLE FONDAZIONI E DELLA SOLETTA - S101, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni"
+          "alt": "PIANTA DELLE FONDAZIONI E DELLA SOLETTA CONTROTERRA - S101, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni"
         },
         "/samples/construction/previews/04-Structural-Foundation-and-Framing--page-02.png": {
           "url": "/localized-media/it/samples/construction/previews/04-2.png",
@@ -6439,7 +6445,7 @@
           "appPersistence": "/localized-media/it/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "SCHEMA ELETTRICO E ABACO APPARECCHI - E501, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni"
+          "alt": "SCHEMA ELETTRICO E ABACO DEGLI ELEMENTI - E501, CENTRO CIVICO DEI TIGLI, tavola A1 per esercitazioni"
         },
         "/samples/construction/07-Plumbing-Water-and-Drainage.pdf": {
           "url": "/localized-media/it/samples/construction/07-Rete-idrica-e-scarichi.pdf",
@@ -6815,8 +6821,8 @@
           "target": "C101 · C201 · 2 tavole"
         },
         "library.01.description": {
-          "source": "Site layout, grading, parking, drainage, pavement and curb details.",
-          "target": "Sistemazione del lotto, terreno, parcheggi, reti, pavimentazioni e dettagli dei cordoli."
+          "source": "Site layout, grading, parking, drainage, pavement and catch basin details.",
+          "target": "Sistemazione del lotto, terreno, parcheggi, reti, sezione del terreno e sezione della pavimentazione."
         },
         "library.02.title": {
           "source": "Architecture · Revision A · PDF",
@@ -6876,7 +6882,7 @@
         },
         "library.06.description": {
           "source": "Lighting, receptacles, electrical diagrams and fixture schedules.",
-          "target": "Apparecchi illuminanti, prese, schema elettrico e abaco degli apparecchi."
+          "target": "Apparecchi illuminanti, prese, schema elettrico e abaco degli elementi."
         },
         "library.07.title": {
           "source": "Plumbing water and drainage · PDF",
@@ -7048,7 +7054,7 @@
         },
         "exercise.electrical.step3": {
           "source": "Calibrate the 20 ft reference. Trace the LP-1 / CKTS 1, 3, 5, 7 diagram from the panel, then north and east: 8 + 38 = 46 ft.",
-          "target": "Calibra il riferimento di 5,00 m. Traccia il percorso schematico di E101 e confrontalo con 34,50 m. E501 contiene lo schema elettrico e l'abaco degli apparecchi."
+          "target": "Calibra il riferimento di 5,00 m. Traccia il percorso schematico di E101 e confrontalo con 34,50 m. E501 contiene lo schema elettrico e l'abaco degli elementi."
         },
         "exercise.electrical.scope": {
           "source": "The dashed wiring is a circuit diagram, not a conduit takeoff. Pro is required for Symbol Search; review every candidate. The 24 fixtures and 46 ft are drawing references, not app results.",
@@ -7419,7 +7425,7 @@
           "appPersistence": "/localized-media/nl/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "ELEKTRISCH SCHEMA EN ARMATURENSTAAT - E501, WIJKCENTRUM DE LINDE, A1-oefentekening"
+          "alt": "ELEKTRISCH SCHEMA EN COMPONENTENSTAAT - E501, WIJKCENTRUM DE LINDE, A1-oefentekening"
         },
         "/samples/construction/07-Plumbing-Water-and-Drainage.pdf": {
           "url": "/localized-media/nl/samples/construction/07-Waterleidingen-en-afvoer.pdf",
@@ -7795,8 +7801,8 @@
           "target": "C101 · C201 · 2 bladen"
         },
         "library.01.description": {
-          "source": "Site layout, grading, parking, drainage, pavement and curb details.",
-          "target": "Terreinindeling, hoogten, parkeren, nutsleidingen, verharding en banddetails."
+          "source": "Site layout, grading, parking, drainage, pavement and catch basin details.",
+          "target": "Terreinindeling, hoogten, parkeren, nutsleidingen, terreinprofiel en verhardingsdoorsnede."
         },
         "library.02.title": {
           "source": "Architecture · Revision A · PDF",
@@ -7856,7 +7862,7 @@
         },
         "library.06.description": {
           "source": "Lighting, receptacles, electrical diagrams and fixture schedules.",
-          "target": "Armaturen, wandcontactdozen, elektrisch schema en armaturenstaat."
+          "target": "Armaturen, wandcontactdozen, elektrisch schema en componentenstaat."
         },
         "library.07.title": {
           "source": "Plumbing water and drainage · PDF",
@@ -7996,7 +8002,7 @@
         },
         "exercise.flooring.step3": {
           "source": "Compare F2 tile with 576 sq ft and F1 resilient flooring with 5,184 sq ft. Apply any waste allowance separately.",
-          "target": "Vergelijk tegelvloer F2 met 36,00 m² en veerkrachtige vloer F1 met 324,00 m². Pas eventuele toeslagen voor snijverlies afzonderlijk toe."
+          "target": "Vergelijk tegelvloer F2 met 36,00 m² en veerkrachtige vloerbedekking F1 met 324,00 m². Pas eventuele toeslagen voor snijverlies afzonderlijk toe."
         },
         "exercise.flooring.scope": {
           "source": "The authored finish schedule uses room dimension boundaries without wall-thickness deductions. These exercise areas are not net installed quantities; I501 details use different scales.",
@@ -8028,7 +8034,7 @@
         },
         "exercise.electrical.step3": {
           "source": "Calibrate the 20 ft reference. Trace the LP-1 / CKTS 1, 3, 5, 7 diagram from the panel, then north and east: 8 + 38 = 46 ft.",
-          "target": "Kalibreer de referentie van 5,00 m. Trek het schematische tracé op E101 na en vergelijk het met 34,50 m. E501 bevat het elektrische schema en de armaturenstaat."
+          "target": "Kalibreer de referentie van 5,00 m. Trek het schematische tracé op E101 na en vergelijk het met 34,50 m. E501 bevat het elektrische schema en de componentenstaat."
         },
         "exercise.electrical.scope": {
           "source": "The dashed wiring is a circuit diagram, not a conduit takeoff. Pro is required for Symbol Search; review every candidate. The 24 fixtures and 46 ft are drawing references, not app results.",
@@ -8174,7 +8180,7 @@
           "appPersistence": "/localized-media/pl/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "PLAN TERENU I SIECI - C101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń"
+          "alt": "PLAN ZAGOSPODAROWANIA TERENU - C101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń"
         },
         "/samples/construction/previews/01-Civil-Site-and-Grading--page-02.png": {
           "url": "/localized-media/pl/samples/construction/previews/01-2.png",
@@ -8399,7 +8405,7 @@
           "appPersistence": "/localized-media/pl/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "SCHEMAT ELEKTRYCZNY I OPRAWY - E501, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń"
+          "alt": "SCHEMAT ELEKTRYCZNY I ZESTAWIENIE ELEMENTÓW - E501, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń"
         },
         "/samples/construction/07-Plumbing-Water-and-Drainage.pdf": {
           "url": "/localized-media/pl/samples/construction/07-Wodociag-i-kanalizacja.pdf",
@@ -8426,7 +8432,7 @@
           "appPersistence": "/localized-media/pl/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "WODOCIĄG I KANALIZACJA - P101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń"
+          "alt": "INSTALACJA WODNO-KANALIZACYJNA - P101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń"
         },
         "/samples/construction/previews/07-Plumbing-Water-and-Drainage--page-02.png": {
           "url": "/localized-media/pl/samples/construction/previews/07-2.png",
@@ -8651,7 +8657,7 @@
           "appPersistence": "/localized-media/pl/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "ZESKANOWANY PLAN TERENU - C101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń"
+          "alt": "ZESKANOWANY PLAN ZAGOSPODAROWANIA TERENU - C101, DOM SĄSIEDZKI LIPOWY, rysunek A1 do ćwiczeń"
         },
         "/samples/construction/contact-sheet.png": {
           "url": "/localized-media/pl/samples/construction/CONTACT-SHEET.png",
@@ -8740,7 +8746,7 @@
         },
         "library.scope": {
           "source": "These are original demonstration drawings, not permit documents or verified PolyPDF outputs. The main building plans use 1/4 inch = 1 foot; site and detail scales vary. Calibrate each view before measuring. Use the sheet-specific examples below. The earlier F-101 and E-101 exercises use different drawings and quantities.",
-          "target": "Te autorskie rysunki służą demonstracji; nie są dokumentacją do pozwolenia na budowę ani zweryfikowanymi wynikami PolyPDF. Główne rzuty mają skalę 1:50, a plany terenu 1:200; detale mają własne skale. Skalibruj każdy widok przed pomiarem i skorzystaj z ćwiczeń poniżej. Wcześniejsze amerykańskie ćwiczenia F-101 i E-101 wykorzystują inne rysunki i ilości."
+          "target": "Te autorskie rysunki służą demonstracji; nie są dokumentacją do pozwolenia na budowę ani zweryfikowanymi wynikami PolyPDF. Główne rzuty mają skalę 1:50, a plany zagospodarowania terenu 1:200; detale mają własne skale. Skalibruj każdy widok przed pomiarem i skorzystaj z ćwiczeń poniżej. Wcześniejsze amerykańskie ćwiczenia F-101 i E-101 wykorzystują inne rysunki i ilości."
         },
         "library.nav.takeoff": {
           "source": "Measurement",
@@ -8775,8 +8781,8 @@
           "target": "C101 · C201 · 2 arkusze"
         },
         "library.01.description": {
-          "source": "Site layout, grading, parking, drainage, pavement and curb details.",
-          "target": "Układ terenu, wysokości, parking, sieci, nawierzchnie i detale obrzeży."
+          "source": "Site layout, grading, parking, drainage, pavement and catch basin details.",
+          "target": "Układ terenu, wysokości, parking, sieci, przekrój terenu i przekrój nawierzchni."
         },
         "library.02.title": {
           "source": "Architecture · Revision A · PDF",
@@ -8836,11 +8842,11 @@
         },
         "library.06.description": {
           "source": "Lighting, receptacles, electrical diagrams and fixture schedules.",
-          "target": "Oprawy, gniazda, schemat elektryczny i zestawienie opraw."
+          "target": "Oprawy, gniazda, schemat elektryczny i zestawienie elementów."
         },
         "library.07.title": {
           "source": "Plumbing water and drainage · PDF",
-          "target": "Wodociąg i kanalizacja · PDF"
+          "target": "Instalacja wodno-kanalizacyjna · PDF"
         },
         "library.07.sheets": {
           "source": "P101 · P501 · 2 sheets",
@@ -8908,7 +8914,7 @@
         },
         "library.12.description": {
           "source": "Image-only architectural and site sheets for OCR practice.",
-          "target": "Rzut architektoniczny i plan terenu bez warstwy tekstowej do ćwiczeń OCR."
+          "target": "Rzut architektoniczny i plan zagospodarowania terenu bez warstwy tekstowej do ćwiczeń OCR."
         },
         "library.handoff": {
           "source": "Keep an untouched master and mark up a copy. Check the drawing scope, units, exported quantities, and saved-file handoff in your own workflow. All projects and coordination issues are fictional; no customer drawing or professional seal is included.",
@@ -9008,7 +9014,7 @@
         },
         "exercise.electrical.step3": {
           "source": "Calibrate the 20 ft reference. Trace the LP-1 / CKTS 1, 3, 5, 7 diagram from the panel, then north and east: 8 + 38 = 46 ft.",
-          "target": "Skalibruj odcinek wzorcowy 5,00 m. Zmierz schematyczną trasę na E101 i porównaj wynik z 34,50 m. E501 zawiera schemat elektryczny i zestawienie opraw."
+          "target": "Skalibruj odcinek wzorcowy 5,00 m. Zmierz schematyczną trasę na E101 i porównaj wynik z 34,50 m. E501 zawiera schemat elektryczny i zestawienie elementów."
         },
         "exercise.electrical.scope": {
           "source": "The dashed wiring is a circuit diagram, not a conduit takeoff. Pro is required for Symbol Search; review every candidate. The 24 fixtures and 46 ft are drawing references, not app results.",
@@ -9056,7 +9062,7 @@
         },
         "exercise.review.title": {
           "source": "Review the Willow Creek coordination sheets",
-          "target": "Sprawdź koordynację branżową Domu Sąsiedzkiego Lipowy"
+          "target": "Sprawdź koordynację międzybranżową Domu Sąsiedzkiego Lipowy"
         },
         "exercise.review.sheets": {
           "source": "X101 · X102",
@@ -9096,7 +9102,7 @@
         },
         "exercise.ocr.step2": {
           "source": "Run OCR on a working copy. Search for COMMUNITY ROOM on A101 and SITE PLAN on C101, then inspect the recognized text.",
-          "target": "Wykonaj OCR na kopii roboczej. Wyszukaj SALA WIELOFUNKCYJNA na A101 i PLAN TERENU I SIECI na C101, a następnie sprawdź rozpoznany tekst."
+          "target": "Wykonaj OCR na kopii roboczej. Wyszukaj SALA WIELOFUNKCYJNA na A101 i PLAN ZAGOSPODAROWANIA TERENU na C101, a następnie sprawdź rozpoznany tekst."
         },
         "exercise.ocr.step3": {
           "source": "Save and reopen the result. Repeat the searches and visually check dimensions before measuring the scanned drawing.",
@@ -9379,7 +9385,7 @@
           "appPersistence": "/localized-media/tr/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "ELEKTRİK ŞEMASI VE ARMATÜR LİSTESİ - E501, IHLAMUR MAHALLE MERKEZİ, A1 alıştırma paftası"
+          "alt": "ELEKTRİK ŞEMASI VE ELEMAN LİSTESİ - E501, IHLAMUR MAHALLE MERKEZİ, A1 alıştırma paftası"
         },
         "/samples/construction/07-Plumbing-Water-and-Drainage.pdf": {
           "url": "/localized-media/tr/samples/construction/07-Su-ve-Atik-Su.pdf",
@@ -9505,7 +9511,7 @@
           "appPersistence": "/localized-media/tr/samples/construction/native-roundtrip.json",
           "width": 1800,
           "height": 1272,
-          "alt": "BİTKİ, YOL VE DONATI DETAYLARI - L501, IHLAMUR MAHALLE MERKEZİ, A1 alıştırma paftası"
+          "alt": "BİTKİ, YOL VE KENT MOBİLYASI DETAYLARI - L501, IHLAMUR MAHALLE MERKEZİ, A1 alıştırma paftası"
         },
         "/samples/construction/10-Interiors-Finishes-and-Millwork.pdf": {
           "url": "/localized-media/tr/samples/construction/10-Kaplamalar-ve-Sabit-Mobilya.pdf",
@@ -9755,8 +9761,8 @@
           "target": "C101 · C201 · 2 pafta"
         },
         "library.01.description": {
-          "source": "Site layout, grading, parking, drainage, pavement and curb details.",
-          "target": "Arazi yerleşimi, kotlar, otopark, altyapı, sert zemin ve bordür detayları."
+          "source": "Site layout, grading, parking, drainage, pavement and catch basin details.",
+          "target": "Arazi yerleşimi, kotlar, otopark, altyapı, arazi kesiti ve sert zemin kesiti."
         },
         "library.02.title": {
           "source": "Architecture · Revision A · PDF",
@@ -9816,7 +9822,7 @@
         },
         "library.06.description": {
           "source": "Lighting, receptacles, electrical diagrams and fixture schedules.",
-          "target": "Armatürler, prizler, elektrik şeması ve armatür listesi."
+          "target": "Armatürler, prizler, elektrik şeması ve eleman listesi."
         },
         "library.07.title": {
           "source": "Plumbing water and drainage · PDF",
@@ -9988,7 +9994,7 @@
         },
         "exercise.electrical.step3": {
           "source": "Calibrate the 20 ft reference. Trace the LP-1 / CKTS 1, 3, 5, 7 diagram from the panel, then north and east: 8 + 38 = 46 ft.",
-          "target": "5,00 m referansını kalibre edin. E101'deki şematik hattı ölçüp 34,50 m ile karşılaştırın. E501, elektrik şemasını ve armatür listesini içerir."
+          "target": "5,00 m referansını kalibre edin. E101'deki şematik hattı ölçüp 34,50 m ile karşılaştırın. E501, elektrik şemasını ve eleman listesini içerir."
         },
         "exercise.electrical.scope": {
           "source": "The dashed wiring is a circuit diagram, not a conduit takeoff. Pro is required for Symbol Search; review every candidate. The 24 fixtures and 46 ft are drawing references, not app results.",
@@ -10020,7 +10026,7 @@
         },
         "exercise.compare.step3": {
           "source": "Review the added 6 ft south glazing on A101 and A201, then check the revised issue fields and notes.",
-          "target": "A101 ve A201'de güneye eklenen 1,50 m genişliğindeki pencereyi, ardından değişen yayın bilgilerini ve notları kontrol edin."
+          "target": "A101 ve A201'de güneye eklenen 1,50 m genişliğindeki pencereyi, ardından değişen revizyon ve tarih bilgilerini ve notları kontrol edin."
         },
         "exercise.compare.scope": {
           "source": "Room 103 changes from 576 to 720 sq ft; room 104 changes from 576 to 432 sq ft. The gross footprint stays 5,760 sq ft. These are authored changes, not a promised detection count.",

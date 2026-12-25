@@ -123,6 +123,17 @@ test(`the checked-in ${id} regional library resolves exact verified PDF and prev
   assert.equal(data.locales[id].status, 'pilot', 'Partial media coverage must not activate the whole language');
 });
 }
+test('every regional pack matches its current source and localized files', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const root = path.resolve(__dirname, '..');
+  const data = JSON.parse(fs.readFileSync(path.join(root, 'src/localization/walkthrough-media.json')));
+  const registry = JSON.parse(fs.readFileSync(path.join(root, 'src/localization/product-locales.json'))).locales;
+  for (const id of Object.keys(data.locales)) verifyMediaFiles(data, registry, asset => {
+    const sourcePath = data.locales[id].assets[asset]?.sourcePath;
+    return fs.readFileSync(sourcePath ? path.join(root, sourcePath) : path.join(root, 'public', asset));
+  }, [id]);
+});
 test('German form copy and downloads are reconciled without mislabelling an English or French file', () => {
   const data = require('../src/localization/walkthrough-media.json');
   const form = data.locales.de.regionalForm;

@@ -1,0 +1,20 @@
+{
+  "locale": "de-DE",
+  "correctedAt": "2026-12-25",
+  "receipt": "verification.json",
+  "receiptSha256": "a3b82d618a71fdc2f8fb3346754ec624c130d94213ef3db433e3fdbb61e57e8c",
+  "sources": [
+    {
+      "url": "/localized-media/de/samples/redaction/pruefplan-schwaerzen.pdf",
+      "recordedSha256": "31e37ad6f9db7f10db3f733a0cd5da2f47d1dc06865def5629ce785122a657d8",
+      "currentSha256": "0c06d0cb5913d56dd6c16dba929a9bc0d3c57159e7fd6922dd51ed58cb20a1f5"
+    },
+    {
+      "url": "/localized-media/de/samples/redaction/pruefplan-bereinigen.pdf",
+      "recordedSha256": "c1fd5aa3f350db7d30d67667ecbfd857f7170b3e6d7145bfdcc1e14b3be80e89",
+      "currentSha256": "a6cd7a3048ec4ec948b282c94a872a54c0e9315447bf802b1815b6b4374752ae"
+    }
+  ],
+  "currentSourcesTestedInApp": false,
+  "note": "The drawings were corrected after the recorded run. The receipt, screenshots and exports show the earlier files. The corrected files have not been tested in the app again."
+}

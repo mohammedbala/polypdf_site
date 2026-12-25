@@ -1,0 +1,15 @@
+{
+  "locale": "de-DE",
+  "correctedAt": "2026-12-25",
+  "receipt": "verification.json",
+  "receiptSha256": "dcef2079b7b9635bfce63d8ccb421491504154671f701d8d2e8d379538e12565",
+  "sources": [
+    {
+      "url": "/localized-media/de/samples/takeoff/bodenbelag-uebung.pdf",
+      "recordedSha256": "2225016bafc5c55964a7bdd1e51b4766a80281675f6f2c86f93287c833f4bd60",
+      "currentSha256": "97598bb512781f2a9ed8277d166b7112b68628583b207591f1d70046d61eb13c"
+    }
+  ],
+  "currentSourcesTestedInApp": false,
+  "note": "The drawings were corrected after the recorded run. The receipt, screenshots and exports show the earlier files. The corrected files have not been tested in the app again."
+}

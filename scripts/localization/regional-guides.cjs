@@ -17,6 +17,10 @@ function assets(g,base=path.join(root,'public')){
   assert.match(asset.sha256,/^[a-f0-9]{64}$/);assert(asset.path.startsWith(prefix+'/'),'Regional asset stays in its locale');
   assert.equal(sha(fs.readFileSync(path.join(base,asset.path))),asset.sha256,'Changed asset '+asset.path);
  }
+ // Screenshots keep the hash of the drawing they show. Corrected downloads carry both hashes.
+ const fixture=capture.fixture&&manifest.resources.find(r=>path.basename(r.path)===capture.fixture);
+ if(fixture&&capture.fixtureSha256)assert.equal(capture.fixtureSha256,fixture.recordedSha256??fixture.sha256,'Changed capture record '+capture.fixture);
+ if(manifest.resources.some(r=>r.recordedSha256))assert.equal(manifest.drawingCorrection?.currentDrawingsTestedInApp,false);
  const library=JSON.parse(fs.readFileSync(path.join(base,prefix,'samples/construction/DEMO-MANIFEST.json'),'utf8'));
  assert.equal(library.locale,g.pack.locale);
  const files=g.documents.map(id=>{const d=library.documents.find(d=>d.id===id);assert(d);return {path:prefix+'/samples/construction/'+d.file,label:d.file};});

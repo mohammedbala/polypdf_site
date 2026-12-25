@@ -1,0 +1,15 @@
+{
+  "locale": "de-DE",
+  "correctedAt": "2026-12-25",
+  "receipt": "verification.json",
+  "receiptSha256": "033db8b0be1f4e469a21669e898c8b4a8d13a3691f7142e0080d638a7a61594d",
+  "sources": [
+    {
+      "url": "/localized-media/de/samples/markup/x101-koordinationspruefung.pdf",
+      "recordedSha256": "5d1795f69f4f731a6265e376bc7e587f73021afc69c52096c0badfce677c5aef",
+      "currentSha256": "b62b30af55ae64b02245a381ef2d343472ffde2a53845654cc663848d9030be6"
+    }
+  ],
+  "currentSourcesTestedInApp": false,
+  "note": "The drawings were corrected after the recorded run. The receipt, screenshots and exports show the earlier files. The corrected files have not been tested in the app again."
+}

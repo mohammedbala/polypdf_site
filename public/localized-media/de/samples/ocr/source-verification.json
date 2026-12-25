@@ -4,9 +4,9 @@
   "region": "DE",
   "pages": 2,
   "source": "public/localized-media/de/samples/construction/12-Gescannte-Bestandsplaene.pdf",
-  "sourceSha256": "7874c1a5cfcbde14899540e08220be4678c47f678264d559bc9d87f97474d82f",
+  "sourceSha256": "73fd001a8b483fb9a5a8582e8625cf3e3ca7f79d723a86ef669b91461118eb50",
   "file": "bestandsplaene-a101-c101.pdf",
-  "sha256": "1ff545884111c602bc82966867f1015257afee466f690491f33d500cff875687",
+  "sha256": "825e5e4d88fa9401bc6727cbecf9b88ba922f29945caaee74a169676caae26d1",
   "imageOnly": true,
   "pageOperatorsAndImagesUnchanged": true,
   "searchTargets": [

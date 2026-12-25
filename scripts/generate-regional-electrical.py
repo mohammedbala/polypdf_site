@@ -44,9 +44,9 @@ def build(source, output):
               ", ".join(item["tags"]), "", "NICHT AUSGEFÜHRT", "", "", "", "", source_url] for item in categories]
     review = csv_bytes(rows)
     guide = page("Elektro-Symbole prüfen", f"""
-<p>PolyPDF · Übungsmaterial für Deutschland · 20.10.2026</p>
+<p>PolyPDF · Übungsmaterial für Deutschland · 20.10.2026 · Zeichnungen korrigiert am 25.12.2026</p>
 <h1>Elektro-Symbole zählen und prüfen</h1>
-<p>Nutzen Sie E101 und E501, Revision A, des fiktiven Bürgerhauses am Lindenpark. Die beiden A1-Blätter enthalten einen Grundriss, ein Stromlaufschema, eine Geräteliste und ein Leuchtendetail.</p>
+<p>Nutzen Sie E101 und E501, Revision A, des fiktiven Bürgerhauses am Lindenpark. Die beiden A1-Blätter enthalten einen Grundriss, einen einpoligen Übersichtsplan, eine Bauteilliste und ein Leuchtendetail.</p>
 <p><a href="electrical-count-review.csv" download>Leere Prüfliste als CSV</a> · <a href="../construction/{drawing['file']}">Deutscher Elektroplan als PDF</a></p>
 <p class="note">Die Referenzwerte beschreiben die vorbereitete Zeichnung. Eigene Ergebnisse und App-Angaben sind leer; alle drei Statusfelder lauten NICHT AUSGEFÜHRT. Die Zeichnung ist Übungsmaterial und kein Nachweis einer elektrotechnischen Auslegung oder Normkonformität.</p>
 <h2>Drei getrennte Kategorien</h2>
@@ -57,7 +57,7 @@ def build(source, output):
 <tr><th scope="row">Steckdosen</th><td>SD-01 bis SD-12</td><td>12 Stück</td></tr>
 <tr><th scope="row">Schalter</th><td>S-01 bis S-08</td><td>8 Stück</td></tr>
 </tbody></table></div>
-<p>Die Legende auf E101 enthält jeweils ein zusätzliches Symbol pro Kategorie. Die Symbole im Stromlaufschema auf E501 stellen keine weiteren installierten Geräte dar. Zählen Sie nur die gekennzeichneten Plansymbole auf E101.</p>
+<p>Die Legende auf E101 enthält jeweils ein zusätzliches Symbol pro Kategorie. Die Symbole im Übersichtsplan auf E501 stellen keine weiteren installierten Geräte dar. Zählen Sie nur die gekennzeichneten Plansymbole auf E101.</p>
 <h2>Ergebnisse erfassen</h2><ol>
 <li>Speichern Sie eine Arbeitskopie. Erfassen Sie App-Version, Build, Betriebssystem und Lizenzumfang.</li>
 <li>Prüfen Sie jede Symbolfamilie getrennt. Gleiche Symbole können unterschiedlich gedreht sein. Bei einer Symbolsuche müssen fehlende Treffer, zusätzliche Treffer und Überschneidungen geprüft werden.</li>
@@ -66,12 +66,12 @@ def build(source, output):
 <h2>Maßstab und gezeichnete Linie prüfen</h2>
 <p>Kalibrieren Sie die 5-m-Referenz bei 1:50 und prüfen Sie unabhängig die Gebäudebreite von 24 m. Messen Sie die drei Abschnitte der gestrichelten Stromkreislinie: 6,5 + 22 + 6 = 34,5 m. Die Linie ist schematisch; daraus folgt keine ausführungsreife Kabel- oder Rohrmenge.</p>
 <p>Für die Übung mit drei manuellen Messungen verwenden Sie die unabhängige Gebäudebreite und die ersten beiden Linienabschnitte (6,5 m und 22 m). Die Kalibrierung legt den Maßstab fest. Für alle drei Abschnitte zusätzlich zur Breitenprüfung benötigen Sie eine weitere Messung.</p>
-<p>Das Stromlaufschema auf E501 ist ohne Maßstab. Nur das gesondert beschriftete Leuchtendetail verwendet 1:5 mit einer eigenen 0,50-m-Referenz; wenden Sie darauf nicht den Maßstab des Grundrisses an.</p>
+<p>Der Übersichtsplan auf E501 ist ohne Maßstab. Nur das gesondert beschriftete Leuchtendetail verwendet 1:5 mit einer eigenen 0,50-m-Referenz; wenden Sie darauf nicht den Maßstab des Grundrisses an.</p>
 <h2>Weitergabe</h2><p>Die CSV verwendet UTF-8, Semikolons und deutsche Überschriften. Ordnen Sie jeder geprüften Menge Blatt, Revision, Bezeichnung und Einheit zu. Materialpreise, Arbeitszeiten, Zuschläge und tatsächlich benötigte Leitungswege sind separat zu bestimmen.</p>
 <p><a href="manifest.json">Quellen und Referenzdaten</a> · <a href="../construction/DEMO-MANIFEST.json">Zeichnungsnachweis</a> · <a href="https://www.polypdf.com/de/blog/count-pdf-symbols/">Symbole im PDF-Plan zählen</a></p>
 """).encode("utf-8")
     record = {
-        "locale": "de-DE", "region": "DE", "preparedAt": "2026-10-20", "referenceOnly": True,
+        "locale": "de-DE", "region": "DE", "preparedAt": "2026-10-20", "drawingsCorrectedAt": "2026-12-25", "referenceOnly": True,
         "runtimeVerification": "not_performed", "sourceManifestSha256": source_hash,
         "project": manifest["project"]["name"], "sheets": ["E101", "E501"], "revision": "A",
         "sourcePdf": {"url": source_url, "sha256": drawing["sha256"]},

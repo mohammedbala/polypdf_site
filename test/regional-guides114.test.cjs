@@ -42,3 +42,18 @@ test('download exercises use the matching metric drawing without borrowing histo
   assert(d.querySelector('[data-evaluation-target="guide"]').getAttribute('href').startsWith('/'+id+'/'));
  }
 });
+test('corrected practice drawings keep the recorded hash and the current hash apart',()=>{
+ const {checkSourceRevision,guides:recorded}=require('../scripts/localization/source-revision.cjs');
+ for(const guide of recorded){
+  const revision=checkSourceRevision(guide);
+  assert.equal(revision.currentSourcesTestedInApp,false);
+  for(const source of revision.sources)assert.notEqual(source.recordedSha256,source.currentSha256);
+ }
+ for(const id of ['fr','es','pt-br']){
+  const manifest=JSON.parse(fs.readFileSync(path.join(publicRoot,'localized-media',id,'guides-1643/manifest.json')));
+  for(const capture of Object.values(manifest.captures))if(capture.fixture){
+   const resource=manifest.resources.find(r=>path.basename(r.path)===capture.fixture);
+   if(resource?.recordedSha256)assert.equal(capture.fixtureSha256,resource.recordedSha256);
+  }
+ }
+});

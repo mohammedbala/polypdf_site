@@ -2,9 +2,10 @@
   "locale": "de-DE",
   "region": "DE",
   "preparedAt": "2026-10-20",
+  "drawingsCorrectedAt": "2026-12-25",
   "referenceOnly": true,
   "runtimeVerification": "not_performed",
-  "sourceManifestSha256": "cd65ee35ca1fb682c90bb5a0b6d3608599054b247fea77d97cdc444a4fb43603",
+  "sourceManifestSha256": "c0fbf40556b2d5c0dc87fa647084de81edaf82126102e71752a8a43e0e95703e",
   "project": "BÜRGERHAUS AM LINDENPARK",
   "sheets": [
     "E101",
@@ -13,7 +14,7 @@
   "revision": "A",
   "sourcePdf": {
     "url": "/localized-media/de/samples/construction/06-Beleuchtung-und-Elektro.pdf",
-    "sha256": "3ea5b1fda02a1042cb6dd7578dd1e104da97da8a781c193c59093d7448f7c68a"
+    "sha256": "e9683e409c554a1843d923050da96aaa75aa6afd326d2d2f9fa5c88708782079"
   },
   "categories": [
     {

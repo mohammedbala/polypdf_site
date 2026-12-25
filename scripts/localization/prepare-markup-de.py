@@ -21,7 +21,7 @@ writer.add_metadata({'/Title': 'X101 - Koordinationsprüfung', '/Author': 'PolyP
 writer.add_outline_item('X101 - Fachübergreifende Koordination', 0)
 notes = [
     ('PR-001 - Lüftungsdurchführung', 'Wie werden Öffnung und Durchführung des Lüftungskanals durch die Trennwand ausgebildet? Bitte Detail ergänzen.'),
-    ('PR-002 - Deckenkoordination', 'Zuluftauslass und Leuchte überlagern sich. Lage und erforderliche Abstände im Deckenplan abstimmen.'),
+    ('PR-002 - Deckenkoordination', 'Zuluftdurchlass und Leuchte überlagern sich. Lage und erforderliche Abstände im Deckenplan abstimmen.'),
     ('PR-003 - Kabeldurchführung', 'Für die Kabeltrasse fehlt das Durchführungsdetail an der Trennwand. Detail und Zuständigkeit ergänzen.')
 ]
 assert len(writer.pages[0]['/Annots']) == len(notes)

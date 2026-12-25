@@ -2,14 +2,14 @@
   "locale": "de-DE",
   "region": "DE",
   "status": "passed",
-  "sourceManifestSha256": "cd65ee35ca1fb682c90bb5a0b6d3608599054b247fea77d97cdc444a4fb43603",
-  "sourcePdfSha256": "3ea5b1fda02a1042cb6dd7578dd1e104da97da8a781c193c59093d7448f7c68a",
+  "sourceManifestSha256": "c0fbf40556b2d5c0dc87fa647084de81edaf82126102e71752a8a43e0e95703e",
+  "sourcePdfSha256": "e9683e409c554a1843d923050da96aaa75aa6afd326d2d2f9fa5c88708782079",
   "categories": 3,
   "blankResults": 3,
   "scope": "Checked regional source bytes, plan-only tags, separate legend symbols, physical line segments and blank CSV results.",
   "files": {
     "electrical-count-review.csv": "8194f172c136357ffa055e674d3cafcca6022a0db28e5678d6d1ae03cf07b004",
-    "README.html": "a086b99565d3a06339674fd836aea6a6209e4d3fbf6e2a6eaa73a2531bb336c8",
-    "manifest.json": "5f9fc3d4d26c75176c525b6db810943787573e056b3679bc5335d6928e501d1c"
+    "README.html": "86417fc69db2f8a826097ecbc5ce4a00e7ae406213757f874bbebe53eed199bd",
+    "manifest.json": "05b562b76d1ad18d3594da332d63c9e15404dddd08799383d4a99f5d16cd667f"
   }
 }

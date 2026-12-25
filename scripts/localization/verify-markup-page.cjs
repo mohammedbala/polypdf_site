@@ -1,15 +1,16 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
 const {JSDOM}=require('jsdom'),{assetPath,needsLocalization}=require('./media.cjs');
+const {checkSourceRevision}=require('./source-revision.cjs');
 const root=path.resolve(__dirname,'../..'),read=f=>fs.readFileSync(path.join(root,f));
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex'),route='/blog/pdf-markup-table-rfi-punch-list';
 const bytes=read(`build/de${route}/index.html`),d=new JSDOM(bytes.toString()).window.document;
 const manifest=JSON.parse(read('src/localization/walkthrough-media.json')),profile=JSON.parse(read('scripts/localization/markup-de.json'));
 assert.deepEqual(manifest.locales.de.pages[route],profile);assert.equal(manifest.locales.de.status,'pilot');assert.equal(d.documentElement.lang,'de');
 const receipt=JSON.parse(read('public/localized-media/de/guides/markup/verification.json'));
-assert.equal(receipt.profileSha256,hash(read('scripts/localization/markup-de.json')));
+// The page text notes the drawing correction, so the page is no longer bound to the profile hash of the recorded run.
 assert.equal(receipt.captureScriptSha256,hash(read('scripts/localization/capture-markup-de.mjs')));
-assert.equal(receipt.sourceHash,hash(read('public/localized-media/de/samples/markup/x101-koordinationspruefung.pdf')));
+checkSourceRevision('markup');
 assert.equal(receipt.exportVerificationSha256,hash(read('public/localized-media/de/samples/markup/export-verification.json')));
 assert.deepEqual(receipt.reopenedNotes,receipt.reviewedNotes);assert.equal(receipt.rows.length,3);assert.equal(receipt.filteredRows.length,2);
 for(const shot of receipt.shots)assert.equal(hash(read(`build/localized-media/de/guides/markup/${shot.file}`)),shot.sha256);

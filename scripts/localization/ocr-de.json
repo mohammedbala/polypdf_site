@@ -66,7 +66,7 @@
     "Run OCR on a working copy. Search for COMMUNITY ROOM on A101 and SITE PLAN on C101, then inspect the recognized text.": "Starten Sie Dokument › OCR…. Prüfen Sie danach MEHRZWECKRAUM auf A101 und ENTWÄSSERUNG auf C101. In diesem Durchlauf wurde jeweils ein Treffer gefunden.",
     "Save and reopen the result. Repeat the searches and visually check dimensions before measuring the scanned drawing.": "Speichern Sie eine separate durchsuchbare PDF und öffnen Sie sie nach einem vollständigen Neustart erneut. Wiederholen Sie beide Suchen und prüfen Sie Maße am Scan.",
     "Drawing reference values, not new app test results. Work on a copy and check your own saved output.": "Tatsächlich im deutschen macOS-Entwicklungsstand ausgeführt: OCR, native Exporte und Suche nach vollständigem Neustart. Ihr eigenes Ergebnis kann je nach Erkennung und System abweichen.",
-    "The exercise above uses the Willow Creek library. Earlier walkthrough screenshots and saved examples below retain their original drawings, versions, and quantities.": "Diese deutsche Anleitung verwendet durchgehend dieselben regionalen Pläne A101 und C101. Die Bildschirmaufnahmen zeigen den tatsächlichen OCR-Lauf und die nach einem Neustart erneut geöffnete Ergebnisdatei."
+    "The exercise above uses the Willow Creek library. Earlier walkthrough screenshots and saved examples below retain their original drawings, versions, and quantities.": "Die Scans A101 und C101 wurden am 25. Dezember 2026 korrigiert. Die Aufnahmen und die gespeicherte Ergebnisdatei zeigen den OCR-Lauf mit der früheren Fassung. Beide Suchbegriffe stehen weiterhin auf den Plänen; der Lauf wurde mit den korrigierten Scans nicht wiederholt."
   },
   "links": [
     {
@@ -75,14 +75,14 @@
       "labelSelector": "span",
       "url": "/localized-media/de/samples/ocr/bestandsplaene-a101-c101.pdf",
       "label": "Deutschen Scan A101/C101 herunterladen (PDF)",
-      "sha256": "1ff545884111c602bc82966867f1015257afee466f690491f33d500cff875687"
+      "sha256": "825e5e4d88fa9401bc6727cbecf9b88ba922f29945caaee74a169676caae26d1"
     },
     {
       "selector": ".blog-sources li:nth-child(1) a",
       "source": "https://ntrs.nasa.gov/citations/19930091505",
       "url": "/localized-media/de/samples/ocr/bestandsplaene-a101-c101.pdf",
       "label": "Deutsche Ausgangspläne ohne Textebene (PDF)",
-      "sha256": "1ff545884111c602bc82966867f1015257afee466f690491f33d500cff875687"
+      "sha256": "825e5e4d88fa9401bc6727cbecf9b88ba922f29945caaee74a169676caae26d1"
     }
   ],
   "downloads": [

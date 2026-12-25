@@ -2,7 +2,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
-const { verifyMediaFiles } = require('./media.cjs');
+const { verifySamplePack } = require('./media.cjs');
 const root = path.resolve(__dirname, '../..');
 const base = '/localized-media/de/samples/electrical';
 const folder = path.join(root, 'public', base);
@@ -47,9 +47,9 @@ const copy = JSON.parse(fs.readFileSync(path.join(__dirname, 'regional-electrica
 pack.regionalText = { ...pack.regionalText, ...copy.text };
 pack.regionalTables = { ...pack.regionalTables, ...copy.tables };
 const registry = JSON.parse(fs.readFileSync(path.join(root, 'src/localization/product-locales.json'))).locales;
-verifyMediaFiles(media, registry, asset => {
+verifySamplePack(media, registry, asset => {
     const publicFile = path.join(root, 'public', asset);
     return fs.readFileSync(fs.existsSync(publicFile) ? publicFile : path.join(root, 'build', asset));
-  }, ['de']);
+  }, 'de', '/samples/electrical/');
 fs.writeFileSync(mediaPath, JSON.stringify(media, null, 2)+'\n');
 console.log(`Registered German electrical review and three-category exercise. Pack status: ${pack.status}.`);

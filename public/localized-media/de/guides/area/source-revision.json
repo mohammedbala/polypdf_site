@@ -1,0 +1,15 @@
+{
+  "locale": "de-DE",
+  "correctedAt": "2026-12-25",
+  "receipt": "verification.json",
+  "receiptSha256": "5a41cad67bd1d77bcf33035e72d9d762fc1029fd8db0b7f1472fae5f60b1f590",
+  "sources": [
+    {
+      "url": "/localized-media/de/samples/area/bodenplatte-aussparungen-uebung.pdf",
+      "recordedSha256": "1dbc83474ca321a686720e159f007d7401899a71e781b9e009b8b415bbe323c4",
+      "currentSha256": "34b02824862bf7ac742796c6591811aec60979815ae717b1ad727fd261638236"
+    }
+  ],
+  "currentSourcesTestedInApp": false,
+  "note": "The drawings were corrected after the recorded run. The receipt, screenshots and exports show the earlier files. The corrected files have not been tested in the app again."
+}

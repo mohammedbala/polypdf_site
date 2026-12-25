@@ -128,7 +128,7 @@
     "Save the copy, reopen it, and inspect the annotations and any exported Markup Table before handing it off.": "Speichern Sie eine separate Prüfkopie, öffnen Sie sie erneut und prüfen Sie alle drei Notizen und die exportierten Tabellenangaben.",
     "The source contains three authored issues and four PDF layers. These are fictional coordination exercises; no engineering or code-compliance conclusion is established.": "X101 enthält drei vorbereitete Prüfnotizen und vier PDF-Ebenen. Gezeichnete Abmessungen verwenden Meter und Millimeter. Die Beispiele sind fiktiv und kein Nachweis einer fachlichen Freigabe oder Regelkonformität.",
     "Drawing reference values, not new app test results. Work on a copy and check your own saved output.": "Die Ausgangszeichnung bleibt erhalten. Statusänderungen und Kommentare werden ausschließlich in einer separaten Prüfkopie gespeichert.",
-    "The exercise above uses the Willow Creek library. Earlier walkthrough screenshots and saved examples below retain their original drawings, versions, and quantities.": "Die App-Aufnahmen und folgenden Schritte verwenden denselben deutschen X101-Übungsplan. Drei vorhandene Notizen bilden das Register; die ursprünglichen roten Kreise und Nummern sind fest gezeichneter Seiteninhalt.",
+    "The exercise above uses the Willow Creek library. Earlier walkthrough screenshots and saved examples below retain their original drawings, versions, and quantities.": "Der Übungsplan X101 wurde am 25. Dezember 2026 korrigiert. Die App-Aufnahmen, die gespeicherte Prüfkopie und die Exporte zeigen die frühere Fassung. Die drei Notizen liegen weiterhin an denselben Stellen; die roten Kreise und Nummern sind fest gezeichneter Seiteninhalt.",
     "Release review": "Entwicklungsstand",
     "Walkthrough verified": "Durchlauf geprüft",
     "9 min read": "9 Min. Lesezeit",
@@ -141,7 +141,7 @@
       "labelSelector": "span",
       "url": "/localized-media/de/samples/markup/x101-koordinationspruefung.pdf",
       "label": "X101: Deutschen Übungsplan herunterladen (PDF)",
-      "sha256": "5d1795f69f4f731a6265e376bc7e587f73021afc69c52096c0badfce677c5aef"
+      "sha256": "b62b30af55ae64b02245a381ef2d343472ffde2a53845654cc663848d9030be6"
     }
   ],
   "downloads": [

@@ -4,6 +4,11 @@
   "appBuild": 128,
   "version": "1.6.43",
   "platform": "macOS",
+  "drawingCorrection": {
+    "correctedAt": "2026-12-25",
+    "currentDrawingsTestedInApp": false,
+    "note": "The drawings were corrected after these screenshots. In each resource, recordedSha256 is the file at capture time and sha256 is the file published now. The fixture hashes in captures stay as recorded."
+  },
   "captures": {
     "calibration": {
       "path": "/localized-media/es/guides-1643/calibration.png",
@@ -153,51 +158,63 @@
   "resources": [
     {
       "path": "/localized-media/es/samples/construction/01-Emplazamiento-y-terreno.pdf",
-      "sha256": "4ec471b60fc01ad42d0fe61959085869942fddae0c194038549019f870c77040"
+      "sha256": "cadfc7525f2cdc53076b470ad76cafacb5c890d464d44a9275763fbe110a31a0",
+      "recordedSha256": "4ec471b60fc01ad42d0fe61959085869942fddae0c194038549019f870c77040"
     },
     {
       "path": "/localized-media/es/samples/construction/02-Arquitectura-Revision-A.pdf",
-      "sha256": "dfa2c094eeb38a045e326add49bf055616d7c192f72d2342e99e2a190798aaa5"
+      "sha256": "373d978b4ddddf3eee677ad42faca6698f2e5ac8316c1c95d5c545842038de7b",
+      "recordedSha256": "dfa2c094eeb38a045e326add49bf055616d7c192f72d2342e99e2a190798aaa5"
     },
     {
       "path": "/localized-media/es/samples/construction/03-Arquitectura-Revision-B.pdf",
-      "sha256": "2bfb8b80e369b62524a00f4b215ad69559356d1e8fa7c42898b76ae5c7633543"
+      "sha256": "1d012aa3eafd6b335481e35fb344ffd5ef482b39fc1d63847c33774f7a01ca80",
+      "recordedSha256": "2bfb8b80e369b62524a00f4b215ad69559356d1e8fa7c42898b76ae5c7633543"
     },
     {
       "path": "/localized-media/es/samples/construction/04-Cimentacion-y-estructura.pdf",
-      "sha256": "7891f9bff42dc7c73486416a5ed45d625549972978bfa2b484fc345e0cfd86ba"
+      "sha256": "eb09b8cb3cc51214643609d6883f8cc7f4be6b207c5d004c20802ab6594103f2",
+      "recordedSha256": "7891f9bff42dc7c73486416a5ed45d625549972978bfa2b484fc345e0cfd86ba"
     },
     {
       "path": "/localized-media/es/samples/construction/05-Ventilacion.pdf",
-      "sha256": "8488a54e1ed29d13ab601484abaa218a2bc0a8ad8d775c3bddec7ea8d5f061a5"
+      "sha256": "8c31cbfccf8431b97b94c8c488005f31d5027af421ec6592ac6e11d357f9e978",
+      "recordedSha256": "8488a54e1ed29d13ab601484abaa218a2bc0a8ad8d775c3bddec7ea8d5f061a5"
     },
     {
       "path": "/localized-media/es/samples/construction/06-Alumbrado-y-electricidad.pdf",
-      "sha256": "c287fd99df127d8852b411eeb238399a7b6cc4c9a29f03f2720e68a79e050849"
+      "sha256": "a041e6b2ef1de3a5608ebebd07ba71c51892a6abde857b68f148f8f3558c8c00",
+      "recordedSha256": "c287fd99df127d8852b411eeb238399a7b6cc4c9a29f03f2720e68a79e050849"
     },
     {
       "path": "/localized-media/es/samples/construction/07-Abastecimiento-y-saneamiento.pdf",
-      "sha256": "0bf1cc7da22923a35f95c2fe36d7edfb67db4b05b27bec393f53b95e5de7bc3e"
+      "sha256": "738f44321cb7f9b06491da9d26e3b8ba002646014cf65235ec34b54452e1cb43",
+      "recordedSha256": "0bf1cc7da22923a35f95c2fe36d7edfb67db4b05b27bec393f53b95e5de7bc3e"
     },
     {
       "path": "/localized-media/es/samples/construction/08-Proteccion-contra-incendios-Ejercicio.pdf",
-      "sha256": "77ac028f5eeb36746d134565adda4c666231f77b9f08b0c11f644169bd620d46"
+      "sha256": "709de79e4edad2b476b4b3941f6728fa6297617f64703a2a94165d4247b8f840",
+      "recordedSha256": "77ac028f5eeb36746d134565adda4c666231f77b9f08b0c11f644169bd620d46"
     },
     {
       "path": "/localized-media/es/samples/construction/09-Jardineria-y-exteriores.pdf",
-      "sha256": "e79b868bb5d6078c283967e6b04e0fc916d6ec8a0f162ea09aee56a8bfa0f75a"
+      "sha256": "217e8c508e7f2e47b97d09cb67e56c4efbed1a3b434728dcfe95460e6e8f31ef",
+      "recordedSha256": "e79b868bb5d6078c283967e6b04e0fc916d6ec8a0f162ea09aee56a8bfa0f75a"
     },
     {
       "path": "/localized-media/es/samples/construction/10-Acabados-y-mobiliario-fijo.pdf",
-      "sha256": "70b7abc076ab1a4b21abfcfdb59e4620f9041bd52bf483039fa1a1cf1940d7ba"
+      "sha256": "83fa05956b260769f33090ed8b1c77f10aa9ca0eac4614972033d00a338f7cc5",
+      "recordedSha256": "70b7abc076ab1a4b21abfcfdb59e4620f9041bd52bf483039fa1a1cf1940d7ba"
     },
     {
       "path": "/localized-media/es/samples/construction/11-Coordinacion-y-revision.pdf",
-      "sha256": "15100a779f9e096d81bd6f31825771766b85328a3844479e5a4cb80f5ca741fc"
+      "sha256": "d71e1b25fd1c2cc1233e19db8e74037ca44b54772ab15f0c60698edfe3f0ecb1",
+      "recordedSha256": "15100a779f9e096d81bd6f31825771766b85328a3844479e5a4cb80f5ca741fc"
     },
     {
       "path": "/localized-media/es/samples/construction/12-Planos-existentes-escaneados.pdf",
-      "sha256": "cfe165ed6c70841d01ba8d447852f81427caf9211b157ba9f738de4bc53ed2f4"
+      "sha256": "ebda02cc56f1796177904c6925b726a1a9092865a4d95cbaca40286a1b39699b",
+      "recordedSha256": "cfe165ed6c70841d01ba8d447852f81427caf9211b157ba9f738de4bc53ed2f4"
     },
     {
       "path": "/localized-media/es/samples/forms114/construction-review-field-map.csv",

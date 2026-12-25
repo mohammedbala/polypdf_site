@@ -1,14 +1,16 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
 const {JSDOM}=require('jsdom'),{assetPath,needsLocalization}=require('./media.cjs');
+const {checkSourceRevision}=require('./source-revision.cjs');
 const root=path.resolve(__dirname,'../..'),read=f=>fs.readFileSync(path.join(root,f)),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 const route='/blog/compare-pdf-drawing-revisions',bytes=read(`build/de${route}/index.html`),d=new JSDOM(bytes.toString()).window.document;
 const manifest=JSON.parse(read('src/localization/walkthrough-media.json')),profile=JSON.parse(read('scripts/localization/compare-de.json'));
 assert.deepEqual(manifest.locales.de.pages[route],profile);assert.equal(manifest.locales.de.status,'pilot');assert.equal(d.documentElement.lang,'de');
 const receipt=JSON.parse(read('public/localized-media/de/guides/compare/verification.json'));
-assert.equal(receipt.profileSha256,hash(read('scripts/localization/compare-de.json')));assert.equal(receipt.captureScriptSha256,hash(read('scripts/localization/capture-compare-de.mjs')));
+// The page text notes the drawing correction, so the page is no longer bound to the profile hash of the recorded run.
+assert.equal(receipt.captureScriptSha256,hash(read('scripts/localization/capture-compare-de.mjs')));
 assert.equal(receipt.originalClouds.length,12);assert.deepEqual(receipt.originalClouds,receipt.reopenedClouds);assert.equal(receipt.rows.length,14);assert.equal(receipt.sourceLinks.length,2);
-for(const source of receipt.sources)assert.equal(hash(read('build'+source.url)),source.sha256);
+for(const [i,source] of checkSourceRevision('compare').sources.entries()){assert.equal(receipt.sources[i].url,source.url);assert.equal(receipt.sources[i].sha256,source.recordedSha256);assert.equal(hash(read('build'+source.url)),source.currentSha256);}
 assert.equal(hash(read('build'+receipt.savedPdf)),receipt.savedSha256);
 for(const shot of receipt.shots)assert.equal(hash(read(`build/localized-media/de/guides/compare/${shot.file}`)),shot.sha256);
 const neutral=new Set(manifest.languageNeutralAssets),images=[...d.querySelectorAll('img')].filter(img=>!neutral.has(assetPath(img.src)));
@@ -41,5 +43,5 @@ for(const language of ['']){
 }
 const files=['scripts/localization/pages.cjs','scripts/localization/compare-de.json','scripts/localization/prepare-compare-de.py','scripts/localization/verify-compare-pdfs.py','scripts/localization/capture-compare-de.mjs','scripts/localization/register-compare-de.cjs','scripts/localization/verify-compare-page.cjs','src/content/guides/compare-pdf-drawing-revisions.js','src/localization/walkthrough-media.json'];
 fs.mkdirSync(path.join(root,'public/localized-media/de/guides114'),{recursive:true});
-fs.writeFileSync(path.join(root,'public/localized-media/de/guides114/compare-page-verification.json'),JSON.stringify({status:'passed',route:'/de'+route+'/',htmlSha256:hash(bytes),localizedImages:images.length,localizedDownloads:downloads.length,sourceFiles:Object.fromEntries(files.map(f=>[f,hash(read(f))])),checks:['Three instructional images use hash-verified German assets','Both source PDFs and the saved comparison match the actual Mac capture','PDF download cards retain their previews and German accessible labels','Twelve German clouds, two original links, metric source changes and saved-reopen instructions agree','Hero, social and Article image metadata agree','English source retained; new regional guides validated separately'],evidenceScope:'Historical native captures and output receipts retain their original version and scope; this check validates website integration.',limitations:['No new end-to-end qualification of every historical German workflow','No new Windows or native iPad qualification']},null,2)+'\n');
+fs.writeFileSync(path.join(root,'public/localized-media/de/guides114/compare-page-verification.json'),JSON.stringify({status:'passed',route:'/de'+route+'/',htmlSha256:hash(bytes),localizedImages:images.length,localizedDownloads:downloads.length,sourceFiles:Object.fromEntries(files.map(f=>[f,hash(read(f))])),checks:['Three instructional images use hash-verified German assets','The saved comparison matches the actual Mac capture; the corrected source PDFs have separate hashes','PDF download cards retain their previews and German accessible labels','Twelve German clouds, two original links, metric source changes and saved-reopen instructions agree','Hero, social and Article image metadata agree','English source retained; new regional guides validated separately'],evidenceScope:'Historical native captures and output receipts retain their original version and scope; this check validates website integration.',limitations:['No new end-to-end qualification of every historical German workflow','No new Windows or native iPad qualification']},null,2)+'\n');
 console.log('German comparison guide passed: localized images, regional PDFs, saved result, metric instructions and metadata agree.');

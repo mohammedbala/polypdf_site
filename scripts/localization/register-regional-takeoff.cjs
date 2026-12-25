@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
 const crypto = require('node:crypto');
-const { verifyMediaFiles } = require('./media.cjs');
+const { verifySamplePack } = require('./media.cjs');
 const root = path.resolve(__dirname, '../..');
 const base = '/localized-media/de/samples/takeoff';
 const folder = path.join(root, 'public', base);
@@ -81,10 +81,10 @@ for (const [original, asset] of Object.entries(exportsManifest.mappings)) {
 const copy = JSON.parse(fs.readFileSync(path.join(__dirname, 'regional-takeoff-de.json')));
 pack.regionalText = { ...pack.regionalText, ...copy.text };
 pack.regionalTables = { ...pack.regionalTables, ...copy.tables };
-verifyMediaFiles(media, JSON.parse(fs.readFileSync(path.join(root, 'src/localization/product-locales.json'))).locales,
+verifySamplePack(media, JSON.parse(fs.readFileSync(path.join(root, 'src/localization/product-locales.json'))).locales,
   asset => {
     const publicFile = path.join(root, 'public', asset);
     return fs.readFileSync(fs.existsSync(publicFile) ? publicFile : path.join(root, 'build', asset));
-  }, ['de']);
+  }, 'de', '/samples/takeoff/');
 fs.writeFileSync(mediaPath, JSON.stringify(media, null, 2) + '\n');
 console.log(`Registered ${Object.keys(source.sourceMappings).length} German takeoff sources, ${Object.keys(exportsManifest.mappings).length} app-output replacements and ${Object.keys(copy.text).length} regional copy bindings. Pack remains inactive.`);

@@ -1,0 +1,15 @@
+{
+  "locale": "de-DE",
+  "correctedAt": "2026-12-25",
+  "receipt": "verification.json",
+  "receiptSha256": "4613a02e64b1e62f372d4e7798682caea4eecea16dbcb3e48e5ad91e5b10f7c0",
+  "sources": [
+    {
+      "url": "/localized-media/de/samples/ocr/bestandsplaene-a101-c101.pdf",
+      "recordedSha256": "1ff545884111c602bc82966867f1015257afee466f690491f33d500cff875687",
+      "currentSha256": "825e5e4d88fa9401bc6727cbecf9b88ba922f29945caaee74a169676caae26d1"
+    }
+  ],
+  "currentSourcesTestedInApp": false,
+  "note": "The drawings were corrected after the recorded run. The receipt, screenshots and exports show the earlier files. The corrected files have not been tested in the app again."
+}

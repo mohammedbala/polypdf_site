@@ -1,18 +1,18 @@
 {
   "locale": "de-DE",
   "region": "DE",
-  "manifestSha256": "d1a6e685f6acd8b9d04a45683abab11d19601256b7c6a8e101ddc9749a522607",
-  "appBuild": "1.6.17+84",
+  "manifestSha256": "527b58c9eca11c9c1be249c8c36f40dc8c626ce7fb6098bbb56c489c18545178",
+  "appBuild": "1.7.1+130",
   "sourceFiles": {
-    "packages/pdf/src/native-annotation-import.ts": "394e518a1a85e91c5a9c3e2e3c7c68ecaae15c7974d0e54fd66b79b2922ef866",
-    "packages/pdf-node/src/native-annotation-export.ts": "592d27461f6c965f0f74491a010e949097861281ed747f3d006290d5dea8e3db",
-    "packages/core/src/measurement.ts": "7439822b8ee91291aed366fec95b918e7814d8a9ce70233210f6795432f641b7",
-    "packages/core/src/workspace.ts": "f90862aa6440b51a34ef692db74dbd188ce5806dd4f97866ea5b81c9420afb57",
+    "packages/pdf/src/native-annotation-import.ts": "4179e262ef4030f18e1f10158a8102a23698937e0bdcab525b402e06fe34e8c2",
+    "packages/pdf-node/src/native-annotation-export.ts": "6470c8a22a651549581234e99853ee13fe27a1f64ad664fb00ca4e67229ad2ea",
+    "packages/core/src/measurement.ts": "831624ae56e196545864747aee5d7c92e5432bd598ec280dc95956da76321991",
+    "packages/core/src/workspace.ts": "09349646f262b2321026d709ba97a514a996d95f2c84c596a8f17b5b99f90698",
     "packages/core/src/measurement-service.ts": "ed12bec760209b91b8568d6f38e505750f2b15171ebb682877627170d0314aee",
     "packages/core/src/measurement-unit-format.ts": "ea83ffcf18377f7c172b5c129e156bdd5884d5819cd87d049b9328cfd10793ef",
     "packages/core/src/measurement-total-caption.ts": "d03d2457f156c66e229e3f2979b563f6625ab97751c247d0e97e186ebbc84440",
-    "packages/core/src/document-session.ts": "85865fd9734f6cae4e1c0776b8f67b900bc501be482b3da046ca006188bf360c",
-    "packages/pdf/src/native-measurement-caption.ts": "90fa53f7d7d88fee0d15b74a3f8d0c8804fdab27ff538e75f589c3e5e37f88c0",
+    "packages/core/src/document-session.ts": "cb12a10de9db35d180051dac8d8a8ecf0af2a1005a005c4a679aee4cb18d2671",
+    "packages/pdf/src/native-measurement-caption.ts": "67acfa15cda30b17596b7cad9545111aa850c95fe80b61299994bc7d9cb8de25",
     "packages/pdf/src/native-caption-font-metrics.ts": "8cec41bbd98dcce431f1151126e052653edc48a1e821ff845ff6d9145926f0c5",
     "packages/core/src/native-measurement-export-format.ts": "df3927d449ae9ebd2926f493d935f20333ac1c6787f9659cf52adcb9255e3dae",
     "tests/pdf-node/regional-takeoff-roundtrip.test.ts": "8a2a0f38180d6560306a5f2574a0d64984566bdb28f1ea7b3dd0ff5b7f2dde18"
@@ -25,10 +25,10 @@
   "cases": [
     {
       "file": "bodenbelag-uebung.pdf",
-      "sourceSha256": "2225016bafc5c55964a7bdd1e51b4766a80281675f6f2c86f93287c833f4bd60",
+      "sourceSha256": "97598bb512781f2a9ed8277d166b7112b68628583b207591f1d70046d61eb13c",
       "mode": "ordinary",
       "outputFile": "flooring-ordinary.pdf",
-      "outputSha256": "0fb42d88964366b845b576eb132ee2880ff40415ed23e15010d80c123f61016c",
+      "outputSha256": "7e0b26056a6c921cbff4d0729f437f9144575e62dc6c4b93f61dd38e4b70d7af",
       "quantities": [
         {
           "value": 3.6,
@@ -49,10 +49,10 @@
     },
     {
       "file": "bodenbelag-uebung.pdf",
-      "sourceSha256": "2225016bafc5c55964a7bdd1e51b4766a80281675f6f2c86f93287c833f4bd60",
+      "sourceSha256": "97598bb512781f2a9ed8277d166b7112b68628583b207591f1d70046d61eb13c",
       "mode": "append-only",
       "outputFile": "flooring-append-only.pdf",
-      "outputSha256": "2dfddf8d36876b1d8ca194fdb82853d208577d386b36e7cc94b7721838a24312",
+      "outputSha256": "2aeb0862aa1fbbbb1f1459ec22b58247314ede118d478099674416712ded8d2b",
       "quantities": [
         {
           "value": 3.6,
@@ -73,10 +73,10 @@
     },
     {
       "file": "elektro-uebung.pdf",
-      "sourceSha256": "69b7e8654925b50eed01233e299ad9c63bad0c6cbc0585dd605a48978a4b5886",
+      "sourceSha256": "045f03ce0484dd45945a57fa6cede0dd3c3b58430942601a5ef87f90adca6caa",
       "mode": "ordinary",
       "outputFile": "electrical-ordinary.pdf",
-      "outputSha256": "8c6f0247a3a375344e74514545b3355c9be945eea27bc3783fd20b0b878b849f",
+      "outputSha256": "cbe2bf5b091bb2feb5d339b4d3b868da19ee1537864de3f65394a782a0a16d19",
       "quantities": [
         {
           "value": 12.6,
@@ -87,10 +87,10 @@
     },
     {
       "file": "elektro-uebung.pdf",
-      "sourceSha256": "69b7e8654925b50eed01233e299ad9c63bad0c6cbc0585dd605a48978a4b5886",
+      "sourceSha256": "045f03ce0484dd45945a57fa6cede0dd3c3b58430942601a5ef87f90adca6caa",
       "mode": "append-only",
       "outputFile": "electrical-append-only.pdf",
-      "outputSha256": "6641bdf99eeddcf33a6b9a292fde46f5603d54a59722fda6008f6b718eb38f27",
+      "outputSha256": "f11fba6e6158945e88cbb8cea35e7a6a7e29b3a73cf4643be940b317dc8227bd",
       "quantities": [
         {
           "value": 12.6,
@@ -99,10 +99,5 @@
         }
       ]
     }
-  ],
-  "webManifestReview": {
-    "date": "2026-11-20",
-    "manifestSha256": "737c22b9b31472d86524d08ab6d8975da9edaba828a35a1c01e8b36123a345a0",
-    "scope": "Only the web guide gained a main landmark. All four tested PDF hashes, all reference data and previews match the original manifest. Native results belong to the original recorded app build."
-  }
+  ]
 }

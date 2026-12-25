@@ -14,4 +14,4 @@ Die PDF-Übersicht behält ihre sichtbaren Inhalte. Ihre drei Quelllinks wurden 
 
 Nur zur Übung, nicht zur Bauausführung. Diese Dateien gehören zu einem noch nicht veröffentlichten Lokalisierungspilot.
 
-Die Messungen, die Vorschaubilder und die Exporte zeigen den Planstand vom Oktober 2026. Der Übungsplan F-101 wurde am 24.12.2026 zeichnerisch überarbeitet; Maße, Raumgeometrie und Mengen sind unverändert. Die App-Ausgaben wurden nicht neu erzeugt.
+Die Messungen, die Vorschaubilder und die Exporte zeigen den Planstand vom Oktober 2026. Der Übungsplan F-101 wurde am 25.12.2026 zeichnerisch überarbeitet; Maße, Raumgeometrie und Mengen sind unverändert. Die App-Ausgaben wurden nicht neu erzeugt.

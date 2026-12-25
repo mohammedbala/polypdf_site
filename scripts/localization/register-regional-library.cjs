@@ -3,7 +3,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
-const { verifyMediaFiles } = require('./media.cjs');
+const { verifySamplePack } = require('./media.cjs');
 const root = path.resolve(__dirname, '../..');
 const arg = name => process.argv[process.argv.indexOf(name) + 1];
 const localeId = process.argv.includes('--locale') ? arg('--locale') : 'de';
@@ -75,9 +75,9 @@ register('DEMO-MANIFEST.json', 'DEMO-MANIFEST.json');
 register('SHA256SUMS.txt', 'SHA256SUMS.txt');
 const copyProfile = path.join(__dirname, `library-copy-${localeId}.json`);
 if (fs.existsSync(copyProfile)) require('./register-library-copy.cjs').registerLibraryCopy(media, localeId);
-verifyMediaFiles(media, registry, asset => {
+verifySamplePack(media, registry, asset => {
   const publicFile = path.join(root, 'public', asset);
   return fs.readFileSync(fs.existsSync(publicFile) ? publicFile : path.join(root, 'build', asset));
-}, [localeId]);
+}, localeId, '/samples/construction/');
 fs.writeFileSync(mediaPath, JSON.stringify(media, null, 2) + '\n');
 console.log(`Registered ${manifest.documents.length} regional PDFs, 24 previews, contact sheet, ZIP, guide and reference metadata. Pack status: ${pack.status}.`);

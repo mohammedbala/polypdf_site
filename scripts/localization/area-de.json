@@ -107,7 +107,7 @@
     {
       "selector": ".blog-sources li:nth-child(3) span",
       "source": "— Historic American Landscapes Survey HALS CA-2, the collection record for the drawing used in this guide.",
-      "target": "— Deutsche A3-Übungszeichnung S-102 mit zwei inneren Öffnungen. Die PDF-Geometrie wurde unabhängig geprüft und danach in der deutschen Mac-App nachgezeichnet."
+      "target": "— Deutsche A3-Übungszeichnung S-102 mit zwei inneren Öffnungen. Die PDF-Geometrie wurde unabhängig geprüft. Der App-Durchlauf verwendete die frühere Fassung des Plans."
     },
     {
       "selector": ".blog-sources li:nth-child(4) span",
@@ -179,7 +179,7 @@
     "Open I101 and calibrate its 20 ft reference. Read the F1 and F2 finish key before measuring.": "Öffnen Sie den deutschen Innenausbauplan I101 und kalibrieren Sie dessen 5,00-m-Referenz. Lesen Sie vor dem Messen die Belagslegende für F1 und F2.",
     "Trace the dimension-boundary zones for tiled rooms 107 and 108 separately: 288 sq ft each, or 576 sq ft together.": "Zeichnen Sie die bemaßten Belagszonen der gefliesten Räume 107 und 108 getrennt nach: je 18,00 m², zusammen 36,00 m².",
     "Compare F2 tile with 576 sq ft and F1 resilient flooring with 5,184 sq ft. Apply any waste allowance separately.": "Vergleichen Sie F2-Fliesen mit 36,00 m² und den elastischen F1-Belag mit 324,00 m². Berechnen Sie einen Verschnittzuschlag getrennt.",
-    "The exercise above uses the Willow Creek library. Earlier walkthrough screenshots and saved examples below retain their original drawings, versions, and quantities.": "Die Zusatzübung oben verwendet den deutschen Innenausbauplan I101. Der nachfolgende F-101-Plan erläutert eine Randkerbe und getrennt geprüfte Exporte. Die Aufnahme am Seitenanfang zeigt die Bodenplatte S-102 mit inneren Öffnungen. Jeder Plan hat seine eigenen Maße und muss separat kalibriert werden.",
+    "The exercise above uses the Willow Creek library. Earlier walkthrough screenshots and saved examples below retain their original drawings, versions, and quantities.": "Die Zusatzübung oben verwendet den deutschen Innenausbauplan I101. Der nachfolgende F-101-Plan erläutert eine Randkerbe und getrennt geprüfte Exporte. Die Aufnahme am Seitenanfang zeigt die Bodenplatte S-102 mit inneren Öffnungen. Jeder Plan hat seine eigenen Maße und muss separat kalibriert werden. Die Pläne wurden am 25. Dezember 2026 korrigiert. Die gemessenen Maße sind unverändert, die korrigierten Dateien wurden aber nicht erneut in der App gemessen.",
     "Worked net-area example": "Rechenbeispiel für die Nettofläche",
     "Add depth only when volume is the intended quantity": "Tiefe für die Volumenberechnung eingeben",
     "Hatch scale is visual, not mathematical": "Schraffurskalierung ändert nur die Darstellung",

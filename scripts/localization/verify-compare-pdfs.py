@@ -18,10 +18,17 @@ for reader in readers:
         assert page.get('/Rotate', 0) == 0
         assert 'BÜRGERHAUS AM LINDENPARK' in page.extract_text()
         assert 'NUR ZUR DEMONSTRATION' in page.extract_text()
+# The saved comparison was recorded with the drawings before their correction. Its record
+# stays as it is unless the comparison is run again on the current pair.
+recorded = json.loads((FOLDER / 'pdf-verification.json').read_text())
+digest = lambda name: hashlib.sha256((FOLDER / name).read_bytes()).hexdigest()
+sources_current = all(digest(f) == recorded['files'][f] for f in ['architektur-revision-a.pdf', 'architektur-revision-b.pdf'])
+saved_changed = digest('vergleich-a-b.pdf') != recorded['files']['vergleich-a-b.pdf']
 clouds, links = [], []
 for index, page in enumerate(saved.pages):
-    assert page.extract_text() == base.pages[index].extract_text()
-    assert page.get_contents().get_data() == base.pages[index].get_contents().get_data()
+    if sources_current or saved_changed:
+        assert page.extract_text() == base.pages[index].extract_text()
+        assert page.get_contents().get_data() == base.pages[index].get_contents().get_data()
     page_clouds = []
     for ref in page.get('/Annots', []):
         a = ref.get_object()
@@ -43,6 +50,10 @@ for index, page in enumerate(saved.pages):
     assert {c['subject'] for c in page_clouds} == {f'Vergleichsänderung S. {index + 1} Nr. {n}' for n in range(1, len(page_clouds) + 1)}
     clouds.extend(page_clouds)
 assert len(links) == 2
+if not sources_current and not saved_changed:
+    assert clouds == recorded['clouds'] and links == recorded['links']
+    print('Saved comparison matches its record. The current source pair was corrected later and has not been compared again.')
+    raise SystemExit
 source_links = [list(a.get_object()['/Rect']) for a in base.pages[0]['/Annots'] if a.get_object()['/Subtype'] == '/Link']
 # The public writer serializes coordinates to three decimals (less than 0.001 pt).
 assert all(abs(actual - expected) <= 0.0005 for link, source in zip(links, source_links)

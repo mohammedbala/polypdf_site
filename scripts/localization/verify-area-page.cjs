@@ -1,11 +1,13 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
 const {JSDOM}=require('jsdom'),{assetPath,needsLocalization}=require('./media.cjs');
+const {checkSourceRevision}=require('./source-revision.cjs');
 const root=path.resolve(__dirname,'../..'),read=file=>fs.readFileSync(path.join(root,file));
 const hash=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
 const route='/blog/measure-pdf-area-cutouts-depth',bytes=read(`build/de${route}/index.html`),d=new JSDOM(bytes.toString()).window.document;
 const manifest=JSON.parse(read('src/localization/walkthrough-media.json')),profile=JSON.parse(read('scripts/localization/area-de.json'));
 assert.deepEqual(manifest.locales.de.pages[route],profile);
+checkSourceRevision('area');
 assert.equal(manifest.locales.de.status,'pilot');assert.equal(d.documentElement.lang,'de');
 const neutral=new Set(manifest.languageNeutralAssets);
 const images=[...d.querySelectorAll('img')].filter(img=>!neutral.has(assetPath(img.src)));

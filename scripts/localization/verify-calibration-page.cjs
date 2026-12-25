@@ -2,6 +2,7 @@
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
 const {JSDOM}=require('jsdom');
 const {assetPath,needsLocalization}=require('./media.cjs');
+const {checkSourceRevision}=require('./source-revision.cjs');
 const root=path.resolve(__dirname,'../..');
 const read=file=>fs.readFileSync(path.join(root,file));
 const hash=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
@@ -11,6 +12,7 @@ const d=new JSDOM(bytes.toString()).window.document;
 const manifest=JSON.parse(read('src/localization/walkthrough-media.json'));
 const profile=JSON.parse(read('scripts/localization/calibration-de.json'));
 assert.deepEqual(manifest.locales.de.pages[route],profile);
+checkSourceRevision('calibration');
 assert.equal(manifest.locales.de.status,'pilot');
 assert.equal(d.documentElement.lang,'de');
 const neutral=new Set(manifest.languageNeutralAssets);
