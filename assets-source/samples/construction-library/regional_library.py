@@ -902,7 +902,6 @@ def services(region, out, number):
         for i, x in enumerate((2, 8, 14.4, 20.4)):
             v.symbol("extinguisher", x, 6.3, region.tag("extinguisher", i+1), size=19, tag_side="left")
         symbols = [("sprinkler", 24), ("smoke", 8), ("exit", 4), ("extinguisher", 4)]
-        plan_notes = [region.t("sprinklerNote")]
         keyed = [(region.t("escapeRoute"), green, [8, 5])]
     sidebar(sh, [note, "calibrate", "excludeLegend"], symbols, plan_notes)
     # Lines and equipment boxes are keyed below the symbols and never count as symbols.
@@ -1171,8 +1170,8 @@ def coordination(region, out):
             sh.circle(px, py, 42, 2.2, RED)
             sh.text(px+50, py+22, f"{number:02}", 18, True, color=RED)
             issues.append((number, px, py))
-    y = sh.notes(1635, 1385, "notes", [region.t(key) for key in ("coordinationNote", "coordinationExercise",
-                 "reviewWorkflow", "newCopy")], 450, 17, bottom=640) - 30
+    y = sh.notes(1635, 1385, "notes", [region.t(key) for key in ("coordinationNote", "reviewWorkflow",
+                 "newCopy")], 450, 17, bottom=640) - 30
     sh.text(1635, y, region.t("legend"), 21, True)
     for index, key in enumerate(("duct", "cableTray", "openingProvided")):
         yy = y - 50 - index*50
