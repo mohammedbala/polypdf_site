@@ -15,7 +15,7 @@ const pkg = {
   engines: { node: ">=22.13.0" },
   dependencies: {
     "pdf-lib": "1.17.1",
-    "pdfjs-dist": "5.4.624",
+    "pdfjs-dist": "5.7.284",
     "@napi-rs/canvas": "0.1.80",
     "@modelcontextprotocol/sdk": "1.32.1",
   },
