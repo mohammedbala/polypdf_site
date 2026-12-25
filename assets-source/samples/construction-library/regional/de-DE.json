@@ -2,6 +2,7 @@
   "locale": "de-DE",
   "region": "DE",
   "language": "de",
+  "pdfLanguage": "de-DE",
   "decimal": ",",
   "group": ".",
   "project": {
@@ -37,6 +38,14 @@
     "schedule": "BAUTEILLISTE",
     "reference": "REFERENZSTRECKE",
     "graphicScale": "GRAFISCHER MASSSTAB",
+    "caseworkDeveloped": "EMPFANGSTHEKE - ABWICKLUNG",
+    "coordinationExercise": "Eigenständiges Übungslayout: Die Pläne M101 und E101 sind hier nicht übernommen.",
+    "cableTray": "KABELTRASSE",
+    "openingProvided": "VORGESEHENE WANDÖFFNUNG",
+    "pavingSurface": "PFLASTERBELAG 80 mm",
+    "pavingBedding": "BETTUNG 40 mm",
+    "pavingBase": "SCHOTTERTRAGSCHICHT 200 mm",
+    "levellingLayer": "AUSGLEICHSSCHICHT 10 mm",
     "calibrate": "Vor dem Messen anhand der Referenzstrecke kalibrieren.",
     "checkSecond": "Eine zweite bekannte Länge zur Kontrolle messen.",
     "excludeLegend": "Symbole in der Legende getrennt von den Plansymbolen zählen.",
@@ -62,8 +71,8 @@
     "room102": "KURSRAUM",
     "room103": "BESPRECHUNG",
     "room104": "WERKRAUM",
-    "room105": "FOYER",
-    "room106": "VERWALTUNG",
+    "room105": "VERWALTUNG",
+    "room106": "FOYER",
     "room107": "WC 1",
     "room108": "WC 2",
     "room109": "TECHNIK",
@@ -278,5 +287,6 @@
     "10-Innenausbau-und-Einbaumoebel.pdf",
     "11-Koordination-und-Pruefung.pdf",
     "12-Gescannte-Bestandsplaene.pdf"
-  ]
+  ],
+  "maskSymbolTags": true
 }
