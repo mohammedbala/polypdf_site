@@ -62,6 +62,14 @@ test('the library page lists every pack and filters as you type', async () => {
   expect(container.querySelector('.toolset-grid').textContent).toContain('Plumbing');
 });
 
+test('the library and pack pages say that importing a toolset needs Pro', async () => {
+  for (const route of ['/toolsets', '/toolsets/plumbing-piping']) {
+    await render(route);
+    expect(container.textContent).toContain('The free version cannot import a toolset');
+    expect(container.querySelector('a[href^="/buy/"]')).not.toBeNull();
+  }
+});
+
 test('a pack page offers both downloads and names every symbol', async () => {
   await render('/toolsets/landscape-irrigation');
   const pack = library.packs.find(({ slug }) => slug === 'landscape-irrigation');

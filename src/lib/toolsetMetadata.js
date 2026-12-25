@@ -13,7 +13,7 @@ const entry = (title, description) => ({ title, description, robots: 'index, fol
 export const toolsetMetadata = {
   '/toolsets': entry(
     'Free Construction & Engineering Symbol Library | PolyPDF',
-    `Download ${count} free construction and engineering symbols in ${library.packCount} packs. Import them into PolyPDF as editable toolsets or use the SVG files.`
+    `Download ${count} free construction and engineering symbols in ${library.packCount} packs. Import them into PolyPDF Pro as toolsets, or use the SVG files.`
   ),
   ...Object.fromEntries(library.packs.map((pack) => [`/toolsets/${pack.slug}`, entry(
     fit(60, `${pack.title} Symbols: Free SVG Set | PolyPDF`, `${pack.title} Symbols | PolyPDF`, `${pack.title} | PolyPDF`),

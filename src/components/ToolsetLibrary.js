@@ -24,7 +24,7 @@ function Instructions({ toolsetCount = 1 }) {
       <li>Open a PDF in PolyPDF, then open the Tools panel and choose <strong>Import Toolset</strong>.</li>
       <li>Select the <code>.polypdftools</code> file. {toolsetCount > 1 ? `This pack adds ${toolsetCount} toolsets, so you can collapse the ones you do not need.` : 'The pack appears as its own toolset.'}</li>
     </ol>
-    <p>You need PolyPDF {library.minimumAppVersion} or newer. Placing symbols from a toolset requires <Link to="/buy/?source=toolset_library">PolyPDF Pro</Link>. Each placed symbol is a group of ordinary markups, so you can recolor it, resize it, or ungroup it and edit one line.</p>
+    <p>You need PolyPDF {library.minimumAppVersion} or newer with <Link to="/buy/?source=toolset_library">PolyPDF Pro</Link>. The free version cannot import a toolset or place its symbols. Each placed symbol is a group of ordinary markups, so you can recolor it, resize it, or ungroup it and edit one line.</p>
     <h2>Use the SVG files elsewhere</h2>
     <p>The ZIP also holds every symbol as a black SVG with a transparent background. You can open those files in other software that reads SVG. They do not need PolyPDF. For one symbol as DXF, PDF, EPS, EMF, PNG or another format, open its own page from a pack page or the library search.</p>
     <h2 id="license">Free for commercial use</h2>
@@ -67,7 +67,7 @@ export function ToolsetLibraryPage() {
   return <ResourceLayout
     eyebrow="Toolset library"
     title="Symbols for your trade, ready to place on a drawing."
-    intro={`Download ${number(library.symbolCount)} construction and engineering symbols in ${library.packCount} packs. Import a pack into PolyPDF as an editable toolset, or use the SVG files in other software. No account or email required.`}
+    intro={`Download ${number(library.symbolCount)} construction and engineering symbols in ${library.packCount} packs. Import a pack into PolyPDF Pro as an editable toolset, or use the SVG files in other software. No account or email required.`}
   >
     <div className="toolset-search">
       <label htmlFor="toolset-query">Find a pack or a symbol</label>
@@ -85,7 +85,7 @@ export function ToolsetLibraryPage() {
     })}
     <section className="toolset-help" aria-labelledby="toolset-complete">
       <h2 id="toolset-complete">Get every pack at once</h2>
-      <p>One ZIP with all {library.packCount} toolsets and their SVG files.</p>
+      <p>One ZIP with all {library.packCount} toolsets and their SVG files. The toolsets need PolyPDF Pro. The SVG files do not need PolyPDF.</p>
       <div className="toolset-downloads"><ToolsetDownload {...library.complete} feature="complete_library">Download the complete library</ToolsetDownload></div>
     </section>
     <Instructions />
@@ -120,6 +120,7 @@ function Pack({ pack }) {
       <ToolsetDownload {...pack.toolset} feature={`${pack.slug}.polypdftools`}>Download the toolset</ToolsetDownload>
       <ToolsetDownload {...pack.zip} feature={`${pack.slug}.zip`}>Download the toolset and SVG files (ZIP)</ToolsetDownload>
     </div>
+    <p>The toolset needs <Link to="/buy/?source=toolset_library">PolyPDF Pro</Link>. The SVG files do not need PolyPDF.</p>
     {sectioned && <nav className="toolset-sections" aria-label={`${pack.title} toolsets`}><ul>
       {pack.sheets.map((sheet) => <li key={sheet.id}><a href={`#${sheet.id}`}>{sheet.title} <small>{sheet.count}</small></a></li>)}
     </ul></nav>}

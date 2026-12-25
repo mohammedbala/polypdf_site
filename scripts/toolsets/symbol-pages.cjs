@@ -190,7 +190,7 @@ function writeCatalog(pages, build) {
   const save = (file, value) => fs.writeFileSync(path.join(build, 'toolsets', file), `${JSON.stringify(value)}\n`);
   const download = ({ file, bytes }) => ({ url: ORIGIN + file, bytes });
   save('catalog.json', { ...common, page: `${ORIGIN}/toolsets/`, symbolCount: library.symbolCount, packCount: library.packCount,
-    howToUse: 'Each pack\'s "symbols" address lists every symbol in it with its meaning, other names, page and file addresses. To find a symbol by name across all packs, search "names". The addresses in a pack\'s list always point to the current drawing. In "addresses", {pack} and {symbol} are ids, such as plumbing-piping and gate-valve, and a cache may hold an older SVG or PNG for up to a year.',
+    howToUse: 'Each pack\'s "symbols" address lists every symbol in it with its meaning, other names, page and file addresses. To find a symbol by name across all packs, search "names". The addresses in a pack\'s list always point to the current drawing. In "addresses", {pack} and {symbol} are ids, such as plumbing-piping and gate-valve. The polypdfToolset files require PolyPDF Pro; the other formats do not need PolyPDF. A cache may hold an older SVG or PNG for up to a year.',
     names: { url: `${ORIGIN}/toolsets/symbols.json`, shape: '{ pack: [[category, [[name, symbol], ...]], ...] }' },
     addresses: { page: `${ORIGIN}/toolsets/{pack}/{symbol}/`, ...Object.fromEntries(Object.keys(FILE_TYPES).map((type) => [type, `${ORIGIN}/toolsets/{pack}/{symbol}/{symbol}-symbol.${type}`])) },
     fileTypes: FILE_TYPES, complete: download(library.complete),

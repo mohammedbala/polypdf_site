@@ -12,7 +12,7 @@ export const formats = [
   { id: 'jpg', label: 'JPG', group: 'Image', use: 'White background, for email and older software', pixels: true },
   { id: 'webp', label: 'WebP', group: 'Image', use: 'Transparent background, in a small file for websites', pixels: true },
   { id: 'tiff', label: 'TIFF', group: 'Image', use: 'White background, for print and scanning workflows', pixels: true },
-  { id: 'polypdftools', label: 'PolyPDF toolset', group: 'PolyPDF', use: 'Editable markups you place on a PDF. Placing them requires PolyPDF Pro' }
+  { id: 'polypdftools', label: 'PolyPDF toolset', group: 'PolyPDF', use: 'Editable markups you place on a PDF. Importing them requires PolyPDF Pro' }
 ];
 const types = {
   svg: 'image/svg+xml', dxf: 'image/vnd.dxf', pdf: 'application/pdf', eps: 'application/postscript', emf: 'image/emf',

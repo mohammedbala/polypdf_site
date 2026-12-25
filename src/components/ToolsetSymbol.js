@@ -86,7 +86,7 @@ export default function ToolsetSymbolPage() {
       </div>
       <h2>Check it before you issue a drawing</h2>
       <p>Symbols vary by standard, region, and office. This is an original drawing of a common convention. No licensed professional or standards body has reviewed or endorsed it, and it is not drawn to scale. Compare it with your project standards and include a legend.</p>
-      <p>To use the PolyPDF toolset, open the Tools panel in PolyPDF {library.minimumAppVersion} or newer and choose <strong>Import Toolset</strong>.</p>
+      <p>To use the PolyPDF toolset, open the Tools panel in PolyPDF {library.minimumAppVersion} or newer and choose <strong>Import Toolset</strong>. This requires <Link to="/buy/?source=toolset_library">PolyPDF Pro</Link>. The other formats do not need PolyPDF.</p>
     </section>
     <script type="application/json" id={SYMBOL_ELEMENT_ID} dangerouslySetInnerHTML={{ __html: JSON.stringify(page).replaceAll('<', '\\u003c') }} />
   </ResourceLayout>;

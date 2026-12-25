@@ -57,6 +57,7 @@ test('a symbol page answers first, then offers every format', async () => {
     .toEqual([page.svg, `${page.route}/gate-valve-symbol.dxf`, `${page.route}/gate-valve-symbol.pdf`]);
   expect(container.querySelector('.symbol-downloads').textContent).toContain('Free for commercial use');
   expect(container.textContent).toContain('No licensed professional or standards body has reviewed');
+  expect(container.textContent).toContain('This requires PolyPDF Pro');
   expect(resolveRouteMetadata(`${page.route}/`).route.title).toBe(page.metadata.title);
   expect(canonicalAnalyticsPath(`${page.route}/`)).toBe(`${page.route}/`);
 });
