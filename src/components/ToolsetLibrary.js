@@ -120,7 +120,7 @@ function Pack({ pack }) {
       <ToolsetDownload {...pack.toolset} feature={`${pack.slug}.polypdftools`}>Download the toolset</ToolsetDownload>
       <ToolsetDownload {...pack.zip} feature={`${pack.slug}.zip`}>Download the toolset and SVG files (ZIP)</ToolsetDownload>
     </div>
-    <p>The toolset needs <Link to="/buy/?source=toolset_library">PolyPDF Pro</Link>. The SVG files do not need PolyPDF.</p>
+    <p className="toolset-note">The toolset needs <Link to="/buy/?source=toolset_library">PolyPDF Pro</Link>. The SVG files do not need PolyPDF.</p>
     {sectioned && <nav className="toolset-sections" aria-label={`${pack.title} toolsets`}><ul>
       {pack.sheets.map((sheet) => <li key={sheet.id}><a href={`#${sheet.id}`}>{sheet.title} <small>{sheet.count}</small></a></li>)}
     </ul></nav>}
