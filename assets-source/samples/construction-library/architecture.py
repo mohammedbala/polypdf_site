@@ -104,7 +104,7 @@ def arch_sections(sh,rev):
     sh.panel(100,265,1180,580,'TRANSVERSE BUILDING SECTION','3','1/4" = 1\'-0"')
     x=135;y=390;p=18;w=60*p
     sh.rect(x,y-9,w,9,1,fill=PALE);sh.hatch(x,y-9,w,9,8)  # y is top of slab
-    sh.line(x,y-18,x+w,y-18,.7)
+    sh.line(x,y-15,x+w,y-15,.7)  # underside of the 4 inch granular base
     for xx,tt in ((x,WALL),(x+w-WALL,WALL),(x+24*p-4.5,9),(x+36*p-4.5,9)):sh.rect(xx,y,tt,12*p,1,fill=PALE)
     sh.polyline([(x-18,y+12*p),(x+w/2,y+18*p),(x+w+18,y+12*p)],2)
     sh.polyline([(x-18,y+12*p-15),(x+w/2,y+18*p-15),(x+w+18,y+12*p-15)],.8)
@@ -259,8 +259,9 @@ def coordination(out):
         sh.panel(x,320,650,650,title,number,'DIAGRAM - NOT TO SCALE')
         if number=='02':
             sh.text(x+45,870,'REFLECTED CEILING PLAN',12)
-            sh.symbol('diffuser',x+230,770,size=70,mask=False);sh.symbol('light',x+300,770,size=70,mask=False)
-            sh.text(x+215,818,'DIFFUSER',12,align='center');sh.text(x+320,818,'LIGHT',12,align='center')
+            # West is left, as on X101: the light sits west of the diffuser.
+            sh.symbol('light',x+230,770,size=70,mask=False);sh.symbol('diffuser',x+300,770,size=70,mask=False)
+            sh.text(x+210,818,'LIGHT',12,align='center');sh.text(x+315,818,'DIFFUSER',12,align='center')
         else:
             sh.rect(x+70,430,55,430,1.3,fill=PALE);sh.hatch(x+70,430,55,430,10)
             sh.text(x+140,830,'PARTITION',12)
@@ -269,7 +270,7 @@ def coordination(out):
             sh.line(x+20,685,x+410,685,.7,dash=[8,4]);sh.text(x+300,725,'DUCT',12)
         if number=='03':
             sh.rect(x+30,677,360,16,.8,fill=WHITE);sh.text(x+270,703,'CABLE TRAY',12)
-        dot=(x+256,770) if number=='02' else (x+100,685)
+        dot=(x+274,770) if number=='02' else (x+100,685)
         sh.leader(*dot,x+235,545,'REVIEW REQUIRED',12)
         sh.text(x+45,910,'ISSUE '+number,17,bold=True)
         sh.text(x+45,378,'INTENTIONAL COORDINATION EXAMPLE',11,color=GRAY)

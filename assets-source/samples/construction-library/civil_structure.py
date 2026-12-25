@@ -231,7 +231,7 @@ def civil_site(out):
     sh.view_title(180,1440,'1','SCHEMATIC GRADING PLAN','1/16" = 1\'-0" / CONTOUR INTERVAL 0.50 FT')
     sh.notes(180,285,'GRADING REFERENCES',[
         'Elevations use an arbitrary demonstration datum. FFE = 504.00. Civil elevation 504.00 = architectural datum 100\'-0".',
-        'Contours are existing grade; entry and CB spots are proposed. Accessible route: max. 5% running slope, 2% cross slope.',
+        'Contours are existing grade; entry and CB spots are proposed. The grade transition from parking to the building walk is not shown; design target for the accessible route is max. 5% running, 2% cross slope.',
         'Control points, contours and slope arrows are schematic, not survey data. No terrain model, drainage calculation or flood determination is provided.',
     ],width=1100,size=12)
     # Detail 2: pavement section at 1-1/2 inch = 1 foot.
@@ -317,7 +317,7 @@ def structure(out):
     foundation_plan(sh)
     sh.notes(2020,1455,'FOUNDATION KEY',[
         'F1: 4\' × 4\' × 14" concrete spread footing; 15 locations.',
-        'C1: 6" × 6" HSS column; 15 grid intersections.',
+        'C1: 6" × 6" HSS column; 15 grid intersections. Perimeter symbols are drawn on the grid; offset columns 4" inward to center in the 8" wall.',
         'GB1: 16" × 18" grade beam, shown as a continuous schematic strip.',
         'WF1: 2\'-4" × 8" continuous wall footing, centered under 8" wall. See 4/A201.',
         'SOG-1: 6" slab on grade over granular fill.',
@@ -363,7 +363,7 @@ def structure(out):
     sh.view_title(180,786,'1','ROOF FRAMING PLAN','1/8" = 1\'-0"')
     sh.scale_bar(1300,900,fs,20)
     sh.table(1210,1495,[120,200,575],['MARK','DESCRIPTION','REFERENCE / DEMO ONLY'],[
-        ['C1','HSS 6 × 6','15 columns at 5 × 3 grid intersections'],
+        ['C1','HSS 6 × 6','15 columns at 5 × 3 grid intersections; perimeter offset per S101'],
         ['F1','Spread footing','4\' × 4\' × 14"; shown on S101'],
         ['GB1','Grade beam','16" wide × 18" deep schematic section'],
         ['WF1','Wall footing','2\'-4" × 8" continuous; shown on S101 and 4/A201'],

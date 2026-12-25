@@ -523,9 +523,9 @@ def plumbing(out):
     route(sh,[(74,12),(74,26.8),(58.95,26.8)],1.1,[2,3])
     pipe_label(sh,53,29.4,'1 IN CW / 40.00 FT MAIN',10)
     pipe_label(sh,63.5,25.2,'3/4 IN HW',10)
-    for start in (48,60):
+    for vtr,start in enumerate((48,60),1):
         # WC header runs behind the stalls; each drop lands beside its tank.
-        route(sh,[(start+1,28),(start+1,4.7),(start+7.35,4.7)],1,[9,4])
+        route(sh,[(start+1,28),(start+1,4.7),(start+7.35,4.7)],1,[9,4]);valve(sh,*pt(start+1,25.5),5.5,True)
         for x,drop,tank in ((start+2,1.4,.94),(start+5.5,-1.15,-.94),(start+8.5,-1.15,-.94)):route(sh,[(x+drop,4.7),(x+drop,1.4),(x+tank,1.4)],.9,[9,4])
         # Lavatory risers: vent, cold and hot, with isolation valves above the upper lavatory.
         vent,cold,hot=start+10.08,start+10.55,start+10.95
@@ -533,7 +533,7 @@ def plumbing(out):
         route(sh,[(hot,26.8),(hot,15.5)],.9,[2,3]);valve(sh,*pt(hot,21.6),5.5,True)
         route(sh,[(vent,15.5),(vent,21.2)],.85,[12,3,2,3])
         xx,yy=pt(vent,21.2);sh.polyline([(xx-6.5,yy),(xx,yy+11),(xx+6.5,yy)],.8,close=True,fill=WHITE)
-        sh.text(xx-11,yy+1,'2 IN VTR',9,align='right')
+        sh.text(xx-11,yy+1,f'VTR-{vtr} / 2 IN',9,align='right')
     # Incoming service joins the cold main above WH-1. It is outside the 40 FT trace.
     route(sh,[(77,0),(77,13.2),(73,13.2)],1.3,[9,4])
     valve(sh,*pt(77,4.7),6,True);valve(sh,*pt(73,12.6),5,True)
@@ -562,8 +562,8 @@ def plumbing(out):
         '01  Six WC and four LAV fixtures are shown in restrooms 107 and 108.',
         '02  Floor drains FD-01 and FD-02 serve restrooms. FD-03 and FD-04 serve mechanical room 109.',
         '03  Solid heavy line denotes sanitary main below slab. Water routes are above ceiling.',
-        '04  Provide accessible isolation valve at lavatory branches and water heater.',
-        '05  Cleanouts CO at ends of the selected main. Two 2 IN VTR locations are shown. WC and FD vents are not drawn on plan; connect to the room VTR per 2/P501.',
+        '04  Provide accessible isolation valve at WC and lavatory branches and water heater.',
+        '05  Cleanouts CO at ends of the selected main. Two 2 IN VTR locations are shown. WC and FD vents are not drawn on plan. WC vents connect to the room VTR and FD vents to VTR-2 per 2/P501.',
         '06  Routing and nominal pipe sizes are synthetic. No hydraulic or drainage design is implied.',
         '07  1-1/2 IN CW service has main shutoff, meter M and backflow preventer BFP. It is excluded from the 40 FT trace.'
     ],270,11)
@@ -616,6 +616,8 @@ def plumbing(out):
     for i,x in enumerate((1245,1580),1):
         sh.polyline([(x-12,1375),(x,1395),(x+12,1375)],.8,close=True,fill=WHITE)
         sh.text(x+20,1364,f'VTR-{i} / 2 IN VENT THROUGH ROOF',10)
+    # The main turns out of the building at the downstream cleanout, as on P101.
+    sh.line(1790,1030,1790,985,2);arrow(sh,1790,985,270);sh.text(1778,988,'TO SITE SANITARY',10,align='right')
     for x in (1130,1790):sh.circle(x,1030,13,1,fill=WHITE);sh.text(x,1026,'CO',8,bold=True,align='center')
     sh.text(1090,978,'Branches represent grouped fixtures; plan P101 contains individual symbols.',11)
     sh.text(1090,955,'Vent loops and fittings are schematic. No drainage loading is claimed.',11)
