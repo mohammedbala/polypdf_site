@@ -506,7 +506,7 @@ row([(CW, 'ENDEREÇO', 'RUA PROJETADA, S/Nº – MUNICÍPIO FICTÍCIO', 2.2, Fal
 row([(CW * 0.46, 'EMPRESA', 'POLYPDF – MATERIAL DE TREINAMENTO', 1.9, False), (CW * 0.54, 'AUTOR DO PROJETO / RESPONSÁVEL TÉCNICO', 'NÃO SE APLICA – PRANCHA DE EXERCÍCIO', 1.9, False)], 10)
 row([(CW * 0.6, 'TÍTULO DA PRANCHA', 'PLANTA BAIXA – TÉRREO', 3.0, True), (CW * 0.4, 'DESCRIÇÃO DA ETAPA', 'ANTEPROJETO', 2.4, False)], 12)
 row([(CW * 0.52, 'NOME: PRANCHA – ARQUIVO', 'UBS-RQ_AP_AQ 01.01_R00', 2.6, True), (CW * 0.14, 'REVISÃO', 'R00', 2.4, False), (CW * 0.14, 'UNIDADE', 'METROS', 2.0, False), (CW * 0.2, 'DATA', '06/11/2026', 2.2, False)], 11)
-row([(CW * 0.52, 'ESCALA', '1:50', 3.0, True), (CW * 0.48, 'FOLHA', 'A1 – 84,10 x 59,40', 2.4, False)], 11)
+row([(CW * 0.52, 'ESCALA', '1:50', 3.0, True), (CW * 0.48, 'FOLHA', 'A1 – 841 x 594 mm', 2.4, False)], 11)
 assert abs(yy - 10) < 1e-6, yy
 # escala gráfica
 SB_Y0 = 10 + TB_H

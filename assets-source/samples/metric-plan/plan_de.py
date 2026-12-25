@@ -19,12 +19,12 @@ RECTS = [(7.49, 11.0, 2.5, 2.24), (7.49, 7.99, 5.01, 3.01), (9.99, 11.0, 2.51, 2
 assert abs(check_tiling(RECTS, FOOT) - 264.6676) < 1e-6
 
 # number, name, clear width, clear depth, tag x, tag y, kind, floor
-ROOMS = [('001', 'Windfang', 2.385, 1.76, 8.68, 12.2, 'VF', 'B5'),
+ROOMS = [('001', 'Windfang', 2.385, 1.76, 8.68, 12.38, 'VF', 'B5'),
          ('002', 'Foyer', 5.01, 3.01, 11.15, 9.84, 'VF', 'B2'),
          ('003', 'Putzraum', 2.51, 1.76, 11.62, 12.1, 'NUF', 'B3'),
          ('004', 'Flur', 5.00, 2.01, 15.0, 9.0, 'VF', 'B2'),
-         ('005', 'WC Damen', 2.385, 2.76, 13.36, 11.6, 'NUF', 'B3'),
-         ('006', 'WC Herren', 2.385, 2.76, 16.74, 11.6, 'NUF', 'B3'),
+         ('005', 'WC Damen', 2.385, 2.76, 13.33, 11.75, 'NUF', 'B3'),
+         ('006', 'WC Herren', 2.385, 2.76, 16.78, 11.75, 'NUF', 'B3'),
          ('007', 'Technik / HAR', 2.01, 4.885, 18.62, 11.9, 'TF', 'B4'),
          ('008', 'Vereinsraum', 4.51, 7.51, 17.75, 5.6, 'NUF', 'B6'),
          ('009', 'Vereinslager', 2.51, 3.51, 13.62, 3.05, 'NUF', 'B4'),
@@ -52,12 +52,12 @@ S_, N_, W_, E_ = (0, e), (D - e, D), (0, e), (W - e, W)
 W1, W8, W11 = (7.875, 7.99), (11.00, 11.115), (10.00, 10.115)
 SOUTH_WIN = [1.24, 8.74, 16.24]
 for a in SOUTH_WIN: B.window('h', a, 2.51, S_)
-B.door('h', 4.99, 2.51, S_, 'both', 1)                # Fenstertür to the terrace, opens inward
-B.window('h', 1.74, 1.26, N_); B.window('h', 13.24, 1.01, N_); B.window('h', 15.74, 1.01, N_)
+B.door('h', 4.99, 2.51, S_, 'both', -1)               # Fenstertür to the terrace, second way out, opens outward
+B.window('h', 1.74, 1.26, N_); B.window('h', 12.99, 1.01, N_); B.window('h', 16.24, 1.01, N_)
 B.door('h', 7.74, 2.01, N_, 'both', 1)                # main entrance opens outward
 B.window('v', 2.74, 2.51, W_); B.door('v', 9.24, 1.01, W_, 'a', 1)
 B.window('v', 2.74, 2.51, E_); B.door('v', 9.99, 1.01, E_, 'a', -1)
-B.door('h', 7.74, 2.01, W8, 'both', -1)               # T1 Windfang-Foyer
+B.door('h', 7.74, 2.01, W8, 'both', 1)                # T1 Foyer-Windfang, opens in the escape direction
 B.door('h', 7.615, 1.01, W1, 'b', 1)                  # T2
 B.door('h', 9.50, 2.01, W1, 'both', 1)                # T3
 B.door('v', 8.74, 1.01, (7.375, 7.49), 'b', 1)        # T4 opens outward, into the Foyer
@@ -115,41 +115,43 @@ for n, name, cw, cd, tx, ty, kind, floor in ROOMS:
     small = cw < 2.6 or cd < 2.0
     lines = [(name, 2.0 if small else 2.6, True), (n, 1.7, False), (de(round(cw * cd + 1e-9, 2)) + ' m²', 1.8 if small else 2.0, False), (floor, 1.7, False)]
     if name == 'WC barrierefrei': lines = [('WC barrierefrei', 1.8, True), (n, 1.6, False), (de(round(cw * cd + 1e-9, 2)) + ' m²', 1.7, False), (floor, 1.6, False)]
-    if name in ('Küchenlager', 'Putzraum', 'WC Damen', 'WC Herren'): lines = [(name, 1.8, True), (n, 1.6, False), (de(round(cw * cd + 1e-9, 2)) + ' m²', 1.7, False), (floor, 1.6, False)]
+    if name in ('Küchenlager', 'Putzraum'): lines = [(name, 1.8, True), (n, 1.6, False), (de(round(cw * cd + 1e-9, 2)) + ' m²', 1.7, False), (floor, 1.6, False)]
+    if name in ('WC Damen', 'WC Herren'): lines = [(s, 1.8, True) for s in name.split()] + [(n, 1.6, False), (de(round(cw * cd + 1e-9, 2)) + ' m²', 1.7, False), (floor, 1.6, False)]
     if name == 'Technik / HAR': lines = [('Technik', 2.0, True), ('/ HAR', 2.0, True), (n, 1.7, False), (de(round(cw * cd + 1e-9, 2)) + ' m²', 1.8, False), (floor, 1.7, False)]
-    v.tag(tx, ty, lines, lead=1.28)
+    v.tag(tx, ty, lines, lead=1.28 if small else 1.45)
 # opening labels: width over height, sill height
 for a in SOUTH_WIN:
     v.size_label(a + 1.255, 0.85, f(2.51), f(1.51), 1.7, [('BRH 88', False), ('5', True)])
 v.size_label(6.245, 2.15, f(2.51), f(2.26), 1.7)
-d.text(v.X(6.245), v.Y(0) - 3.0, 'zur Terrasse', 1.7, col=GREY, align='center', track=False)
+d.text(v.X(6.245), v.Y(0.6), 'zur Terrasse', 1.7, col=GREY, align='center')
 v.size_label(2.37, 12.2, f(1.26), f(1.26), 1.7, [('BRH 1,01', False)])
 v.size_label(0.95, 3.995, f(2.51), f(1.51), 1.7, [('BRH 88', False), ('5', True)], angle=90)
 v.size_label(18.75, 3.995, f(2.51), f(1.51), 1.7, [('BRH 88', False), ('5', True)], angle=90)
 v.size_label(10.505, 7.42, f(2.01), f(2.13), 1.6)                  # T3
-v.size_label(8.745, 11.33, f(2.01), f(2.13), 1.5)                # T1
+v.size_label(8.745, 10.55, f(2.01), f(2.13), 1.5)                # T1
 v.size_label(12.02, 6.25, f(2.01), f(2.13), 1.6, None, angle=90) # T11
 
 # entrance arrow
 d.text(v.X(7.62), v.Y(D) + 3.0, 'stufenloser Zugang', 1.9, align='right')
 d.text(v.X(7.62), v.Y(D) + 5.9, 'Haupteingang', 2.1, True, align='right')
-d.poly([(v.X(7.32), v.Y(D) + 0.5), (v.X(7.32) - 0.7, v.Y(D) + 2.3), (v.X(7.32) + 0.7, v.Y(D) + 2.3)], True, 0, fill=INK)   # entrance arrow
+d.poly([(v.X(8.745), v.Y(D) + 2.6), (v.X(8.745) - 0.7, v.Y(D) + 4.4), (v.X(8.745) + 0.7, v.Y(D) + 4.4)], True, 0, fill=INK)   # entrance arrow
 v.level(8.65, 9.2, 'OKFF ±0,00', 1.7, 'tri')
 v.level(2.1, 3.2, 'OKFF ±0,00', 1.7, 'tri')
 # dimension chains, three tiers on every side
-OFF = (11, 19, 27)
+OFF, OFF_S = (11, 19, 27), (15, 23, 31)               # the south chains clear the terrace door leaves
 xS = [0, 1.24, 3.75, 4.99, 7.50, 8.74, 11.25, 12.49, 14.99, 16.24, 18.75, 19.99]
 xS_open = [0, 1.24, 3.75, 4.99, 7.50, 8.74, 11.25, 16.24, 18.75, 19.99]
-xN_open = [0, 1.74, 3.00, 7.74, 9.75, 13.24, 14.25, 15.74, 16.75, 19.99]
+xN_open = [0, 1.74, 3.00, 7.74, 9.75, 12.99, 14.00, 16.24, 17.25, 19.99]
 yW_open = [0, 2.74, 5.25, 9.24, 10.25, 13.24]
 yE_open = [0, 2.74, 5.25, 9.99, 11.00, 13.24]
 xS_room = [0, .365, 12.375, 12.49, 15.0, 15.115, 19.625, 19.99]
 xN_room = [0, .365, 4.875, 4.99, 7.375, 7.49, 9.875, 9.99, 12.50, 12.615, 15.0, 15.115, 17.5, 17.615, 19.625, 19.99]
 y_room = [0, .365, 7.875, 7.99, 12.875, 13.24]
 for side, base, o, r, full in (('b', 0, xS_open, xS_room, W), ('t', D, xN_open, xN_room, W), ('l', 0, yW_open, y_room, D), ('r', W, yE_open, y_room, D)):
-    v.chain(side, o, OFF[0], base, f, 1.9, 'tick', text_gap=1.0)
-    v.chain(side, r, OFF[1], base, f, 1.9, 'tick', ext_from=OFF[0] + 2, text_gap=1.0)
-    v.chain(side, [0, full], OFF[2], base, f, 2.2, 'tick', ext_from=OFF[1] + 2, text_gap=1.0)
+    o1, o2, o3 = OFF_S if side == 'b' else OFF
+    v.chain(side, o, o1, base, f, 1.9, 'tick', text_gap=1.0, clear_short=True)
+    v.chain(side, r, o2, base, f, 1.9, 'tick', ext_from=o1 + 4.5, text_gap=1.0, clear_short=True)
+    v.chain(side, [0, full], o3, base, f, 2.2, 'tick', ext_from=o2 + 4.5, text_gap=1.0)
 d.text(v.X(0), v.Y(0) - 44, 'Grundriss Erdgeschoss', 4.2, True)
 d.text(v.X(0) + d.width('Grundriss Erdgeschoss', 4.2, True) + 5, v.Y(0) - 44, 'M 1:100', 3.0)
 d.north(v.X(W) + 60, v.Y(D) + 3, 12, 'wedge', 'N', 0, 3.2)
@@ -248,7 +250,7 @@ d.text(CX + 4, bar_y + 0.2, 'M 1:100', 3.6, True)
 bar_x = CX + 40
 d.scale_bar(bar_x, bar_y, 10, 10, [0, 1, 2, 3, 4, 5, 10], ['0', '', '', '', '', '5', '10 m'], 2.0, 2.2)
 d.expect('calibrate', p0=(bar_x, bar_y), p1=(bar_x + 100, bar_y), metres=10.0, note='Maßstabsleiste 0 to 10 m')
-d.expect('check_width', p0=v.P(0, 0), p1=v.P(W, 0), metres=W, chain_y=v.Y(0) - OFF[2], note='outer chain, south')
+d.expect('check_width', p0=v.P(0, 0), p1=v.P(W, 0), metres=W, chain_y=v.Y(0) - OFF_S[2], note='outer chain, south')
 d.expect('check_depth', p0=v.P(0, 0), p1=v.P(0, D), metres=D, chain_x=v.X(0) - OFF[2], note='outer chain, west')
 d.expect('gross', pts=[v.P(*p) for p in FOOT], sqm=264.6676, perimeter=2 * (W + D), note='outer face')
 d.expect('floor', pts=[u.P(*p) for p in B2], sqm=25.1301, perimeter=poly_perimeter(B2), note='B2 Foyer and Flur, lower view')

@@ -103,27 +103,36 @@ def plan(sh, ox, oy, finishes=False):
     p = c.beginPath(); p.moveTo(*P(0, 0)); p.lineTo(*P(BW, 0)); p.lineTo(*P(BW, BH)); p.lineTo(*P(0, BH)); p.close(); c.drawPath(p, stroke=1, fill=0)
     c.setLineWidth(1.1); c.rect(*P(t, t), (BW - 2 * t) * S, (BH - 2 * t) * S, stroke=1, fill=0); c.restoreState()
     # door leaves
-    def door(x0, y, up):
-        a = P(x0, y); r = 1.0 * S
-        sh.line(a[0], a[1], a[0], a[1] + (r if up else -r), 0.9)
-        c.saveState(); c.setStrokeColor(GRAY); c.setLineWidth(0.6)
-        if up: c.arc(a[0] - r, a[1] - r, a[0] + r, a[1] + r, 0, 90)
-        else: c.arc(a[0] - r, a[1] - r, a[0] + r, a[1] + r, 270, 90)
-        c.restoreState()
-    for g0, _ in doors_top: door(g0, 11.5, True)
-    for g0, _ in doors_bot: door(g0, 8.5, False)
+    def leaf(x, y, dx, dy, r, start, lw=0.9, col=INK):
+        """A leaf hinged at (x, y), open along (dx, dy), and its quarter arc from the start angle."""
+        (ax, ay), r = P(x, y), r * S
+        sh.line(ax, ay, ax + dx * r, ay + dy * r, lw, col)
+        c.saveState(); c.setStrokeColor(GRAY); c.setLineWidth(0.6); c.arc(ax - r, ay - r, ax + r, ay + r, start, 90); c.restoreState()
+    for g0, _ in doors_top: leaf(g0, 11.5, 0, 1, 1.0, 0)
+    for g0, _ in doors_bot: leaf(g0, 8.5, 0, -1, 1.0, 270)
     # windows
     for x in (3, 13, 23, 33): sh.rect(*P(x, BH - t), 4 * S, t * S, 0.8, fill=HexColor('#ffffff'))
     for x in (3, 13): sh.rect(*P(x, 0), 4 * S, t * S, 0.8, fill=HexColor('#ffffff'))
-    # entrance door in the west corridor wall
-    sh.rect(*P(0, 9.5), t * S, 1 * S, 0.8, fill=HexColor('#ffffff'))
+    # exterior doors, all opening outward: one at each end of the corridor and a double main entrance to the lobby
+    for x, y, w, h in ((0, 9.5, t, 1), (BW - t, 9.5, t, 1), (7.6, 0, 1.6, t)): sh.rect(*P(x, y), w * S, h * S, 0.8, fill=HexColor('#ffffff'))
+    for x, y, dx, dy, r, start in ((0, 9.5, -1, 0, 1.0, 90), (BW, 9.5, 1, 0, 1.0, 0), (7.6, 0, 0, -1, 0.8, 270), (9.2, 0, 0, -1, 0.8, 180)): leaf(x, y, dx, dy, r, start)
     # furniture, plan only
     if not finishes:
         for x in (0, 10, 20, 30):
             sh.rect(*P(x + 2.5, 17.7), 5 * S, 1.3 * S, 0.6, GRAY)
-        sh.rect(*P(2.0, 1.2), 6 * S, 0.9 * S, 0.6, GRAY); sh.rect(*P(12.0, 1.2), 2.0 * S, 1.0 * S, 0.6, GRAY); sh.rect(*P(15.5, 1.2), 2.0 * S, 1.0 * S, 0.6, GRAY)
-        for x in (21.5, 26.5):
-            sh.rect(*P(x, 0.9), 2 * S, 1.4 * S, 0.6, GRAY)
+        sh.rect(*P(1.0, 1.2), 6 * S, 0.9 * S, 0.6, GRAY); sh.rect(*P(12.0, 1.2), 2.0 * S, 1.0 * S, 0.6, GRAY); sh.rect(*P(15.5, 1.2), 2.0 * S, 1.0 * S, 0.6, GRAY)
+        # WC A and WC B back to back on their shared wall: three 0.95 x 1.50 m cubicles and two basins each
+        def seg(x1, y1, x2, y2): sh.line(*P(x1, y1), *P(x2, y2), 0.6, GRAY)
+        def oval(x, y, w, h):
+            c.saveState(); c.setStrokeColor(GRAY); c.setLineWidth(0.6); c.ellipse(*P(x, y), *P(x + w, y + h), stroke=1, fill=0); c.restoreState()
+        for wc, x0 in ((-1, 25 - 3 * 0.95), (1, 25)):
+            for i in range(3):
+                cx = x0 + 0.95 * i; m = cx + 0.475
+                sh.rect(*P(m - 0.2, t), 0.4 * S, 0.16 * S, 0.6, GRAY); oval(m - 0.18, t + 0.16, 0.36, 0.46)
+                seg(cx, 1.8, cx + 0.15, 1.8); seg(cx + 0.8, 1.8, cx + 0.95, 1.8); leaf(cx + 0.15, 1.8, 0, -1, 0.65, 270, 0.6, GRAY)
+                if i or wc < 0: seg(cx, t, cx, 1.8)
+            if wc > 0: seg(x0 + 2.85, t, x0 + 2.85, 1.8)
+            for y in (4.3, 5.2): x = 25 if wc > 0 else 24.6; sh.rect(*P(x, y), 0.4 * S, 0.5 * S, 0.6, GRAY); oval(x + 0.06, y + 0.07, 0.28, 0.36)
     # labels
     for x, y, w, h, key in GRID:
         # the corridor label sits west of centre: the app places a whole-building area label at the centre
@@ -157,7 +166,7 @@ def scale_bar(sh, x, y):
     sh.text(x + 4 * seg * S, y - 18, f'{l.num(10, 0)} m', 10, align='center')
     sh.text(x, y + 20, l.scale_bar, 10, bold=True)
 
-def view_title(sh, x, y, num, title, width=1133):
+def view_title(sh, x, y, num, title, width=830):
     sh.c.saveState(); sh.c.setLineWidth(1.2); sh.c.setStrokeColor(INK); sh.c.circle(x + 18, y + 16, 17, stroke=1, fill=0); sh.c.restoreState()
     sh.text(x + 18, y + 11, num, 15, bold=True, align='center')
     sh.text(x + 48, y + 20, title, 17, bold=True)
@@ -190,14 +199,14 @@ def build(locale, data, out):
     plan(sh, ox, oy1)
     top = oy1 + BH * S; bot = oy1; left = ox; right = ox + BW * S
     for i in range(4): dim_h(sh, ox + i * 10 * S, ox + (i + 1) * 10 * S, top + 34, top, l.dim(10))
-    for x0, x1 in ((0, 10), (10, 20), (20, 25), (25, 30), (30, 35), (35, 40)): dim_h(sh, ox + x0 * S, ox + x1 * S, bot - 26, bot, l.dim(x1 - x0))
-    dim_h(sh, left, right, bot - 56, bot, l.dim(BW))
+    for x0, x1 in ((0, 10), (10, 20), (20, 25), (25, 30), (30, 35), (35, 40)): dim_h(sh, ox + x0 * S, ox + x1 * S, bot - 34, bot, l.dim(x1 - x0))
+    dim_h(sh, left, right, bot - 64, bot, l.dim(BW))
     dim_v(sh, bot, top, left - 60, left, l.dim(BH))
     y0 = bot
     for h in (8.5, 3, 8.5):
-        sh.line(right + 30, y0, right + 30, y0 + h * S, .7, GRAY); sh.line(right, y0, right + 22, y0, .5, GRAY); sh.line(right + 26, y0 - 4, right + 34, y0 + 4, 1.1)
-        sh.text(right + 44, y0 + h * S / 2, l.dim(h), 11.5, align='center', angle=90); y0 += h * S
-    sh.line(right, y0, right + 22, y0, .5, GRAY); sh.line(right + 26, y0 - 4, right + 34, y0 + 4, 1.1)
+        sh.line(right + 44, y0, right + 44, y0 + h * S, .7, GRAY); sh.line(right, y0, right + 36, y0, .5, GRAY); sh.line(right + 40, y0 - 4, right + 48, y0 + 4, 1.1)
+        sh.text(right + 58, y0 + h * S / 2, l.dim(h), 11.5, align='center', angle=90); y0 += h * S
+    sh.line(right, y0, right + 36, y0, .5, GRAY); sh.line(right + 40, y0 - 4, right + 48, y0 + 4, 1.1)
     view_title(sh, ox, bot - 118, '1', l.view1)
     scale_bar(sh, right - 10 * S, bot - 112)
     # view 2: finish plan
@@ -216,7 +225,7 @@ def build(locale, data, out):
     sh.text(tx + 14, ty + th - 26, l.project, 17, bold=True)
     sh.text(tx + 14, ty + th - 46, l.fictional, 11, color=GRAY)
     sh.line(tx, ty + th - 60, tx + tw, ty + th - 60, .8)
-    rows = [(l.f_drawing, l.view1), (l.f_discipline, l.discipline), (l.f_scale, getattr(l, 'scale_ratio', '1:100')), (l.f_format, 'A1 (841 × 594 mm)'), (l.f_units, l.units), (l.f_rev, f"A  ·  {getattr(l, 'issue_date', '2026-11-06')}")]
+    rows = [(l.f_drawing, f'{l.view1}, {l.view2.lower()}'), (l.f_discipline, l.discipline), (l.f_scale, getattr(l, 'scale_ratio', '1:100')), (l.f_format, 'A1 (841 × 594 mm)'), (l.f_units, l.units), (l.f_rev, f"A  ·  {getattr(l, 'issue_date', '2026-11-06')}")]
     yy = ty + th - 80
     for k, v in rows:
         sh.text(tx + 14, yy, k, 10, color=GRAY); sh.text(tx + 150, yy, v, 11.5); yy -= 22
@@ -231,7 +240,7 @@ def build(locale, data, out):
         srows.append([ROOM_NO[key], getattr(l, 'r_' + key), 'F2' if key in TILED else 'F1', l.area(w * h)])
     srows.sort(key=lambda r: r[0])
     srows.append(['', l.total, '', l.area(BW * BH)])
-    table(sh, colx, col_top, [50, tw - 50 - 56 - 124, 56, 124], [l.c_no, l.c_room, l.c_finish, l.c_area], srows, 25, 11, last_bold=True)
+    table(sh, colx, col_top, [50, tw - 50 - 56 - 124 - 12, 56, 124], [l.c_no, l.c_room, l.c_finish, l.c_area], srows, 25, 11, last_bold=True)
     # finishes and notes to the left of the schedule
     nxx = right + 90; nw = tx - nxx - 26
     y = top - 130

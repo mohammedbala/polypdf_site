@@ -573,12 +573,14 @@ class View:
                 self._seg(ax, a, v, a + w, v, 0.13, col)
 
     # -- dimension chains
-    def chain(self, side, stops, off, base, fmt, h=2.0, term='tick', labels=None, col=INK, ext_gap=5.0, ext_over=1.2, ext_from=None, text_gap=0.7, lw=0.13, term_lw=0.3, label_lead=1.15):
+    def chain(self, side, stops, off, base, fmt, h=2.0, term='tick', labels=None, col=INK, ext_gap=5.0, ext_over=1.2, ext_from=None, text_gap=0.7, lw=0.13, term_lw=0.3, label_lead=1.15, clear_short=False):
         """side: 'b', 't', 'l' or 'r'. stops: metre positions along the side. off: mm from base to the dimension line.
         base: the plan coordinate the chain measures from (y for b/t, x for l/r). labels override fmt per span.
         The dimension line ends exactly at the first and last stop, so it can be snapped to.
         ext_gap keeps extension lines 5 mm clear of the wall: in the app, a line end 1 mm above a corner took the
-        snap from the corner itself and put a whole wall line 0,10 m out."""
+        snap from the corner itself and put a whole wall line 0,10 m out.
+        clear_short=True: where the text does not fit between the ticks, it goes 1.6 mm outside the line, away from
+        the wall and past the ticks and extension lines."""
         d = self.d; horiz = side in 'bt'; sign = -1 if side in 'bl' else 1
         if horiz:
             ly = self.Y(base) + sign * off
@@ -605,6 +607,11 @@ class View:
             w = d.width(lab, h)
             mid = (stops[i] + stops[i + 1]) / 2
             c = self.X(mid) if horiz else self.Y(mid)
+            if clear_short and w + 1.5 > span * self.k:
+                out = 1.6 if side in 'tl' else 1.6 + h      # the text's near edge is 1.6 mm outside the line
+                if horiz: d.text(c, ly + sign * out, lab, h, col=col, align='center')
+                else: d.text(lx + sign * out, c, lab, h, col=col, align='center', angle=90)
+                continue
             row = 0
             if last_hi is not None and c - w / 2 < last_hi[0] + 0.3 and last_hi[1] == 0:
                 row = 1
