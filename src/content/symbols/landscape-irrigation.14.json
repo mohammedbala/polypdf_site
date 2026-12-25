@@ -1,0 +1,289 @@
+{
+"lap-pool-plan": {
+"answer": "A lap pool plan shows a long, narrow swimming pool meant for exercise. Length matters more than anything else, because swimmers want an even distance with clean turns at each wall.",
+"drawn": "Slim double-line rectangle with three long parallel lines inside, each ending in a short cross bar like a lane marker.",
+"use": "Place it on the site plan with the long side checked against setbacks and grades. Dimension the inside water length, not the coping. Show where the swimmer gets in, since this drawing has no steps, and allow deck at both ends.",
+"aka": ["lap swimming pool", "exercise pool", "lane pool"],
+"similar": [["reflecting-pool-plan", "A reflecting pool is also long and narrow, but it is shallow, has a stone border and slanted glint lines, and is not for swimming."], ["rectangular-pool-with-end-steps-plan", "The rectangular pool is wider with wave marks and a run of steps at one end."]]
+},
+"rectangular-pool-with-end-steps-plan": {
+"answer": "This is a rectangular swimming pool with steps running the full width of one end. The wide steps give an easy way in and double as a place to sit.",
+"drawn": "Double-outlined rectangle with several vertical step lines at the left end and short wavy water marks in the rest.",
+"use": "Put the steps at the end nearest the house or the main path. Mark which end is shallow and which is deep. A straight pool suits an automatic cover, so note the cover box and track early if one is wanted.",
+"aka": ["rectangle pool", "in-ground rectangular pool", "classic pool plan"],
+"similar": [["lap-pool-plan", "The lap pool is much narrower and has lane lines instead of steps."], ["roman-end-pool-plan", "A Roman-end pool adds a half circle at one or both ends."]]
+},
+"l-shape-pool-plan": {
+"answer": "An L-shape pool has two wings that meet at a right angle, so shallow play space and a longer swimming area can sit apart. It also wraps nicely around a patio or house corner.",
+"drawn": "Double-line L with a tall left leg and a wing extending right across the top. Two step lines cross the bottom of the leg.",
+"use": "Label depth in each wing. The steps in the drawing are at the foot of the tall leg, so mirror or rotate it to suit the site. Check circulation in the corner, where water can stagnate without a well-aimed return.",
+"aka": ["L shaped pool", "L pool"],
+"similar": [["rectangular-pool-with-end-steps-plan", "A plain rectangle has a single swimming area and no inside corner."], ["geometric-pool-with-spa-plan", "The geometric pool is a rectangle with a separate eight-sided spa at one corner."]]
+},
+"roman-end-pool-plan": {
+"answer": "A Roman-end pool is a rectangle with a rounded bay at each end. The style suits formal gardens, and one of the bays commonly holds the entry steps.",
+"drawn": "Rectangle in double line with a smaller half circle bulging from each short side. The left bay has a vertical step line and wave marks fill the middle.",
+"use": "Dimension the overall length including both bays, and give each radius. Curved coping pieces cost more than straight ones, so count them separately. Center the pool on a view or doorway, because any offset shows on a symmetrical shape.",
+"aka": ["Roman pool", "double Roman end pool"],
+"similar": [["rectangular-pool-with-end-steps-plan", "The plain rectangle has square ends."]]
+},
+"freeform-pool-plan": {
+"answer": "A freeform pool has a flowing outline with no straight sides or repeated geometry. It fits naturalistic gardens and can bend around trees and rock.",
+"drawn": "Irregular double curve with a larger lobe at left and a smaller one at right. Two curved step lines fill the upper left corner.",
+"use": "Lay it out in the field from offsets or a grid, since there are few straight dimensions. Mark radius points or supply coordinates. Get area and perimeter from the drawing file, because both coping and interior finish are priced from them.",
+"aka": ["natural shape pool", "lagoon pool", "free form swimming pool"],
+"similar": [["kidney-pool-plan", "The kidney shape is symmetrical with one dip on a single side."], ["garden-pond-plan", "A garden pond is ringed with loose rocks and has lily pads instead of steps."]]
+},
+"kidney-pool-plan": {
+"answer": "A kidney pool curves around one indented side, like a kidney bean. The inside curve makes a natural spot for a patio, planting bed or lounge area.",
+"drawn": "Wide double-line bean shape with a deep notch at the center of the bottom edge and three wave marks inside.",
+"use": "Turn the notch toward the seating area. Provide the main radii so the shell can be staked out. Entry steps are not drawn, so add them at the shallow end. Try both hands of the shape against the setback lines before choosing one.",
+"aka": ["kidney shaped pool", "bean shaped pool"],
+"similar": [["freeform-pool-plan", "Freeform pools have no symmetry and may have several bends."]]
+},
+"geometric-pool-with-spa-plan": {
+"answer": "This plan shows a straight-sided pool with an attached spa at one corner. Building both together lets them share equipment, and warm spa water can spill into the pool.",
+"drawn": "Double-line rectangle overlapped at its upper right corner by an octagon. The octagon has an inner circle and four dots for jets, with short spill lines into the pool.",
+"use": "Label the spa's wall height and whether it is raised or level. Show separate drains, jets and heater controls. Place the spa on the side nearest the house if it will be used in cold weather, and keep service access around the jets.",
+"aka": ["pool and spa combo", "pool with attached spa", "pool with hot tub"],
+"similar": [["raised-spa-with-spillway-plan", "That symbol is only the round spa and its spillway, without the pool."]]
+},
+"round-pool-plan": {
+"answer": "A round pool is a circular swimming pool, common in above-ground kits and small yards. The shape holds a lot of water for the length of wall it needs.",
+"drawn": "Double circle with curved ripple arcs inside and a ladder drawn over the rim at the top.",
+"use": "Locate it by a center point and diameter. For an above-ground pool, show the level pad beyond the wall, the ladder position and the pump. Check overhead wires and underground lines before fixing the center.",
+"aka": ["circular pool", "above-ground round pool"],
+"similar": [["raised-spa-with-spillway-plan", "The spa is a smaller circle with jet dots, a dashed inner ring and falling water at one side."], ["tiered-fountain-plan", "A tiered fountain is a set of nested circles with short radial marks and no ladder."]]
+},
+"plunge-pool-with-bench-plan": {
+"answer": "A plunge pool is a small pool for cooling off and sitting, not for swimming laps. Built-in benches run along the walls so several people can use it at once.",
+"drawn": "Rounded square in double line with an L-shaped bench along the top and right sides. A small step crosses the right-hand bench, and two waves mark the water.",
+"use": "Dimension the open water area apart from the benches, since the benches take up much of the space. Note bench depth and step location. Small pools warm and cool quickly, so size the heater and filter for the actual volume.",
+"aka": ["cocktail pool", "spool", "dipping pool", "small backyard pool"],
+"similar": [["raised-spa-with-spillway-plan", "A spa has jets and hot water, shown as dots around a circle."], ["tanning-ledge-with-bubblers-plan", "A tanning ledge is a shallow shelf inside a larger pool."]]
+},
+"raised-spa-with-spillway-plan": {
+"answer": "A raised spa stands higher than the pool next to it, and its water overflows through a spillway. The falling water adds sound and sends heated water into the pool.",
+"drawn": "Heavy double circle with a ring of black dots for jets and a dashed inner circle. A notch at the bottom releases straight water lines onto a curved splash.",
+"use": "Aim the notch at the pool. Give the spa water level, pool water level and spillway width, because the flow depends on them. Show a check valve in the spa lines so it does not drain into the pool when the pump stops.",
+"aka": ["spillover spa", "spa with spillway", "raised hot tub"],
+"similar": [["geometric-pool-with-spa-plan", "That drawing shows the entire pool with an octagonal spa on its corner."], ["round-pool-plan", "A round pool has a ladder and ripple arcs but no jets or spillway."]]
+},
+"tanning-ledge-with-bubblers-plan": {
+"answer": "A tanning ledge is a wide, very shallow shelf in a pool for lounging or for small children to play with an adult present. Bubblers push up low columns of water from its floor.",
+"drawn": "End of a pool, open at the right, with a ledge holding two lounge chairs and two small double circles. A double line separates it from deeper water with waves.",
+"use": "State the water depth over the shelf and check it against the lounge chairs planned. Each bubbler needs its own valve and pipe, so show them on the plumbing plan. Add an umbrella sleeve before the shell is poured if shade is wanted.",
+"aka": ["Baja shelf", "sun shelf", "wet deck", "tanning shelf"],
+"similar": [["plunge-pool-with-bench-plan", "Benches in a plunge pool are narrow seats along the wall, not a broad shelf."], ["rectangular-pool-with-end-steps-plan", "End steps get deeper one after another instead of staying at one level."]]
+},
+"pool-entry-steps-radius-corner-plan": {
+"answer": "This symbol shows curved pool steps set into a corner, getting wider as they go down. A corner entry leaves the long walls free for swimming.",
+"drawn": "Two pool walls meet at the upper left. Three quarter-circle arcs spread from the corner, with an arrow crossing them toward the letters DN.",
+"use": "Rotate it into the chosen corner at the shallow end. Keep DN and the arrow pointing toward deep water. Give riser height, tread depth and handrail position, and note a contrasting tile strip on each step edge so people can see it underwater.",
+"aka": ["corner pool steps", "radius steps", "quarter round pool steps"],
+"similar": [["rectangular-pool-with-end-steps-plan", "End steps are straight and span the width of the pool."], ["pool-ladder-plan", "A ladder serves the deep end and is made of two rails over the edge."]]
+},
+"diving-board-plan": {
+"answer": "This marks a diving board extending over the pool edge. A board needs a deep, properly shaped area of water below and in front of it, so many home pools cannot safely have one.",
+"drawn": "Long rounded board crossing the pool edge, with a black support bar at the middle, two lines at the left end and grip lines on the tip. Waves are to the right.",
+"use": "Compare it with the pool section before showing it on the plan, because depth and slope are what make it safe or unsafe. Follow the board maker's requirements for the pool envelope. Check for overhead branches and wires and give deck space behind.",
+"aka": ["springboard", "jump board", "pool diving board"],
+"similar": [["pool-ladder-plan", "The ladder is two parallel rails with circles on the deck end."]]
+},
+"pool-ladder-plan": {
+"answer": "A pool ladder lets swimmers climb out, normally at the deep end where steps cannot reach. The rails anchor in the deck and the treads hang against the wall.",
+"drawn": "Two thick vertical rails cross the pool edge, each ending in a circle on the deck side. A small rectangle for the tread sits between them, with waves below.",
+"use": "Show the anchor sockets on the deck plan, since they must be placed and bonded before concrete is poured. Keep it away from the diving board. Check the count of ways out against the pool size and local rules.",
+"aka": ["swimming pool ladder", "deck-mounted ladder"],
+"similar": [["pool-entry-steps-radius-corner-plan", "Corner steps are built into the shell at the shallow end."], ["diving-board-plan", "The diving board is one wide plank reaching over the water."]]
+},
+"pool-skimmer-plan": {
+"answer": "A pool skimmer draws in surface water through an opening in the wall and traps leaves and oils in a basket. It is the main inlet to the pump during normal filtering.",
+"drawn": "Keyhole-shaped housing behind the pool wall with a round lid and a short bar for its handle. An arrow points up into it from the water.",
+"use": "Place skimmers on the downwind side, where floating debris collects. Aim return inlets to push water toward them. Set the opening at the planned water level, and leave a deck cutout for the lid. Show each suction pipe back to the equipment.",
+"aka": ["surface skimmer", "wall skimmer", "skimmer box"],
+"similar": [["pool-return-inlet-plan", "The return sends clean water into the pool, with three arrows pointing out."], ["dual-main-drains-plan", "Main drains take water from the floor, not from the surface."]]
+},
+"dual-main-drains-plan": {
+"answer": "This shows two main drains in the pool floor joined to one suction line. Splitting the suction between two outlets lowers the danger of a swimmer being held against one of them.",
+"drawn": "Two identical round grates with radiating slots, linked by a short dashed line for the pipe under the floor.",
+"use": "Place both at the deep point with the separation the drain cover listing and local rules call for. Specify covers rated for the flow and note their replacement date. A broken or missing cover is a reason to close the pool at once.",
+"aka": ["main drain", "twin main drains", "anti-entrapment drains", "bottom drains"],
+"similar": [["pool-skimmer-plan", "The skimmer is set in the wall at water level."], ["round-area-drain-plan", "An area drain collects rainwater from paving, and is not part of pool plumbing."]]
+},
+"pool-return-inlet-plan": {
+"answer": "A pool return inlet is the wall fitting where filtered and heated water comes back into the pool. Its nozzle can be turned to steer the current.",
+"drawn": "Fitting with a small circle and dot set in the pool wall, with a pipe behind it. Three arrows fan out below into the water.",
+"use": "Spread several around the pool and aim them so water circulates toward the skimmers without dead corners. Label the pipe size and loop. A pool cleaner line may look the same on plan, so tag it separately.",
+"aka": ["return jet", "return fitting", "eyeball fitting", "pool inlet"],
+"similar": [["pool-skimmer-plan", "Skimmers take water out, shown by one arrow going into the housing."]]
+},
+"pool-coping-and-bond-beam-section": {
+"answer": "This section cuts through the pool edge to show the deck, the coping and the thickened concrete beam at the top of the wall. The bond beam ties the shell together and carries the coping.",
+"drawn": "Deck slab over gravel at left, a rounded coping piece on the speckled wall top, a black joint between deck and coping, and a tile strip near the WL water line.",
+"use": "Look at the joint first. Deck and coping must stay separated by a flexible sealant, or ground movement will crack tile and lift coping. Dimension the water line from the top of coping, and add reinforcing sizes from the engineer.",
+"aka": ["pool edge detail", "bond beam detail", "coping detail"],
+"similar": [["pool-profile-section", "The profile shows depth and slope of the whole pool instead of the edge."]]
+},
+"pool-profile-section": {
+"answer": "A pool profile is a lengthwise cut that shows how the floor slopes from the shallow end to the deep end. It gives the excavator and the shell crew their depths.",
+"drawn": "Double-line shell with steps at the left, a flat shallow floor, a slope down and a deep end at right with a small drain. A triangle marks the water surface.",
+"use": "Write depth at each change in slope and measure from the water line, not the deck. Check the slope where wading area ends, a place people lose footing. Compare the shape with diving requirements before adding a board. Note groundwater, which can lift an empty shell.",
+"aka": ["pool cross section", "pool depth profile", "longitudinal pool section"],
+"similar": [["pool-coping-and-bond-beam-section", "The coping detail enlarges only the top of the wall."], ["lined-garden-pond-section", "A pond section has planting shelves, rocks and a dashed liner."]]
+},
+"pool-fence-line": {
+"answer": "This line shows the barrier fence around a swimming pool, meant to keep young children from reaching the water alone. It has to be continuous, with every opening protected by a proper gate or door.",
+"drawn": "Row of small black squares for posts, joined by line segments with a wave in the middle of each.",
+"use": "Trace the full loop on the plan and look for gaps, including where the house wall forms part of the barrier. Fence height, picket spacing and climbable items nearby are set by local rules, so check them. Keep planters and equipment away from the outside.",
+"aka": ["pool barrier", "pool safety fence", "pool enclosure"],
+"similar": [["pool-gate-self-closing-plan", "The gate symbol shows the opening with its swing."], ["fencing-gates/fence-line-plan", "A general fence line marks a boundary and does not imply a pool barrier."]]
+},
+"pool-gate-self-closing-plan": {
+"answer": "A self-closing pool gate shuts and latches without help every time someone goes through. It is the part of a pool barrier most likely to fail, because propped or sagging gates leave a gap.",
+"drawn": "Gate leaf standing open from a black post. A dashed arc with an arrow swings back to the opposite post, and the word POOL is on the lower side.",
+"use": "Keep POOL on the water side, so the gate opens away from the pool as drawn. Note the latch height and hinge type. Check that ground slope does not stop the swing, and retest closing after the soil or posts settle.",
+"aka": ["self-closing gate", "self-latching pool gate", "pool safety gate"],
+"similar": [["pool-fence-line", "The fence line is the run between gates, drawn with posts and waves."], ["fencing-gates/single-swing-gate-plan", "A general swing gate has no arrow showing that it closes by itself."]]
+},
+"pool-equipment-pad-plan": {
+"answer": "A pool equipment pad is the slab that holds the pump, filter and heater. The plan shows the order water passes through them before going back to the pool.",
+"drawn": "Rectangle containing a pump with a ribbed motor at the lower left, a large round filter above it, and a box marked HTR at right, joined by lines with arrows.",
+"use": "Leave space to open the filter and pull the pump. Coordinate gas, power, bonding and a drain for backwash. Check noise and heater exhaust against windows and property lines. Chemical feeders are not shown, so add them after the heater.",
+"aka": ["pool pump pad", "pool equipment area", "filter pad"],
+"similar": [["irrigation-booster-pump", "The irrigation pump is a single circle with a black triangle on a supply line."]]
+},
+"garden-pond-plan": {
+"answer": "A garden pond is an ornamental pool of still water, often planted and stocked with fish. This plan gives its outline and the stones that hide the liner edge.",
+"drawn": "Irregular rounded outline ringed by loose angular rocks. Three notched lily pads and a few waves are inside.",
+"use": "Draw the true water edge, then a dashed line for the liner beyond it. Keep it out of low spots that collect yard runoff, and away from trees that drop leaves. Note depth, pump, overflow and power. Check whether local barrier rules apply.",
+"aka": ["koi pond plan", "ornamental pond", "backyard pond", "water garden"],
+"similar": [["freeform-pool-plan", "A freeform pool has a double line for coping and steps in one lobe."], ["lined-garden-pond-section", "The section shows depths, shelves and the liner."]]
+},
+"lined-garden-pond-section": {
+"answer": "This section shows how a lined pond is built, with ledges for plants and a deeper center. The flexible liner holds water, and rocks and soil at the rim keep it in place.",
+"drawn": "Stepped basin with a heavy top line and a dashed line below it. Reeds grow on two ledges, pebbles cover the deep floor, and rocks sit at both rims.",
+"use": "Give shelf depths to suit the plants listed and a center depth to suit fish and winter ice. The heavy and dashed lines should be labeled as liner and underlayment. Carry the liner above water level all around, since low edges cause most leaks.",
+"aka": ["pond cross section", "pond liner detail", "EPDM pond detail"],
+"similar": [["pool-profile-section", "A swimming pool has a rigid shell and entry steps, not planted ledges."], ["pondless-waterfall-section", "In a pondless system the basin is full of stone with no open water."]]
+},
+"garden-waterfall-plan": {
+"answer": "This plan view shows a garden waterfall that drops over several ledges into a small pool. The arrow tells you where water enters at the top.",
+"drawn": "Three curved ledges with short falling-water lines, angular boulders on both sides, a down arrow at the top and a rounded pool with ripples at the bottom.",
+"use": "Label the elevation of each ledge, because plan view cannot show height. Mark the pump and the return pipe up to the top. Extend the liner beyond the rocks, since splash and side leaks are the usual reason the water level keeps dropping.",
+"aka": ["cascade plan", "pond waterfall", "backyard waterfall plan"],
+"similar": [["garden-waterfall-elevation", "The elevation shows the same feature from the front, with heights visible."], ["stream-plan", "A stream runs between two banks with little drop."]]
+},
+"garden-waterfall-elevation": {
+"answer": "A garden waterfall elevation shows the front of a cascade, with water dropping over stone ledges to a pool. It is the view that settles height and width with the owner.",
+"drawn": "Two flat ledges, the lower one wider, with vertical water lines beneath each. Faceted boulders stand on both sides above a wavy water surface.",
+"use": "Dimension the total drop and the width of each lip. Pump flow is chosen from lip width and height, so these two numbers matter most. Show how far the stone goes below water, and note the weight of boulders for placing equipment.",
+"aka": ["cascade elevation", "waterfall front view"],
+"similar": [["garden-waterfall-plan", "The plan looks down on the ledges and includes the flow arrow."], ["wall-fountain-elevation", "A wall fountain is a built niche with a spout and basin."]]
+},
+"stream-plan": {
+"answer": "This symbol shows a stream, a channel with moving water between two banks. The arrow gives the direction of flow, which is downhill for a natural stream.",
+"drawn": "Two wavy bank lines with small rocks along them. Thin flow lines run between, one ending in an arrowhead at the right.",
+"use": "Turn it so the arrow matches the contours. For a built stream, show the liner limits, pump and return pipe. For a natural one, mark top of bank and any buffer before proposing work, since permits may be needed near the water.",
+"aka": ["creek", "recirculating stream", "watercourse"],
+"similar": [["dry-creek-bed-plan", "A dry creek bed is filled with stones and has no flow lines or arrow."], ["garden-waterfall-plan", "The waterfall plan has cross ledges and ends in a pool."]]
+},
+"dry-creek-bed-plan": {
+"answer": "A dry creek bed is a shallow channel lined with stone that looks like a stream without water. It may be only decorative, or it can carry runoff during storms.",
+"drawn": "Two thin wavy edges with the space between them packed with irregular rounded stones.",
+"use": "State which job it does. If it carries runoff, show where water enters, the slope, the outlet and fabric under the stone. Mix stone sizes with larger pieces at bends. Give area and depth so the stone can be ordered by weight.",
+"aka": ["dry stream bed", "dry riverbed", "rock swale"],
+"similar": [["stream-plan", "The stream has open water with flow lines and only a few rocks at the banks."], ["bioswale-plan", "A bioswale is planted and built to filter runoff through soil."]]
+},
+"pondless-waterfall-section": {
+"answer": "A pondless waterfall lets water disappear into a buried basin of stone and be pumped back to the top. With no open pool, it needs less upkeep and suits yards where standing water is a worry.",
+"drawn": "Rocky steps at the left lead to a basin filled with round stones. A vertical vault with slotted sides holds a pump, and a dashed pipe runs back up under the steps.",
+"use": "Size the basin to hold all the water in the falls and stream when the pump shuts off, plus a reserve for evaporation. Show vault access for cleaning the pump, the liner limits, an overflow and a water supply for refilling.",
+"aka": ["disappearing waterfall", "pond-free waterfall", "pondless water feature"],
+"similar": [["garden-waterfall-elevation", "That waterfall drops into a visible pool."], ["bubbling-boulder-elevation", "A bubbling boulder uses the same hidden basin with a single drilled rock."]]
+},
+"bubbling-boulder-elevation": {
+"answer": "A bubbling boulder is a drilled rock with water welling from the top and running down its sides. The water drains through pebbles into a hidden tank and is pumped up again.",
+"drawn": "Large faceted rock with a small dome of water on top and wavy streams down its face. Flat pebbles lie at its base over a dashed basin outline.",
+"use": "Give rock size and weight, the drilled hole diameter and basin volume. The basin lid must carry the rock, so show its support. Keep it close enough to power for the pump, and set the pebble area wide enough to catch splash and wind drift.",
+"aka": ["bubbling rock", "drilled boulder fountain", "bubbler rock", "basalt fountain"],
+"similar": [["pondless-waterfall-section", "The pondless waterfall runs over several rock steps before reaching the basin."], ["tanning-ledge-with-bubblers-plan", "Pool bubblers come up through a shallow shelf in a swimming pool."]]
+},
+"tiered-fountain-plan": {
+"answer": "This is a tiered fountain from above, with each ring showing a bowl or the edge of the lower basin. Water starts at the center and spills outward from level to level.",
+"drawn": "Nested circles with a heavy outer rim, a middle bowl and a small center with a black dot. Short radial marks between the rings suggest falling water.",
+"use": "Center it on the paths or axis it is meant to finish. Dimension the outer basin and leave dry walking room beyond splash range. Show power, water and a drain, with the pump access hatch, so nobody has to lift paving later.",
+"aka": ["round fountain plan", "courtyard fountain plan", "pedestal fountain plan"],
+"similar": [["tiered-fountain-elevation", "The elevation shows bowl heights and the falling water."], ["round-pool-plan", "A round swimming pool has a ladder and ripple arcs in open water."]]
+},
+"tiered-fountain-elevation": {
+"answer": "A tiered fountain has bowls stacked on a stem, with water spilling from the top one to the next and into a basin. This front view gives its height and style.",
+"drawn": "Two bowls, the upper one smaller, stand on tapered stems above a rectangular basin. Curved lines of water fall from each rim and from a small top jet.",
+"use": "Compare the height with nearby windows, walls and trees. Note weight and footing. Level the bowls carefully, because a slight tilt sends all the water over one side. In windy places, taller fountains lose more water.",
+"aka": ["fountain elevation", "two tier fountain", "courtyard fountain"],
+"similar": [["tiered-fountain-plan", "The plan view shows only rings and radial marks."], ["floating-pond-fountain-elevation", "A floating fountain sprays from a black float on a pond and has no bowls."], ["birdbath-elevation", "A birdbath is one shallow bowl on a pedestal without a pump."]]
+},
+"wall-fountain-elevation": {
+"answer": "A wall fountain is mounted on or built into a wall, with a spout above a small basin. It brings the sound of water to a narrow courtyard or patio.",
+"drawn": "Arched niche in double line with a round spout and a thin stream falling to a half-round basin with a flat rim.",
+"use": "Give the height of the spout and the rim. Show waterproofing behind it, because leaks go into the wall. Hide the pump and pipe, and provide a switched outlet nearby with ground-fault protection. On a veneer wall, check that the structure can hold the weight of a full basin.",
+"aka": ["wall mounted fountain", "niche fountain"],
+"similar": [["tiered-fountain-elevation", "A tiered fountain stands free and can be seen from all sides."], ["garden-waterfall-elevation", "The waterfall uses natural boulders and wide ledges."]]
+},
+"reflecting-pool-plan": {
+"answer": "A reflecting pool is a shallow, still basin designed to mirror the sky or a building. Calm water and a dark interior matter more than depth.",
+"drawn": "Long rectangle with a border divided into stone pieces and mitered corners. Short slanted glint lines are in the clear center.",
+"use": "Line it up with the thing to be reflected and check the view from eye level. Give the water level in relation to the coping, since a brim-full pool looks best. Even shallow water may fall under safety rules, so ask before leaving out a barrier.",
+"aka": ["reflection pool", "mirror pool", "formal water basin"],
+"similar": [["lap-pool-plan", "The lap pool has lane lines inside and is deep enough for swimming."]]
+},
+"floating-pond-fountain-elevation": {
+"answer": "A floating pond fountain sits on the water surface and throws a spray into the air. Besides looking good, it moves and aerates the water, which can help keep a pond healthy.",
+"drawn": "Black tapered float at the water line with a tall center jet and arching streams to both sides. Two small waves lie below.",
+"use": "Show the mooring lines and power cable route to shore. Check spray height against wind and nearby paths. The pond must be deep enough for the pump to stay under water at its lowest level. Note ground-fault protection and winter removal.",
+"aka": ["pond aerator fountain", "floating fountain", "lake fountain"],
+"similar": [["tiered-fountain-elevation", "Tiered fountains stand on land and spill from bowl to bowl."]]
+},
+"birdbath-elevation": {
+"answer": "A birdbath is a shallow bowl on a pedestal that gives birds water for drinking and bathing. In a garden plan it also acts as a small focal point.",
+"drawn": "Wide shallow bowl on a narrow stem with a flared foot. A small bird stands on the rim, facing right.",
+"use": "Place it in the open, close to cover but not so close that cats can hide beside it. Set it on a level paver so it does not tip. Note a hose or drip line nearby if the owner wants easy refilling. No power is needed unless a heater is chosen.",
+"aka": ["bird bath", "garden bird bath"],
+"similar": [["tiered-fountain-elevation", "A fountain has stacked bowls, falling water and a pump."], ["birdhouse-on-post-elevation", "A birdhouse is an enclosed nesting box on a post."]]
+},
+"koi-plan": {
+"answer": "This symbol is a koi, an ornamental carp, seen from above. It tells the reader that the pond is meant for fish, which changes the depth, filtering and planting needed.",
+"drawn": "Fish outline facing left with two large black patches on its back, small side fins, two dots for eyes and a forked tail.",
+"use": "Use it on pond plans as a picture, not as a count of fish unless a note says so. Where it appears, check for a deeper zone, strong filtering, shade and protection from herons. Avoid copper pipe and treated runoff, which can harm fish.",
+"aka": ["koi fish", "pond fish symbol", "ornamental carp"],
+"similar": [["water-lily-plan", "The lily symbol marks pond plants, with notched pads and a flower."]]
+},
+"water-lily-plan": {
+"answer": "This marks water lilies, pond plants rooted in the bottom with leaves and flowers floating on the surface. Their pads shade the water, which helps slow algae.",
+"drawn": "Three round pads, each with a wedge-shaped notch and a few veins, beside one open flower with pointed petals around a small center.",
+"use": "Show the spread at maturity and leave part of the surface open. Give the number of pots and the planting depth, since kinds differ a lot. Keep them away from fountains and waterfalls, because they do poorly under moving water.",
+"aka": ["lily pads", "Nymphaea", "pond lily"],
+"similar": [["lotus-elevation", "Lotus leaves and flowers stand above the water on stems."], ["marginal-aquatic-planting-plan", "Marginal plants grow in a strip along the bank, drawn as small starbursts."]]
+},
+"lotus-elevation": {
+"answer": "Lotus is a pond plant with large leaves and flowers that rise above the water on tall stems. This side view shows that raised habit, which sets it apart from water lilies.",
+"drawn": "Open flower with pointed petals on a tall center stem, one saucer-shaped leaf on a shorter stem to each side, and a water line with waves.",
+"use": "Use it on pond elevations and planting details. Lotus spreads fast by its roots, so show a container or barrier. It wants full sun and still water. List the variety, since height ranges from small tub types to very large ones.",
+"aka": ["sacred lotus", "Nelumbo", "lotus flower"],
+"similar": [["water-lily-plan", "Water lily pads lie flat on the surface and have a notch."], ["cattail-elevation", "Cattails have narrow blades and dark cylinder heads."]]
+},
+"cattail-elevation": {
+"answer": "Cattail is a tall marsh plant with strap leaves and a sausage-shaped seed head. It marks wet ground, and on a site survey it can be a hint of wetland conditions.",
+"drawn": "Three upright stems with black cylinder heads and thin tips, long curved leaves on both sides, and a water line with waves beneath.",
+"use": "Use it on pond edges, wetland details and stormwater basins. Common cattail takes over quickly, so specify a smaller type or a container in garden ponds. If it already grows on a site, find out about wetland limits before planning any grading.",
+"aka": ["Typha", "reedmace", "cattails"],
+"similar": [["lotus-elevation", "Lotus carries one broad flower and round leaves."], ["ornamental-grass-elevation", "Ornamental grass grows on dry land in a clump without dark cylinder heads."]]
+},
+"marginal-aquatic-planting-plan": {
+"answer": "This plan shows marginal aquatic planting, a strip of plants in shallow water along a pond edge. They hold the bank, hide the liner and give shelter to wildlife.",
+"drawn": "Solid wavy bank line at the top and a dashed line below it. Four pinwheel plant symbols sit between them, with waves in open water beyond.",
+"use": "Read the dashed line as the outer edge of the planting shelf and label its depth. List plants by how much water they tolerate over the crown. Note spacing and quantity, and leave a gap for people to reach the water or service a pump.",
+"aka": ["marginal plants", "pond edge planting", "emergent planting", "bog planting"],
+"similar": [["water-lily-plan", "Water lilies float in deeper water, away from the bank."], ["cattail-elevation", "The cattail symbol shows one kind of marginal plant from the side."]]
+}
+}

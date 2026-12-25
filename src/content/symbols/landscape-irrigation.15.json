@@ -1,0 +1,324 @@
+{
+"pergola-plan": {
+"answer": "A pergola in plan is an open garden structure seen from above, with posts, beams and spaced rafters but no solid roof. It gives partial shade and support for climbing plants over a patio or path.",
+"drawn": "Ten thin parallel rafters running up the sheet across two horizontal beams, with four solid black posts near the beam ends.",
+"use": "Dimension post centers and overhangs on the layout plan, and set the rafter direction for the shade wanted. Call out footing, lumber size and finish. Check posts against buried utilities and irrigation, and confirm furniture still fits between them.",
+"aka": ["Freestanding pergola", "Trellis structure", "Shade structure"],
+"similar": [["attached-pergola-plan", "The attached version has a hatched house wall along one side and posts only on the other."], ["garden-arbor-plan", "The arbor is a narrow structure over a path, with a few slats and two short beams."]]
+},
+"pergola-elevation": {
+"answer": "This elevation shows a pergola from the side, with its posts, main beam, braces and rafter ends. It is where the height and look of the structure are settled.",
+"drawn": "Two posts with diagonal knee braces under a beam with shaped ends, nine short rafter ends above it, and a hatched ground line.",
+"use": "Dimension clear height under the beam, total height and post spacing. Note connections, post bases and how posts are kept off wet soil. Compare it with nearby windows and eaves, and check height limits with the local building office.",
+"aka": ["Pergola side view", "Pergola front view"],
+"similar": [["garden-arbor-elevation", "The arbor has a curved arch and lattice sides instead of a flat beam with rafters."]]
+},
+"attached-pergola-plan": {
+"answer": "An attached pergola is fixed to a house on one side and carried by posts on the other. The connection at the wall is the critical detail, since it must hold load and keep water out.",
+"drawn": "A hatched wall across the top with a ledger strip beneath it, ten rafters running down, and a lower beam on three solid black posts.",
+"use": "Show the ledger, its fasteners and the flashing in a detail. Locate wall studs or rim framing, and do not fasten to siding or brick veneer alone. Check door swings, window heads and roof drainage above it.",
+"aka": ["Wall mounted pergola", "Lean-to pergola", "Patio pergola"],
+"similar": [["pergola-plan", "The freestanding pergola has posts under both beams and no wall."]]
+},
+"hexagonal-gazebo-plan": {
+"answer": "Six sides, six posts and a pointed roof make up this hexagonal gazebo, a covered garden shelter seen from above. Unlike a pergola it has a real roof that sheds rain.",
+"drawn": "A heavy hexagon with six dots for posts, lines from each corner to a small hexagon at the center, and a thin inner outline.",
+"use": "Rotate it so an open side faces the path. Label the size across the flats and state whether that means roof or floor. Show steps, power for lighting and roof runoff, which will wear a trench in planting below the eaves.",
+"aka": ["Gazebo", "Garden gazebo", "Six-sided gazebo"],
+"similar": [["patio-umbrella-plan", "The umbrella has eight panels with scalloped edges and one center pole."], ["garden-pavilion-hip-roof-plan", "The pavilion is rectangular with a ridge line and six square posts."]]
+},
+"garden-pavilion-hip-roof-plan": {
+"answer": "A garden pavilion with a hip roof is a rectangular open-sided shelter whose roof slopes down on all four sides. It covers dining or lounge areas in rain as well as sun.",
+"drawn": "A solid rectangle with four diagonal hip lines meeting a short ridge, and a dashed inner rectangle with six solid square posts.",
+"use": "Read the outer line as the roof edge and the dashed line as the post line. Dimension both. Show footings, drainage from the eaves and any electrical or gas. A solid roof catches wind, so expect uplift connections and a permit review.",
+"aka": ["Hip roof pavilion", "Backyard pavilion", "Picnic shelter"],
+"similar": [["hexagonal-gazebo-plan", "The gazebo has six equal sides and its roof lines meet at a single point."], ["pergola-plan", "A pergola has open parallel rafters and no hip or ridge lines."]]
+},
+"garden-arbor-plan": {
+"answer": "Garden arbor in plan shows a small overhead frame set across a path or gateway. It marks an entrance and holds climbing plants.",
+"drawn": "Five parallel horizontal slats over two short vertical beams, with solid black posts at the four corners.",
+"use": "Center it on the path and dimension the clear width between posts. Turn it so people walk between the two post pairs. Note the climbing plant at each base, and leave soil there when the paving is laid.",
+"aka": ["Entry arbor", "Garden archway"],
+"similar": [["pergola-plan", "The pergola is larger, with ten rafters over a space for sitting, not only for passing through."]]
+},
+"garden-arbor-elevation": {
+"answer": "The elevation of a garden arbor shows its arched top and lattice sides as a person sees them on approach. Vines climb the lattice and close over the arch in time.",
+"drawn": "A rounded arch divided by short cross pieces, on two upright panels filled with crossed lattice, above a hatched ground line.",
+"use": "Dimension clear opening and headroom, allowing for foliage hanging into the space. Note anchoring, because a vine-covered arch catches wind. Match the arch style to any gate below it, and give the material and finish.",
+"aka": ["Arched arbor", "Garden arch", "Rose arch"],
+"similar": [["pergola-elevation", "The pergola has a straight beam with rafter ends along its top."], ["garden-gate-elevation", "The gate has a closed leaf with boards and a brace between two capped posts."]]
+},
+"garden-gate-elevation": {
+"answer": "A garden gate elevation shows the front of a small wood gate, with its boards, rails, diagonal brace and latch. The brace stops the leaf from sagging over time.",
+"drawn": "A curved-top leaf of vertical boards with two rails and one diagonal, a latch dot at right, between two tall posts with pointed caps.",
+"use": "Dimension the opening between posts, not only the leaf. Run a wood brace up from the bottom hinge toward the latch side, as drawn here. Note hinge and latch type, swing and ground clearance on sloping paths.",
+"aka": ["Wood garden gate", "Side yard gate", "Arched gate"],
+"similar": [["double-access-gate-plan", "The access gate is a plan with two leaves for equipment, while this is the front of a single leaf."], ["wood-privacy-fence-elevation", "The fence has fixed boards between posts and no brace, latch or curved top."]]
+},
+"wood-privacy-fence-elevation": {
+"answer": "This elevation shows a wood privacy fence with solid boards between posts, so there is no view through. It is the detail that tells a builder what the fence line on the plan looks like.",
+"drawn": "Two panels of closely spaced vertical boards between three posts with pointed caps, with top and bottom rails and a ground line.",
+"use": "Dimension height, post spacing and gap at the ground. State which side is the finished face, a common cause of disputes with neighbors. Show how panels step or follow a slope, and note post footings and wood species.",
+"aka": ["Board fence", "Solid wood fence", "Stockade fence"],
+"similar": [["picket-fence-elevation", "The picket fence is lower with pointed boards and open gaps between them."], ["ornamental-metal-fence-elevation", "The metal fence has thin bars with ball tops on its posts and can be seen through."]]
+},
+"picket-fence-elevation": {
+"answer": "Pointed boards with gaps between them identify a picket fence. It marks a boundary and dresses up a front yard without blocking the view.",
+"drawn": "Twelve narrow boards with pointed tops, evenly spaced over two horizontal rails, above a hatched ground line.",
+"use": "Note picket width, gap, height and top shape. Set the spacing so a whole picket lands at each end. Posts are not visible in this drawing, so give their spacing in the note, and show clearance above soil to slow rot.",
+"aka": ["White picket fence", "Spaced picket fence"],
+"similar": [["wood-privacy-fence-elevation", "Privacy fence boards touch each other and stand between tall capped posts."]]
+},
+"ornamental-metal-fence-elevation": {
+"answer": "An ornamental metal fence has slim vertical bars between metal posts, often in steel or aluminum. It secures an area such as a pool while keeping the view open.",
+"drawn": "Two panels of thin vertical bars with two rails near the top and one at the bottom, between three thick posts topped with balls.",
+"use": "Label material, finish, height and picket gap. Pool barriers have their own rules on climbable rails and gate latches, so check them before choosing a pattern. Note post footings, and whether panels rake or step on slopes.",
+"aka": ["Wrought iron fence", "Aluminum fence", "Tubular steel fence"],
+"similar": [["wood-privacy-fence-elevation", "The wood fence has solid boards that hide the view and pointed post caps."]]
+},
+"wood-fence-line": {
+"answer": "In plan, a line with small solid squares is a wood fence, with the squares standing for posts. It shows the route and extent of the fence but not its height or style.",
+"drawn": "A straight horizontal line with four small solid black squares spaced along it, one at each end.",
+"use": "Trace it along the actual line and keep it clear of the property boundary as agreed. Label height and refer to the elevation detail. Post squares are often schematic, so take post counts from the detail spacing, not the drawing.",
+"aka": ["Wooden fence line", "Timber fence plan"],
+"similar": [["chain-link-fence-line", "Chain link has x marks along the line and open circles at the two ends."]]
+},
+"chain-link-fence-line": {
+"answer": "On a landscape plan, x marks along a line between two small circles show a chain link fence. The circles suggest terminal posts at the ends of the run.",
+"drawn": "A horizontal line with five x marks and a small open circle at each end.",
+"use": "Label fabric height, coating and any slats or vines used to soften it. Note whether the fence is existing and to be kept, since landscape plans often work around one. Hold planting back enough for maintenance on both sides.",
+"aka": ["Wire mesh fence", "Chain link plan line"],
+"similar": [["wood-fence-line", "The wood fence line uses solid square posts and no x marks."], ["site-logistics/chain-link-fence-line", "The jobsite line type has x marks only, with no circles at the ends."]]
+},
+"double-access-gate-plan": {
+"answer": "A double access gate is a pair of swinging leaves that opens wide enough for mowers, trailers or service vehicles. The plan shows the ground each leaf sweeps.",
+"drawn": "Two open leaves pointing up from solid square posts, with dashed arcs meeting in the middle and short fence stubs at both sides.",
+"use": "Size it for the largest machine that must get through, including future tree or pool work. Keep planting, slopes and boulders out of the arcs. Note the center drop rod and latch, and which leaf opens first.",
+"aka": ["Double gate", "Equipment gate", "Drive gate"],
+"similar": [["garden-gate-elevation", "The garden gate is a front view of one narrow leaf for people on foot."], ["site-logistics/double-swing-vehicle-gate", "The jobsite gate looks similar but sits in a chain link line with x marks."]]
+},
+"triangular-shade-sail-plan": {
+"answer": "A triangular shade sail is a stretched fabric canopy tied at three corners. It looks light and gives useful shade, yet the pull on its anchors is high.",
+"drawn": "A three-sided shape with inward-curving edges, a dot beyond each corner for the anchor, and three thin lines meeting near the middle.",
+"use": "Locate the anchors, not only the fabric, and give a height for each corner so rain runs off. Have post footings or wall fixings designed for the tension. Check sun angles, since shade falls away from directly below for much of the day.",
+"aka": ["Shade sail", "Sun sail", "Tensioned fabric shade"],
+"similar": [["patio-umbrella-plan", "The umbrella is an eight-sided canopy on one center pole and can be closed or moved."]]
+},
+"patio-umbrella-plan": {
+"answer": "Patio umbrella in plan is the shade canopy seen from above, usually centered on a table. The outline shows how much space the open canopy fills.",
+"drawn": "An eight-sided canopy with inward-curved edges, ribs running to a solid center dot, and a small inner octagon.",
+"use": "Draw the open size to scale and check it clears walls, heaters, lights and neighboring umbrellas. Note base type or a sleeve cast in the paving. Keep it well away from fire features and grills.",
+"aka": ["Market umbrella", "Table umbrella", "Parasol"],
+"similar": [["hexagonal-gazebo-plan", "The gazebo has six straight sides with a post near each corner."], ["triangular-shade-sail-plan", "The sail has three corners tied to separate anchors and no center pole."]]
+},
+"deck-with-stairs-plan": {
+"answer": "This plan shows a raised wood deck with a stair going down to the yard. The parallel lines are deck boards and the small squares are railing posts.",
+"drawn": "A rectangle with horizontal board lines, small solid posts joined by rail lines at the edges, and a narrow stair at the bottom with an arrow lettered DN.",
+"use": "Label the deck surface elevation, board direction and stair riser count. Check the lower landing, which needs firm paving and not lawn. The plan does not show beams or footings, so refer to a framing plan, and detail the house connection.",
+"aka": ["Wood deck plan", "Raised deck", "Backyard deck"],
+"similar": [["garden-pavilion-hip-roof-plan", "The pavilion plan shows roof slopes above, while the deck plan shows a walking surface."]]
+},
+"outdoor-kitchen-l-shape-plan": {
+"answer": "An L-shaped outdoor kitchen wraps a counter around a corner, with a sink on one leg and a grill on the other. The shape separates washing from cooking and leaves room for people on the open side.",
+"drawn": "An L-shaped counter with a small sink on the left leg, a grill grate with knob dots on the top leg, and a round burner near the right end.",
+"use": "Rough in gas, water, drain and power before the slab or paving is placed. Show appliance model sizes for cutouts. Keep the grill clear of overhead structures and downwind of seating, and vent enclosed gas cabinets.",
+"aka": ["L-shaped BBQ island", "Outdoor kitchen", "Outdoor cooking counter"],
+"similar": [["outdoor-kitchen-island-plan", "The island is one straight counter that can be reached from both sides."]]
+},
+"outdoor-kitchen-island-plan": {
+"answer": "The outdoor kitchen island is a freestanding counter with a sink, grill and side burners in one line. People can gather on the far side while someone cooks.",
+"drawn": "A long double-lined rectangle with a sink at left, a grill with grate and four knob dots in the middle, and two round burners at right.",
+"use": "Leave working space on the cook's side and note counter height and overhang. Bring utilities up inside the base footprint. Show shutoff access, drain destination and winter draining of the water line, which is often forgotten.",
+"aka": ["BBQ island", "Grill island", "Barbecue island"],
+"similar": [["outdoor-kitchen-l-shape-plan", "The L-shape turns a corner and has one burner instead of two."], ["gas-grill-with-side-shelves-plan", "The cart grill is a movable unit with shelves and no sink or counter."]]
+},
+"gas-grill-with-side-shelves-plan": {
+"answer": "This is a freestanding gas grill on a cart, seen from above with a shelf on each side. It can be rolled to a new spot, so it needs clear floor space instead of a built-in counter.",
+"drawn": "A central grill box with grate lines and four knob dots, a plain shelf at left, a shelf with a round burner at right, and a handle bar in front.",
+"use": "Show it with the lid open space behind and room to stand in front. State propane or piped gas, because piped gas needs a stub and shutoff. Keep it away from siding, railings and low branches.",
+"aka": ["Gas barbecue", "BBQ grill", "Propane grill"],
+"similar": [["charcoal-kettle-grill-plan", "The kettle grill is round with two wheels and burns charcoal."], ["outdoor-kitchen-island-plan", "The island builds the grill into a fixed counter with a sink."]]
+},
+"charcoal-kettle-grill-plan": {
+"answer": "A round body with grate lines is a charcoal kettle grill, a small portable barbecue. It needs no gas line, but hot ash and sparks affect where it can stand.",
+"drawn": "Two concentric circles with vertical grate lines inside, two solid black wheels at the top and a handle at the bottom.",
+"use": "Place it on stone or concrete, not on a wood deck or dry grass. Leave space all around, since smoke direction changes. Note a metal ash container nearby, and show it as loose equipment so it is not priced as construction.",
+"aka": ["Kettle barbecue", "Charcoal grill", "Round grill"],
+"similar": [["gas-grill-with-side-shelves-plan", "The gas grill is rectangular with knobs and side shelves."], ["fire-pit-plan", "The fire pit has a ring of blocks with a flame in the center and no wheels or grate."]]
+},
+"outdoor-sink-plan": {
+"answer": "Outdoor sink in plan marks a wash basin outside, such as in a garden kitchen or potting area. It needs a water supply that can be drained in winter and a proper place for waste water.",
+"drawn": "A square counter section with a rounded rectangular basin, a drain circle, a faucet at the top and a small handle dot on each side.",
+"use": "Show cold only or hot and cold, with the shutoff and drain-down point. Connect the waste as the plumbing authority allows, since soapy water cannot simply go to a planting bed in many places. Note a cover and faucet type.",
+"aka": ["Garden sink", "Patio sink", "Potting sink"],
+"similar": [["outdoor-shower-plan", "The shower is a walled square with sloping floor lines and a round head."]]
+},
+"wood-fired-pizza-oven-plan": {
+"answer": "This plan shows a wood-fired pizza oven, with a round domed chamber and a narrower mouth where food goes in. The wide body is thick because the masonry has to store heat.",
+"drawn": "A keyhole shape with a thicker outer line, a thin inner chamber line, a flame in the center and a shelf across the mouth at the bottom.",
+"use": "Dimension the outside of the insulation, not only the cooking floor. Leave room in front to handle a long peel. The base carries a heavy load, so call out its footing, and keep the mouth and flue clear of roofs and pergolas.",
+"aka": ["Brick pizza oven", "Outdoor bread oven"],
+"similar": [["wood-fired-pizza-oven-elevation", "The elevation shows the dome, chimney and wood storage from the front."], ["outdoor-fireplace-plan", "The fireplace plan is a rectangular hatched mass with a splayed firebox and crossed logs."]]
+},
+"wood-fired-pizza-oven-elevation": {
+"answer": "Seen from the front, a wood-fired pizza oven has a dome with an arched mouth, a chimney above and firewood stored in the base. The elevation fixes the working height of the oven floor.",
+"drawn": "A rounded dome with a chimney stub and nested arches, on a flat counter, above a base with an arched opening stacked with round logs.",
+"use": "Dimension counter height to suit the main cook and give the chimney height above nearby roofs. Note finish, insulation layer and weather protection. Keep stored wood off the soil, and show an ash container.",
+"aka": ["Brick oven front view", "Domed pizza oven"],
+"similar": [["outdoor-fireplace-elevation", "The fireplace has one large opening with a flame and a tall tapered chimney, with no counter."], ["wood-fired-pizza-oven-plan", "The plan view shows the keyhole-shaped chamber from above."]]
+},
+"outdoor-bar-with-stools-plan": {
+"answer": "An outdoor bar with stools gives guests a raised counter to sit at while the host works behind it. The plan sets the counter length and the space the stools take up.",
+"drawn": "A long counter with a small sink at the right end and four round stools with curved backs along the lower side.",
+"use": "Space stools so elbows and arms fit, and leave a walkway behind people who are seated. Note counter height, overhang and power for a refrigerator. Show the server's side with drainage and lighting too.",
+"aka": ["Patio bar", "Bar counter with seating"],
+"similar": [["outdoor-cabinet-run-with-refrigerator-plan", "The cabinet run has doors along its front, lettered REF and TRASH, and no stools."], ["outdoor-kitchen-island-plan", "The island includes a grill and burners and shows no seating."]]
+},
+"outdoor-cabinet-run-with-refrigerator-plan": {
+"answer": "This plan shows a straight run of outdoor cabinets with a refrigerator, a storage base and a pull-out trash unit. It handles cold storage and cleanup beside a grill or bar.",
+"drawn": "Three joined cabinet boxes with a counter line along the back, lettered REF at left and TRASH at right, with door fronts on the lower edge.",
+"use": "Check that doors and drawers open clear of each other and of walkways. Specify a refrigerator rated for outdoor use, with ventilation as its maker states. Show a protected outlet, a level base and drainage under the cabinets.",
+"aka": ["Outdoor kitchen cabinets", "Outdoor refrigerator cabinet"],
+"similar": [["outdoor-bar-with-stools-plan", "The bar has four stools in front and a sink instead of appliance labels."]]
+},
+"fire-pit-plan": {
+"answer": "A ring of blocks around a flame is a fire pit in plan, an open hearth for people to sit around. Its position depends on wind, overhead branches and distance from buildings.",
+"drawn": "Two concentric circles with twelve joint lines between them forming blocks, and a flame outline in the center.",
+"use": "Draw the seating ring as well, because it is far wider than the pit. State wood or gas. Gas needs a line, shutoff and drainage in the base, while wood needs spark control. Check local burning rules before fixing the location.",
+"aka": ["Round fire pit", "Fire ring", "Firepit"],
+"similar": [["square-fire-pit-plan", "The square version has the same flame inside a square border of blocks."], ["charcoal-kettle-grill-plan", "The kettle grill has grate lines and two black wheels, and it is for cooking."]]
+},
+"square-fire-pit-plan": {
+"answer": "Square fire pit in plan shows a fire feature with straight walls that lines up with paving joints and benches. It works like a round pit but seats people along four sides.",
+"drawn": "Two nested squares with the space between divided into square and rectangular blocks, and a flame outline in the middle.",
+"use": "Align block joints with the paving module to cut waste. Note cap overhang, inside size and fire-rated lining. Mark gas or wood, and keep a drain at the bottom, since a square basin holds rainwater against its corners.",
+"aka": ["Square firepit", "Modular fire pit"],
+"similar": [["fire-pit-plan", "The standard fire pit is round, with joints that point to the center."], ["linear-fire-table-plan", "The fire table is long and narrow with a tray of several flames."]]
+},
+"linear-fire-table-plan": {
+"answer": "A linear fire table is a long table with a narrow gas burner set in its top. It gives warmth and light along a sofa or dining area while leaving an edge for drinks.",
+"drawn": "A long rounded rectangle with a narrow tray in the middle holding three flames and eight small circles for stones or glass.",
+"use": "Show the fuel source, either a piped line or a tank hidden in the base, with ventilation openings and a shutoff. Note wind screens and a burner cover. Keep it out from under umbrellas and low fabric shades.",
+"aka": ["Gas fire table", "Linear fire pit", "Fire trough"],
+"similar": [["square-fire-pit-plan", "The square pit is a block-walled hearth with a single flame."]]
+},
+"outdoor-fireplace-plan": {
+"answer": "An outdoor fireplace plan is a horizontal cut through a masonry fireplace, showing the thick walls, the firebox and the hearth in front. It anchors one end of a patio and blocks wind.",
+"drawn": "A wide hatched mass with a firebox that widens toward the front, crossed logs inside, and a hearth of three slabs projecting below.",
+"use": "Show the footing size, since the mass is heavy and settles differently from paving. Dimension the opening and hearth, and note firebrick and flue. Place it so the prevailing wind carries smoke away from seating and neighbors.",
+"aka": ["Patio fireplace plan", "Masonry fireplace plan"],
+"similar": [["outdoor-fireplace-elevation", "The elevation shows the arched opening, stonework and chimney from the front."], ["wood-fired-pizza-oven-plan", "The oven has a round chamber with a narrow mouth instead of a widening firebox."]]
+},
+"outdoor-fireplace-elevation": {
+"answer": "This front view of an outdoor fireplace shows the arched firebox, mantel, stepped shoulders and chimney. Total height is what most affects smoke draw and planning approval.",
+"drawn": "An arched opening with a flame, block joints on both sides, a flat mantel, sloped shoulders and a capped chimney, on a raised hearth.",
+"use": "Dimension opening, mantel and chimney top. Note facing material, cap and spark arrestor. Check clearance to tree limbs and roof edges, and mark height above grade, because the paving may slope away from the hearth.",
+"aka": ["Patio fireplace front view", "Outdoor chimney elevation"],
+"similar": [["wood-fired-pizza-oven-elevation", "The pizza oven has a domed top above a counter with logs stored below."], ["outdoor-fireplace-plan", "The plan is a hatched cut seen from above, with crossed logs in the firebox."]]
+},
+"round-dining-set-for-four-plan": {
+"answer": "This furniture symbol is a round outdoor table with four chairs, drawn to test whether a dining group fits a patio. The center dot is where an umbrella pole would go.",
+"drawn": "A circle with a dot in the center and four chairs with curved backs at the top, bottom, left and right.",
+"use": "Draw chairs pulled back as well as pushed in, since that sets the real space needed. Keep it out of door swings and main walking routes. Mark it as furniture, not in contract, if the owner is buying it.",
+"aka": ["Round patio table", "Bistro set for four", "4-seat dining set"],
+"similar": [["rectangular-dining-set-for-six-plan", "The six-seat set is rectangular, with three chairs along each long side."]]
+},
+"rectangular-dining-set-for-six-plan": {
+"answer": "A rectangular dining set for six has three seats on each long side and none at the ends. It suits long, narrow terraces where the table ends sit near a wall or planter.",
+"drawn": "A rounded rectangle with a small center dot and three chairs with curved backs above and three below.",
+"use": "Use it to size the patio before the paving edge is fixed. Allow passage behind both chair rows. Check that the table legs and umbrella base miss drain covers and changes of level, and leave a route from the kitchen door.",
+"aka": ["Six-seat patio table", "6-person dining set"],
+"similar": [["rectangular-dining-set-for-eight-plan", "The eight-seat set adds one chair at each end of the table."], ["round-dining-set-for-four-plan", "The four-seat set has a round table."]]
+},
+"rectangular-dining-set-for-eight-plan": {
+"answer": "Eight chairs around one long table make this the larger outdoor dining set, with seats at both ends as well as the sides. The end seats add length that is easy to overlook when sizing a deck.",
+"drawn": "A long rounded rectangle with a center dot, three chairs above, three below and one at each end.",
+"use": "Check clearance on all four sides with the chairs in use. One umbrella may not shade the ends, so consider a larger canopy or a pergola. Note any fixed lighting or heater overhead so the table is centered below it.",
+"aka": ["Eight-seat patio table", "8-person dining set"],
+"similar": [["rectangular-dining-set-for-six-plan", "The six-seat set has no chairs at the table ends."]]
+},
+"chaise-lounge-plan": {
+"answer": "Chaise lounge in plan is a long reclining chair for poolside or terrace use. Its length takes more room than most seating, especially when several are set in a row.",
+"drawn": "A tall narrow rounded rectangle with cross lines, a pillow at the top end and a short arm bar on each side.",
+"use": "Face the foot end toward the sun or water and leave space to walk around it. Keep a clear path along the pool edge. Note a side table or umbrella base for each pair, and allow storage space for the off season.",
+"aka": ["Sun lounger", "Pool chaise", "Lounge chair"],
+"similar": [["adirondack-chair-plan", "The Adirondack chair is shorter, with a fan-shaped back and two wide arms."]]
+},
+"outdoor-sofa-plan": {
+"answer": "An outdoor sofa plan symbol shows a three-seat couch with weatherproof cushions, facing the open side. It helps lay out a conversation area around a table or fire feature.",
+"drawn": "A long rounded rectangle with a back and arms wrapped around three seat cushions, and a small tilted pillow at each end.",
+"use": "Point the open cushion side toward the view or fire. Check that the piece can be carried through gates and doors. Note cushion storage, and keep it out of the sprinkler spray, which stains fabric and hardware.",
+"aka": ["Patio couch", "Three-seat outdoor sofa", "Garden sofa"],
+"similar": [["outdoor-sectional-with-coffee-table-plan", "The sectional turns a corner in an L and is drawn with a square table."]]
+},
+"outdoor-sectional-with-coffee-table-plan": {
+"answer": "This symbol is an L-shaped outdoor sectional with a square coffee table inside the corner. It fits more people into a corner than separate chairs would.",
+"drawn": "An L-shaped sofa with its back along the top and left edges, a tilted pillow in the corner, and a rounded square table at lower right.",
+"use": "Note whether the corner is on the left or right, because modules are ordered as left or right units. Leave knee room around the table. If a fire table replaces it, check the maker's distance to cushions.",
+"aka": ["Patio sectional", "Outdoor corner sofa", "L-shaped sofa"],
+"similar": [["outdoor-sofa-plan", "The straight sofa has three seats in one line and no table."]]
+},
+"adirondack-chair-plan": {
+"answer": "An Adirondack chair is a low wood garden chair with a slanted back and broad flat arms. The plan symbol shows its splayed shape, which needs more width at the back than a dining chair.",
+"drawn": "A fan-shaped back of four slats at the top, a slatted seat below it, and a long rounded arm on each side.",
+"use": "Group them in an arc facing a fire pit or view, with space between arms for walking through. Use level ground, since the chair tips on slopes. Count footstools separately if they are shown.",
+"aka": ["Muskoka chair", "Adirondack seat"],
+"similar": [["chaise-lounge-plan", "The chaise is a long narrow recliner with a pillow at one end."]]
+},
+"hammock-with-stand-plan": {
+"answer": "A hammock with stand is a hanging bed on its own frame, so it does not need trees. The plan shows the full length of the frame, which is longer than the fabric.",
+"drawn": "A net bed with slightly pinched long edges between two spreader bars, cords narrowing to each end, and a short upright bar at both ends.",
+"use": "Allow open space on both sides for getting in and for swinging. Place it on level lawn or paving, in afternoon shade if possible. If it will hang from trees instead, check trunk size and use wide straps.",
+"aka": ["Garden hammock", "Free-standing hammock"],
+"similar": [["chaise-lounge-plan", "The chaise rests on the ground as a solid rounded rectangle with cushions."]]
+},
+"hot-tub-plan": {
+"answer": "Hot tub in plan marks a heated spa with seats and water jets. A filled tub is very heavy, so the pad or deck below it must be designed for that load.",
+"drawn": "A rounded square with an inner rounded square, diagonal seat lines, groups of three jet dots on each side and a wave mark in a center circle.",
+"use": "Show the equipment panel side and keep it clear for service. Note electrical supply, the disconnect in sight of the tub, cover lift swing and drain point. Check pool barrier rules, privacy and the crane or path for delivery.",
+"aka": ["Spa", "Whirlpool spa"],
+"similar": [["outdoor-shower-plan", "The outdoor shower has walls, a round head and floor lines falling to a drain."]]
+},
+"greenhouse-plan": {
+"answer": "A greenhouse plan shows a glazed growing building from above, with a planting bench on each side and an aisle down the middle. The layout sets how carts and people move inside.",
+"drawn": "A rectangle with two long benches, each holding five flower shapes, a dash-dot line along the center and a door swinging out at the right end.",
+"use": "Turn the ridge for the best winter light at your site. Note water, power, heating, floor drain and vent positions. The dash-dot line reads as the ridge or centerline, so do not mistake it for a wall.",
+"aka": ["Glasshouse", "Hothouse", "Growing house"],
+"similar": [["greenhouse-elevation", "The elevation shows the gable end with glazing bars and door."], ["garden-shed-plan", "The shed plan is an empty double-walled box lettered SHED with double doors."]]
+},
+"greenhouse-elevation": {
+"answer": "Seen from the gable end, this greenhouse has a pitched glass roof, upright glazing bars and a low solid base. The elevation settles eave height, door size and how it meets the ground.",
+"drawn": "A gable shape with vertical glazing bars, a half-glazed door with two slanted glint lines and a knob, and a plain base band above hatched ground.",
+"use": "Dimension eave and ridge heights and the base wall. Note glazing type, roof vents and gutters. Anchor the frame well, because light greenhouses lift in wind, and keep it clear of trees that drop branches.",
+"aka": ["Glasshouse elevation", "Greenhouse front view"],
+"similar": [["garden-shed-elevation", "The shed has board siding, double doors with diagonal braces and a round vent."]]
+},
+"garden-shed-plan": {
+"answer": "Garden shed in plan shows the footprint of a small storage building with double doors. It is used to check setbacks, access for a mower and the base it will sit on.",
+"drawn": "A double-lined rectangle lettered SHED, with two door leaves swinging outward from an opening in the bottom wall.",
+"use": "Dimension to property lines from the roof edge as well as the wall if local rules measure it that way. Keep the door side open and link it to a path. Note base type, power and any easement below.",
+"aka": ["Storage shed", "Tool shed", "Utility shed"],
+"similar": [["greenhouse-plan", "The greenhouse has two planting benches with flowers and a single door."]]
+},
+"garden-shed-elevation": {
+"answer": "This elevation shows a garden shed's front, with double doors under a gable roof and vertical board siding. It tells the owner how tall the shed will look from the yard.",
+"drawn": "A gable front with a thick roof edge, a round vent, vertical board lines, and two doors with slanted brace lines and small knobs.",
+"use": "Dimension total height and door opening, and compare the door with the widest machine to be stored. Note siding, roofing, floor height and ramp. Keep wood siding clear of soil, and match colors to the house if required.",
+"aka": ["Storage shed front view", "Tool shed elevation"],
+"similar": [["greenhouse-elevation", "The greenhouse has glazing bars across the roof and walls and one door."], ["chicken-coop-with-run-elevation", "The coop is raised on legs with a ramp and a mesh run beside it."]]
+},
+"chicken-coop-with-run-elevation": {
+"answer": "A chicken coop with run combines a raised henhouse with a fenced outdoor pen. Hens sleep and lay in the house, then walk down a ramp to the run by day.",
+"drawn": "A small gabled house on legs with a window and arched opening, a ramp, a hen on the ground, and a run whose right part is filled with mesh.",
+"use": "Note house size, run length, mesh type and a buried or skirted edge against digging predators. Show cleaning access and a covered feed store. Check local rules on hens and distance from neighbors before placing it.",
+"aka": ["Henhouse", "Chicken run", "Poultry coop"],
+"similar": [["garden-shed-elevation", "The shed stands on the ground with double doors and has no mesh run."]]
+},
+"outdoor-shower-plan": {
+"answer": "An outdoor shower plan shows a rinse area with partial privacy walls, an overhead shower and a sloped floor. It is common by pools and beaches to wash off sand and chlorine.",
+"drawn": "A square floor with diagonal lines falling to a center drain, a round shower head with dots at the top, and heavy L-shaped walls that leave a gap at lower right.",
+"use": "Show the drain destination, water supply and winter shutoff. Note hot and cold or cold only, floor grip and wall height. Slope the floor away from the house, and check whether the local authority allows drainage to soil.",
+"aka": ["Pool shower", "Beach shower", "Garden shower"],
+"similar": [["outdoor-sink-plan", "The sink is a counter with a rounded basin and faucet, with no walls or floor slope."], ["hot-tub-plan", "The hot tub is a closed rounded square with jets and a wave mark."]]
+}
+}

@@ -1,0 +1,359 @@
+{
+"roof-drain-plan": {
+"answer": "A roof drain symbol marks a primary drain that collects rainwater from a low-slope roof and carries it into piping inside the building. The letters RD are short for roof drain.",
+"drawn": "Two concentric circles joined by four short spokes, with the letters RD in the inner circle.",
+"use": "Look for it at the low points of the roof plan, where slope arrows meet. Match the count and size to the plumbing drawings, and check that a structural beam does not run directly under the sump.",
+"aka": ["RD", "Primary roof drain"],
+"similar": [["overflow-roof-drain-plan", "The overflow drain reads OD and has no spokes. It handles water only when the primary drain is blocked or overwhelmed."], ["plumbing-vent-plan", "A vent is a smaller pipe marked V that lets air through the roof and takes no water."]]
+},
+"overflow-roof-drain-plan": {
+"answer": "An overflow roof drain is the backup drain that takes water when the primary roof drain clogs or cannot keep up. Its inlet sits higher than the main drain, so in normal rain it stays dry.",
+"drawn": "Two plain concentric circles with the letters OD in the center and no spokes.",
+"use": "Expect one near each primary drain. Trace its piping separately to a visible discharge point, since water coming from it is a warning that the main drain has a problem. Confirm the inlet or dam height on the detail.",
+"aka": ["OD", "Secondary roof drain", "Emergency drain"],
+"similar": [["roof-drain-plan", "The primary drain is marked RD, has four spokes and sits at the low point."], ["through-wall-scupper-plan", "A scupper can also serve as overflow, but it is an opening in the parapet."]]
+},
+"roof-drain-with-tapered-sump-plan": {
+"answer": "This plan symbol shows a roof drain set in a sump, a square area where the insulation tapers down to the bowl. The dip helps water reach the drain instead of ponding around its rim.",
+"drawn": "Two rings around a center dot, inside a dashed square, with diagonal lines running from the square's corners to the drain.",
+"use": "Read the dashed square as the sump limit and the diagonals as creases between sloping faces. Note the sump size and the insulation thickness at its edge. Include the tapered pieces in the insulation takeoff.",
+"aka": ["Sumped roof drain", "Drain sump"],
+"similar": [["roof-drain-plan", "The plain RD circle gives the drain location with no information about the sump."], ["skylight-plan", "A skylight has solid square lines and an X that crosses at the center with no drain rings."]]
+},
+"roof-drain-section": {
+"answer": "The roof drain section is a cut through the drain showing the domed strainer, the bowl and how the membrane turns down into it. It explains the watertight connection that the plan cannot.",
+"drawn": "A ribbed dome over a funnel-shaped body and pipe, with crosshatched insulation on both sides and thick membrane lines sloping down to it.",
+"use": "Check the clamping ring, deck clamp, insulation taper and membrane extension under the clamp. The dome strainer keeps leaves out, so a missing one belongs on the maintenance or punch list.",
+"aka": ["Roof drain detail", "Drain bowl section"],
+"similar": [["pipe-boot-flashing-section", "A pipe boot rises around a pipe that passes up through the roof, with no strainer or bowl."]]
+},
+"through-wall-scupper-plan": {
+"answer": "A through-wall scupper is an opening in a parapet that lets roof water flow out through the wall. The arrow points from the roof side to the outside.",
+"drawn": "Two hatched wall segments with a gap between them, thick jambs at the opening and an arrow running through it.",
+"use": "Give the opening width, height and bottom elevation. State if it is primary drainage or overflow, since that sets how high it sits. The liner corners are frequent leak points, so refer to a detail.",
+"aka": ["Parapet scupper", "Wall scupper"],
+"similar": [["conductor-head-and-downspout-elevation", "The conductor head is the box on the outside wall that often receives water from a scupper."], ["overflow-roof-drain-plan", "An overflow drain takes water down through the roof, not out through a wall."]]
+},
+"conductor-head-and-downspout-elevation": {
+"answer": "A conductor head is a sheet metal box at the top of a downspout that catches water from a scupper or gutter. This view shows the box, the pipe below it and the straps holding it to the wall.",
+"drawn": "A wide rimmed box with a small rectangle on its face, tapering to a vertical pipe crossed by two strap bands.",
+"use": "Use it on building elevations and roof drainage details. Give head size, metal and finish, downspout size and strap spacing. The small rectangle reads as an overflow opening, which should face where a spill will be noticed.",
+"aka": ["Leader head", "Scupper box", "Rain head"],
+"similar": [["gutter-section", "A gutter collects along the full eave, while the conductor head receives water at one point."], ["downspout-tag", "The DS tag gives only the size of the pipe on a plan."]]
+},
+"downspout-tag": {
+"answer": "A downspout tag identifies a vertical rainwater pipe on the outside of a building and gives its size. In this example DS means downspout and 4x5 is the nominal cross-section in inches.",
+"drawn": "A rectangle with two lines of text, DS above and 4x5 below.",
+"use": "Put it at each downspout on roof plans, elevations and site plans. Count the tags for footage and elbows, then follow each pipe to its outlet, such as a splash block or storm pipe, because that connection is often left out.",
+"aka": ["DS", "Leader tag", "Rainwater pipe tag"],
+"similar": [["gutter-with-downspout-plan", "That symbol shows the gutter run with the outlet as a small circle and no size."]]
+},
+"gutter-section": {
+"answer": "This section cuts through an eave gutter to show its shape and how it hangs on the building. The curved front face is the familiar K-style profile.",
+"drawn": "A thick line forming a gutter with an ogee front, flat bottom and tall back against a hatched wall or fascia, with a thin sloping hanger across the top.",
+"use": "Call out size, metal thickness and hanger spacing. Show the drip edge or underlayment lapping into the gutter, as water running behind the back leg rots the fascia. Keep the front lip lower than the back.",
+"aka": ["K-style gutter", "Eave gutter detail", "Ogee gutter"],
+"similar": [["gutter-with-downspout-plan", "From above, the gutter is a long strip with a flow arrow and an outlet circle."], ["drip-edge-at-eave-section", "Drip edge is only an L-shaped metal strip that sheds water off the deck edge."]]
+},
+"gutter-with-downspout-plan": {
+"answer": "This plan symbol shows a length of gutter with its outlet to a downspout. The arrow gives the direction the gutter falls, and the circle is where water drops into the pipe.",
+"drawn": "A long narrow rectangle with a thin inner line near the lower edge, an arrow pointing right and a small circle near the right end.",
+"use": "Lay it along the eave with the circle at the actual outlet. Check that every run has an outlet at its low end and an expansion joint if it is long. Measure runs for gutter footage and count outlets.",
+"aka": ["Eave gutter plan", "Gutter run"],
+"similar": [["gutter-section", "The section shows the gutter profile and hanger instead of its run."], ["roof-slope-arrow", "A slope arrow alone refers to the roof surface, not to a gutter."]]
+},
+"splash-block-plan": {
+"answer": "A splash block is a small shaped slab under a downspout that spreads water away from the foundation. The arrow shows the flow toward the wide end.",
+"drawn": "A tapered block, narrow at the left and wide at the right, with a raised inner rim on three sides and an arrow pointing right.",
+"use": "Set the narrow end under the downspout elbow and aim the wide end downhill. Show one at each spout that does not connect to a drain pipe. On upper roofs, protect the membrane beneath it.",
+"aka": ["Splashblock", "Downspout splash pad"],
+"similar": [["landscape-irrigation/downspout-to-drain-plan", "That symbol carries the downspout into buried pipe instead of releasing water at the surface."]]
+},
+"roof-slope-arrow": {
+"answer": "A roof slope arrow shows which way the roof surface falls and how steeply. The arrow points downhill, toward the drain, gutter or edge, and the example reads one quarter inch of fall per foot.",
+"drawn": "A long horizontal arrow pointing right with the text 1/4\" / FT above the line.",
+"use": "Place at least one on every roof plane. Follow the arrows to confirm that each area reaches a drain. Note whether slope comes from the structure or from tapered insulation, because the two affect cost and details differently.",
+"aka": ["Slope indicator", "Fall arrow", "Drainage arrow"],
+"similar": [["roof-pitch-triangle-4-12", "The pitch triangle is for steep roofs seen from the side and gives rise over run."]]
+},
+"roof-pitch-triangle-4-12": {
+"answer": "This triangle gives the pitch of a sloped roof. The example 4 and 12 mean the roof rises 4 inches for every 12 inches of horizontal run.",
+"drawn": "A narrow right triangle with a horizontal top edge marked 12 and a short vertical left edge marked 4, the sloping side below.",
+"use": "Set the slanted side parallel to the roof line on elevations, sections and truss drawings. Use the pitch to convert plan area to true roof area before ordering shingles, and to pick underlayment suited to that slope.",
+"aka": ["4/12 pitch", "Roof slope triangle", "Rise and run symbol"],
+"similar": [["carpentry-framing/roof-pitch-triangle-6-12", "The same device with a rise of 6, for a steeper roof."], ["roof-slope-arrow", "The arrow is used on plan and suits low slopes given per foot."]]
+},
+"roof-cricket-plan": {
+"answer": "A roof cricket is a small raised ridge that splits water and sends it around an obstacle or toward drains. Typical places are behind a chimney or curb and between two drains on a low-slope roof.",
+"drawn": "A downward-pointing triangle with a vertical line through its middle and a small arrow pointing outward on each side.",
+"use": "Put the flat edge against the curb or wall and let the arrows show the runoff. Its own slope must be steep enough to drain in the valleys along its edges, so check the tapered layout there and not only at the ridge.",
+"aka": ["Saddle", "Chimney cricket"],
+"similar": [["tapered-insulation-panel-plan", "A tapered panel is one piece of sloped insulation, while a cricket is a complete two-way high spot."], ["ridge-hip-and-valley-layout-plan", "That plan maps the main roof planes of a building."]]
+},
+"tapered-insulation-panel-plan": {
+"answer": "This symbol stands for one tapered insulation board with its thickness given at each end. The arrow points to the thinner end, which is the way water will drain.",
+"drawn": "A heavy square with an upward arrow, 1\" at the tail and 1/2\" at the head.",
+"use": "Use it on tapered insulation layouts, one per panel or panel type. Check that neighboring boards match in thickness at the shared edge. Add the flat fill boards underneath to the takeoff, since panels repeat above them.",
+"aka": ["Tapered board", "Tapered iso panel"],
+"similar": [["tapered-insulation-section", "The section shows the wedge shape from the side without panel numbers."], ["roof-slope-arrow", "The plain arrow gives slope for the whole surface, not board thickness."]]
+},
+"tapered-insulation-section": {
+"answer": "Tapered insulation is rigid board cut to a wedge so a flat deck drains. This side view shows its thickness growing from one end to the other, with the membrane on top.",
+"drawn": "A crosshatched wedge, thin at the left and thick at the right, with a thin parallel line above its sloping face.",
+"use": "Label minimum and maximum thickness and the slope. Check the high side against parapet flashing height, door sills and curb heights, because the insulation can use up the height those details need.",
+"aka": ["Tapered roof insulation", "Sloped insulation"],
+"similar": [["tapered-insulation-panel-plan", "The plan version is a square with the edge thicknesses and an arrow."], ["roof-drain-section", "The drain section shows insulation dipping only close to the bowl."]]
+},
+"ridge-hip-and-valley-layout-plan": {
+"answer": "This is a sloped roof seen from above, with lines for ridges, hips and valleys. Ridges are the high horizontal lines, hips are outside corners and valleys are inside corners where water collects.",
+"drawn": "A T-shaped outline: a hipped main roof with four diagonal corner lines and a ridge, and a wing below whose ridge meets two diagonal valleys.",
+"use": "Measure ridge and hip lengths for caps and vents, and valley lengths for flashing. Plan lengths of hips and valleys are shorter than the real sloped lengths, so apply a pitch factor. Add slope arrows for clarity.",
+"aka": ["Roof plan", "Roof geometry plan"],
+"similar": [["open-valley-flashing-plan", "That symbol enlarges one valley to show its metal lining."], ["roof-cricket-plan", "A cricket is a small two-sided rise on part of a roof."]]
+},
+"base-flashing-at-parapet-section": {
+"answer": "Base flashing is the membrane turned up a parapet or wall to keep water out of the corner where roof meets wall. The section also shows the metal counterflashing that covers its top edge.",
+"drawn": "A hatched wall at left, a thick flashing rising from the roof over a small triangular cant, a metal cap piece above it, and crosshatched insulation on a ribbed deck.",
+"use": "Dimension flashing height above the finished roof surface, not the deck. Check that the top is fastened and covered, and that insulation thickness does not eat into the height. Take off flashing by the length of wall.",
+"aka": ["Wall flashing", "Membrane upturn", "Parapet flashing"],
+"similar": [["reglet-and-counterflashing-section", "That detail focuses on the metal set into a wall groove above the flashing."], ["roof-curb-section", "A curb flashing turns up a raised wood or metal frame, not a wall."]]
+},
+"metal-coping-at-parapet-section": {
+"answer": "Metal coping is the cap that covers the top of a parapet wall and sheds rain off it. The section shows the cap sloped over blocking with a drip leg down each face.",
+"drawn": "A hatched wall with a wedge of blocking on top and a thick metal cap over it, sloping down to the left, with both legs kicked outward.",
+"use": "Slope the cap toward the roof so that dirty water does not streak the outer wall. Call out metal, joint covers and cleats, and show the membrane running under the coping. Measure in linear feet plus corners.",
+"aka": ["Parapet cap", "Wall cap", "Coping cap"],
+"similar": [["gravel-stop-metal-edge-section", "Edge metal finishes a roof with no parapet and covers one outer face only."]]
+},
+"drip-edge-at-eave-section": {
+"answer": "Drip edge is a bent metal strip at the eave that makes water fall clear of the fascia. It covers the edge of the roof deck and supports the first shingle course.",
+"drawn": "A sloping hatched deck with thick metal running over it and down past a fascia board to an outward kick, and a roofing line above.",
+"use": "Show the order of layers at the eave, because underlayment and metal are lapped differently at eaves and rakes. Give profile, metal and color. Its length usually matches total eave and rake footage.",
+"aka": ["Drip flashing", "Eave flashing", "Eave metal"],
+"similar": [["gravel-stop-metal-edge-section", "A gravel stop has a raised lip and suits low-slope roofs."], ["gutter-section", "The gutter hangs below and catches the water that the drip edge sheds."]]
+},
+"gravel-stop-metal-edge-section": {
+"answer": "A gravel stop is metal edging at the perimeter of a low-slope roof, with a raised lip that keeps gravel and water from running over. It also holds the membrane edge against wind.",
+"drawn": "Thick edge metal with a small raised hump, a flange lying on the membrane and a face turned down over crossed blocking, insulation and a hatched deck. A thinner line for the stripping ply covers the flange and laps onto the membrane.",
+"use": "Call out face height, cleat, metal type and fastener spacing. The flange is stripped in with flashing ply lapped onto the membrane. Perimeters see the highest wind uplift, so the edge system needs the design pressures. Check that blocking matches the total insulation height.",
+"aka": ["Edge metal", "Metal roof edge", "Fascia edge"],
+"similar": [["drip-edge-at-eave-section", "Drip edge has no raised lip and is used under shingles."], ["metal-coping-at-parapet-section", "Coping wraps over a wall top and covers both sides."]]
+},
+"reglet-and-counterflashing-section": {
+"answer": "A reglet is a groove in a wall that holds the top edge of metal counterflashing. The counterflashing hangs over the base flashing below so that water running down the wall cannot get behind it.",
+"drawn": "A hatched wall with metal anchored at a black dot in the wall, a black sealant wedge above it, and the metal stepping down over an upturned flashing with a cant.",
+"use": "State if the reglet is cast in, sawcut or surface mounted, since the cost differs. Set it above the base flashing height and seal the joint. Two-piece counterflashing makes future reroofing easier.",
+"aka": ["Cap flashing", "Counterflashing", "Sawcut reglet"],
+"similar": [["base-flashing-at-parapet-section", "Base flashing is the waterproof upturn that this metal protects."]]
+},
+"step-flashing-elevation": {
+"answer": "Step flashing is a series of short L-shaped metal pieces woven with shingles where a sloped roof meets a side wall. Each piece laps the one below and turns water back onto the roof.",
+"drawn": "Five small rectangles climbing like stairs along a double sloping line that rises to the right.",
+"use": "Show it wherever a roof slope runs alongside a wall, chimney or dormer. Count one piece per shingle course. End the bottom with a kickout so water does not run into the siding, a spot that is often left unflashed.",
+"aka": ["Sidewall flashing", "Soaker flashing"],
+"similar": [["siding-exterior/kickout-flashing-at-roof-to-wall-elevation", "Kickout flashing is the single angled piece at the bottom of the step flashing."], ["reglet-and-counterflashing-section", "Counterflashing is a separate layer covering the top of other flashing."]]
+},
+"open-valley-flashing-plan": {
+"answer": "An open valley leaves a strip of metal exposed where two roof slopes meet, so runoff has a smooth channel. The shingles stop short of the center on both sides.",
+"drawn": "Two thick vertical lines with a downward arrow between them, and diagonal hatch lines on both outer sides that rise toward the center.",
+"use": "Give metal type, sheet width and exposed width. Specify the center rib or hemmed edges if wanted. Measure the true sloped valley length, not the plan length, and add ice and water membrane beneath.",
+"aka": ["Metal valley", "Valley flashing", "W-valley"],
+"similar": [["ridge-hip-and-valley-layout-plan", "The roof plan locates valleys as single diagonal lines."]]
+},
+"roof-expansion-joint-section": {
+"answer": "A roof expansion joint is a built-in gap across the roof that lets two parts of the building move separately without tearing the membrane. A flexible cover bridges the opening on raised curbs.",
+"drawn": "Two insulated ribbed decks with a gap between them, a crossed wood curb standing on the deck at each edge, a domed cap over both and a hanging loop below it. Base flashing turns up each curb under the cap.",
+"use": "Line it up with the structural expansion joint on every floor below. Show how it ends at the parapet and at corners, where it most often leaks. Never run a membrane straight across it without a joint detail.",
+"aka": ["Expansion joint cover", "Building movement joint"],
+"similar": [["ridge-vent-section", "A ridge vent also covers a gap, but at a sloped peak and for air flow."], ["waterstop-at-construction-joint-section", "A waterstop seals a joint inside concrete, below the surface."]]
+},
+"plumbing-vent-plan": {
+"answer": "This symbol marks a plumbing vent pipe that passes up through the roof, letting air into the drain system and sewer gas out. The roofer cares because every one needs its own flashing.",
+"drawn": "A thin outer circle around a thick smaller circle with the letter V inside.",
+"use": "Count them on the roof plan and compare with the plumbing sheets, since vents are often left off roof drawings. Keep them out of valleys and away from walls and fresh air intakes. Note pipe size for the boot.",
+"aka": ["VTR", "Vent through roof", "Soil stack vent"],
+"similar": [["roof-drain-plan", "A roof drain is marked RD with spokes and takes water in."], ["pitch-pocket-plan", "A pitch pocket is a square filled pan for odd-shaped penetrations."]]
+},
+"pipe-boot-flashing-section": {
+"answer": "A pipe boot is a sleeve that seals the roof around a pipe. The section shows its flange on the membrane and the tapered collar clamped to the pipe above the roof surface.",
+"drawn": "Two vertical pipe walls with sloping boot sides ending in small black clamps, wide flanges at the bottom, and crosshatched insulation on both sides.",
+"use": "Check the clamp height above the finished roof and the sealant at the top of the collar. Hot pipes need a boot rated for the temperature. A standard boot fits one pipe, so keep pipes far enough apart for each to be flashed.",
+"aka": ["Pipe flashing", "Pipe collar", "Vent boot"],
+"similar": [["pitch-pocket-plan", "A pitch pocket seals irregular shapes with pourable filler instead of a fitted sleeve."], ["roof-drain-section", "A drain section funnels downward, while the boot rises around a pipe."]]
+},
+"pitch-pocket-plan": {
+"answer": "A pitch pocket is a small pan around a roof penetration that is filled with sealer. It is used for shapes a boot cannot fit, such as angles, clustered conduits or odd steel posts.",
+"drawn": "A double square frame with diagonal hatching for the filler and a small open square at the center for the penetrating item.",
+"use": "Note pan size, the number of items inside and the filler type. Mark it for regular inspection, because filler shrinks and holds water as it ages. A boot or curb is the better choice wherever it will fit.",
+"aka": ["Pitch pan", "Sealant pocket", "Penetration pocket"],
+"similar": [["pipe-boot-flashing-section", "A boot is a fitted collar for a single round pipe, with no poured filler."], ["fall-protection-roof-anchor-plan", "The anchor has circles and four corner bolts on a square plate."]]
+},
+"equipment-curb-with-rooftop-unit-plan": {
+"answer": "This plan shows a packaged rooftop unit sitting on a roof curb. The solid outline is the unit, the dashed line is the curb hidden beneath it, and RTU-1 is an example equipment number.",
+"drawn": "A solid rectangle with a dashed rectangle just inside it and the text RTU-1 in the center.",
+"use": "Match the tag to the mechanical schedule and get the curb size from the unit supplier. Show service clearance, condensate piping, walkway pads and framing below. Roofers should confirm who sets the curb and who flashes it.",
+"aka": ["RTU", "Packaged unit", "HVAC curb"],
+"similar": [["roof-hatch-plan", "A hatch is marked RH, has hinges and one diagonal line."], ["roof-curb-section", "The curb section shows how the raised frame is built and flashed."]]
+},
+"roof-curb-section": {
+"answer": "A roof curb is a raised frame around an opening or under equipment that keeps the joint above standing water. The section shows one side of it, with flashing turned up under a metal cap.",
+"drawn": "A tall crossed wood member with a thick flashing running up its left side over a cant, a metal cap above, and an insulated ribbed deck at lower left. The curb stands on crossed wood blocking that bears on the deck.",
+"use": "Dimension height from the finished roof surface, since added insulation shortens it. Check that the counterflashing or cap laps the membrane. Order curbs early, because structural openings depend on their size.",
+"aka": ["Equipment curb detail", "Curb flashing"],
+"similar": [["base-flashing-at-parapet-section", "That detail turns membrane up a full wall instead of a short framed curb."], ["equipment-curb-with-rooftop-unit-plan", "The plan shows the curb as a dashed rectangle under a unit."]]
+},
+"skylight-plan": {
+"answer": "This symbol marks a skylight, a glazed or plastic roof opening that admits daylight. The X indicates an opening through the roof below the glazing.",
+"drawn": "A heavy outer square, a thinner inner square and two diagonal lines crossing from corner to corner of the inner one.",
+"use": "Give the unit mark, size and curb height. Check that framing around the opening appears on the structural plan. Note fall protection too, since many skylights are not meant to bear a person's weight.",
+"aka": ["Roof window", "Roof light", "Dome light"],
+"similar": [["roof-hatch-plan", "A hatch has hinges, a single diagonal and the letters RH."], ["roof-drain-with-tapered-sump-plan", "The sump is dashed and has drain circles at the center."]]
+},
+"roof-hatch-plan": {
+"answer": "A roof hatch is a hinged cover that gives access to the roof from a ladder or stair. RH stands for roof hatch, and the hinge marks show which side the lid pivots on.",
+"drawn": "A double rectangle with two black hinges along the top edge, a single diagonal line and the letters RH at upper left.",
+"use": "Align it with the ladder on the floor plan below. Orient the hinges so people step off away from the roof edge. Note size, safety post, guardrail and locking, and keep the open lid clear of equipment.",
+"aka": ["RH", "Roof access hatch", "Scuttle"],
+"similar": [["skylight-plan", "A skylight carries a full X and has no hinges."], ["equipment-curb-with-rooftop-unit-plan", "The rooftop unit has a dashed curb line and an equipment number."]]
+},
+"roof-exhaust-fan-plan": {
+"answer": "A roof exhaust fan symbol locates a fan on the roof that pulls air out of the building, for example from restrooms, kitchens or storage. The square is the curb or housing below it.",
+"drawn": "A square with a circle inside and three teardrop-shaped blades around a black hub.",
+"use": "Add the fan tag from the mechanical schedule. Check its distance from air intakes, and use the special curb and grease provisions if it serves cooking. Roofers should count it as one curb flashing and one electrical penetration.",
+"aka": ["EF", "Rooftop exhaust fan", "Power roof ventilator"],
+"similar": [["ridge-vent-section", "A ridge vent lets air out passively at the peak, without a motor."], ["general-contractor-punch/hvac-trade-tag", "That four-blade icon in a rounded square assigns work to the HVAC trade."]]
+},
+"walkway-pads-plan": {
+"answer": "Walkway pads are protective pieces laid over the membrane where people walk to service equipment. They mark the intended path and shield the roof from foot traffic and dropped tools.",
+"drawn": "Three separate rectangles in a row, each filled with scattered dots.",
+"use": "Run them from the hatch or ladder to each unit and around its service side. Leave gaps between pads so water can pass. Take off by pad count or length, and avoid covering seams that need inspection.",
+"aka": ["Walk pads", "Roof traffic pads", "Service walkway"],
+"similar": [["roof-repair-area", "A repair area is one dashed box with the word REPAIR and a size."]]
+},
+"fall-protection-roof-anchor-plan": {
+"answer": "This symbol locates a permanent roof anchor where a worker's fall protection or suspended access lines can be attached. The anchor must be designed and connected to structure, so its position is not a field choice.",
+"drawn": "A square base plate with a dot in each corner for bolts and two circles around a black center point.",
+"use": "Show each anchor with an identification number and refer to the engineered anchor plan for allowable use. Keep certification and inspection records with the roof documents. A symbol on a drawing is no proof that an anchor is safe to use.",
+"aka": ["Tie-off point", "Tie-back anchor"],
+"similar": [["pitch-pocket-plan", "A pitch pocket is a filled square pan and offers no attachment point."], ["roof-core-cut-location", "The core mark is a crosshair with a C, showing where a sample was cut."]]
+},
+"ridge-vent-section": {
+"answer": "A ridge vent is a low cap over a slot at the roof peak that lets warm, moist attic air escape. The arrow shows the air rising through the gap in the deck.",
+"drawn": "Two sloping deck pieces with a gap at the peak, a hatched chevron-shaped cap above and an upward arrow in the gap.",
+"use": "Pair it with soffit intake, since exhaust alone can pull air from the house. Note slot width, vent product height and where the slot stops short of hips and walls. Quantities follow the ridge length.",
+"aka": ["Ridge cap vent", "Attic ridge ventilation"],
+"similar": [["siding-exterior/continuous-soffit-vent", "The soffit vent is the intake at the eave, the other half of the system."], ["roof-expansion-joint-section", "The expansion joint bridges a movement gap on a flat roof and carries no air."]]
+},
+"built-up-roof-with-gravel-section": {
+"answer": "A built-up roof is several layers of felt bonded with asphalt or coal tar and topped with gravel set in a flood coat. The section shows the layers in order from deck to surface.",
+"drawn": "A row of small round stones over alternating solid and dashed lines, then crosshatched insulation, then a plain deck.",
+"use": "State the number of plies, bitumen type, cover board and insulation thickness. On reroofing jobs verify the layers with a core cut. The gravel here is adhered surfacing, so removal and disposal cost more than loose stone.",
+"aka": ["BUR", "Tar and gravel roof", "Hot mop roof"],
+"similar": [["ballasted-roof-section", "Ballast is larger loose stone holding down a single membrane, shown as one thick line."]]
+},
+"mechanically-attached-membrane-seam-section": {
+"answer": "This detail shows a single-ply membrane fastened to the deck with screws and plates along its edge, then covered by the next sheet. Welding or bonding the overlap hides and seals the fasteners.",
+"drawn": "Two overlapping thick lines above crosshatched insulation, with a plate and long screw running through the lower sheet and a top rib of the steel deck.",
+"use": "Give fastener type, spacing along the seam and sheet width. Corners and perimeters usually need closer rows for wind. Screws go through the top ribs of the deck, not the low ones. Confirm that the screw passes the deck by the required amount with the actual insulation thickness.",
+"aka": ["Mechanically fastened seam", "In-seam attachment", "Lap seam"],
+"similar": [["ballasted-roof-section", "A ballasted membrane is held by stone, with no fasteners in the field."], ["open-seam-or-split", "That mark reports a seam that has failed."]]
+},
+"asphalt-shingle-courses-elevation": {
+"answer": "This pattern shows rows of asphalt shingles on a sloped roof. The short vertical ticks are the tab cutouts, offset from one row to the next so that joints do not line up.",
+"drawn": "A rectangle divided into four horizontal rows with short vertical lines in each, staggered between rows.",
+"use": "Fill roof areas on elevations with it and add a note for shingle type and exposure. It is a texture, so do not count tabs. Take quantities from the sloped roof area plus starter, ridge and waste.",
+"aka": ["Composition shingles", "Three-tab shingles", "Shingle pattern"],
+"similar": [["shingles-over-underlayment-section", "The section shows how the courses overlap on underlayment and deck."], ["siding-exterior/shake-or-shingle-siding-elevation", "Shingle siding covers a wall and is laid in irregular widths."]]
+},
+"shingles-over-underlayment-section": {
+"answer": "This section shows the layers of a shingle roof: deck, underlayment and lapped shingles. Each course covers the top of the one below it, which is how the roof sheds water.",
+"drawn": "A sloped hatched deck with a dashed line above it and four overlapping stepped lines on top, rising to the right.",
+"use": "Note deck thickness, underlayment type, exposure and nail placement. Say where self-adhered membrane replaces regular underlayment, commonly at eaves and valleys. The dashed line is the underlayment, not a hidden object.",
+"aka": ["Shingle roof section", "Shingle lap detail"],
+"similar": [["asphalt-shingle-courses-elevation", "The elevation is the face pattern of staggered tabs."], ["drip-edge-at-eave-section", "The eave detail shows the metal at the bottom end of these layers."]]
+},
+"standing-seam-panels-section": {
+"answer": "Standing seam roofing uses long metal panels joined by raised folded ribs. The section shows three seams standing above the flat pan, which keeps the joints out of the water.",
+"drawn": "A thin horizontal line with three upright hooks spaced evenly along it, each folded over at the top toward the left.",
+"use": "Specify seam height, panel width, metal thickness and clip type. Panels lengthen and shorten with temperature, so show where they are fixed and where they slide. Line up seams with walls and penetrations before fabrication.",
+"aka": ["Metal roof panels", "Raised seam metal roof"],
+"similar": [["siding-exterior/ribbed-metal-panel-section", "Ribbed panels have formed ribs and are typically fastened through the face."]]
+},
+"ballasted-roof-section": {
+"answer": "A ballasted roof holds a loose-laid membrane in place with the weight of stone or pavers. The section shows the stone on top of the membrane, insulation and deck.",
+"drawn": "Two uneven layers of rounded stones over one thick membrane line, crosshatched insulation and a plain deck.",
+"use": "Give stone size and coverage weight, and have the structure checked for it. Stone can blow or roll near edges, so perimeter treatment is different. Finding leaks means moving ballast, which belongs in repair pricing.",
+"aka": ["Loose-laid ballasted membrane", "River rock roof"],
+"similar": [["built-up-roof-with-gravel-section", "Built-up gravel is small stone stuck in bitumen over several plies."], ["mechanically-attached-membrane-seam-section", "Screws and plates hold that membrane instead of weight."]]
+},
+"foundation-waterproofing-with-drain-section": {
+"answer": "This section shows how a basement wall is kept dry: a membrane on the outside face, a drainage board over it and a perforated pipe in gravel at the footing.",
+"drawn": "A speckled concrete wall and footing, a thick line and dotted panel on its right face, and a pipe in round stones within a dashed fabric outline.",
+"use": "Check that the membrane laps the wall-to-footing joint and that the pipe drains to a sump or daylight. Show protection before backfill. The dashed line is filter fabric, which is easy to leave out of a takeoff.",
+"aka": ["Footing drain", "Foundation drain", "Perimeter drain", "Below-grade waterproofing"],
+"similar": [["landscape-irrigation/french-drain-section", "A French drain is a gravel trench out in the site, without a wall or membrane."], ["waterstop-at-construction-joint-section", "A waterstop is embedded in the concrete joint itself."]]
+},
+"waterstop-at-construction-joint-section": {
+"answer": "A waterstop is a strip cast into both sides of a concrete joint to block water from passing through. This profile has a hollow center bulb and an enlarged end in each pour.",
+"drawn": "Two speckled concrete areas meeting at a vertical joint, crossed by a dumbbell shape with black ends and an open circle at the middle.",
+"use": "Mark it on foundation walls, tanks and pits. Follow it as a continuous line around corners and between floors, because gaps at splices leak. Support it firmly before the pour so it does not fold over.",
+"aka": ["PVC waterstop", "Water bar", "Center bulb waterstop"],
+"similar": [["foundation-waterproofing-with-drain-section", "That assembly protects the outside face of the wall instead of the joint."], ["roof-expansion-joint-section", "The roof joint uses a flexible cover above the surface."]]
+},
+"ponding-water-area": {
+"answer": "This survey symbol outlines a part of the roof where water stands after rain instead of draining. Long-standing water adds load, ages some membranes faster and finds any small defect.",
+"drawn": "An irregular dashed outline with three wavy lines inside, the middle one the longest.",
+"use": "Trace the actual edge, often visible as a dirt ring, and note depth and hours since the last rain. Look for the reason, such as a clogged drain, settled insulation or deflected deck, before pricing a patch.",
+"aka": ["Standing water", "Birdbath"],
+"similar": [["wet-insulation-area", "Wet insulation is trapped below the membrane, drawn with a solid outline and hatching."], ["active-leak-location", "A leak mark is a single drop at a point, not an area of standing water."]]
+},
+"membrane-blister": {
+"answer": "A membrane blister is a raised bubble where air or moisture is trapped between roof layers. It can stay intact for years, but it is easily broken by foot traffic and then lets water in.",
+"drawn": "A solid irregular closed outline with two curved highlight lines inside that suggest a raised surface.",
+"use": "Record length, width and whether it is broken or on a seam. Track growth between surveys. Warn crews not to step on it, and avoid cutting it open during an inspection unless a repair is ready.",
+"aka": ["Roof blister", "Bubble in roofing"],
+"similar": [["wet-insulation-area", "Wet insulation has the same free shape with hatching and the word WET."], ["ponding-water-area", "Ponding is dashed with wavy water lines."]]
+},
+"open-seam-or-split": {
+"answer": "This mark shows where a membrane lap has come apart or the sheet itself has split. Either one is a direct path for water and usually needs quick repair.",
+"drawn": "A horizontal line that opens in the middle into a pointed eye shape filled with diagonal hatching.",
+"use": "Align the symbol with the real direction of the seam. Note open length and which it is, because a failed weld and a split from movement need different repairs. Probe the adjoining seam to find the true end.",
+"aka": ["Failed seam", "Seam void", "Membrane split"],
+"similar": [["puncture-or-tear-in-membrane", "A puncture is damage at a point from impact, drawn as a jagged star."], ["mechanically-attached-membrane-seam-section", "That section shows a sound lap as it should be built."]]
+},
+"wet-insulation-area": {
+"answer": "This symbol outlines roof insulation that has taken on water below the membrane. Wet insulation loses thermal value and can corrode or rot the deck, so it is commonly removed during reroofing.",
+"drawn": "An irregular solid outline filled with diagonal lines, with the word WET in the center.",
+"use": "Mark boundaries from an infrared, capacitance or nuclear moisture survey, and confirm with core cuts. Total the areas in square feet as a separate line item, since replacement quantities drive the bid.",
+"aka": ["Moisture area", "Saturated insulation"],
+"similar": [["ponding-water-area", "Ponding water sits on top of the roof and is shown with a dashed edge."], ["roof-core-cut-location", "The core mark is the point where the wet reading was checked."]]
+},
+"roof-core-cut-location": {
+"answer": "A roof core cut location marks where a plug was taken through the roof to see its layers and moisture. It tells the estimator what is really there, including hidden older roofs.",
+"drawn": "A circle with short ticks crossing it at top, bottom, left and right, and the letter C in the center.",
+"use": "Number each core and list membrane, insulation type and thickness, and deck in a table. Record whether it was wet and that the hole was patched. Take several across a large roof, as sections may differ.",
+"aka": ["Core sample", "Test cut", "Roof core"],
+"similar": [["general-contractor-punch/test-sample-location", "The general sample mark is a circle with a center dot and a label such as T-1."], ["foundations-geotechnical/soil-boring-location", "A soil boring samples ground, not roofing."]]
+},
+"roof-repair-area": {
+"answer": "A roof repair area shows the limits of roofing to be patched or replaced, with an example size of 4 feet by 6 feet. It turns survey findings into a quantity a contractor can price.",
+"drawn": "A dashed rectangle with the word REPAIR and the size 4' x 6' inside.",
+"use": "Draw it to scale and extend past the defect far enough to reach sound material. State the scope, membrane only or down to the deck. Number the areas so the bid, photos and invoices agree.",
+"aka": ["Patch area", "Roof patch"],
+"similar": [["wet-insulation-area", "The WET outline records a finding, while the repair box defines the work."], ["walkway-pads-plan", "Walk pads are dotted solid rectangles in a row."]]
+},
+"active-leak-location": {
+"answer": "This symbol marks a spot where water is currently getting into the building through the roof. The letter L stands for leak, and the point may be the interior drip or the roof entry, so the note should say which.",
+"drawn": "An outlined water drop, point up, with a capital L in its lower half.",
+"use": "Plot interior drips on the roof plan by measuring from walls or columns. Water travels along the deck, so search upslope from the mark. Add the date, weather and wind direction for each report.",
+"aka": ["Roof leak", "Leak point"],
+"similar": [["general-contractor-punch/water-leak-or-stain", "The punch symbol has a solid drop in a dashed square and also covers old stains."], ["ponding-water-area", "Ponding water may sit on a roof that is not leaking."]]
+},
+"puncture-or-tear-in-membrane": {
+"answer": "This mark locates a hole or tear in the roof membrane, usually from a dropped tool, foot traffic, hail or wind-blown debris. Even a small one can soak a wide area of insulation.",
+"drawn": "A jagged starburst outline with a small solid black polygon at the center.",
+"use": "Note the size and likely cause, and mark the spot on the roof with something removable. Check the insulation under it before patching. A cluster near a unit suggests service traffic and a need for walk pads.",
+"aka": ["Membrane hole", "Roof puncture"],
+"similar": [["open-seam-or-split", "A seam failure runs in a line and is drawn as an eye-shaped opening."], ["membrane-blister", "A blister is raised but may still be watertight."]]
+}
+}

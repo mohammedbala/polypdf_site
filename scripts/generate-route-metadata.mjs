@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import symbolPages from './toolsets/symbol-pages.cjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const buildDirectory = path.resolve(root, process.env.BUILD_PATH || 'build');
@@ -55,9 +56,20 @@ const renderMetadata = (entry, url) => {
   return html;
 };
 
-for (const [route, entry] of Object.entries(metadata)) {
+// Symbol pages have their own data file and sitemap, because there are too many to put in the JavaScript bundle.
+const symbols = await symbolPages.writeSymbolFiles(await symbolPages.loadSymbolPages(), buildDirectory);
+fs.mkdirSync(path.join(root, '.tmp'), { recursive: true });
+fs.writeFileSync(path.join(root, symbolPages.DATA_FILE), JSON.stringify(symbols));
+fs.writeFileSync(path.join(buildDirectory, 'sitemap-symbols.xml'), symbolPages.symbolSitemap(symbols));
+symbolPages.writeCatalog(symbols, buildDirectory);
+// The library and pack pages point to the same information as JSON.
+const jsonVersion = (route) => (route === '/toolsets' ? `${origin}/toolsets/catalog.json` : /^\/toolsets\/[a-z0-9-]+$/.test(route) && `${origin}${route}/symbols.json`);
+
+for (const [route, entry] of [...Object.entries(metadata), ...symbols.map((page) => [page.route, page.metadata])]) {
   const url = `${origin}${route === '/' ? '/' : `${route.replace(/\/+$/, '')}/`}`;
-  const html = renderMetadata(entry, url);
+  const json = jsonVersion(route);
+  const page = renderMetadata(entry, url);
+  const html = json ? page.replace('</head>', `<link rel="alternate" type="application/json" href="${json}" /></head>`) : page;
 
   const outputDirectory = route === '/' ? buildDirectory : path.join(buildDirectory, route.slice(1));
   fs.mkdirSync(outputDirectory, { recursive: true });
@@ -74,4 +86,4 @@ fs.writeFileSync(
   renderMetadata(notFoundMetadata, `${origin}/404/`)
 );
 
-console.log(`Generated server-readable metadata for ${Object.keys(metadata).length} routes and the 404 page.`);
+console.log(`Generated server-readable metadata for ${Object.keys(metadata).length} routes, ${symbols.length} symbol pages and the 404 page.`);

@@ -26,6 +26,8 @@ const { growthPages } = req('lib/growthPages.js');
 const { blogPosts, blogPostPath } = req('lib/blogPosts.js');
 const { DOWNLOADS } = req('lib/platform.js');
 const siteRelease = req('lib/siteRelease.json');
+const toolsetLibrary = req('lib/toolsets.json');
+const { LICENSE: symbolLicense } = require('./toolsets/symbol-pages.cjs');
 const { commercialOffer } = req('lib/commercialOffer.js');
 
 const ORIGIN = 'https://www.polypdf.com';
@@ -219,6 +221,36 @@ const buildStructuredData = (route) => {
     return wrap([
       breadcrumbs([['/'], [route]]), organization(), softwareApplication(routeMetadata['/'].description),
       { ...webPage(route), mainEntity: { '@id': APP_ID }, about: { '@id': APP_ID }, dateModified: metadata.dateModified }
+    ]);
+  }
+
+  if (route === '/toolsets') {
+    return wrap([
+      breadcrumbs([['/'], [route, 'Toolset library']]),
+      { ...webPage(route), '@type': 'CollectionPage', dateModified: metadata.dateModified },
+      {
+        '@type': 'ItemList', name: 'PolyPDF toolset library', numberOfItems: toolsetLibrary.packs.length,
+        itemListElement: toolsetLibrary.packs.map((pack, index) => ({
+          '@type': 'ListItem', position: index + 1, name: pack.title, url: absolute(`/toolsets/${pack.slug}`)
+        }))
+      },
+      {
+        '@type': 'Dataset', '@id': `${ORIGIN}/toolsets/#dataset`, name: 'PolyPDF construction and engineering symbol library', url: absolute(route),
+        description: `${toolsetLibrary.symbolCount.toLocaleString('en-US')} construction and engineering drawing symbols in ${toolsetLibrary.packCount} packs. Each entry has a meaning, a description of the drawing, other names, similar symbols and direct SVG, DXF, PDF and PNG files.`,
+        version: toolsetLibrary.version, dateModified: toolsetLibrary.releaseDate, isAccessibleForFree: true, license: symbolLicense.url,
+        creator: { '@id': ORG_ID }, publisher: { '@id': ORG_ID },
+        distribution: [
+          { '@type': 'DataDownload', name: 'Library catalog', encodingFormat: 'application/json', contentUrl: `${ORIGIN}/toolsets/catalog.json` },
+          { '@type': 'DataDownload', name: 'Every pack', encodingFormat: 'application/zip', contentUrl: ORIGIN + toolsetLibrary.complete.file, contentSize: `${toolsetLibrary.complete.bytes} B` }
+        ]
+      }
+    ]);
+  }
+  const toolsetPack = toolsetLibrary.packs.find((pack) => route === `/toolsets/${pack.slug}`);
+  if (toolsetPack) {
+    return wrap([
+      breadcrumbs([['/'], ['/toolsets', 'Toolset library'], [route, toolsetPack.title]]),
+      { ...webPage(route), dateModified: metadata.dateModified }
     ]);
   }
 

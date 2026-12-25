@@ -1,0 +1,380 @@
+{
+"general-warning": {
+"answer": "An exclamation mark in a triangle is the general warning symbol, telling people to stop and look for a hazard described nearby. It is the fallback when no specific pictogram fits the danger.",
+"drawn": "Rounded triangle in heavy outline with a solid exclamation mark, wide at the top and tapering to a separate dot.",
+"use": "Place it on site safety plans, equipment layouts and marked-up drawings, always with words saying what the hazard is. Standing alone it tells the crew nothing they can act on. If a specific mark exists for the danger, such as shock or falling loads, use that instead.",
+"aka": ["caution triangle", "warning triangle", "exclamation point triangle"],
+"similar": [["electrical-shock-hazard", "The shock mark swaps the exclamation point for a lightning bolt and names one danger only."]]
+},
+"electrical-shock-hazard": {
+"answer": "The lightning bolt in a triangle warns of electrical shock from live parts nearby. Panels, switchgear, exposed conductors and temporary power equipment are typical places to see it.",
+"drawn": "Outlined triangle with rounded corners holding one solid black lightning bolt that points down.",
+"use": "Put it on layout plans at electrical rooms, open panels and energized work areas. Write the voltage beside it and who controls access. For overhead lines on a site plan, mark the line itself as well, because a single triangle does not show how far the danger runs.",
+"aka": ["high voltage symbol", "electric shock warning", "electrical hazard sign"],
+"similar": [["lockout-point", "The lockout mark is a padlock and shows where power is shut off and locked, not where a shock can occur."], ["general-warning", "A plain exclamation mark does not say that electricity is the danger."]]
+},
+"fall-hazard-open-edge": {
+"answer": "This warning marks an open edge where a person could fall to a lower level. Leading edges, floor openings, unprotected roofs and excavation rims are the situations it covers.",
+"drawn": "Triangle with a solid block at lower left and a stick figure tumbling head down off its right side.",
+"use": "Show it on floor plans and roof plans along the full length of the edge, not at one spot. Note the height and the protection planned, such as guardrail, covers or tie-off. Update the plan as decking and walls go in, since open edges move every day.",
+"aka": ["fall hazard sign", "drop off warning", "leading edge hazard"],
+"similar": [["tripping-hazard", "Tripping shows a running figure catching a foot on a small block, a fall on the same level."], ["slippery-surface-hazard", "The slipping figure leans backward over a wavy line instead of dropping from an edge."]]
+},
+"tripping-hazard": {
+"answer": "A tripping hazard symbol warns that something at foot level can catch a person who is walking. Cords, hoses, raised thresholds, anchor bolts and uneven slabs are common reasons.",
+"drawn": "Figure pitching forward inside a triangle, back foot caught on a small black block that sits on a ground line.",
+"use": "Add it to walkway and housekeeping plans, and to punch lists where a floor transition was left uneven. Say what the obstacle is so somebody can remove it, cover it or ramp it. Fixing the hazard is better than marking it for long.",
+"aka": ["trip hazard sign", "watch your step", "obstacle warning"],
+"similar": [["slippery-surface-hazard", "Slippery surface shows a figure falling backward above a wavy line, with no block at the feet."], ["fall-hazard-open-edge", "The open edge mark is for a drop to a lower level, with the figure upside down."]]
+},
+"slippery-surface-hazard": {
+"answer": "This triangle warns of a slippery walking surface, such as wet, icy, oily or freshly coated floor. The danger is losing footing, not catching a toe on something.",
+"drawn": "A figure with legs kicked out and one arm raised falls backward over a single wavy line, all within a triangle.",
+"use": "Use it on site plans near wash areas, entrances in winter, floor coating work and mechanical rooms with drips. Write the cause and how long it will last. Include the walking route around it, since people will cut through if none is shown.",
+"aka": ["wet floor sign", "slip hazard sign", "slippery when wet"],
+"similar": [["tripping-hazard", "The tripping figure falls forward over a block on a straight ground line."]]
+},
+"overhead-load-hazard": {
+"answer": "A block hanging from a hook in a triangle warns that suspended loads pass overhead. Nobody should stand or walk beneath a load on a crane or hoist.",
+"drawn": "Crane hook on a vertical line, with two short sling legs down to a solid black rectangular load.",
+"use": "Mark it on lift plans, shop layouts and logistics plans over the whole swing or travel area. Outline the zone and note when picks happen. Check the plan for walkways, trailers and break areas that fall inside the path of the load.",
+"aka": ["suspended load warning", "crane overhead sign", "overhead crane hazard"],
+"similar": [["steel-erection-welding/lifting-point-with-sling", "The erection mark shows where to rig and pick a piece, while this triangle warns people to stay clear."]]
+},
+"flammable-material-hazard": {
+"answer": "The flame in a triangle warns that materials nearby catch fire easily. Fuel storage, solvents, gas cylinders and some adhesives and coatings are the usual cause.",
+"drawn": "Solid flame with a small white teardrop at its base, standing over a short horizontal bar inside the triangle.",
+"use": "Place it at storage cabinets, fuel tanks and spray areas on site and floor plans. List the product and quantity. Then look at what is close by, especially hot work, heaters and electrical equipment, and show the nearest extinguisher on the same sheet.",
+"aka": ["flammable sign", "fire hazard symbol", "flammable liquid warning"],
+"similar": [["hot-surface-hazard", "Hot surface shows three wavy heat lines over a thick bar and warns of burns, not ignition."], ["no-open-flames", "The prohibition sign is a circle with a slash and tells people what not to do near fuel."]]
+},
+"hot-surface-hazard": {
+"answer": "Three wavy lines rising from a bar warn of a surface hot enough to burn skin. The surface may look normal, which is why pipes, ovens, engines and exhaust stacks get this mark.",
+"drawn": "Triangle containing one thick horizontal bar with three S-shaped heat lines floating above it.",
+"use": "Use it on equipment layouts and piping plans at steam lines, boilers, kitchen equipment and generators. State whether insulation or a guard is planned. If workers must reach past the hot item to a valve or switch, call that out to the designer.",
+"aka": ["burn hazard", "caution hot", "hot surface warning"],
+"similar": [["flammable-material-hazard", "A solid flame means something can catch fire, not just burn you by touch."]]
+},
+"entanglement-hazard-rotating-parts": {
+"answer": "Two meshed gears in a warning triangle mean rotating machinery that can catch and pull in clothing, hair, gloves or fingers. Shafts, belts, chains, augers and rollers all present this danger.",
+"drawn": "A larger and a smaller black gear with white centers, touching side by side within a triangle.",
+"use": "Show it on machine layouts at drives, conveyors and mixers. Record the guard at each point and the nearest stop button. Remember that gloves can make this hazard worse, so check that glove requirements nearby do not conflict with work at the machine.",
+"aka": ["rotating parts warning", "moving parts hazard", "pinch point gears", "caught-in hazard"],
+"similar": [["energy-isolation-point-tag", "The isolation tag marks where to cut and lock the power before anyone opens the guard."]]
+},
+"forklift-traffic-hazard": {
+"answer": "A forklift inside a triangle warns people on foot that powered lift trucks work or cross here. Operators often have poor sight lines, so separation matters more than alertness.",
+"drawn": "Side view of a black forklift with a raised mast at the right and a small square load on its forks.",
+"use": "Place it at aisle crossings, dock doors, blind corners and yard gates on warehouse and site plans. Draw the truck route and the walkway as separate lines. Points where the two lines cross deserve a mirror, stop line or barrier.",
+"aka": ["forklift warning sign", "industrial truck traffic", "lift truck hazard"],
+"similar": [["no-pedestrian-access", "The walking figure with a slash bans people on foot instead of warning them about trucks."]]
+},
+"toxic-material-hazard": {
+"answer": "The skull and crossbones in a triangle warns of poisonous material that can cause serious harm or death if breathed, swallowed or absorbed. Treat it as a reason to find the safety data sheet before going further.",
+"drawn": "Black skull with round white eye sockets and gapped teeth, set above two crossed bones in a triangle.",
+"use": "Mark storage rooms, treatment areas and contaminated ground on site plans. Name the substance, because the protective gear depends on it. Note ventilation, monitoring and the closest eyewash or shower on the same drawing.",
+"aka": ["poison symbol", "skull and crossbones", "acute toxicity warning"],
+"similar": [["corrosive-material-hazard", "Corrosive shows liquid dripping from two containers and eating into a surface."], ["biological-hazard", "The three-lobed trefoil is for infectious or biological material, not chemical poison."]]
+},
+"corrosive-material-hazard": {
+"answer": "This symbol warns of corrosive material that can destroy skin, eyes and metal on contact. Strong acids and alkalis, battery fluid and some cleaning chemicals belong in this group.",
+"drawn": "Two tilted containers drip onto a thick black slab inside the triangle, and the top of the slab is pitted where drops land.",
+"use": "Expect it at chemical feed rooms, battery rooms and pool treatment areas. Show the eyewash and shower near it and check that the path between them is clear. Keep acids and bases apart on the layout, and note containment beneath the tanks.",
+"aka": ["corrosive sign", "acid hazard", "corrosion symbol"],
+"similar": [["toxic-material-hazard", "The skull and crossbones means poison, which may do no visible damage to skin or metal."]]
+},
+"radiation-hazard": {
+"answer": "The three-bladed trefoil warns of ionizing radiation from radioactive material or equipment that produces it. X-ray rooms, industrial radiography and gauges with sealed sources are examples.",
+"drawn": "Three black wedges spaced evenly around a small solid circle, two at the top and one pointing down, inside a triangle.",
+"use": "Use it on floor plans to show the boundary of a controlled area, not just the location of the source. Name the radiation safety contact and when the source is in use. Never place shielding or access notes from guesswork. They come from the qualified expert for the project.",
+"aka": ["radiation trefoil", "ionizing radiation warning", "radioactive symbol"],
+"similar": [["biological-hazard", "The biohazard mark has three open crescent rings that overlap, not solid wedges."], ["laser-hazard", "A laser burst has thin radiating lines and a beam, and the danger is intense light."]]
+},
+"biological-hazard": {
+"answer": "The biohazard symbol warns of infectious or biological material that could make people sick. Labs, medical waste rooms, sewage work and some cleanup jobs call for it.",
+"drawn": "Three open crescents overlap around a central ring to form a trefoil, set in a triangle outline.",
+"use": "Mark it at waste holding rooms, lab suites and contaminated areas on floor plans. List entry rules, protective clothing and the waste container type. On renovation jobs, find out whether old lab sinks or drain lines served the area before anyone cuts into them.",
+"aka": ["biohazard", "biohazard sign", "infectious waste symbol"],
+"similar": [["radiation-hazard", "Radiation uses three solid blades around a dot."], ["toxic-material-hazard", "The skull stands for poisonous chemicals instead of living agents."]]
+},
+"laser-hazard": {
+"answer": "A starburst with a beam warns of laser light that can injure eyes or skin. Reflected light can also be dangerous, so the hazard may cover a whole room and not only the beam path.",
+"drawn": "Burst of thin lines radiating from a black center, with one thicker line running out to the right, inside a triangle.",
+"use": "Place it at entrances to laser rooms and at cutting or survey equipment of concern on floor plans. Write the laser class from the equipment label. Check doors, windows and shiny surfaces along the beam line, and note any warning light or interlock at the door.",
+"aka": ["laser warning sign", "laser radiation symbol", "laser beam caution"],
+"similar": [["radiation-hazard", "The trefoil of solid blades is for ionizing radiation such as X-rays, which lasers do not emit."]]
+},
+"high-noise-area": {
+"answer": "A loudspeaker with sound waves in a triangle marks an area loud enough to harm hearing over time. It describes the condition of the place, while a separate sign tells people what to wear.",
+"drawn": "Solid black speaker shape facing right with two curved sound waves in front of it, inside a triangle.",
+"use": "Outline the noisy zone on plant and site plans around generators, compressors, saws and pile driving. Add the measured level and the date if one was taken. Pair it with the hearing protection mark at every way into the zone.",
+"aka": ["loud noise hazard", "noise warning sign", "high noise zone"],
+"similar": [["hearing-protection-required", "The black disc with earmuffs is an order to wear protection, not a warning about the area."]]
+},
+"confined-space-entry-hazard": {
+"answer": "This symbol warns that the opening leads into a confined space, such as a tank, vault, manhole or pit. Bad air, engulfment and difficult rescue make these spaces dangerous even when they look empty.",
+"drawn": "Standing figure partly below ground line, centered in a gap between two surfaces that step down like the rim of a pit.",
+"use": "Mark every such opening on utility, process and site plans, including ones that only open for maintenance. Note whether a permit applies, what air testing is planned and how a person would be brought out. Crews most often overlook sumps, crawl spaces and new vaults.",
+"aka": ["permit required confined space", "confined space sign", "manhole entry warning"],
+"similar": [["fall-hazard-open-edge", "The fall mark shows a tumbling figure and concerns the drop, not the air or the escape route."]]
+},
+"hard-hat-required": {
+"answer": "Hard hat required means everyone past this point must wear head protection. The solid disc with a white picture is a common way to show a mandatory action as opposed to a warning.",
+"drawn": "Black disc with a white face shape under a ribbed, brimmed helmet, and the words HARD HAT below.",
+"use": "Place it on site logistics plans at gates, trailers and building entries. Show where the zone ends as well, such as at the site office. If overhead work comes and goes, note the dates so the rule stays believable.",
+"aka": ["head protection required", "helmet required sign", "hard hat area"],
+"similar": [["face-shield-required", "The face shield mark also shows headgear but has a large clear visor over the face and the word FACE."]]
+},
+"eye-protection-required": {
+"answer": "This sign requires eye protection, such as safety glasses or goggles, in the marked area. Grinding, cutting, drilling, chemical handling and overhead work are the usual reasons.",
+"drawn": "White face with solid black glasses and a short mouth line on a black disc, with EYES lettered underneath.",
+"use": "Put it on shop layouts and work area plans near saws, grinders and chemical stations. State the type needed, because side-shield glasses, goggles and dark welding lenses protect against different things. Check that an eyewash is near any station that handles liquids.",
+"aka": ["safety glasses required", "wear goggles sign", "eye PPE"],
+"similar": [["face-shield-required", "A face shield covers the whole face and usually goes over glasses, not in place of them."], ["emergency-eyewash", "The eyewash is a black square with an eye over water and shows treatment equipment, not a rule."]]
+},
+"hearing-protection-required": {
+"answer": "Hearing protection required tells workers to wear earplugs or earmuffs in this area. It goes with noise that can cause permanent hearing loss without any pain to warn you.",
+"drawn": "White oval head wearing large earmuffs with a band over the top, on a black disc. HEARING appears below.",
+"use": "Show it at each entrance to mechanical rooms, generator yards and demolition zones on the plan. Note if double protection is called for. Make sure alarms and backup signals can still be noticed by people wearing muffs, and add a visual signal where they cannot.",
+"aka": ["ear protection required", "wear ear plugs sign", "hearing PPE"],
+"similar": [["high-noise-area", "The triangle with a speaker warns of noise but does not state what to wear."]]
+},
+"protective-gloves-required": {
+"answer": "A white glove on a black disc means protective gloves must be worn for work here. The right glove depends on the hazard, since cut, heat, chemical and electrical gloves are not interchangeable.",
+"drawn": "Raised open glove in white, fingers up and thumb to the right, with a separate cuff band. The label reads GLOVES.",
+"use": "Add it at material handling, glass, sheet metal and chemical stations on layout plans, with the glove type written next to it. Leave it off areas with rotating tools, where a glove can be caught and drag the hand in.",
+"aka": ["hand protection required", "wear gloves sign", "glove PPE"],
+"similar": [["do-not-touch", "Do not touch shows a black hand crossed out by a slash in an open ring."]]
+},
+"safety-footwear-required": {
+"answer": "This mark requires protective footwear, such as boots with a toe cap or puncture-resistant sole. Heavy materials, nails, hot work and rough ground are typical reasons for it.",
+"drawn": "White lace-up boot facing right with a thick sole, on a black disc above the word FOOTWEAR.",
+"use": "Show it on site entry plans, loading docks and shop floors. Write out the features required, since toe protection and electrical hazard soles are separate things. Remember delivery drivers and visitors, who are the people most likely to arrive in regular shoes.",
+"aka": ["safety boots required", "steel toe boots required", "foot protection sign"],
+"similar": [["hard-hat-required", "The hard hat disc uses the same style but calls for head protection."]]
+},
+"high-visibility-vest-required": {
+"answer": "High visibility vest required means everyone in the area must wear bright, reflective clothing so drivers and operators can see them. It applies wherever people work near moving vehicles or equipment.",
+"drawn": "White sleeveless vest with a V neck, two dark shoulder stripes and two dark waist bands on a black disc. HI-VIS is below.",
+"use": "Mark it at truck gates, laydown yards, roadwork and crane areas on logistics plans. Note the garment class if the project sets one, and whether night work changes it. A vest does not replace a barrier, so still draw separate walking routes.",
+"aka": ["hi-vis vest", "safety vest required", "reflective vest sign"],
+"similar": [["fall-protection-harness-required", "The harness mark shows a whole person with crossed straps and a lanyard."]]
+},
+"fall-protection-harness-required": {
+"answer": "A person with crossed straps means a full-body harness, connected to an anchor, must be worn here. Wearing the harness alone does nothing. It has to be tied off to something rated to hold a fall.",
+"drawn": "White figure on a black disc with X straps on the chest, leg straps and a line rising from the shoulder. HARNESS is lettered below.",
+"use": "Use it on roof plans, steel erection plans and lift areas where guardrail is not provided. Show the anchor locations on the same sheet and check the clearance below for the type of lanyard used. Include a rescue plan note.",
+"aka": ["harness required sign", "tie-off required", "personal fall arrest required"],
+"similar": [["fall-protection-anchor-point", "The anchor mark, lettered AP, shows where the lifeline or lanyard attaches."], ["fall-hazard-open-edge", "The open edge triangle warns about the drop but does not say which protection to use."]]
+},
+"respirator-required": {
+"answer": "Respirator required means the air in the marked area is not safe to breathe without the specified respirator. Dust, fumes, silica, asbestos work and paint vapors are frequent causes.",
+"drawn": "White head wearing a black half mask with two round filter cartridges, on a black disc. RESPIRATOR is written beneath.",
+"use": "Outline the affected zone on the plan and name the respirator and cartridge type. Filters do not help where oxygen is low. Users also need fit testing, so note who is cleared to enter, and show the change-out or decontamination area.",
+"aka": ["respiratory protection required", "wear respirator sign", "breathing protection"],
+"similar": [["face-shield-required", "A face shield guards against splash and debris but does not clean the air."], ["confined-space-entry-hazard", "Confined spaces may lack oxygen, which a cartridge respirator cannot fix."]]
+},
+"face-shield-required": {
+"answer": "This sign requires a face shield, a clear visor that protects the whole face from splash, sparks and flying pieces. Safety glasses normally stay on under it.",
+"drawn": "White helmet with a wide brim and a framed visor surrounding a small face, on a black disc with the word FACE.",
+"use": "Place it at grinding benches, chemical transfer points and cutting stations on layouts. State whether an arc-rated or welding shield is needed, since a plain clear visor protects from neither. Check headroom where shields flip up beneath low piping.",
+"aka": ["face protection required", "wear face shield sign", "visor required"],
+"similar": [["eye-protection-required", "The EYES sign shows only glasses on a bare face."], ["hard-hat-required", "A hard hat sign has no visor frame around the face."]]
+},
+"no-smoking": {
+"answer": "No smoking means lighting or using cigarettes is banned in the marked area. It may be there for fire risk, health rules or building policy, so the reason decides how far the ban extends.",
+"drawn": "Thick ring and diagonal slash over a horizontal cigarette with a curl of smoke rising from the right end.",
+"use": "Mark fuel storage, gas cylinders, roofs with solvent work and building entries. On a site plan, also show where smoking is allowed, because people will pick their own spot otherwise. Say if vaping is included.",
+"aka": ["smoking prohibited", "no smoking sign"],
+"similar": [["no-open-flames", "No open flames covers anything that burns openly, such as torches, matches and candles, not only smoking."]]
+},
+"no-open-flames": {
+"answer": "No open flames bans anything that burns openly, including matches, lighters, torches and candles. It belongs near fuel, solvents, gas and dust that could ignite.",
+"drawn": "Burning match, drawn as a black stick and flame, behind a diagonal slash in a heavy circle.",
+"use": "Draw the zone around tanks, spray booths and cylinder storage, not just the tank itself. Check it against the hot work plan, since welding, grinding and roofing torches can also start a fire. Note who can issue a permit for an exception.",
+"aka": ["no naked flames", "no matches sign"],
+"similar": [["no-smoking", "The no smoking version shows a cigarette with smoke instead of a lit match."], ["flammable-material-hazard", "The flame in a triangle tells you flammable material is present but does not state the ban."]]
+},
+"no-pedestrian-access": {
+"answer": "A walking figure with a slash means people on foot may not use this way. Vehicles or equipment may still pass, which is what separates it from a full closure.",
+"drawn": "Walking person in solid black, crossed by a slash from upper left to lower right within a thick ring.",
+"use": "Place it at haul roads, equipment aisles and vehicle gates on logistics plans. Draw the approved walkway on the same sheet. A ban without a marked alternative tends to be ignored, especially between parking and the work area.",
+"aka": ["no pedestrians", "no walking", "pedestrians prohibited"],
+"similar": [["do-not-enter", "Do not enter is a solid disc with a white bar and stops all entry, not just walkers."]]
+},
+"do-not-touch": {
+"answer": "Do not touch means keep hands off the marked item. It may be hot, live, freshly coated, sensitive or under test, so the note beside it should say which.",
+"drawn": "Black raised hand behind a diagonal slash in a heavy ring.",
+"use": "Use it on equipment drawings and inspection markups at wet finishes, calibrated instruments and settings that must stay fixed. For anything that could start up or shock someone, use lockout and guarding instead of depending on a sign.",
+"aka": ["no touching", "hands off sign"],
+"similar": [["protective-gloves-required", "A white glove on a black disc means work here is allowed with gloves on."]]
+},
+"no-mobile-phones": {
+"answer": "No mobile phones means phones must not be used, and sometimes must be switched off, in this area. Fuel handling, sensitive equipment and places where distraction could cause an accident are typical reasons.",
+"drawn": "Upright smartphone with a round home button, crossed by a slash inside a thick black circle.",
+"use": "Show it at fueling points, crane cabs, equipment routes and testing rooms. State whether the phone may be carried or must stay outside. Make sure people in the zone still have a way to call for help, such as a radio or fixed phone.",
+"aka": ["no cell phones", "cell phone use prohibited", "phones off"],
+"similar": [["emergency-phone", "The emergency phone is a white handset on a black square and shows where to call for help."]]
+},
+"do-not-enter": {
+"answer": "A disc with a horizontal bar means do not enter from this side. On a safety plan it closes an area or a direction of travel to everyone.",
+"drawn": "Solid black circle with a white horizontal rectangle across the middle. No figure, slash or lettering is used.",
+"use": "Place it at each entrance to the closed area, facing the way people would approach. Pair it with a real barrier for serious hazards. On traffic layouts, check whether it only controls wrong-way travel, since the area behind it can still be in use.",
+"aka": ["no entry", "no entry sign", "entry prohibited"],
+"similar": [["no-pedestrian-access", "That sign has a walking figure and bans only people on foot."], ["traffic-highway/do-not-enter-sign", "The highway version is a square roadway sign that stops wrong-way drivers."]]
+},
+"first-aid-station": {
+"answer": "A white cross on a square marks the first aid station, where supplies or trained help for injuries can be found. New arrivals should learn its location before starting work.",
+"drawn": "Bold white cross with equal arms on a black square with rounded corners, above the words FIRST AID.",
+"use": "Include it on site safety plans, evacuation maps and floor plans. Show the exact room or trailer, not only the building. Note who is trained and on which shift. On large sites, compare walking time from the farthest work area.",
+"aka": ["first aid kit location", "first aid symbol", "medical station"],
+"similar": [["stretcher-location", "The stretcher mark shows a person lying on a wheeled cot with only a small cross above."], ["automated-external-defibrillator", "The AED uses a heart with a lightning bolt."]]
+},
+"automated-external-defibrillator": {
+"answer": "The AED symbol shows where an automated external defibrillator is kept. The device checks heart rhythm and can deliver a shock to a person in sudden cardiac arrest, and it gives spoken directions to the user.",
+"drawn": "White heart with a black lightning bolt through its center, on a black rounded square. AED is written below.",
+"use": "Mark each unit on evacuation maps and floor plans, placed by corridor or lobby and not behind locked doors. Show the wall cabinet if there is one. Someone should be named to check battery and pad dates, and the plan is a good place to keep that contact.",
+"aka": ["AED", "defibrillator", "heart defibrillator location"],
+"similar": [["first-aid-station", "First aid is a plain white cross and may not have an AED there."]]
+},
+"emergency-eyewash": {
+"answer": "An emergency eyewash is a fixture that flushes both eyes with a gentle flow of water after a splash. It has to be reached fast by a person who may not be able to see.",
+"drawn": "White eye above two small sprays of dots rising from a flat basin line, on a black square labeled EYEWASH.",
+"use": "Place it on plumbing plans and safety plans near chemicals and battery charging. Walk the path on paper and look for doors, steps and stored material in the way. Plumbing needs a tempered supply, a drain decision and a valve that cannot be shut off by accident.",
+"aka": ["eyewash station", "eye wash fountain", "EW"],
+"similar": [["emergency-safety-shower", "The shower drenches the whole body, shown as a figure below a shower head."], ["eye-protection-required", "The EYES disc is about wearing protection before a splash happens."]]
+},
+"emergency-safety-shower": {
+"answer": "An emergency safety shower drenches a person who has been splashed with a harmful chemical or whose clothing is on fire. One pull or push should start it and leave both hands free.",
+"drawn": "White figure standing beneath a wide shower head with drops falling, on a black square above the word SHOWER.",
+"use": "Coordinate the location on plumbing, floor and safety plans. The flow is large, so check pipe size, water temperature and where the water will go if no floor drain is provided. Keep electrical outlets and equipment out of the spray area.",
+"aka": ["drench shower", "deluge shower", "safety shower", "ESS"],
+"similar": [["emergency-eyewash", "The eyewash treats only the eyes and is drawn with a large eye."], ["plumbing-piping/shower-stall", "A shower stall is an ordinary bathing fixture with walls and a drain."]]
+},
+"stretcher-location": {
+"answer": "This marks where a stretcher or rescue litter is stored for moving an injured person. It helps most on large sites, plants and tunnels, where an ambulance crew cannot reach the work directly.",
+"drawn": "White figure lying on a wheeled cot below a small white cross, on a black square. STRETCHER is lettered beneath.",
+"use": "Put it on the site safety plan with the first aid station and the ambulance meeting point. Trace the carrying route and look for turns, stairs and hoists too small for a person lying flat. Note the type, such as basket or folding.",
+"aka": ["rescue litter", "stokes basket location", "emergency stretcher"],
+"similar": [["first-aid-station", "The first aid mark is just a large cross and points to treatment, not transport."]]
+},
+"emergency-phone": {
+"answer": "A handset with a small cross marks a telephone for calling emergency help. Fixed phones matter in basements, tunnels and remote yards where cell service is weak.",
+"drawn": "White telephone handset tilted across a black square, a small white cross at the lower right corner, and PHONE below.",
+"use": "Show it on evacuation plans and in low-voltage drawings so the line is actually provided. Write the number to dial and the site address on the plan, since callers under stress forget both. Test that it reaches an outside line or a staffed desk.",
+"aka": ["emergency telephone", "SOS phone"],
+"similar": [["no-mobile-phones", "The phone with a slash bans cell phone use in the area."], ["fire-alarm-pull-station", "A pull station sounds the fire alarm but does not let you speak to anyone."]]
+},
+"spill-kit-location": {
+"answer": "A spill kit symbol shows where absorbents and cleanup supplies are kept for leaks of fuel, oil or chemicals. Quick access keeps a small leak out of drains and soil.",
+"drawn": "White tapered bin with a flat lid and a black drop on its front, on a black square with SPILL KIT below.",
+"use": "Place it on site logistics and environmental plans near fuel tanks, chemical storage and equipment parking. Compare it with the closest storm inlet, because that is where a spill will head first. Note the kit capacity and what liquids it handles.",
+"aka": ["spill response kit", "spill station", "absorbent kit"],
+"similar": [["corrosive-material-hazard", "The triangle with dripping containers warns about the chemical, not the cleanup supplies."]]
+},
+"emergency-exit-route": {
+"answer": "A running figure, doorway and arrow point out the way to an emergency exit. The picture needs no words, so it also works for people who do not read the local language.",
+"drawn": "Wide black rectangle with a white figure running through a door frame at left and a large white arrow pointing right.",
+"use": "Use it on evacuation maps and signage plans at each turn along the route. Flip or rotate it so the arrow agrees with the plan as posted on the wall. Check that the path does not pass through locked rooms or work areas that close off.",
+"aka": ["running man exit sign", "evacuation route sign", "escape route"],
+"similar": [["exit-sign-directional", "The directional exit sign spells out EXIT with a small triangle for direction."], ["egress-path-line", "The path line draws the walking route itself across the floor plan."]]
+},
+"exit-sign-directional": {
+"answer": "A directional exit sign says EXIT and points toward the way out. It is used where the exit door is not directly in view, such as at corridor corners and intersections.",
+"drawn": "White rectangle with rounded corners and heavy border, the word EXIT, and a solid triangle at right pointing right.",
+"use": "Place one on life safety and electrical plans at each decision point. Check the arrow direction from the viewer's side, since a sign read from the opposite face points the other way. The electrical plan should show an unswitched circuit and the backup power source.",
+"aka": ["exit sign with arrow", "directional exit light"],
+"similar": [["emergency-exit-route", "The route sign uses a running figure on black instead of the word EXIT."], ["electrical-power-lighting/exit-sign-wall", "The electrical symbol locates the lighted fixture for wiring and does not picture the sign face."]]
+},
+"egress-path-line": {
+"answer": "An egress path line traces the route people take from a point in the building to an exit. Designers use it to check travel distance, and safety staff use it on evacuation maps.",
+"drawn": "Dashed horizontal line with open chevrons between the dashes and a solid arrowhead at the right end.",
+"use": "Draw it around furniture and equipment as a person would really walk, not straight through them. Start at the most remote point. Write the total length at the end, and redo it whenever partitions or temporary walls shift during construction.",
+"aka": ["egress route", "exit path", "path of egress", "travel distance line"],
+"similar": [["emergency-exit-route", "The route sign is a posted picture at one spot, not a line across the plan."], ["fire-alarm-life-safety/exit-access-travel-path", "The life safety version belongs to code plans that measure travel distance to an exit."]]
+},
+"emergency-assembly-point": {
+"answer": "The assembly point is where everyone gathers after leaving a building or site in an emergency. Supervisors take a head count there, so emergency crews know whether anyone is still inside.",
+"drawn": "Three white half-figures in the center of a black square, with four white arrows aimed at them from the corners. ASSEMBLY is below.",
+"use": "Show it on evacuation maps and site logistics plans. Pick a spot upwind, away from the building and out of the path of fire trucks. Large sites need more than one, each with a letter or number that matches the crew lists.",
+"aka": ["muster point", "evacuation assembly area", "rally point", "meeting point"],
+"similar": [["emergency-exit-route", "The running figure marks the way out, while this shows where to go once outside."]]
+},
+"portable-fire-extinguisher": {
+"answer": "This symbol marks a portable fire extinguisher that a person can pick up and use on a small fire. The type inside matters, since water, dry chemical and carbon dioxide suit different fires.",
+"drawn": "White extinguisher with a squeeze handle at top right, a hose down the left side and a dark label patch. FIRE EXT. is below the black square.",
+"use": "Count these on life safety and site safety plans and write the type beside each. Measure the walk between units, not a straight line through walls. During construction, move them as floors open up, and keep one at every hot work location.",
+"aka": ["fire extinguisher", "FE"],
+"similar": [["fire-hose-cabinet", "The hose cabinet shows a coiled hose in a frame and is connected to building water."], ["fire-sprinkler/fire-extinguisher-cabinet-recessed", "The cabinet version locates an extinguisher set in a wall recess on plan."]]
+},
+"fire-alarm-pull-station": {
+"answer": "A fire alarm pull station is a wall device that a person pulls to set off the building fire alarm. It is a manual backup to smoke detectors and sprinklers.",
+"drawn": "White plate on a black square with FIRE at top, a T-shaped handle in the middle and PULL at the bottom. FIRE ALARM is lettered underneath.",
+"use": "Use this picture on evacuation maps where the public has to recognize the device. Look for stations near exits on the way out. Check that furniture, doors held open and displays do not hide them, and compare the count with the fire alarm shop drawings.",
+"aka": ["manual pull station", "manual call point", "fire alarm box"],
+"similar": [["fire-alarm-life-safety/manual-pull-station", "The fire alarm sheet uses a compact lettered device symbol for wiring, not a picture of the plate."], ["emergency-phone", "A phone lets you talk to help but does not alert the building."]]
+},
+"fire-hose-cabinet": {
+"answer": "A fire hose cabinet holds a hose connected to the building's fire water supply. It is meant for trained users or firefighters, and it delivers far more water than an extinguisher.",
+"drawn": "White square frame on black with a coiled hose drawn as rings and a nozzle hanging at the right. FIRE HOSE is below.",
+"use": "Coordinate it between the fire protection plan, the wall framing and the evacuation map. Check the recess depth, especially in rated walls. Note the valve size and whether hose is provided or only a valve, and keep the front clear of stored items.",
+"aka": ["FHC", "standpipe hose cabinet"],
+"similar": [["portable-fire-extinguisher", "An extinguisher is a stand-alone cylinder that needs no piping."], ["fire-sprinkler/fire-hose-cabinet-recessed", "The sprinkler sheet version shows the cabinet in plan as recessed in the wall."]]
+},
+"hazard-rating-diamond": {
+"answer": "The four-part hazard diamond tells emergency responders how dangerous a stored material is for health, fire and instability. Numbers run from 0 for little hazard to 4 for severe, and the bottom space holds special warnings.",
+"drawn": "Diamond outline divided into four smaller diamonds: 3 at the top, 2 at left, 0 at right and OX at the bottom.",
+"use": "Read left as health, top as flammability, right as instability. OX in this example means oxidizer. Place it at tank farms, chemical rooms and building entries on the plan, and take the numbers from a source that rates the material for this diamond. Safety data sheet categories run the other way, with 1 most severe, so do not copy them.",
+"aka": ["fire diamond", "hazmat diamond", "chemical hazard diamond"],
+"similar": [["flammable-material-hazard", "The flame triangle flags one hazard for workers and gives no rating."], ["toxic-material-hazard", "A skull warns of poison but carries no fire or reactivity information."]]
+},
+"lockout-point": {
+"answer": "A padlock on a square marks a lockout point, where a switch, breaker or valve can be shut off and locked before service work. The lock keeps anyone else from turning the equipment back on.",
+"drawn": "White closed padlock with a black keyhole on a black rounded square, and LOCKOUT lettered below.",
+"use": "Add these to equipment layouts and lockout procedures. One machine can have several, covering electricity, air, hydraulics, steam and gravity. Write what each point isolates, and walk the floor to confirm the drawing matches before anyone relies on it.",
+"aka": ["LOTO point", "lockout tagout symbol", "isolation lock point"],
+"similar": [["energy-isolation-point-tag", "The isolation tag adds a box with an ID such as E-1, linking it to a written procedure."], ["tagout-tag-do-not-operate", "A tagout tag warns not to operate but does not physically hold a switch off."]]
+},
+"tagout-tag-do-not-operate": {
+"answer": "A tagout tag hangs on a switch or valve to warn that it must not be operated while someone is working. It is a warning only, so it does not stop a person from moving the control as a lock would.",
+"drawn": "Tag with clipped top corners and a hole. A black band reads DANGER, then DO NOT OPERATE, with two blank lines below.",
+"use": "Use it on commissioning markups and lockout procedures to show which controls get a tag. Fill the blank lines with name, date and reason. Only the person who placed it should remove it, except under the site's written procedure.",
+"aka": ["danger tag", "do not operate tag", "LOTO tag"],
+"similar": [["lockout-point", "The padlock symbol shows a place where the control is held off with a lock."], ["energy-isolation-point-tag", "The E-1 style tag identifies a permanent isolation location, not a temporary warning."]]
+},
+"energy-isolation-point-tag": {
+"answer": "An energy isolation point tag gives a unique ID to the place where one energy source is cut off and locked. In the example, E-1 is a sample label, with E commonly used for electrical.",
+"drawn": "Black padlock joined by a short line to a rectangular box lettered E-1.",
+"use": "Number every source on the machine layout so the written procedure can call them in order. Prefix letters vary by plant, so include a key. Do not forget stored energy, such as springs, capacitors, raised loads and trapped pressure, which stays after the switch is off.",
+"aka": ["energy source tag", "isolation point ID", "LOTO placard tag"],
+"similar": [["lockout-point", "The general lockout sign has no ID box and marks only that a lock belongs there."], ["tagout-tag-do-not-operate", "The tagout tag carries a DANGER message and is hung for the length of a job."]]
+},
+"fall-protection-anchor-point": {
+"answer": "AP marks an anchor point where a worker connects a lanyard or lifeline. An anchor has to be designed or approved for the load of a stopped fall, so pipe, conduit and guardrail are not substitutes.",
+"drawn": "Arched loop with a small ring at its top, fixed to a thick black base plate, and the letters AP to the right.",
+"use": "Lay these out on roof plans and steel plans so workers can move without unclipping. Note the capacity, the number of users and whether it is temporary. Keep them back from edges in a way that limits swinging, and give the inspection date.",
+"aka": ["tie-off point", "roof anchor", "D-ring anchor", "fall arrest anchor"],
+"similar": [["fall-protection-harness-required", "The harness disc tells you to wear the gear, and this mark shows where to clip it."], ["roofing-waterproofing/fall-protection-roof-anchor-plan", "The roofing symbol is a plan view used for flashing and locating the anchor on the roof."]]
+},
+"warning-line-roof-edge": {
+"answer": "A warning line is a flagged rope or cable set back from a roof edge to tell workers they are getting close. It will not stop a fall. It only marks the limit of the safer work area.",
+"drawn": "Solid thin line with five small black triangles hanging from it like pennant flags. WARNING LINE is lettered above.",
+"use": "Draw it on the roof plan parallel to every open side and dimension the setback set by the safety plan. Show access paths to ladders and hoists. Work between the line and the edge needs a different kind of protection, so shade that strip.",
+"aka": ["roof warning line", "flagged perimeter line", "warning line system"],
+"similar": [["controlled-access-zone-line", "The CAZ line limits an area to approved workers, and it is dashed with cross ticks."], ["barricade-tape-line", "Barricade tape is a striped band used to keep people out of ground or floor areas."]]
+},
+"controlled-access-zone-line": {
+"answer": "CAZ stands for controlled access zone, an area where certain work goes on without normal fall protection and only authorized people may enter. Overhand bricklaying and leading edge work are the usual cases.",
+"drawn": "Dashed line with short vertical ticks near each end, interrupted in the middle by the letters CAZ.",
+"use": "Draw it on floor and roof plans around the whole zone, with the open edge shown. Note who is authorized and who monitors the area. Move the line as work advances, and take it off the plan once guardrails or walls close the edge.",
+"aka": ["CAZ", "controlled access line", "control line"],
+"similar": [["warning-line-roof-edge", "The warning line has flags and reminds anyone on the roof that the edge is near."]]
+},
+"barricade-tape-line": {
+"answer": "This striped line shows where barricade tape is strung to keep people out of a hazard area. Tape is a visual barrier only, so it does not protect anyone from falling through or being struck.",
+"drawn": "Long narrow bar filled with alternating black and white diagonal stripes.",
+"use": "Outline the closed area completely on the site plan and label what is inside. Colors usually separate caution from danger, but projects differ, so write the color and meaning in the legend. Remove it when the hazard is gone, or crews will start stepping over it.",
+"aka": ["caution tape", "danger tape", "barrier tape"],
+"similar": [["warning-line-roof-edge", "The roof warning line is a thin line with small hanging flags, used near a roof edge."], ["controlled-access-zone-line", "A dashed line lettered CAZ restricts entry to authorized workers for a particular task."]]
+}
+}

@@ -1,0 +1,415 @@
+{
+"punch-item-callout": {
+"answer": "A punch item callout points to one spot on the drawing where work is incomplete or defective and ties it to a numbered line on the punch list. The number lets the trade read the full description, responsible party and due date without crowding the sheet.",
+"drawn": "A circle holding the example number 12, with a straight leader running down and left to a solid arrowhead.",
+"use": "Use it on floor plans, elevations and ceiling plans during the closeout walk. Put the arrow tip on the exact defect, keep numbers unique across the whole job, and do not reuse a number after an item closes.",
+"aka": ["Punch list marker", "Snag marker", "Deficiency callout"],
+"similar": [["punch-cloud-with-leader", "The cloud circles an area of defective work, while the callout gives one numbered point."], ["keynote-hexagon", "A keynote number refers to a note in the drawing legend, not to a deficiency."]]
+},
+"punch-status-open": {
+"answer": "Punch status open means the item has been recorded but no corrective work has been reported yet. It is the starting state for every deficiency and the one that shows how much closeout work is left.",
+"drawn": "A rounded rectangle with an empty square checkbox at the left and the word OPEN beside it.",
+"use": "Place it next to a punch number on the marked-up plan or in the item log. Record who owns the item and the date it was issued. An open tag with no trade assigned tends to sit untouched.",
+"aka": ["Outstanding item", "Open punch item"],
+"similar": [["punch-status-in-progress", "In progress has a half-filled box and means the trade has started, while open has an empty box."], ["punch-status-rejected", "Rejected means a fix was tried and refused, so the item went back for more work."]]
+},
+"punch-status-in-progress": {
+"answer": "An in-progress punch status shows that the responsible trade has started correcting the item but has not finished. It tells the superintendent that labor or material is committed and that the item is not ready to check.",
+"drawn": "A rounded rectangle reading IN PROG., with a small checkbox split on the diagonal, its lower right half filled black.",
+"use": "Apply it when a crew is on the item or parts are on order. Note the reason for any wait, such as a back-ordered lock, and an expected finish date so the tag does not become a parking spot.",
+"aka": ["Work in progress", "WIP"],
+"similar": [["punch-status-open", "Open has an empty checkbox and means nobody has reported starting."], ["punch-status-corrected", "Corrected has a check mark and means the trade says the fix is finished."]]
+},
+"punch-status-corrected": {
+"answer": "Punch status corrected means the trade reports the fix is done, but nobody has confirmed it yet. It is a request for a second look, so the item stays on the list until the reviewer accepts it.",
+"drawn": "A rounded rectangle reading CORRECTED, with a check mark inside an outlined, unfilled checkbox.",
+"use": "The subcontractor or superintendent sets this after finishing the repair. Add the completion date and a photo, then group corrected items by floor or room so the architect or owner can back-check them in one trip.",
+"aka": ["Ready for back-check", "Completed by trade"],
+"similar": [["punch-status-verified", "Verified has a white check in a solid black box and means a reviewer has accepted the fix."]]
+},
+"punch-status-verified": {
+"answer": "Verified is the closing status for a punch item: someone other than the installer has looked at the repair and accepted it. Items with this status can come off the active list.",
+"drawn": "A rounded rectangle reading VERIFIED, with a white check mark reversed out of a solid black box.",
+"use": "Only the person with authority to accept work, often the architect, owner's representative or general contractor, should set it. Log their initials and the date, since final payment and retainage discussions often lean on this record.",
+"aka": ["Closed punch item", "Back-checked"],
+"similar": [["punch-status-corrected", "Corrected is the trade's own claim, drawn with an outlined checkbox instead of a black one."], ["inspection-passed", "That circled check records the result of a formal inspection, not the closing of one punch item."]]
+},
+"punch-status-rejected": {
+"answer": "A rejected punch status means the attempted repair was checked and not accepted, so the item returns to the trade. The original problem may remain, or the fix may have caused a new one.",
+"drawn": "A rounded rectangle reading REJECTED, with a bold X inside an outlined checkbox.",
+"use": "Write down why the repair was refused, such as a visible patch edge or wrong paint sheen, and attach a photo. Without a reason the crew may repeat the same fix. Count repeat rejections by trade.",
+"aka": ["Not accepted", "Failed back-check"],
+"similar": [["inspection-failed", "The circled X reports a failed inspection of a stage of work, while this tag covers one punch repair."], ["punch-status-open", "Open items have not been corrected yet, so no repair has been judged."]]
+},
+"priority-flag": {
+"answer": "The priority flag marks a punch item or work area that has to be handled ahead of others. The number ranks urgency, and 1 is commonly read as first, though the project's own scale should be stated.",
+"drawn": "A swallowtail pennant on a thick vertical pole, with the example number 1 inside the flag.",
+"use": "Flag items that block occupancy, an inspection or another trade. Define each level in the legend and limit the number of top flags, because a plan where everything is priority one gives crews no order to follow.",
+"aka": ["Urgent item flag", "Priority marker"],
+"similar": [["punch-item-callout", "The callout number identifies which item it is, while the flag number says how urgent it is."]]
+},
+"punch-cloud-with-leader": {
+"answer": "A punch cloud with leader outlines a whole area of deficient or incomplete work and points it to a note. It suits problems with an extent, such as a wall section with poor finish, better than a single dot does.",
+"drawn": "A small closed cloud of scallops with a straight leader leaving its left side and ending in a solid arrowhead.",
+"use": "Stretch the cloud to cover only the affected surface, then aim the leader at the defect or the note text. State the approximate quantity, such as length of base or number of tiles, so the trade brings enough material.",
+"aka": ["Clouded punch area", "Markup cloud"],
+"similar": [["revision-cloud", "A revision cloud has no leader and marks what the designer changed on the sheet, not defective work."]]
+},
+"room-punch-tag": {
+"answer": "The room punch tag summarizes how many punch items are recorded in one room. It gives a quick count per space so the team can see which rooms are nearly done and which need a return crew.",
+"drawn": "A rectangle divided into two rows, reading ROOM 214 above the line and 7 ITEMS below it.",
+"use": "Put one tag inside each room on an overall floor plan used for tracking. Match the room number to the door sign or finish schedule, and update the count after every back-check or it quickly misleads.",
+"aka": ["Room deficiency count", "Room status tag"],
+"similar": [["punch-item-callout", "A callout identifies one defect at one spot, while the room tag totals everything in the space."]]
+},
+"substantial-completion-area": {
+"answer": "This boundary marks the part of a project that is considered substantially complete, meaning the owner can use it for its intended purpose. Minor punch work may remain, but the area is treated separately from space still under construction.",
+"drawn": "A dashed rectangle around the text SUBSTANTIALLY COMPLETE, set on two centered lines.",
+"use": "Trace it around the actual limits on a phasing or closeout plan and add the date and certificate reference. Warranties, insurance and utility costs can shift at this milestone, so the line needs to agree with the signed paperwork.",
+"aka": ["Substantial completion boundary", "Substantially complete area"],
+"similar": [["not-in-contract-area", "N.I.C. space was never part of the work, while this area is contract work that has been finished for use."]]
+},
+"inspection-passed": {
+"answer": "An inspection passed mark records that the work at this location was inspected and accepted. It tells the crew the next step, such as closing a wall or placing concrete, is no longer waiting on that inspection.",
+"drawn": "A heavy circle with a bold check mark inside it.",
+"use": "Place it on the area actually inspected and write the inspection type, inspector and date. A framing pass says nothing about the wiring in the same wall, so keep separate marks for each discipline.",
+"aka": ["Pass mark", "Inspection approved"],
+"similar": [["punch-status-verified", "Verified closes a single punch item and has the word VERIFIED next to a black checkbox."], ["inspection-failed", "The same circle with an X means the work was not accepted."]]
+},
+"inspection-failed": {
+"answer": "An inspection failed mark shows that work at this location was inspected and not accepted. The deficiency has to be corrected, and often looked at again, before that work is covered or built upon.",
+"drawn": "A heavy circle with a bold X inside it, clear of the ring.",
+"use": "Pin it to the exact area, not the whole floor, and copy the inspector's correction wording into the note. Tell trades that follow behind, since drywall or insulation crews may not see the paper notice.",
+"aka": ["Failed inspection", "Red tag"],
+"similar": [["punch-status-rejected", "Rejected applies to one punch repair, while this mark covers an inspected stage of work."], ["reinspection-required", "The circular arrow asks for another visit, while the X only records the result of the last one."]]
+},
+"approved-stamp": {
+"answer": "The approved stamp shows that a reviewer has accepted the drawing, submittal or completed work it is placed on. Its meaning depends on who applied it, because an architect, an owner and a building department approve different things.",
+"drawn": "The word APPROVED in capitals inside a double-line rectangle with a thick outer border.",
+"use": "Add the reviewer's name, the date and any conditions beside the stamp. Check that the revision stamped is the one on site, since an approval for an earlier issue does not carry forward to later changes.",
+"aka": ["Approval stamp", "Reviewed and approved"],
+"similar": [["correction-required-stamp", "Same double border, but the words send the work or document back for changes."], ["inspection-passed", "The circled check records a field inspection result, while the stamp is common on documents."]]
+},
+"correction-required-stamp": {
+"answer": "A correction required stamp says the marked work or document is not acceptable as it stands and needs changes. The item should be fixed and resubmitted or shown again before anyone relies on it.",
+"drawn": "Two centered lines of text, CORRECTION REQUIRED, inside a double-line rectangle with a thick outer border.",
+"use": "Pair it with a specific note naming the location and what is wrong. On submittals, state whether fabrication may proceed on the unaffected parts, because crews and suppliers will ask that question first.",
+"aka": ["Revise and resubmit", "Correction notice"],
+"similar": [["approved-stamp", "The approved version has the same frame but accepts the item without a new round."], ["inspection-failed", "A circled X gives the result only, with no wording about what happens next."]]
+},
+"reinspection-required": {
+"answer": "Reinspection required means a location has to be inspected again before the work can move on. The cause may be a failed first visit, work that was not ready, or a change made after the original inspection.",
+"drawn": "An open circular arrow turning counterclockwise around a capital R.",
+"use": "Set it on the plan where the inspector must return, then note the original inspection date and what was corrected. Leave access open, because ladders, lighting and uncovered work are what usually derail the second visit.",
+"aka": ["Re-inspect", "Follow-up inspection"],
+"similar": [["ready-for-inspection", "The arrow-shaped tag asks for a visit when work is ready, while the R arrow says a repeat visit is owed."]]
+},
+"inspection-sign-off-block": {
+"answer": "An inspection sign-off block is a small form on the drawing where the inspector writes a name and date after checking the work. It leaves a traceable record at the location instead of a loose slip.",
+"drawn": "A rectangle headed INSPECTED, with two labeled blank lines below it, one for BY and one for DATE.",
+"use": "Drop one beside each area or system to be accepted, such as a slab pour or a firestopped wall. Leave the lines blank until the visit happens and add the inspection type above it, since the block has no field for that.",
+"aka": ["Sign-off box", "Inspection signature block"],
+"similar": [["approved-stamp", "The stamp has only the word APPROVED, while this block has lines for a name and date."]]
+},
+"ready-for-inspection": {
+"answer": "The ready for inspection tag tells the inspector or superintendent that work in this area is finished to the required stage and open to view. It is a request, not a result.",
+"drawn": "A horizontal tag with a pointed right end, containing READY FOR INSPECTION on two lines.",
+"use": "Point the tip at the work to be checked. Before placing it, confirm the area is reachable and uncovered and that approved drawings are on site. Note the date the inspection was requested and which type it is.",
+"aka": ["Inspection request tag", "Request for inspection"],
+"similar": [["rfi-tag", "The RFI tag points left and carries a number for a design question, not a call for an inspector."], ["reinspection-required", "Use the R arrow when the area has already had one inspection and needs another."]]
+},
+"hold-point": {
+"answer": "A hold point is a stage where work must stop until a named party inspects or releases it. Crews may not proceed past it on their own, even if the inspector is late.",
+"drawn": "A stop-sign octagon with the word HOLD across the middle.",
+"use": "Mark it on inspection and test plans, or on the drawing at the affected element, such as rebar before a pour. Write who can release the hold and how much notice they need, then record the release.",
+"aka": ["H point", "Mandatory hold", "Stop point"],
+"similar": [["witness-point", "At a witness point the inspector is notified and may attend, but work can usually go on if they do not show up."], ["do-not-cover", "Do Not Cover protects exposed work from being closed in, not every following activity."]]
+},
+"witness-point": {
+"answer": "A witness point is a stage where the inspector or owner is notified so they can watch the work or test. Under most quality plans the activity may continue at the notified time if they choose not to attend.",
+"drawn": "A bold triangle, point up, with a capital W in its lower half.",
+"use": "Show it on the inspection and test plan beside activities such as pressure tests or first installations. Record the notice given and whether anyone attended. Check the contract wording, since some projects define the right to proceed differently.",
+"aka": ["W point", "Notification point"],
+"similar": [["hold-point", "The HOLD octagon stops work until someone releases it, which a witness point normally does not."], ["revision-triangle", "A revision triangle holds a number instead of a W and tracks drawing changes."]]
+},
+"do-not-cover": {
+"answer": "Do not cover warns that work in this area must stay exposed until someone has inspected or documented it. It is aimed at the next trade, such as drywall, insulation or backfill crews.",
+"drawn": "A rectangle with DO NOT COVER across the center and diagonal black warning stripes along the top and bottom edges.",
+"use": "Put it on the wall, ceiling or trench segment waiting for review and repeat it as a physical sign on site. State which inspection is pending and who removes the notice, or crews may assume it is out of date.",
+"aka": ["Leave exposed", "Do not conceal"],
+"similar": [["hold-point", "A hold stops the next activity in general, while this notice is specifically about concealing work."]]
+},
+"test-sample-location": {
+"answer": "This mark shows where a material sample was taken or a test was performed, such as a soil density reading, concrete core or moisture test. The label links the spot to a line in the lab or field report.",
+"drawn": "A circle with a solid center dot, a short tick on its right side, and the example label T-1.",
+"use": "Plot it on the plan at the true position, with offsets from gridlines if the spot will be buried. Add elevation or lift number for soils tests, and give retests a new label tied to the original.",
+"aka": ["Test location", "Sampling point"],
+"similar": [["roofing-waterproofing/roof-core-cut-location", "That mark is only for cores through a roof, while this one covers any test or sample."], ["photo-location-and-direction", "The camera records where a picture was taken, not where material was removed or tested."]]
+},
+"rfi-tag": {
+"answer": "An RFI tag marks a place on the drawings affected by a request for information, the formal question a contractor sends to the design team. The number leads the reader to the question and its answer.",
+"drawn": "A tag with a pointed left end containing the example text RFI 042.",
+"use": "Aim the point at the detail in question on every sheet the answer touches, not just the one where the question began. Once answered, note the response date so crews know the drawing alone is no longer the full instruction.",
+"aka": ["Request for information", "Technical query", "TQ"],
+"similar": [["change-order-tag", "A change order alters contract price, time or scope, while an RFI asks a question and may lead to one."], ["submittal-tag", "A submittal tag refers to product data or shop drawings sent for review."]]
+},
+"submittal-tag": {
+"answer": "A submittal tag links a part of the drawing to product data, shop drawings or samples sent for review. The number is typically a specification section, so readers can find the approved product quickly.",
+"drawn": "A two-row rectangle with SUBMITTAL on top and the example section number 09 30 00 underneath.",
+"use": "Place it beside the item covered, such as tile, a door type or an air handler. Add the submittal sequence number and review status, because one specification section often has several submittals and only the latest approved one counts.",
+"aka": ["Shop drawing reference", "Submittal reference"],
+"similar": [["rfi-tag", "RFI tags carry a question number and point sideways, with no specification section."], ["change-order-tag", "The pill-shaped CO tag marks an agreed contract change instead of a product review."]]
+},
+"change-order-tag": {
+"answer": "A change order tag shows that work at this spot was added, removed or altered by a numbered change to the contract. It keeps new scope separate from the original work shown on the sheet.",
+"drawn": "A pill-shaped outline with fully rounded ends containing the example text CO 07.",
+"use": "Tag every location the change touches on the record set. Estimators and payment reviewers check these against the change log, so mark pending changes differently from signed ones and avoid tagging work that was only discussed.",
+"aka": ["CO tag", "Contract modification", "Variation order"],
+"similar": [["rfi-tag", "An RFI asks a question and by itself does not change the contract amount."], ["revision-triangle", "The triangle follows a drawing reissue, which may or may not involve a change order."]]
+},
+"revision-cloud": {
+"answer": "A revision cloud encircles the part of a drawing that changed since the last issue. It saves the reader from comparing two whole sheets to find what is different.",
+"drawn": "A closed rectangle made entirely of outward scallops, with no text and no leader.",
+"use": "Draw it tightly around the change and set a revision triangle beside it with the matching number. Many offices remove old clouds at each new issue, so check the revision block before assuming one cloud shows every change.",
+"aka": ["Rev cloud", "Change cloud"],
+"similar": [["punch-cloud-with-leader", "That cloud has an arrow leader and marks deficient work found in the field."], ["revision-triangle", "The numbered triangle says which issue the change belongs to, while the cloud shows where it is."]]
+},
+"revision-triangle": {
+"answer": "A revision triangle carries the number of the drawing issue in which a change was made. The same number appears in the title block with a date and short description.",
+"drawn": "A small equal-sided triangle, point up, holding the example number 3.",
+"use": "Set it next to the clouded change, clear of dimensions. When pricing a reissued set, look for triangles with the newest number and compare them with the revision block, since small edits to notes and schedules are easy to pass over.",
+"aka": ["Delta", "Rev delta", "Revision tag"],
+"similar": [["witness-point", "The witness triangle holds a W and belongs to inspection plans."], ["keynote-hexagon", "A hexagon number points to a keynote list, not to a drawing issue."]]
+},
+"field-verify-dimension": {
+"answer": "A field verify dimension tells the contractor to measure the actual distance on site before ordering or building to it. The designer is saying the drawing cannot be trusted for that size.",
+"drawn": "A dimension line with solid arrowheads between two extension lines and the letters V.I.F. in place of a number.",
+"use": "Look for it on renovations, casework, glazing and steel that must fit existing work. Measure at several points, because old walls are rarely parallel, and write the measured figure on the shop drawing before fabrication starts.",
+"aka": ["V.I.F.", "Verify in field", "Field measure"],
+"similar": [["as-built-dimension", "An as-built dimension already gives the measured size, while V.I.F. asks someone to go and measure."]]
+},
+"as-built-dimension": {
+"answer": "An as-built dimension reports the size or distance actually constructed, which may differ from the design figure. It belongs to the record drawings that owners rely on for later repairs and additions.",
+"drawn": "A dimension line crossed by short slashes at both extension lines, with the example value 12'-4 1/2\" above it.",
+"use": "Enter it after measuring finished work, and strike through the design number instead of erasing it. Prioritize things that will be hidden, such as buried pipe offsets and sleeve positions. The drawing style alone does not flag it, so label it as measured.",
+"aka": ["Record dimension", "As-constructed dimension"],
+"similar": [["field-verify-dimension", "V.I.F. appears where the measurement is still to be taken, with arrowheads instead of slashes."]]
+},
+"keynote-hexagon": {
+"answer": "A keynote hexagon is a numbered reference that sends the reader to a matching note in the sheet's keynote list. One number can be used many times, so a repeated instruction is written only once.",
+"drawn": "A regular hexagon with flat top and bottom edges, containing the example number 14.",
+"use": "Place it beside the element with a leader if needed. Read the keynote list on the same sheet, because number 14 may say something else on another discipline's drawings. Count hexagons only when each marks one item.",
+"aka": ["Keynote tag", "Keyed note", "Sheet note symbol"],
+"similar": [["revision-triangle", "The triangle number is a drawing issue, while the hexagon number is a line in the notes."], ["punch-item-callout", "A round punch callout has an arrow and refers to the deficiency list."]]
+},
+"photo-location-and-direction": {
+"answer": "This symbol shows where a site photo was taken and which way the camera faced. It lets someone who was not there match an image to a wall, ceiling or piece of equipment.",
+"drawn": "A camera outline with a round double-ring lens and a solid triangle to its right pointing in the viewing direction.",
+"use": "Rotate the whole symbol so the triangle aims the way the lens did, and write the photo number next to it. It pays off most for work about to be concealed, like in-wall piping and slab reinforcing.",
+"aka": ["Photo key", "Camera location", "Photo point"],
+"similar": [["test-sample-location", "A circle with a center dot and the label T-1 marks a test or sample, not a picture."]]
+},
+"existing-condition-note": {
+"answer": "An existing condition note identifies something that was already there before the current work began. It separates existing items from new construction, but does not say by itself whether they stay or are removed.",
+"drawn": "A rectangular speech bubble reading EXISTING, with a small pointed tail at the lower left.",
+"use": "Put the tail on the item during a preconstruction walk and add its condition, such as a cracked slab or stained ceiling. A dated photo with the note helps settle later arguments about who caused the damage.",
+"aka": ["Existing condition", "Pre-existing condition", "(E)"],
+"similar": [["not-in-contract-area", "N.I.C. says the contractor has no work there, while an existing item may still need protection or tie-in."]]
+},
+"not-in-contract-area": {
+"answer": "A not in contract area is space or equipment shown on the drawings for reference only and excluded from this contractor's work. Another party may be building it, or it may simply stay as it is.",
+"drawn": "A rectangle with lines running in from all four corners toward the letters N.I.C. at the center.",
+"use": "Stretch it over the excluded zone on plans and check it before every quantity takeoff. Pay attention to the edge, where finishes, fire separation and utility stubs may still fall inside the contract. Ask who furnishes and who installs.",
+"aka": ["N.I.C.", "By others", "Excluded area"],
+"similar": [["existing-condition-note", "The EXISTING bubble labels something already in place, which may still be part of the work."], ["substantial-completion-area", "A dashed boundary marks contract work that is finished enough to use."]]
+},
+"crack-in-surface": {
+"answer": "Crack in surface marks a visible crack in concrete, plaster, drywall, masonry or paving. It records the location so the crack can be repaired or watched, and it does not say whether the crack is structural.",
+"drawn": "A thick jagged line running from upper left to lower right with thinner branches, inside a dashed square.",
+"use": "Note length, width at the widest point and direction, and date the ends so growth can be seen later. Wide, stepped or moving cracks, or any with displacement, should go to an engineer before anyone fills them.",
+"aka": ["Cracking", "Surface crack"],
+"similar": [["hole-in-drywall-patch", "A solid black ragged shape marks an opening through the board, not a line crack."], ["broken-tile", "The tile mark shows a four-tile grid with damage confined to one piece."]]
+},
+"water-leak-or-stain": {
+"answer": "A water leak or stain mark shows where moisture is dripping or has left a visible mark on a finish. The stain is often some distance from the source, so the mark locates evidence, not cause.",
+"drawn": "A pipe stub with a large black droplet falling into a curved ripple, all inside a dashed square.",
+"use": "Record whether the spot is wet now, its size, and the weather or plumbing use at the time. Trace the source before repainting, because a new finish over an active leak will stain again.",
+"aka": ["Water damage", "Water intrusion", "Moisture stain"],
+"similar": [["roofing-waterproofing/active-leak-location", "That mark belongs on roof surveys and refers to a leak that is active now."], ["plumbing-trade-tag", "The faucet tag assigns work to the plumber and does not report a leak."]]
+},
+"paint-touch-up": {
+"answer": "Paint touch-up marks a small area where the finish coat is scuffed, thin, chipped or missed and needs local repair. It is among the most common punch items because other trades keep working after painting.",
+"drawn": "A paintbrush set on the diagonal with its bristles at lower left, inside a dashed square.",
+"use": "Write the color, sheen and wall name beside it. Touch-ups can flash under side lighting, so state whether painting corner to corner is wanted. Hold these until the electricians and door installers have finished.",
+"aka": ["Touch-up painting", "Paint repair"],
+"similar": [["painting-trade-tag", "The roller in a solid rounded square assigns any item to the painter, while the brush reports a specific defect."], ["hole-in-drywall-patch", "A hole needs board and compound first, and paint only at the end."]]
+},
+"hole-in-drywall-patch": {
+"answer": "This mark locates a hole in gypsum board that needs to be patched, finished and painted. Typical causes are moved outlet boxes, door knobs, access cuts and impact damage.",
+"drawn": "A solid black ragged shape with short cracks leaving its corners, inside a dashed square.",
+"use": "Note the hole size, since that decides between compound, mesh and a new piece of board. Say if the wall is fire or sound rated, because the patch then has to restore the assembly and not only its looks.",
+"aka": ["Drywall patch", "Wall repair", "GWB patch"],
+"similar": [["crack-in-surface", "Crack marks show thin branching lines, with no solid black opening."], ["drywall-trade-tag", "The taping knife tag names the responsible trade instead of a type of damage."]]
+},
+"broken-tile": {
+"answer": "A broken tile mark points out a cracked, chipped or shattered tile that has to be replaced. A single damaged piece may be impact, while a line of them can indicate movement or voids below.",
+"drawn": "A square divided into four tiles, with a branching crack through the lower right tile only.",
+"use": "Give the tile type and count the pieces, then check that attic stock or matching material exists. Tap the neighbors for hollow sounds before closing the item, as replacing one tile over a poor bond solves little.",
+"aka": ["Cracked tile", "Tile replacement"],
+"similar": [["flooring-and-tile-trade-tag", "Four diamonds in a rounded square name the flooring trade, with no crack drawn."], ["broken-glass", "Glass breakage radiates from one point across a single framed pane."]]
+},
+"broken-glass": {
+"answer": "Broken glass marks a cracked or shattered pane in a window, door, mirror or partition. It is a safety item as well as a defect, so the opening may need to be guarded or boarded right away.",
+"drawn": "A heavy square frame filled with cracks radiating from a central impact point.",
+"use": "Record the pane size, thickness, tint and any etched label in the corner before the pieces are removed. Replacement glass can have a long lead time, so order it as soon as the item is written up.",
+"aka": ["Cracked glazing", "Shattered pane"],
+"similar": [["glazing-trade-tag", "The glazing tag shows an unbroken four-pane window and assigns responsibility."], ["broken-tile", "The tile mark has a grid of four squares with only one cracked."]]
+},
+"missing-sealant-at-joint": {
+"answer": "Missing sealant at joint identifies a gap where caulk or joint sealant was left out, has pulled away or stops short. Gaps like this let in water, air and sound, and may break a rated assembly.",
+"drawn": "Two hatched materials with a vertical joint between them, filled black at top and bottom and empty in the middle.",
+"use": "Mark exterior control joints, window perimeters and wet-area edges. Give the length to be sealed and the sealant type and color. Check that backer rod is in place, since filling a deep joint solid often leads to early failure.",
+"aka": ["Missing caulk", "Open joint", "Sealant gap"],
+"similar": [["crack-in-surface", "A crack is an unplanned break in the material, while this is a planned joint that was not filled."]]
+},
+"out-of-plumb": {
+"answer": "Out of plumb means a wall, column, door frame or post leans instead of standing truly vertical. The lean can keep doors from staying put and leave tapered gaps at casework and trim.",
+"drawn": "A dashed vertical reference line with a plumb-bob arrowhead at the bottom, beside a tilted bar and a small horizontal arrow.",
+"use": "Write how far it leans over what height, and which way it leans. Compare that figure with the tolerance in the specifications before calling it a defect. Check early, because correcting framing after finishes go on is far costlier.",
+"aka": ["Not plumb", "Leaning wall"],
+"similar": [["out-of-level", "Out of level concerns something that should be horizontal, drawn as a tilted spirit level."]]
+},
+"out-of-level": {
+"answer": "Out of level marks a surface or member that should be horizontal but slopes, such as a countertop, floor, ceiling grid or beam. Fixtures and cabinets set on it will show the error.",
+"drawn": "A spirit level tilted up to the right, its bubble off center in the vial, above a dashed horizontal line.",
+"use": "Note the rise over a measured length and which end is high. Floors can be flat yet not level, or level yet wavy, so say which one is the problem. Make sure the slope is not intended for drainage.",
+"aka": ["Not level", "Sloping floor"],
+"similar": [["out-of-plumb", "That one is for vertical work that leans, drawn with a dashed plumb line."], ["roofing-waterproofing/roof-slope-arrow", "A slope arrow shows an intended fall for drainage, not an error."]]
+},
+"missing-item": {
+"answer": "A missing item mark shows where something on the drawings or specifications has not been installed. It could be a cover plate, a door stop, a sign or an entire fixture.",
+"drawn": "A dashed circle with a large question mark in the middle.",
+"use": "Name the missing thing in the note, because the question mark says nothing about it. Check first if the item is owner-furnished, back-ordered or deleted by a change, then add the drawing or schedule reference that calls for it.",
+"aka": ["Not installed", "Omitted item"],
+"similar": [["rfi-tag", "Use an RFI when the drawings themselves are unclear, and this mark when the requirement is clear but unmet."]]
+},
+"door-needs-adjustment": {
+"answer": "Door needs adjustment marks a door that rubs, sags, will not latch or swings on its own. The cause is often a loose hinge, a shifted frame or a closer that has not been set.",
+"drawn": "A door hung askew in its frame on two left-side hinges, with a double-headed vertical arrow and a knob.",
+"use": "Tag the door number and describe the fault, such as binding at the head or failing to latch. On fire doors, trimming or drilling can affect the rating, so call the hardware installer before anyone reaches for a plane.",
+"aka": ["Sticking door", "Door out of alignment"],
+"similar": [["doors-and-hardware-trade-tag", "The key icon assigns an item to the door and hardware trade without saying what is wrong."], ["out-of-plumb", "If the frame or wall itself leans, mark that cause instead of the door."]]
+},
+"electrical-trade-tag": {
+"answer": "The electrical trade tag assigns a punch item or work area to the electrical contractor. It answers who has to act and is not a mark for a device, panel or shock hazard.",
+"drawn": "A rounded square outline with a solid black lightning bolt centered inside it.",
+"use": "Set it beside the item number for dead receptacles, missing cover plates, unlabeled panels and similar work. Filter or count by this tag to build the electrician's own list, and decide who gets low-voltage items, which may belong to another sub.",
+"aka": ["Electrician responsibility", "Division 26 tag"],
+"similar": [["hvac-trade-tag", "A fan in a circle sends the item to the mechanical contractor, who may share equipment wiring issues."], ["plumbing-trade-tag", "The faucet icon is the plumber's version of the same kind of tag."]]
+},
+"plumbing-trade-tag": {
+"answer": "This tag assigns an item to the plumbing contractor. Loose toilets, slow drains, missing escutcheons and unlabeled valves are typical of what it collects at closeout.",
+"drawn": "A rounded square holding a solid faucet in side view with one drop under the spout.",
+"use": "Place it at the fixture or pipe concerned and leave a note for what is wrong. If water damage reaches finishes, add a second tag for the drywall or painting trade so the repair behind the leak is not forgotten.",
+"aka": ["Plumber responsibility", "Division 22 tag"],
+"similar": [["fire-sprinkler-trade-tag", "Sprinkler piping is normally a different contractor and carries a sprinkler head icon."], ["water-leak-or-stain", "A large drop in a dashed square reports evidence of water, not who fixes it."]]
+},
+"hvac-trade-tag": {
+"answer": "An HVAC trade tag assigns the item to the heating, ventilating and air conditioning contractor. It covers ductwork, diffusers, units, thermostats and the balancing work that goes with them.",
+"drawn": "A rounded square with a four-blade fan inside a circle.",
+"use": "Apply it to dirty or missing diffusers, noisy fans, uninsulated duct and rooms that miss temperature. Note whether controls belong to a separate contractor, since thermostat complaints often bounce between the two.",
+"aka": ["Mechanical trade tag", "Division 23 tag"],
+"similar": [["roofing-waterproofing/roof-exhaust-fan-plan", "That symbol locates an actual fan on the roof, while this one only names a trade."], ["electrical-trade-tag", "The lightning bolt goes to the electrician, who usually handles unit power."]]
+},
+"fire-sprinkler-trade-tag": {
+"answer": "This tag assigns work to the fire sprinkler contractor. It is kept apart from plumbing because the piping is generally installed, tested and inspected under a separate subcontract.",
+"drawn": "A rounded square with a pendent sprinkler head hanging from a bar and spray lines fanning out beneath it.",
+"use": "Use it for missing escutcheons, painted or covered heads, and heads off center in ceiling tiles. It does not locate a sprinkler, so never count these tags as heads. Arrange any system shutdown through the responsible contractor.",
+"aka": ["Fire protection trade tag", "Sprinkler fitter tag"],
+"similar": [["plumbing-trade-tag", "The faucet icon covers domestic water and drainage, not fire protection piping."]]
+},
+"drywall-trade-tag": {
+"answer": "A drywall trade tag sends the item to the gypsum board contractor. Taping, sanding, patching and corner bead repairs are the usual contents of this list.",
+"drawn": "A rounded square with a taping knife on the diagonal, its solid handle at lower left and wide blade at upper right.",
+"use": "Attach it to wall and ceiling defects that need compound or board work. Clear these items before the painter returns, and note who pays when another trade cut the hole.",
+"aka": ["Taper tag", "Gypsum board trade"],
+"similar": [["painting-trade-tag", "Painting shows a roller and covers the finish coat after the board work is sound."], ["hole-in-drywall-patch", "The ragged black shape describes damage and can be paired with this tag."]]
+},
+"painting-trade-tag": {
+"answer": "The painting trade tag gives the item to the painting contractor. It gathers touch-ups, missed second coats, overspray and unpainted access panels into one crew's list.",
+"drawn": "A rounded square with a solid paint roller, its bent frame and its handle.",
+"use": "Release painter items last in each room, once other repairs are closed, so that surfaces are not marked again. Add the paint schedule color next to the tag to save a trip back for the right can.",
+"aka": ["Painter responsibility", "Finishes trade tag"],
+"similar": [["paint-touch-up", "A brush in a dashed square describes the defect, while the roller only names the trade."], ["drywall-trade-tag", "The taping knife goes to the board crew for repairs under the paint."]]
+},
+"flooring-and-tile-trade-tag": {
+"answer": "This tag assigns an item to the flooring and tile contractor, covering things like loose base, open seams, lippage and missing grout. On larger jobs carpet and tile may be two separate companies.",
+"drawn": "A rounded square with four small diamonds, the left and right filled black and the top and bottom open.",
+"use": "Put it on the floor finish plan at the defect and name the material from the finish schedule. If two subs share the scope, write which one, since the same icon would serve both.",
+"aka": ["Floor covering trade", "Tile setter tag"],
+"similar": [["broken-tile", "A cracked four-tile grid reports damage, not responsibility."], ["masonry-trade-tag", "Rows of brick in running bond stand for the mason."]]
+},
+"doors-and-hardware-trade-tag": {
+"answer": "A doors and hardware trade tag assigns the item to whoever supplies and sets doors, frames, locks and closers. It does not say a door is locked or which key it takes.",
+"drawn": "A rounded square with a horizontal key, its round bow at the left and teeth at the right.",
+"use": "Write the door number from the schedule with every tag. Common items are latches that miss the strike, slamming closers, missing silencers and wrong keying. Electrified hardware may also need the security or electrical sub.",
+"aka": ["Door hardware trade", "Locksmith tag"],
+"similar": [["door-needs-adjustment", "The crooked door describes a fault, while the key names who will fix it."], ["fencing-gates/emergency-access-lock-box", "A lock box symbol locates a real key box for responders, not a trade."]]
+},
+"glazing-trade-tag": {
+"answer": "The glazing trade tag directs an item to the glass and window contractor. Scratched lites, bad gaskets, missing film and leaking storefront joints are the sort of work it covers.",
+"drawn": "A rounded square with a four-pane window, one short diagonal glint in each pane.",
+"use": "Identify the opening by window or storefront mark plus the pane position seen from outside. View glass from a normal distance before listing scratches, as the acceptance criteria usually describe how it is examined.",
+"aka": ["Glazier tag", "Window trade", "Glass contractor"],
+"similar": [["broken-glass", "Radiating cracks in a heavy frame describe a broken pane instead of naming a trade."]]
+},
+"roofing-trade-tag": {
+"answer": "This tag puts an item on the roofing contractor's list. It can refer to membrane, shingles, flashing, edge metal or a leak traced back to the roof.",
+"drawn": "A rounded square with a simple house, its thick gable roof overhanging the walls and a small chimney at the right.",
+"use": "Place it on the roof plan at the defect, or on the ceiling plan below with a note that the source is above. Send warranty roofs back to the original installer, because repairs by others can affect coverage.",
+"aka": ["Roofer responsibility", "Division 07 tag"],
+"similar": [["carpentry-trade-tag", "A hammer sends framing and trim work to the carpenter, including roof decking on many jobs."], ["roofing-waterproofing/roof-repair-area", "That symbol outlines the repair itself on a roof survey."]]
+},
+"masonry-trade-tag": {
+"answer": "A masonry trade tag assigns the item to the mason, for brick, block, stone and mortar work. It is a responsibility mark and does not indicate a wall material.",
+"drawn": "A rounded square containing three courses of outlined bricks in running bond.",
+"use": "Tag stained brick, open mortar joints, blocked weeps and chipped units, giving the elevation and approximate course. Cleaning is often argued about, so say whether the mason or the final cleaner handles mortar smears.",
+"aka": ["Mason tag", "Bricklayer responsibility"],
+"similar": [["concrete-trade-tag", "The concrete tag shows a single speckled block in perspective, for cast work."], ["flooring-and-tile-trade-tag", "Diamonds in alternating black and white mean floor and tile work."]]
+},
+"concrete-trade-tag": {
+"answer": "The concrete trade tag gives an item to the concrete contractor. Honeycomb, spalled edges, rough finish, unfilled tie holes and poorly draining slabs are typical entries.",
+"drawn": "A rounded square with a rectangular block in perspective, its front face dotted with aggregate specks.",
+"use": "Describe the defect and its extent before anyone patches, since some repairs need the engineer's agreement. Cosmetic patching can hide a problem in structural members, so photograph the exposed surface first.",
+"aka": ["Cast-in-place trade", "Division 03 tag"],
+"similar": [["masonry-trade-tag", "Brick courses point to the mason, who handles unit block and mortar."], ["structural-steel-trade-tag", "A solid I shape points to the steel erector."]]
+},
+"carpentry-trade-tag": {
+"answer": "A carpentry trade tag assigns the item to the carpenter, whether for rough framing, blocking, trim or cabinets. Projects that split rough and finish carpentry need a note saying which crew is meant.",
+"drawn": "A rounded square with a solid black claw hammer on the diagonal, head at the upper right.",
+"use": "Typical items include open miters, loose handrails, missing blocking and cabinet doors out of line. Check blocking items before walls close, because the finish crew cannot fix them later without cutting board.",
+"aka": ["Carpenter responsibility", "Millwork trade", "Framing crew"],
+"similar": [["doors-and-hardware-trade-tag", "The key icon covers door hardware, though carpenters often hang the doors as well."], ["structural-steel-trade-tag", "Steel framing goes to the erector, marked by an I shape."]]
+},
+"structural-steel-trade-tag": {
+"answer": "This tag assigns work to the structural steel fabricator or erector. It is an icon for responsibility and should not be read as a beam or column on the plan.",
+"drawn": "A rounded square with a solid black wide-flange section, shaped like a capital I.",
+"use": "Use it for missing bolts, unground welds, damaged primer and misaligned connections, with the grid line and piece mark. Send any field cutting or added hole to the engineer first instead of closing it as a simple punch item.",
+"aka": ["Steel erector tag", "Ironworker responsibility"],
+"similar": [["concrete-trade-tag", "The speckled block sends the item to the concrete crew, who often set the embedded plates."], ["carpentry-trade-tag", "A hammer stands for wood framing and trim."]]
+},
+"landscaping-trade-tag": {
+"answer": "The landscaping trade tag assigns site planting and grounds work to the landscape contractor. It says nothing about where a tree stands, even though the icon shows one.",
+"drawn": "A rounded square with a scalloped tree crown, a trunk with one branch and a short ground line.",
+"use": "Tag dead plants, bare turf, settled beds and irrigation coverage problems on the site plan. Planting often closes in a later season than the building, so give these items their own completion date.",
+"aka": ["Landscaper tag", "Planting contractor"],
+"similar": [["surveying/tree-deciduous-with-size", "That symbol locates a real surveyed tree and gives its trunk size."], ["concrete-trade-tag", "Sidewalks and curbs in the same area normally go to concrete."]]
+},
+"final-cleaning-trade-tag": {
+"answer": "A final cleaning trade tag hands the item to the cleaning crew that prepares the building for turnover. Dust, labels, adhesive residue and paint specks on glass fall under it.",
+"drawn": "A rounded square with a broom on the diagonal, its handle at upper right and striped bristles at lower left.",
+"use": "Apply it only when the item is truly dirt and not damage, since a scratch will not wipe off. Schedule the cleaning after the last repairs, and look above eye level at ledges, light lenses and diffusers.",
+"aka": ["Construction cleaning", "Post-construction clean", "Janitorial tag"],
+"similar": [["painting-trade-tag", "Paint splatter may go to the painter by contract, shown by a roller instead of a broom."]]
+}
+}

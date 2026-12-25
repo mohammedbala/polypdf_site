@@ -1,0 +1,338 @@
+{
+"iron-pin-found": {
+"answer": "Iron pin found, or IPF, means the surveyor located an existing iron rod or pipe at this point, left by an earlier survey. Found pins are physical evidence of where a boundary was marked.",
+"drawn": "A small open circle with the letters IPF beneath it.",
+"use": "Check the note beside it for rod size, cap markings and height above or below ground. If the pin sits off the computed corner, the survey should state the offset. Protect it during clearing and grading.",
+"aka": ["IPF", "Iron rod found", "IRF", "Rebar found"],
+"similar": [["iron-pin-set", "A pin set is a solid circle marked IPS, meaning this surveyor placed it."], ["concrete-monument", "A concrete monument is a square with a center dot, not an iron rod."]]
+},
+"iron-pin-set": {
+"answer": "Iron pin set, or IPS, marks a corner where the surveyor drove a new iron rod or pipe during this survey. It usually carries a cap with the surveyor's license or firm number.",
+"drawn": "A solid black circle with the letters IPS beneath it.",
+"use": "Use it on boundary and subdivision plats at new corners. List rod size, length and cap wording in the legend. Fences and forms should be laid out from the pin on site, not scaled from the paper.",
+"aka": ["IPS", "Iron rod set", "Rebar and cap set"],
+"similar": [["iron-pin-found", "An open circle marked IPF was already in the ground when the surveyor arrived."], ["point-of-beginning", "A solid dot with a leader to P.O.B. is where the written description starts."]]
+},
+"concrete-monument": {
+"answer": "A concrete monument is a concrete post set in the ground to mark a survey point, often with a metal disk or rod in its top. It is more durable than a plain iron pin.",
+"drawn": "A small square with a solid dot at its center and the letters CM below.",
+"use": "Show it at the corners it marks and add whether it was found or set, since this symbol alone does not say. Note the disk stamping and condition. A tilted or broken monument should be described, not trusted blindly.",
+"aka": ["CM", "Conc. mon."],
+"similar": [["right-of-way-monument", "The right-of-way marker is a square split by a diagonal, half black, labeled R/W."], ["iron-pin-found", "Iron pins are drawn as circles instead of squares."]]
+},
+"magnetic-survey-nail": {
+"answer": "A magnetic survey nail is a hardened nail driven into pavement to mark a survey point. Its magnetism lets a locator find it again after paving or dirt covers it.",
+"drawn": "A small circle crossed by an X that touches the ring, with the letters MN below.",
+"use": "Expect it in roads and parking lots where a rod cannot be driven. Note if a washer with identification was added. Milling or resurfacing will remove it, so tie its position to other points first.",
+"aka": ["MN", "Magnetic nail", "Survey nail"],
+"similar": [["chiseled-x-cut", "An X cut is chipped into concrete, drawn as a plain X without a circle."], ["temporary-benchmark", "The TBM mark has an upright cross extending outside the circle."]]
+},
+"chiseled-x-cut": {
+"answer": "A chiseled X cut is a cross chipped or sawn into concrete or stone to mark a survey point. The exact point is where the two cuts cross.",
+"drawn": "A bold X with no circle, and the words X CUT below.",
+"use": "Used on curbs, sidewalks and walls where a nail or rod will not work. State the surface it is cut in. Curb replacement destroys it, so the contractor should have it referenced before demolition begins.",
+"aka": ["X-cut", "Cross cut", "Cut cross"],
+"similar": [["magnetic-survey-nail", "The nail symbol has its X inside a circle and is labeled MN."], ["wire-fence", "Fence lines carry small x marks repeated along a line."]]
+},
+"right-of-way-monument": {
+"answer": "This symbol marks a monument on the edge of a road, railroad or utility right-of-way. It fixes the line where public or agency land meets private property.",
+"drawn": "A small square divided by a diagonal, with the lower left half black, and R/W below.",
+"use": "Note the station and offset, plus whether the marker was found or set. Highway plans often control the right-of-way from these points. Report missing ones to the agency before digging near the line.",
+"aka": ["R/W monument", "ROW marker", "Highway monument"],
+"similar": [["concrete-monument", "The general concrete monument is a square with a dot and the letters CM."], ["right-of-way-line", "The line shows the whole boundary, while the monument is one physical point on it."]]
+},
+"section-corner": {
+"answer": "A section corner is the point where sections of land meet in the rectangular public land survey used across much of the United States. The numbers identify the four sections that share this corner.",
+"drawn": "A circled dot at the crossing of a vertical and horizontal line, with the numbers 5, 4, 8 and 9 in the four quadrants.",
+"use": "Tie property descriptions to it by bearing and distance. Replace the example numbers with the actual sections and add township and range. Describe the monument found there, since the corner and its marker are separate facts.",
+"aka": ["Sec. cor.", "PLSS corner"],
+"similar": [["quarter-corner", "A quarter corner lies midway along a section line and borders two sections, not four."]]
+},
+"quarter-corner": {
+"answer": "A quarter corner is the point set near the middle of a section line, used to divide a section into quarters. Here it lies on the line between sections 5 and 8.",
+"drawn": "A circle on a horizontal line, its upper half filled black, with 1/4 above it and the numbers 5 and 8 at left.",
+"use": "Use it on plats that break down sections into quarters and smaller parts. Do not assume it sits at the exact midpoint, because original surveys varied. Record the monument found and the source for its position.",
+"aka": ["Quarter section corner", "1/4 corner"],
+"similar": [["section-corner", "The section corner sits at crossing lines with four section numbers around it."]]
+},
+"horizontal-control-point": {
+"answer": "A horizontal control point is a mark with known north and east coordinates that the rest of the survey is measured from. It fixes position on the map and may or may not have an elevation too.",
+"drawn": "A plain outlined triangle, point up, with a solid dot inside.",
+"use": "Label the point name, coordinates and coordinate system. Contractors use at least two to set up and check layout. Protect control from traffic and excavation, and confirm it before using it after a long gap.",
+"aka": ["Control point", "Traverse point", "Triangulation station"],
+"similar": [["benchmark", "A benchmark carries a known elevation, drawn as a quartered circle with BM."], ["aerial-photo-control-panel", "The panel is a large ground target placed so that a control point shows in photos."]]
+},
+"benchmark": {
+"answer": "A benchmark is a stable, marked point whose elevation is known. All heights on the job are measured up or down from it, such as floor levels, inverts and grades.",
+"drawn": "A circle divided into quarters, upper right and lower left filled black, with the example text BM 102.50 below.",
+"use": "Describe the object and its location, for example a disk in a bridge abutment, and name the vertical datum. Check against a second benchmark before setting grades. A drawing using another datum can shift everything by feet.",
+"aka": ["BM", "Bench mark", "Vertical control point"],
+"similar": [["temporary-benchmark", "A TBM is a short-term elevation point for the project, drawn as a circle with crosshairs."], ["scan-target-checkerboard", "The scan target is a square with black and white quarters, not a circle."]]
+},
+"temporary-benchmark": {
+"answer": "A temporary benchmark, or TBM, is a project elevation point set up near the work for convenience. Its height comes from a permanent benchmark and is meant to last only as long as the job.",
+"drawn": "A circle with vertical and horizontal crosshairs extending past its edge, and the letters TBM below.",
+"use": "Write the elevation, the datum and the object used, such as a hydrant bolt or a spike in a pole. Recheck it after heavy equipment, frost or excavation nearby. Set more than one so an error shows up.",
+"aka": ["TBM", "Project benchmark", "Site benchmark"],
+"similar": [["benchmark", "A permanent benchmark is a quartered black and white circle labeled BM."], ["magnetic-survey-nail", "The magnetic nail has an X that stays within its circle."]]
+},
+"aerial-photo-control-panel": {
+"answer": "An aerial photo control panel is a large cross laid on the ground so it can be seen in aircraft or drone images. Its surveyed center ties the photos to real coordinates.",
+"drawn": "A thick solid black cross with equal arms and a small white circle at the center.",
+"use": "Plan panels around the edges and middle of the flight area, in the open and contrasting with the surface. Record the coordinates of the center. Set them before the flight and leave them until the images are checked.",
+"aka": ["Aerial target", "GCP", "Ground control target", "Photo panel"],
+"similar": [["scan-target-checkerboard", "The checkerboard is a small target for laser scanning, though some drone targets use a similar pattern."], ["horizontal-control-point", "A triangle marks the control point itself, not a photo target."]]
+},
+"scan-target-checkerboard": {
+"answer": "A checkerboard scan target is a high contrast square that a laser scanner can pick out in its data. Shared targets let separate scans be joined into one point cloud.",
+"drawn": "A square outline split in four, with the upper left and lower right quarters black.",
+"use": "Mark where each target was fixed and give it a number. Neighboring scans need several common targets that are spread out and not in a straight line. Survey the centers when the cloud has to match site coordinates.",
+"aka": ["Laser scan target", "Registration target"],
+"similar": [["benchmark", "A benchmark uses alternating quarters in a circle and gives an elevation."], ["aerial-photo-control-panel", "The aerial panel is a solid cross made to be seen from above."]]
+},
+"total-station-setup": {
+"answer": "This symbol marks where a total station, the tripod instrument that measures angles and distances, was set up. Measurements to other points were taken from this position.",
+"drawn": "A front view of an instrument with a round lens and top handle, on a solid plate and three-legged tripod.",
+"use": "Show it on control sketches and layout plans with the point occupied, instrument height and backsight point. A clear line of sight to the work and to the backsight decides whether the location is any good.",
+"aka": ["Instrument setup", "Occupied station"],
+"similar": [["gnss-receiver-on-pole", "A GNSS receiver gets position from satellites and is drawn as a dome on a single pole."]]
+},
+"gnss-receiver-on-pole": {
+"answer": "This symbol shows a satellite positioning receiver on a survey pole, used to record coordinates at the pole's tip. GNSS covers GPS along with the other satellite systems.",
+"drawn": "A dome antenna on top of a thin vertical pole with a pointed tip and a solid black controller on its right side.",
+"use": "Mark points measured this way or the location of a base receiver. Note the antenna height, correction source and coordinate system. Trees, walls and metal roofs degrade the results, so check critical points another way.",
+"aka": ["GPS rover", "RTK rover", "GNSS rover"],
+"similar": [["total-station-setup", "A total station sights along a line from a tripod and needs no satellites."]]
+},
+"property-line": {
+"answer": "A property line marks the legal boundary between parcels of land. On a site plan it limits where work, access and storage may take place without a neighbor's permission.",
+"drawn": "A line in a repeating pattern of one long dash followed by two short dashes.",
+"use": "Label each segment with bearing and distance. Setbacks and easements are measured from it. An existing fence often strays from the true line, so work close to the boundary needs corners marked by a surveyor.",
+"aka": ["PL", "Boundary line", "Lot line"],
+"similar": [["right-of-way-line", "The right-of-way line has R/W lettered into it and bounds a road or corridor."], ["easement-line", "An easement is land you own that others may use, shown here as evenly dashed lines."]]
+},
+"right-of-way-line": {
+"answer": "A right-of-way line shows the limit of a strip set aside for a road, railroad or utility. Work beyond it into the corridor generally needs a permit from the agency in charge.",
+"drawn": "A thick solid line broken at intervals by the letters R/W.",
+"use": "Draw one on each side of the corridor and dimension the width to the centerline. The paved edge is usually well inside it, so sidewalks, trees and signs that look private can be in public space.",
+"aka": ["R/W line", "ROW line"],
+"similar": [["property-line", "The property line uses a long dash and two short dashes, with no letters."], ["right-of-way-monument", "The monument is a single marker set on this line."]]
+},
+"easement-line": {
+"answer": "Easement lines enclose a strip where someone other than the owner has a right to use the land, often for utilities, drainage or access. The example reads as an easement 20 feet wide.",
+"drawn": "Two parallel evenly dashed lines with the text 20' ESMT between them.",
+"use": "Label the purpose, the holder and the recording reference. Check it before placing buildings, pools or deep planting, since the holder may be able to remove what is in the way. Dimension it from a property line.",
+"aka": ["ESMT", "Utility easement", "Drainage easement"],
+"similar": [["property-line", "A property line marks ownership limits, while an easement only grants rights over part of a lot."], ["right-of-way-line", "Right-of-way lines are solid with R/W, commonly for a road corridor."]]
+},
+"centerline-symbol": {
+"answer": "The centerline symbol, a C joined with an L, marks the middle of a road, pipe, column, opening or other feature. Dimensions taken from it run to the center, not to an edge.",
+"drawn": "A capital C with a tall vertical stroke through it that turns right at the bottom to form an L.",
+"use": "Set it at the end of the centerline or beside the dimension it applies to. On road plans it pairs with stationing. State which center is meant when old and new alignments both appear.",
+"aka": ["CL", "Center line mark"],
+"similar": [["property-line", "Property lines use two short dashes between long ones, unlike the usual centerline pattern."], ["marine-waterfront/midship-section-symbol", "On ship drawings a circle-based mark shows midships, halfway along the length."]]
+},
+"bearing-and-distance": {
+"answer": "A bearing and distance label gives the direction and length of a survey line. This example runs north 89 degrees, 15 minutes, 30 seconds east for 120.00 feet.",
+"drawn": "A horizontal line with N 89°15'30\" E written above it and 120.00' below.",
+"use": "Put one on every straight boundary segment. Read bearings from the north or south toward the east or west, and check the basis of bearings note. Adding the courses around the lot should bring you back to the start.",
+"aka": ["Metes and bounds call", "Course and distance"],
+"similar": [["curve-tag-pc-and-pt", "Curved segments need radius and arc data in place of one bearing."]]
+},
+"curve-tag-pc-and-pt": {
+"answer": "This symbol labels a curved line, with PC where the curve begins and PT where it ends. The tag C1 refers to a row in the curve table with the full geometry.",
+"drawn": "A shallow arc with a dot at each end marked PC and PT, short straight tails, C1 above and R=150' below.",
+"use": "Number curves in order along the alignment and list radius, arc length, delta angle and chord in the table. PC and PT stand for point of curvature and point of tangency, and are staked in road and curb layout.",
+"aka": ["Curve data", "Point of curvature", "Point of tangency"],
+"similar": [["bearing-and-distance", "A straight course carries a bearing and length instead of a radius."]]
+},
+"point-of-beginning": {
+"answer": "The point of beginning, or P.O.B., is where a metes and bounds property description starts and must return to. Every bearing and distance in the deed is followed in order from here.",
+"drawn": "A solid black dot with an angled leader rising to the letters P.O.B.",
+"use": "Mark it on the plat so a reader can walk the legal description against the drawing. Some deeds also name a point of commencement that ties to a known monument first, so do not treat the two as the same.",
+"aka": ["POB", "P.O.B.", "True point of beginning"],
+"similar": [["iron-pin-set", "A solid circle with IPS is a physical pin, which may or may not be at the P.O.B."]]
+},
+"lot-and-area-label": {
+"answer": "This label identifies a lot by number and gives its area. The example is lot 12 with an area of 0.25 acre.",
+"drawn": "A circle containing the number 12 with the text 0.25 AC below it.",
+"use": "Center one in each parcel on a subdivision plat or site plan. Add the block number if the plat uses blocks. State whether area is gross or net of right-of-way, because that changes density and tax figures.",
+"aka": ["Lot number tag", "Parcel label", "Acreage label"],
+"similar": [["bearing-and-distance", "Bearings and distances sit on the boundary, while the lot label sits inside it."]]
+},
+"land-hook": {
+"answer": "A land hook shows that land on both sides of a line belongs to the same parcel. It is used where a road, stream or drafted line crosses a property without dividing its ownership.",
+"drawn": "A tall S-shaped hook, slightly tilted, crossing a horizontal line at its middle.",
+"use": "Place it across the line that might be mistaken for a boundary. Look for hooks before adding up parcel areas on tax and plat maps, since missing one can split a single lot into two on paper.",
+"aka": ["Tie hook", "Common ownership symbol", "Z-hook"],
+"similar": [["spring", "A spring is a small circle with a wavy tail, not a hook over a line."]]
+},
+"index-and-intermediate-contours": {
+"answer": "Contour lines connect points of equal elevation, and this set shows a labeled index contour among lighter ones. The heavier line reads 100, and the lines on each side step up or down by the contour interval.",
+"drawn": "Five gently curved parallel lines, the middle one thick and broken by the number 100, with two thin lines on each side.",
+"use": "Find the contour interval in the legend, then use the labels to tell uphill from down. Close spacing means steep ground. Check whether the lines are existing or proposed, since this drawing style does not say.",
+"aka": ["Topographic contours", "Topo lines"],
+"similar": [["edge-of-water", "The shoreline is one wavy line with short water strokes below."], ["civil-site/proposed-contours", "Proposed contours show finished grade after the work, not surveyed ground."]]
+},
+"tree-deciduous-with-size": {
+"answer": "This symbol locates a leafy, broadleaf tree and gives its trunk size and species. The example is a 12 inch oak, with the diameter usually measured on the trunk at chest height.",
+"drawn": "A scalloped circular canopy with a dot at the trunk and the text 12\" OAK below.",
+"use": "Center the dot on the trunk. The outline may not match the real canopy unless the survey says so, which matters for root protection. Use the sizes to count trees that fall under a local preservation rule.",
+"aka": ["Existing tree", "Surveyed tree"],
+"similar": [["tree-coniferous", "Conifers have a spiky star outline with radiating needles."], ["shrub", "A shrub is smaller, with a plus sign in place of the trunk dot."]]
+},
+"tree-coniferous": {
+"answer": "This symbol marks a cone-bearing tree such as a pine, spruce or fir. Most keep their needles all year, so they screen views and wind in winter as well.",
+"drawn": "A many-pointed star outline with radiating needle lines and a solid dot in the middle.",
+"use": "Add species and trunk diameter, and height where airspace or shade matters. Low branches often reach the ground, so the clear area around the trunk is larger than for a street tree. Mark it for keep or removal on site plans.",
+"aka": ["Evergreen tree", "Conifer", "Pine tree symbol"],
+"similar": [["tree-deciduous-with-size", "The deciduous tree has rounded scallops and carries a size and species note."]]
+},
+"tree-line": {
+"answer": "A tree line marks the edge of woods or dense brush. It shows where open ground ends without locating each tree, so trunks beyond the line have not been individually surveyed.",
+"drawn": "A row of connected upward scallops of uneven size along a horizontal path.",
+"use": "Place the scallops toward the wooded side if your legend works that way. Use the line to estimate clearing area. Decide whether it follows the canopy edge or the trunks, as the two can be many feet apart.",
+"aka": ["Edge of woods", "Woods line"],
+"similar": [["general-contractor-punch/revision-cloud", "A revision cloud is a closed scalloped loop marking a drawing change."], ["edge-of-water", "The water edge is a smooth wave with stacked short strokes."]]
+},
+"shrub": {
+"answer": "A shrub symbol locates a single bush or low woody plant found in the survey. Surveyors record shrubs when they are ornamental, close to the work or part of a screen.",
+"drawn": "A small scalloped outline with a plus sign at its center.",
+"use": "Note species or height if it has to be protected, moved or replaced. For a hedge, draw the outline of the row instead of many symbols. Ask the client whether ordinary brush needs to be located at all.",
+"aka": ["Bush", "Ornamental plant"],
+"similar": [["tree-deciduous-with-size", "A tree has a bigger canopy, a trunk dot and a diameter note."]]
+},
+"wetland": {
+"answer": "The wetland symbol shows marshy or saturated ground with water-loving plants. Areas like this can be regulated, so building, filling or clearing in them often requires permits.",
+"drawn": "Three tufts of grass blades, each fanning up from a short horizontal line, arranged two above and one below.",
+"use": "Scatter the tufts inside a mapped boundary. A pattern on a topographic survey is only a general observation. Jurisdictional limits come from a wetland specialist's flags, which the surveyor then locates and numbers.",
+"aka": ["Marsh", "Swamp symbol"],
+"similar": [["edge-of-water", "The shoreline marks open water, drawn as a wavy line with strokes below."], ["environmental-erosion/wetland-boundary-line", "The boundary line shows the delineated limit, while tufts only indicate the type of ground."]]
+},
+"edge-of-water": {
+"answer": "Edge of water shows where the water surface met the land on the day of the survey. Rivers, ponds and tides rise and fall, so the line is a snapshot and not a legal boundary by itself.",
+"drawn": "A single wavy shoreline with two stacks of short horizontal lines beneath it that get shorter going down.",
+"use": "Write the date and water surface elevation next to it. Keep it separate from top of bank, ordinary high water and flood lines, which may control setbacks and permits.",
+"aka": ["EOW", "Waterline", "Shoreline"],
+"similar": [["wetland", "Wetland is shown with grass tufts and may have no open water."], ["marine-waterfront/tidal-datum-lines", "Tidal datums are calculated reference elevations, not the line seen on one day."]]
+},
+"rock-outcrop": {
+"answer": "A rock outcrop is bedrock exposed at the ground surface. It warns that rock may be shallow nearby, which can make trenching, footings and septic work slower and more expensive.",
+"drawn": "A mound of angular facets with a heavy outline and thinner lines between the faces.",
+"use": "Outline the visible extent and take spot elevations on top. The buried rock surface can go any direction, so ask for borings or test pits before pricing excavation. Tell loose boulders apart in a note.",
+"aka": ["Ledge", "Exposed bedrock"],
+"similar": [["environmental-erosion/riprap-outlet-apron", "Riprap is loose stone placed by people for erosion control."]]
+},
+"spring": {
+"answer": "This symbol marks a natural spring, where groundwater comes to the surface. The circle is the source and the tail shows water flowing away from it.",
+"drawn": "A small open circle with a wavy line trailing off to the right.",
+"use": "Turn the tail in the direction of flow. Record the date and whether water was running, as some springs are seasonal. Flag it for drainage design, wells and permits, because fill over a spring tends to stay wet.",
+"aka": ["Natural spring"],
+"similar": [["monitoring-well", "A monitoring well is a drilled hole with a casing, marked MW."], ["water-meter", "WM is a utility meter box, not a natural source."]]
+},
+"wire-fence": {
+"answer": "A wire fence symbol shows the path of a fence made of strands or mesh, such as farm or barbed wire. It records where the fence stands and does not prove where the property line is.",
+"drawn": "A straight horizontal line with small x marks at even intervals.",
+"use": "Label height and type, since some offices use the same x line for chain link and others give each fence its own pattern. Dimension how far it lies from the boundary, because fences off the line raise ownership questions.",
+"aka": ["Barbed wire fence line", "Farm fence", "X fence line"],
+"similar": [["overhead-utility-line", "Overhead lines have the letters OHU in place of x marks."], ["fencing-gates/barbed-wire-fence-elevation", "That drawing shows the face of the fence with its posts and strands."]]
+},
+"swing-gate": {
+"answer": "A swing gate symbol shows an opening in a fence closed by hinged leaves. This one is a double gate, with each leaf turning on its own post and meeting in the middle.",
+"drawn": "Two black square posts, two leaves drawn open and upward at an angle, and dashed arcs running to the closed position in the center.",
+"use": "Survey both posts and give the clear opening. The arcs point to the side the leaves swing toward, so check for grade, parked cars or plants there. Note locks and who controls access.",
+"aka": ["Double gate", "Farm gate", "Drive gate"],
+"similar": [["fencing-gates/single-swing-gate-plan", "A single gate has one leaf and one arc."], ["fencing-gates/slide-gate-plan", "A slide gate moves along the fence and has no swing arc."]]
+},
+"utility-pole": {
+"answer": "A utility pole symbol locates a pole that carries electric, telephone or cable lines. The bar across it stands for the crossarm.",
+"drawn": "A circle with a black center dot and a horizontal arm on each side, each ending in a short vertical bar.",
+"use": "Survey the pole center at the ground and record its number, owner and any transformer or riser. Rotate the arm to match the lines. Cranes and excavators near it need a plan for the overhead wires.",
+"aka": ["Power pole", "Telephone pole", "PP"],
+"similar": [["light-pole", "A light pole has one arm that ends in a rounded lamp head."], ["guy-anchor", "The guy anchor is the ground end of a cable bracing the pole."], ["fire-hydrant", "The hydrant has the same circle and side outlets plus a third outlet below."]]
+},
+"guy-anchor": {
+"answer": "A guy anchor marks where the cable that braces a utility pole is fixed in the ground. The pull of the wires on a pole is balanced here, so digging close to it can loosen the pole.",
+"drawn": "A horizontal line ending at the right in a large solid arrowhead.",
+"use": "Draw the line from the pole out to the anchor, with the arrowhead at the ground end. Show it when widening drives or walks, because the sloping cable is easy to overlook. Moving it is the utility's work.",
+"aka": ["Down guy anchor", "Guy wire anchor", "Pole anchor"],
+"similar": [["utility-pole", "The pole is the circled dot with a crossarm that the guy supports."], ["civil-site/overland-flow-arrow", "A flow arrow shows the direction of surface water, not a cable."]]
+},
+"overhead-utility-line": {
+"answer": "An overhead utility line shows wires running above ground between poles. OHU is a general label that covers power, telephone and cable when the survey does not separate them.",
+"drawn": "A thin solid line broken at intervals by the letters OHU.",
+"use": "Connect it pole to pole and add wire height, measured without contact, where equipment will pass beneath. Treat unidentified lines as energized until the utility says otherwise. Wires sag and sway, so a single measured height is only for that moment.",
+"aka": ["OHU", "Overhead wires", "OHW"],
+"similar": [["wire-fence", "A fence line carries x marks and sits at ground level."], ["underground-utilities/underground-electric-line", "That line is buried and calls for a locate instead of a height check."]]
+},
+"light-pole": {
+"answer": "This symbol marks an existing light pole along a street, walk or parking lot. The arm shows which side the lamp head hangs over.",
+"drawn": "A circle with a center dot connected by a short bar to a rounded rectangle on its right.",
+"use": "Rotate it so the lamp head faces the way it does on site. Record pole material, height, number of heads and any base. Look for a handhole and buried conduit close by before trenching.",
+"aka": ["LP", "Street light", "Lamp post", "Parking lot light"],
+"similar": [["utility-pole", "A utility pole has a crossarm on both sides and carries wires."], ["sign-single-post", "A sign is drawn from the front, as a panel on one post."]]
+},
+"sanitary-sewer-manhole": {
+"answer": "A sanitary sewer manhole gives access to the pipe that carries wastewater from buildings. The S in the circle stands for sewer.",
+"drawn": "A plain circle with a capital S in the center.",
+"use": "Record rim elevation plus the invert, size, material and direction of each pipe. Those inverts decide whether a new building can drain by gravity. Do not enter one to measure it without confined space procedures.",
+"aka": ["SSMH", "SMH", "Sewer manhole"],
+"similar": [["storm-drain-manhole", "A D in the circle means storm drain, which carries rainwater and must not take sewage."]]
+},
+"storm-drain-manhole": {
+"answer": "A storm drain manhole gives access to the pipe system that carries rainwater. The D stands for drain in this drawing, though other legends use ST or SD.",
+"drawn": "A single circle with a capital D in its center.",
+"use": "List the rim, pipe inverts, sizes and directions. Lift the cover and check from above, because old covers are sometimes mislabeled or swapped. Trace the line to its outfall when designing a new connection.",
+"aka": ["SDMH", "DMH", "Storm manhole"],
+"similar": [["sanitary-sewer-manhole", "The S manhole belongs to the wastewater system."], ["catch-basin", "A catch basin takes in surface water through a grate, shown as a square with bars."]]
+},
+"catch-basin": {
+"answer": "A catch basin is a drainage structure that takes in surface water through a grate and passes it to the storm drain. Many have a sump at the bottom that traps grit.",
+"drawn": "A square with a smaller square inside it filled with vertical grate bars.",
+"use": "Survey the grate elevation, since surrounding pavement should slope to it. Note pipe inverts and grate type. Clogged or settled basins are frequent causes of ponding, so record their condition as well as position.",
+"aka": ["CB", "Storm inlet", "Grate inlet", "Drop inlet"],
+"similar": [["storm-drain-manhole", "A manhole is round with a solid cover for access, and is not made to collect surface water."], ["water-meter", "The meter box is a rectangle lettered WM with no bars."]]
+},
+"fire-hydrant": {
+"answer": "A fire hydrant symbol locates an existing hydrant connected to the water main. Fire crews depend on open access to it, so plans keep parking, fences and planting clear.",
+"drawn": "A circle with a black center dot, short capped outlets to the left and right, and a third below.",
+"use": "Take the elevation on a named part, such as a bonnet bolt, if it serves as a benchmark. Record the valve nearby. New curbs or fill around it can leave the outlets too low or too far from the street.",
+"aka": ["FH", "Hydrant", "FHYD"],
+"similar": [["utility-pole", "The pole symbol has arms on two sides only."], ["water-valve", "The valve that shuts off the hydrant is drawn as two triangles meeting."]]
+},
+"water-valve": {
+"answer": "A water valve symbol marks a shutoff on a buried water line, usually reached through a small cover at the surface. Closing it isolates part of the main or a hydrant.",
+"drawn": "Two open triangles touching point to point in a bowtie shape, with a short line extending from each side.",
+"use": "Survey the center of the valve cover and mark what line it controls. Adjust covers to new grade when paving, because buried ones cannot be found in an emergency. Only the water utility should operate main valves.",
+"aka": ["WV", "Gate valve", "Water shutoff"],
+"similar": [["water-meter", "WM measures use at a service connection and is drawn as a lettered box."], ["fire-hydrant", "The hydrant is a circle with three outlets."]]
+},
+"water-meter": {
+"answer": "A water meter symbol locates the meter that measures water delivered to a property, often in a box near the street. It commonly marks where utility ownership ends and the owner's pipe begins.",
+"drawn": "A small rectangle with slightly rounded corners, containing the letters WM.",
+"use": "Note meter size and box type, and keep it out of new driveways unless the lid is rated for vehicles. Follow the service line from the meter to the building before digging for a foundation or tree.",
+"aka": ["WM", "Meter box"],
+"similar": [["water-valve", "The bowtie shape is a shutoff with no measuring function."], ["monitoring-well", "MW is an environmental well, and the reversed letters are easy to misread."]]
+},
+"monitoring-well": {
+"answer": "A monitoring well is a cased hole used to check groundwater level and quality. It does not supply water, and MW-1 is simply the example well number.",
+"drawn": "Two concentric circles joined by four short spokes, with the label MW-1 below.",
+"use": "Survey both ground and top of casing elevation, as water depths are measured from the casing. Protect wells during grading and never pave over one. Their removal has to follow local sealing rules.",
+"aka": ["MW", "Groundwater well", "Observation well"],
+"similar": [["water-meter", "WM in a box is a utility meter."], ["roofing-waterproofing/roof-drain-plan", "The roof drain drawing has the same spoked rings but carries RD in the center."]]
+},
+"mailbox": {
+"answer": "This symbol locates an existing mailbox, usually beside a road or driveway. Road and curb projects need it recorded because the box has to be moved, kept reachable and put back.",
+"drawn": "A round-topped box with a slot, a raised flag arm on its right side and a post on a short base.",
+"use": "Place it at the post and note the address, material and number of boxes in a cluster. Masonry mailbox enclosures cost far more to replace than a wood post, so say which it is.",
+"aka": ["MB", "Letter box"],
+"similar": [["sign-single-post", "A sign is a rectangular panel with text lines on a post."], ["landscape-irrigation/mailbox-elevation", "That larger side view is meant for detailing a new mailbox."]]
+},
+"sign-single-post": {
+"answer": "This symbol marks an existing sign mounted on one post, such as a stop, street name or parking sign. It gives location only, so the sign's wording goes in a note.",
+"drawn": "A rectangular panel with two lines suggesting text, on a single post with a short base.",
+"use": "Record the message, post type and facing direction. Traffic signs must stay visible during construction, so list which ones need temporary replacement. Use another symbol or a note for signs on two posts.",
+"aka": ["Existing sign", "Traffic sign", "Street sign"],
+"similar": [["mailbox", "The mailbox has a rounded top and a flag."], ["landscape-irrigation/wayfinding-sign-post-elevation", "The wayfinding post has several pointed blades aimed at destinations."]]
+}
+}

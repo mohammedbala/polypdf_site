@@ -1,0 +1,254 @@
+{
+"fence-line-plan": {
+"answer": "A fence line on a plan shows the route of a fence as seen from above. The x marks tell you it is a fence and not a pipe, curb or boundary, while the type and height come from a note.",
+"drawn": "A thin horizontal line with three evenly spaced x marks.",
+"use": "Label height, type, and whether the fence is new, existing or to be removed. Take off by linear foot, then subtract gate openings. The x marks are a pattern, so they do not show post positions.",
+"aka": ["FNC", "X fence line"],
+"similar": [["corner-post-with-fence-runs-plan", "That symbol adds a solid post where two fence lines meet at a right angle."], ["surveying/property-line", "A property line is long and short dashes and may not coincide with the fence."]]
+},
+"chain-link-fence-elevation": {
+"answer": "Chain link fence is woven steel mesh stretched between pipe posts, shown here from the front. It is a low cost way to secure a site while keeping it visible.",
+"drawn": "Three posts with diamond mesh between them, a rail along the top, ball caps on the end posts and a small gap above the ground line.",
+"use": "Note height, wire gauge, mesh size, coating and post sizes. Say whether the bottom has a rail or a tension wire. Count terminal posts separately from line posts, because they are heavier and need more fittings.",
+"aka": ["CLF", "Wire mesh fence"],
+"similar": [["chain-link-fence-with-barbed-wire", "The security version adds three barbed strands above the mesh."], ["temporary-fence-panel-elevation", "A temporary panel has a square grid and stands on loose feet."]]
+},
+"chain-link-fence-with-barbed-wire": {
+"answer": "This is chain link fence topped with barbed wire to discourage climbing. It is used around utility yards, storage and other secured sites, where local rules allow it.",
+"drawn": "Diamond mesh on three posts with three horizontal strands above it, each marked with small x barbs.",
+"use": "State the mesh height and the overall height separately. Show if the extension arms are vertical or angled, and which way. Confirm zoning approval early, since many places restrict barbed wire near homes and sidewalks.",
+"aka": ["Security chain link", "Barbed wire topped fence"],
+"similar": [["chain-link-fence-elevation", "The standard fence stops at the top rail."], ["barbed-wire-fence-elevation", "A ranch fence is only strands and posts, with no mesh."]]
+},
+"wood-privacy-fence-elevation": {
+"answer": "A wood privacy fence has boards set close together to block the view. The elevation shows the board face, and the dotted rows are nails into the rails behind.",
+"drawn": "A row of vertical boards edge to edge in a flat-topped panel, two horizontal rows of dots and a ground line below.",
+"use": "Give board width, species, height and rail count. Say which side gets the smooth face, as neighbors often care. Solid fences catch wind, so post size and footing depth matter more than on open fences.",
+"aka": ["Board fence", "Stockade fence", "Solid wood fence"],
+"similar": [["shadowbox-fence-plan", "Shadowbox boards alternate on both sides of the rails and let air through."], ["picket-fence-elevation", "Pickets are pointed and spaced apart."]]
+},
+"shadowbox-fence-plan": {
+"answer": "A shadowbox fence has boards on alternating sides of its rails, so it looks the same from both sides. This view from above shows how the boards overlap to block a straight look through.",
+"drawn": "A horizontal rail between two hatched square posts, with solid black boards staggered above and below it.",
+"use": "Dimension board width, spacing and overlap, since these decide how private it is. It uses more boards than a flat fence of the same length. Air passes through, but wind load is still worth checking.",
+"aka": ["Good neighbor fence", "Alternating board fence"],
+"similar": [["wood-privacy-fence-elevation", "The solid privacy fence has all boards on one side, touching."], ["fence-line-plan", "The simple fence line gives route only, with no construction."]]
+},
+"picket-fence-elevation": {
+"answer": "A picket fence is a low decorative fence of spaced upright boards, often with pointed tops. It marks an edge without closing off the view.",
+"drawn": "Nine pointed pickets with gaps between them in front of two double-line rails, above a ground line.",
+"use": "Note height, picket width, gap and top style. Set a picket count per section so spacing stays even at the ends. If the fence must contain children or guard a pool, check gap and climbing limits first.",
+"aka": ["Pointed picket fence", "Garden fence"],
+"similar": [["wood-privacy-fence-elevation", "Privacy boards touch and have flat tops."], ["ornamental-metal-fence-elevation", "The metal version has thin bars with spear tips and solid posts."]]
+},
+"split-rail-fence-elevation": {
+"answer": "Split rail fence is an open fence of rough logs or rails set into slotted posts. It marks boundaries and paddocks, and by itself it will not hold small animals.",
+"drawn": "Three wide posts with two slightly tapered, wood-grained rails in each bay.",
+"use": "State two or three rails, species and post spacing, which is set by rail length. The posts must be notched differently for ends, corners and lines. Add a note if wire mesh is to be fixed to the back.",
+"aka": ["Post and rail fence", "Ranch rail", "Log fence"],
+"similar": [["barbed-wire-fence-elevation", "Barbed wire has thin strands with x barbs between slim posts."]]
+},
+"ornamental-metal-fence-elevation": {
+"answer": "An ornamental metal fence is made of slender vertical bars held by rails between metal posts. Steel and aluminum versions are used where security and appearance both count.",
+"drawn": "Many thin bars with spear-shaped tips passing three rails, between two thick black posts with ball caps.",
+"use": "Give material, height, rail count, bar size and finish. Show how panels handle slope, by stepping or by racking. Spear tips can be a hazard on low fences near play areas, so consider a flat top there.",
+"aka": ["Wrought iron fence", "Aluminum fence", "Iron fence"],
+"similar": [["picket-guard-elevation", "A picket guard protects a drop at a floor edge and has a handrail-like cap with no spear tips."], ["picket-fence-elevation", "Wood pickets are wide boards with pointed ends."]]
+},
+"barbed-wire-fence-elevation": {
+"answer": "A barbed wire fence has several tight strands with sharp barbs, mainly to contain cattle. It is inexpensive over long distances and easy to miss in poor light.",
+"drawn": "Three slim posts with four horizontal strands between them, each strand carrying two x barbs per bay.",
+"use": "Give strand count, wire heights and post spacing. Show braced assemblies at ends, corners and gates, since they carry the wire tension. Smooth bottom wire may be wanted where wildlife crosses.",
+"aka": ["Cattle fence", "Ranch wire fence", "Barb wire fence"],
+"similar": [["chain-link-fence-with-barbed-wire", "Security fence has the strands only above a mesh panel."], ["surveying/wire-fence", "The plan symbol is one line with x marks and shows route, not strands."]]
+},
+"temporary-fence-panel-elevation": {
+"answer": "A temporary fence panel is a movable framed mesh section used to close off a construction site or event. It stands on weighted feet and needs no post holes.",
+"drawn": "A rounded frame filled with a square grid, two short legs and a solid black foot block at each end.",
+"use": "Count panels, feet, clamps and gates along the site edge, then add months of rental. Wind can topple panels, and privacy screen makes that far worse, so show bracing or ballast. Keep exits and hydrants clear.",
+"aka": ["Construction fence", "Site fence panel"],
+"similar": [["chain-link-fence-elevation", "Permanent chain link has diamond mesh and posts set in the ground."]]
+},
+"fence-post-with-footing-section": {
+"answer": "This section shows how a fence post is set in the ground with concrete around it. The depth and width of the hole, not the post alone, keep the fence upright in wind.",
+"drawn": "A capped post reaching nearly to the bottom of a deep speckled concrete footing, with the concrete crowned slightly above a hatched grade line.",
+"use": "Give post size, hole diameter, depth and concrete strength. Slope the top away from the post so water drains. Deeper footings are needed for frost, soft soil, tall or solid fences and gate posts.",
+"aka": ["Post hole detail", "Post footing", "Line post footing"],
+"similar": [["pipe-bollard-section", "A bollard is thicker, filled with concrete and has a domed top."], ["guard-post-base-plate", "A base plate post bolts to the surface of existing concrete."]]
+},
+"terminal-post-with-tension-bands": {
+"answer": "A terminal post is the heavy post where chain link mesh ends, turns or meets a gate. Tension bands wrap the post and hold a bar threaded through the mesh, so the fabric can be pulled tight.",
+"drawn": "A tall capped post at left with five black bands around it, a vertical bar next to it and diamond mesh stretching right.",
+"use": "Count these at every end, corner and gate opening. Each needs bands, a tension bar, brace band and cap. Do not include line posts, because the mesh is only tied to those with wire.",
+"aka": ["End post", "Gate post", "Stretcher bar connection"],
+"similar": [["corner-post-with-fence-runs-plan", "The corner post plan shows position from above without fittings."], ["chain-link-fence-elevation", "The full elevation shows whole bays, with fittings too small to draw."]]
+},
+"corner-post-with-fence-runs-plan": {
+"answer": "This plan symbol marks the post where two fence runs meet at a corner. It takes pull from two directions, so it is usually larger or braced compared with line posts.",
+"drawn": "A solid black square with a fence line running right and another running down, each with two x marks.",
+"use": "Place it wherever the fence changes direction, and dimension it from a property corner. Rotate or redraw the lines for other angles. Count corner posts apart from ends and lines in the materials list.",
+"aka": ["Corner post", "Fence corner"],
+"similar": [["fence-line-plan", "A straight fence line shows no post at all."], ["terminal-post-with-tension-bands", "That detail shows the bands and bar used at a corner or end."]]
+},
+"pipe-bollard-section": {
+"answer": "A pipe bollard is a steel pipe filled with concrete and set in a footing to protect something from vehicles. Its strength depends on the pipe and the embedment, so not every bollard will stop a truck.",
+"drawn": "A thick pipe outline with a domed top, filled with concrete speckles, set in a speckled footing below a hatched grade line.",
+"use": "Show it at doors, meters, hydrants and equipment. Give pipe size, height, footing depth and paint or sleeve. Check buried utilities before digging, and dimension spacing so carts and wheelchairs still pass.",
+"aka": ["Concrete filled bollard", "Guard post", "Vehicle bollard"],
+"similar": [["landscape-irrigation/removable-bollard-section", "The removable type lifts out of a sleeve and has a handle."], ["marine-waterfront/mooring-bollard-elevation", "A mooring bollard holds ship lines and has a wide flared head."], ["fence-post-with-footing-section", "A fence post is thinner, with a separate cap and no concrete fill drawn inside it."]]
+},
+"single-swing-gate-plan": {
+"answer": "This is a gate with one hinged leaf that swings open like a door. The dashed arc shows the ground it sweeps, which has to be clear and fairly level.",
+"drawn": "Fence lines ending at two black posts, one solid leaf standing upright from the left post and a dashed quarter arc to the right post.",
+"use": "Draw the leaf on its hinge side and give the clear opening. Check the arc for rising grade, curbs and parked cars. Keep the swing out of streets and sidewalks.",
+"aka": ["Single leaf gate", "Hinged gate"],
+"similar": [["double-swing-gate-plan", "Two shorter leaves meet in the middle, needing less depth to open."], ["slide-gate-plan", "A sliding gate has no arc and needs space along the fence."]]
+},
+"double-swing-gate-plan": {
+"answer": "A double swing gate closes an opening with two hinged leaves that meet at the center. It gives a wide entry with less swing depth than a single leaf of the same width.",
+"drawn": "Two posts on a fence line, a leaf standing up from each and two dashed arcs coming together at the middle.",
+"use": "Dimension the clear opening between posts and state the leaf sizes, which may be unequal. Show the drop rod and its hole in the pavement. Provide hold-backs so open leaves do not blow shut.",
+"aka": ["Double leaf gate", "Double drive gate"],
+"similar": [["single-swing-gate-plan", "The single gate has one leaf and one arc."], ["chain-link-double-swing-gate-elevation", "The elevation shows the same arrangement from the front with mesh and latch."]]
+},
+"slide-gate-plan": {
+"answer": "A slide gate opens by moving sideways along the fence. It is a good choice where there is no room to swing, such as a short driveway off a busy road.",
+"drawn": "A thick black bar across an opening between two posts, a dashed outline of the open position along the fence and an arrow pointing left.",
+"use": "Keep the dashed storage side clear of posts, plants and grade changes. The space needed is longer than the opening for a cantilever gate. Note whether it rolls on a ground track or hangs clear.",
+"aka": ["Sliding gate", "Rolling gate"],
+"similar": [["cantilever-slide-gate-elevation", "The cantilever version is shown from the front, running above the ground with a counterbalance tail."], ["single-swing-gate-plan", "A swing gate sweeps an arc in front of the opening."]]
+},
+"cantilever-slide-gate-elevation": {
+"answer": "A cantilever slide gate rides on rollers beside the opening and stays clear of the driveway as it moves. The extra tail section balances the leaf, so there is no ground track to fill with snow or gravel.",
+"drawn": "A mesh gate leaf at left, a narrower braced tail passing two thick posts at right, a gap over the ground line and an arrow to the right.",
+"use": "Allow space for the opening plus the tail on the storage side. Size the two roller posts and footings for the full gate weight. Show guards at the rollers and any gap that could trap a hand.",
+"aka": ["Cantilever gate", "Trackless slide gate"],
+"similar": [["slide-gate-plan", "The plan view shows opening and storage space, not how the gate is supported."], ["vertical-lift-gate-elevation", "A lift gate moves straight up instead of sideways."]]
+},
+"chain-link-double-swing-gate-elevation": {
+"answer": "This front view shows a pair of chain link gate leaves hung on two posts and latched at the center. It is the common vehicle entrance for fenced yards.",
+"drawn": "Two framed panels of diamond mesh between ball-capped posts, with small hinges at both outer edges and a latch joining them in the middle.",
+"use": "Give opening width, height, frame pipe size and post size. Show the center drop rod and lock. Wide leaves sag without a brace or truss rod, a detail often missing from the quote.",
+"aka": ["Chain link drive gate", "Double chain link gate"],
+"similar": [["double-swing-gate-plan", "The plan shows swing direction, which cannot be read from the front."], ["cantilever-slide-gate-elevation", "The cantilever gate is one long leaf that slides to the side."]]
+},
+"pedestrian-gate-elevation": {
+"answer": "A pedestrian gate is a single narrow gate for people on foot, seen here from the front. It keeps walkers away from the vehicle gate and its moving parts.",
+"drawn": "A framed gate with vertical bars between two thick posts, two hinges on the left post and a black latch box on the right.",
+"use": "Note clear width, swing, latch and closer. If it is on an exit route it must open from inside without a key. Keep the latch out of reach of small children where that matters, as at pools.",
+"aka": ["Walk gate", "Man gate", "Personnel gate"],
+"similar": [["single-swing-gate-plan", "The plan shows the side and direction of swing."], ["full-height-turnstile-plan", "A turnstile admits one person at a time and cannot be held open."]]
+},
+"vertical-lift-gate-elevation": {
+"answer": "A vertical lift gate rises straight up between two towers to open. It suits tight sites with no room to swing or slide, and it limits the height of vehicles passing below.",
+"drawn": "Two thick towers joined at the top, a barred panel in the lower half and an arrow pointing up in the open space above it.",
+"use": "Give clear width and clear height with the gate raised. Look for overhead wires and sprinkler piping. Show counterweights, operator and sensors, and plan for how it opens when power fails.",
+"aka": ["Lift gate", "Overhead lift gate"],
+"similar": [["barrier-arm-gate-plan", "A barrier arm is a light striped boom that controls cars but does not secure the opening."], ["cantilever-slide-gate-elevation", "The slide gate moves sideways and has no height limit."]]
+},
+"barrier-arm-gate-plan": {
+"answer": "A barrier arm gate controls traffic with a striped arm that pivots up at a parking entrance or checkpoint. It directs drivers and does not keep people or determined vehicles out.",
+"drawn": "A square housing with a black dot at left and a long narrow arm with diagonal black and white stripes extending right.",
+"use": "Draw the arm at true length across the lane. Coordinate loops, card reader and island size with it. Keep walkers on another path, as a dropping arm can strike them, and check height clearance for articulated arms.",
+"aka": ["Boom gate", "Parking gate", "Gate arm"],
+"similar": [["vertical-lift-gate-elevation", "A lift gate is a full panel that secures the opening."], ["slide-gate-plan", "The slide gate is a solid bar that moves along the fence."]]
+},
+"swing-gate-operator-plan": {
+"answer": "A swing gate operator is a motor that opens a hinged gate by pushing or pulling through an arm. The M box is the motor, and the arrow shows the way the leaf moves.",
+"drawn": "A box marked M with a two-part jointed arm connected to a thick gate leaf on a post, and an arrow pointing up at right.",
+"use": "Set the operator pad from the maker's geometry, since a small error changes the swing. Show power, control wiring and safety devices. The arm creates pinch points, so keep public access away from it.",
+"aka": ["Gate opener", "Automatic swing gate motor"],
+"similar": [["slide-gate-operator-plan", "The slide operator drives a toothed rack through a pinion and has arrows both ways."]]
+},
+"slide-gate-operator-plan": {
+"answer": "A slide gate operator is a motor that moves a sliding gate back and forth. This one drives a small gear against a toothed rack fixed to the gate, though chain drives are also common.",
+"drawn": "A box marked M above a black pinion circle that touches a toothed bar, with an arrow pointing out on each side.",
+"use": "Place it on the secure side behind the opening. Show the pad, conduit, disconnect and entrapment sensors for both directions of travel. State gate weight and cycles per day so the right unit is chosen.",
+"aka": ["Sliding gate opener", "Rack and pinion gate motor"],
+"similar": [["swing-gate-operator-plan", "The swing operator has a jointed arm tied to a hinged leaf."]]
+},
+"keypad-pedestal": {
+"answer": "A keypad pedestal is a post beside the drive that holds an entry keypad at a driver's window. Entering a code signals the gate operator to open.",
+"drawn": "A panel with nine black dots on an arm reaching left from a tall post with a solid base plate.",
+"use": "Set it on the driver's side, far enough back that the vehicle clears a gate that swings outward. Add conduit for power and signal, plus a bollard for protection. Truck and car heights may call for two units.",
+"aka": ["Gooseneck pedestal", "Access control stand", "Entry keypad"],
+"similar": [["emergency-access-lock-box", "The lock box holds a key for responders and has no code pad."], ["vehicle-loop-detector", "A loop senses vehicles automatically without any action by the driver."]]
+},
+"vehicle-loop-detector": {
+"answer": "A vehicle loop is a coil of wire buried in the pavement that senses the metal of a vehicle above it. It can open a gate for exit or keep the gate from closing on a car.",
+"drawn": "A dashed rectangle with cut corners, the word LOOP inside and a short lead wire leaving the lower right corner.",
+"use": "Label what each loop does, such as exit, safety or shadow. Show distance from the gate and the lead-in route to the detector. Paving crews need it, since milling cuts loops, and small bicycles may not register.",
+"aka": ["Inductive loop", "Ground loop", "Exit loop"],
+"similar": [["gate-safety-photo-eye", "A photo eye uses a light beam and senses people as well as vehicles."], ["keypad-pedestal", "The keypad needs the driver to enter a code."]]
+},
+"gate-safety-photo-eye": {
+"answer": "A gate photo eye sends a beam across the opening and signals the operator if something breaks it. It helps stop a moving gate from hitting a person or car, along with other safety devices.",
+"drawn": "Two small boxes with black lenses facing each other, joined by a dashed line with an arrowhead pointing right.",
+"use": "Show both units and the beam height and offset from the gate. The arrow runs from sender to receiver. A single beam can miss someone above or below it, so list the other sensors in the same zone.",
+"aka": ["Photoelectric sensor", "Safety beam", "Through-beam sensor"],
+"similar": [["vehicle-loop-detector", "The loop is in the pavement and responds to metal only."]]
+},
+"full-height-turnstile-plan": {
+"answer": "A full-height turnstile is a floor-to-overhead rotating gate that lets one person pass at a time. It gives secure access without a guard, but it blocks wheelchairs, carts and strollers.",
+"drawn": "Three arms around a black hub, a curved barrier below them, a black post with a dashed line above and a small curved arrow showing rotation.",
+"use": "Place an accessible gate next to every one. Show card reader, power and pad, and mark if it turns one way or both. Exit capacity needs review by the code consultant, since turnstiles pass people slowly.",
+"aka": ["Security turnstile"],
+"similar": [["pedestrian-gate-elevation", "A walk gate swings on hinges and several people may pass at once."], ["barrier-arm-gate-plan", "The barrier arm controls vehicles, not people on foot."]]
+},
+"emergency-access-lock-box": {
+"answer": "An emergency access lock box is a small safe holding a key or switch so firefighters can enter a gated site without breaking in. The fire department controls who can open it.",
+"drawn": "A double square with a black keyhole in the center and the words LOCK BOX underneath.",
+"use": "Get the approved type and position from the local fire department before ordering. Show it on the approach side of the gate and clear of the swing. Update the key inside whenever locks change.",
+"aka": ["Fire department key box", "Key safe", "Rapid entry box"],
+"similar": [["keypad-pedestal", "The keypad is for daily users with a code."], ["general-contractor-punch/doors-and-hardware-trade-tag", "A key in a rounded square is a trade label, not a device."]]
+},
+"pipe-guardrail-elevation": {
+"answer": "A pipe guardrail is a railing of pipe posts with top and middle rails that keeps people from falling off an edge. It is typical of industrial platforms, roofs and loading areas.",
+"drawn": "Three posts with a top rail and one mid rail, above a toe board strip and a hatched floor edge.",
+"use": "Give pipe size, height and post spacing, and state how posts attach. The strip at the bottom is a toe board that stops tools from being kicked off. Open rails like this are often not accepted where the public goes.",
+"aka": ["Two-rail guardrail", "Safety railing"],
+"similar": [["picket-guard-elevation", "A picket guard fills the space with close vertical bars."], ["stair-handrail-elevation", "The stair rail slopes and is made for gripping."]]
+},
+"picket-guard-elevation": {
+"answer": "A picket guard is a railing with close vertical bars that protects people at a balcony, landing or deck edge. The bars are spaced to keep a small child from slipping through.",
+"drawn": "A rounded top rail over many thin evenly spaced vertical bars, with two posts, a bottom rail and a gap above the floor line.",
+"use": "Dimension overall height, the opening between bars and the gap under the bottom rail. Check all three against local code. Vertical bars are hard to climb, which makes this a common choice for homes and schools.",
+"aka": ["Baluster railing", "Balcony railing", "Picket railing"],
+"similar": [["cable-rail-elevation", "Cable rail has horizontal lines and needs tensioning."], ["ornamental-metal-fence-elevation", "The fence has spear tips and marks a site edge, not a drop."], ["pipe-guardrail-elevation", "The pipe rail leaves large openings between its two rails."]]
+},
+"cable-rail-elevation": {
+"answer": "Cable rail is a guard filled with tight horizontal steel cables between posts. It keeps the view open, but the cables have to stay tensioned so they do not spread apart.",
+"drawn": "Three thick posts under a heavy top rail, with many thin horizontal lines in each bay.",
+"use": "Show cable size, spacing and post spacing, and mark which posts take the tension. End posts must be stiff, as the combined pull is large. Some local officials object to horizontal infill because it can be climbed.",
+"aka": ["Cable railing", "Wire rope railing", "Stainless cable guard"],
+"similar": [["picket-guard-elevation", "Pickets run vertically and need no tension."], ["glass-guard-elevation", "Glass also keeps the view but blocks wind with solid panels."]]
+},
+"glass-guard-elevation": {
+"answer": "A glass guard uses safety glass panels to protect an open edge while keeping a clear view. The glass, its base channel and the cap must work as an engineered system.",
+"drawn": "Three clear panels with short diagonal glare lines, under a heavy black cap and on a hatched base strip.",
+"use": "Call out glass type and thickness, panel width, base shoe or clamps and top rail. Many codes require laminated glass in guards, with single tempered glass allowed only where nobody can walk below or the area is protected from falling glass. Order panels after field measurement, because tempered glass cannot be trimmed.",
+"aka": ["Glass railing", "Glass balustrade"],
+"similar": [["cable-rail-elevation", "Cable rail has many thin horizontal lines instead of panels."], ["general-contractor-punch/glazing-trade-tag", "The glazing tag is a four-pane window naming the trade."]]
+},
+"stair-handrail-elevation": {
+"answer": "A stair handrail gives people something to hold while going up or down. The level part at the top and the sloped part that runs one tread depth past the bottom riser are extensions that help a person steady themselves before the first and last step.",
+"drawn": "A sloping rail above a short run of steps, held by two posts, level at the top landing and continuing at the stair slope past the bottom riser, with a turned-down end at both ends.",
+"use": "Measure height from the stair nosing line, not the floor. Show extensions and where they could stick out into a corridor. Check if a separate guard is needed on the open side, since a handrail alone does not fill that role.",
+"aka": ["Stair rail", "Banister"],
+"similar": [["wall-mounted-handrail-section", "The wall type is carried on brackets and shown cut through."], ["pipe-guardrail-elevation", "A guardrail runs level along an edge to prevent falls."]]
+},
+"wall-mounted-handrail-section": {
+"answer": "This section cuts through a handrail fixed to a wall with a bracket. It shows the space between rail and wall, which must leave room for a hand, and the rail shape people grip.",
+"drawn": "A hatched wall with a small black plate, an L-shaped bracket and an open circle for the round rail on top.",
+"use": "Dimension rail diameter, wall gap and height. Show solid blocking behind the plate, as missing blocking is the usual cause of loose rails. Give bracket spacing and the return of the rail to the wall at its ends.",
+"aka": ["Handrail bracket detail", "Wall rail"],
+"similar": [["stair-handrail-elevation", "The elevation shows the slope and extensions of a rail on posts."]]
+},
+"guard-post-base-plate": {
+"answer": "This detail shows a guard post welded to a steel plate and bolted to concrete. People pushing on the rail create a strong prying force here, so anchors and edge distance need an engineer's design.",
+"drawn": "A post with small side gussets on a thick black plate, held by two anchor bolts with nuts that extend down into speckled concrete.",
+"use": "Give plate size and thickness, weld, anchor type, embedment and distance to the slab edge. Anchors too close to the edge can break the concrete. Confirm slab thickness and rebar location before drilling.",
+"aka": ["Railing base plate", "Surface mount post", "Post flange"],
+"similar": [["fence-post-with-footing-section", "A fence post is embedded in its own footing with no plate or bolts."], ["steel-erection-welding/column-base-plate-elevation", "That plate sits under a structural column and carries building loads, not a railing post."]]
+}
+}

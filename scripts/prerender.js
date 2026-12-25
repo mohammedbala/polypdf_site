@@ -152,6 +152,8 @@ const { StaticRouter } = require('react-router');
 const AppRoutes = require(path.join(srcDirectory, 'AppRoutes.js')).default;
 const routeMetadata = require(path.join(srcDirectory, 'lib', 'route-metadata.json'));
 const { buildStructuredData } = require('./structured-data.js');
+// Toolset pages embed their own symbol names, so the lists are not in the JavaScript bundle.
+globalThis.__POLYPDF_TOOLSET_SYMBOLS__ = JSON.parse(fs.readFileSync(path.join(root, 'public/toolsets/symbols.json'), 'utf8'));
 if (process.env.TOOLKIT_ONLY === '1') { require('./toolkit/international.cjs')({React,renderToString,StaticRouter,AppRoutes,build:buildDirectory}); return; }
 
 const routeHtmlPath = (route) =>
@@ -160,7 +162,12 @@ const routeHtmlPath = (route) =>
 const EMPTY_ROOT = '<div id="root"></div>';
 
 let rendered = 0;
-for (const route of Object.keys(routeMetadata)) {
+const { DATA_FILE, symbolStructuredData } = require('./toolsets/symbol-pages.cjs');
+const toolsetPacks = require(path.join(srcDirectory, 'lib', 'toolsets.json')).packs;
+const symbolPages = new Map(JSON.parse(fs.readFileSync(path.join(root, DATA_FILE), 'utf8')).map((page) => [page.route, page]));
+for (const route of [...Object.keys(routeMetadata), ...symbolPages.keys()]) {
+  const symbolPage = symbolPages.get(route);
+  globalThis.__POLYPDF_SYMBOL_PAGE__ = symbolPage;
   const htmlPath = routeHtmlPath(route);
   if (!fs.existsSync(htmlPath)) {
     throw new Error(`Expected ${htmlPath} to exist — run generate-route-metadata.mjs before prerender.`);
@@ -186,7 +193,9 @@ for (const route of Object.keys(routeMetadata)) {
   }
   html = html.replace(EMPTY_ROOT, `<div id="root">${markup}</div>`);
 
-  const structuredData = buildStructuredData(route);
+  const structuredData = symbolPage
+    ? symbolStructuredData(symbolPage, toolsetPacks.find(({ slug }) => slug === symbolPage.packSlug))
+    : buildStructuredData(route);
   if (structuredData.length > 0) {
     const scripts = structuredData
       .map((entry) => `<script type="application/ld+json">${serializeJsonLd(entry)}</script>`)
@@ -198,6 +207,7 @@ for (const route of Object.keys(routeMetadata)) {
   rendered += 1;
 }
 
+globalThis.__POLYPDF_SYMBOL_PAGE__ = undefined;
 const notFoundHtmlPath = path.join(buildDirectory, '404.html');
 if (!fs.existsSync(notFoundHtmlPath)) {
   throw new Error(`Expected ${notFoundHtmlPath} to exist — run generate-route-metadata.mjs before prerender.`);

@@ -1,0 +1,338 @@
+{
+"irrigation-point-of-connection": {
+"answer": "POC marks the point of connection, where the irrigation system taps into its water supply. Work downstream usually belongs to the irrigation contractor, so this spot sets both the design pressure and the limit of work.",
+"drawn": "Circle lettered POC. A thick bar enters on the left for the supply, and a thinner line leaves on the right for irrigation.",
+"use": "Write the pipe size, static pressure and available flow right beside it on the irrigation plan. Measure pressure in the field before trusting an old number. Check that the backflow preventer and any master valve or flow sensor come next in line.",
+"aka": ["POC", "irrigation tap", "water source connection"],
+"similar": [["irrigation-water-meter", "The meter is a square with a circled M and measures water, while the POC is just the tie-in location."]]
+},
+"irrigation-water-meter": {
+"answer": "An irrigation water meter records how much water goes to the landscape. When it is separate from the building meter, the owner can track irrigation use and may avoid sewer charges on that water.",
+"drawn": "Square with a circled M in the center and a pipe line entering at left and leaving at right.",
+"use": "Locate it on the irrigation plan near the tap and note its size. Meter size limits safe flow, so compare it with the largest zone. State whether it is a utility meter or a private submeter, because the utility controls who may work on the first kind.",
+"aka": ["dedicated irrigation meter", "landscape water meter", "irrigation submeter"],
+"similar": [["irrigation-flow-sensor", "A flow sensor, lettered FS, sends live readings to the controller instead of keeping a billing total."], ["plumbing-piping/water-meter", "The plumbing meter usually covers domestic water for the whole building."]]
+},
+"irrigation-well": {
+"answer": "This symbol marks a well that supplies water for irrigation. The two rings suggest the casing seen from above, and the W names it as a water well.",
+"drawn": "Two concentric circles, the outer one heavier, with a capital W in the middle.",
+"use": "Show it on site and irrigation plans with casing diameter, pump size and tested yield. Yield, not pipe size, decides how many heads can run at once. Keep septic fields, chemical storage and new trees at a distance, and leave room for a pump rig to return.",
+"aka": ["water well", "landscape well", "irrigation supply well"],
+"similar": [["irrigation-booster-pump", "A booster is a circle with a black triangle and raises pressure in a pipe that already has water."], ["agricultural/irrigation-well-with-pump-plan", "The farm version also shows the pump and belongs on agricultural layouts."]]
+},
+"irrigation-booster-pump": {
+"answer": "An irrigation booster pump raises water pressure when the supply is too weak to run the heads properly. Long runs, hillside sites and low city pressure are common reasons for adding one.",
+"drawn": "Circle with a solid triangle pointing right. The inlet pipe enters at the left center, and the outlet leaves along the top of the circle to the right.",
+"use": "Place it downstream of the point of connection on the irrigation plan. List flow, pressure gain and power supply. Coordinate with the electrician for a disconnect and with the controller for a pump start signal. Check that suction pressure stays positive.",
+"aka": ["booster pump", "irrigation pump", "pressure booster"],
+"similar": [["irrigation-well", "The well symbol is a W in two rings and stands for a source, not a pressure boost."], ["hvac-ductwork/hydronic-pump", "A hydronic pump has pipes centered on both sides and circulates heating or cooling water."]]
+},
+"above-ground-rainwater-cistern-section": {
+"answer": "This section shows an above-ground tank that stores rainwater for irrigation. Roof runoff comes in at the top, and a pump near the bottom sends it out to the landscape.",
+"drawn": "Tank on a pad above hatched ground, with a top hatch, an inlet arrow at left, a water level mark, and a black pump box on the bottom piped out to the right.",
+"use": "Use it on rainwater harvesting details. Add capacity, overflow route, first-flush device and inlet screen, since the drawing does not show those. A full tank is very heavy, so confirm the base. Label the outlet nonpotable and show any city water backup with backflow protection.",
+"aka": ["rainwater harvesting tank", "rain tank", "rainwater storage tank"],
+"similar": [["underground-cistern-section", "The buried cistern sits below grade and needs excavation instead of a pad."], ["rain-barrel-elevation", "A rain barrel is a small container at one downspout, generally without a pump."]]
+},
+"reclaimed-water-line-nonpotable": {
+"answer": "RW - NP labels a reclaimed water pipe carrying treated, nonpotable water for irrigation. It must never be connected to drinking water piping or used at a drinking fixture.",
+"drawn": "Dash-dot line on both sides of the text RW - NP.",
+"use": "Draw it on irrigation and utility plans wherever recycled water runs. Purple pipe, tape and valve box lids are the common field marking in the US. Check separation from potable and sewer lines on the civil plan, and add warning tags at quick couplers and hose connections.",
+"aka": ["recycled water line", "purple pipe", "non-potable water line", "RW line"],
+"similar": [["irrigation-mainline", "The mainline is a thick solid line labeled with size and M and does not state the water source."]]
+},
+"double-check-backflow-preventer-irrigation": {
+"answer": "A double check backflow preventer uses two check valves in a row to keep irrigation water from flowing back into the drinking water supply. The second check is there in case the first one leaks.",
+"drawn": "Rectangle on a pipe line holding two solid triangles, each pointing right against a vertical bar.",
+"use": "Ask the water supplier whether this type is accepted before drawing it, since many areas want a higher level of protection for irrigation. Show shutoffs and test ports, and leave space for the tester. Systems that inject fertilizer need a different device.",
+"aka": ["DCVA", "double check valve assembly", "double check assembly"],
+"similar": [["reduced-pressure-backflow-assembly-irrigation", "The reduced pressure type has RP between its checks and a drain arrow below for the relief valve."], ["pressure-vacuum-breaker-elevation", "A vacuum breaker is an upright device above ground and protects against back-siphonage only."]]
+},
+"reduced-pressure-backflow-assembly-irrigation": {
+"answer": "An RP assembly protects the drinking water supply with two check valves and a relief valve between them. If a check leaks, the relief valve dumps water to the outside instead of letting it go backward.",
+"drawn": "Long rectangle with a triangle and bar at each end, RP lettered between them, and a small funnel with a downward arrow under the center.",
+"use": "Install it above grade on the plan, never in a pit that could flood and submerge the relief opening. Show where discharged water will drain. Add freeze protection or a heated enclosure in cold regions, and allow for its noticeable pressure loss in the hydraulic calculation.",
+"aka": ["RPZ", "RP backflow preventer", "RPBA", "reduced pressure zone assembly"],
+"similar": [["double-check-backflow-preventer-irrigation", "The double check has no RP lettering and no relief outlet beneath it."], ["plumbing-piping/reduced-pressure-zone-backflow-preventer", "The plumbing symbol covers the same type of device on building water piping."]]
+},
+"pressure-vacuum-breaker-elevation": {
+"answer": "A pressure vacuum breaker stops irrigation water from being siphoned back into the drinking water line. When supply pressure drops, an air inlet under its bonnet opens and breaks the suction.",
+"drawn": "Riser from hatched ground passes a shutoff with a handle, then a body with a black dome cap. A second shutoff leads to a pipe curving down to the right.",
+"use": "Show the mounting height above the highest sprinkler or outlet it serves, because the device depends on that difference. It does not protect against back pressure, so do not use it where a downstream pump or other source could create back pressure. Chemical or fertilizer injection generally calls for a reduced pressure assembly. Check the local code. Note freeze protection.",
+"aka": ["PVB", "PVB backflow preventer", "vacuum breaker"],
+"similar": [["anti-siphon-valve-elevation", "An anti-siphon valve combines one zone valve with its own breaker, while a PVB protects the whole system."], ["reduced-pressure-backflow-assembly-irrigation", "The RP handles back pressure too and discharges through a relief valve."]]
+},
+"anti-siphon-valve-elevation": {
+"answer": "An anti-siphon valve joins an electric zone valve and an atmospheric vacuum breaker in one body above ground. Small residential systems use one per zone so no separate backflow device is needed, where local rules accept it.",
+"drawn": "Valve body on two pipe legs above hatched ground, with a flow arrow pointing right. On top are a black trapezoid cap, a solenoid with a wire, and a ribbed bonnet.",
+"use": "Set it higher than every head on its zone and show that height on the elevation. Do not put another shutoff downstream, since the breaker is not made for constant pressure. It gives no protection against back pressure from a pump. Keep it out of the way of mowers.",
+"aka": ["ASV", "anti-siphon sprinkler valve", "atmospheric vacuum breaker valve"],
+"similar": [["pressure-vacuum-breaker-elevation", "A PVB is one device ahead of all zones and has no solenoid."], ["remote-control-valve", "An ordinary remote control valve sits below grade in a box and gives no backflow protection."]]
+},
+"remote-control-valve": {
+"answer": "A remote control valve is an electric valve that turns one irrigation zone on and off. The controller sends power to its solenoid, and the valve opens until the station run time ends.",
+"drawn": "Outlined bow-tie valve with a short stem up to a solid black half dome.",
+"use": "Tag each with station number, flow and valve size on the irrigation plan. Place it in turf edges or planting beds, not in low spots or paving. Count the valves and compare with the number of controller stations, leaving some spare.",
+"aka": ["RCV", "zone valve", "electric irrigation valve", "sprinkler valve"],
+"similar": [["irrigation-master-valve", "The master valve reverses the fills, with solid triangles, an open dome and MV beneath."], ["irrigation-gate-valve", "The gate valve has a flat T handle and is turned by hand."]]
+},
+"irrigation-master-valve": {
+"answer": "An irrigation master valve shuts off water to the whole mainline whenever no zone is running. If a pipe breaks or a zone valve sticks open, this one valve limits the loss.",
+"drawn": "Solid black bow-tie valve on a pipe line, with a stem to an open half dome above and the letters MV below.",
+"use": "Put it just after the backflow preventer, close to the flow sensor if there is one. It needs its own wire to the controller's master valve terminal. Note whether it is normally closed or normally open, since quick couplers need water when no zone is on.",
+"aka": ["MV", "master control valve", "main shutoff solenoid valve"],
+"similar": [["remote-control-valve", "Zone valves are drawn open with a black dome and feed only one group of heads."], ["irrigation-gate-valve", "A gate valve must be closed by a person and will not react to a leak."]]
+},
+"irrigation-gate-valve": {
+"answer": "An irrigation gate valve is a manual shutoff that isolates part of the mainline for repair. It is meant to sit fully open or fully closed, not half open to control flow.",
+"drawn": "Open bow-tie valve on a pipe line with a vertical stem through its center and a flat bar handle on top.",
+"use": "Show one ahead of each valve group and at branches of a looped main so crews can close a section without draining everything. Each needs a box or sleeve to grade. Record locations on the as-built plan, because buried shutoffs are easily lost.",
+"aka": ["GV", "mainline shutoff valve", "isolation valve"],
+"similar": [["irrigation-ball-valve", "The ball valve has a circle between its triangles and closes with a quarter turn."], ["isolation-valve-in-box", "That symbol puts the valve inside a rectangle to show the box and does not name the valve type."]]
+},
+"irrigation-ball-valve": {
+"answer": "This is a manual ball valve, which opens and closes the irrigation line with a quarter turn of the handle. The handle position tells you at a glance whether the water is on.",
+"drawn": "Two open triangles facing each other on a pipe line with a small open circle between their tips.",
+"use": "Good for shutting off a valve manifold, drip kit or quick coupler. Close it slowly, because a fast quarter turn on a long main can cause water hammer. Give the size and material, and leave enough room inside the box for the handle to swing.",
+"aka": ["BV", "quarter-turn shutoff", "manual shutoff valve"],
+"similar": [["irrigation-gate-valve", "Gate valves have a stem and handle and need several turns to close."], ["plumbing-piping/ball-valve", "The plumbing sheet uses its own ball valve mark for building piping."]]
+},
+"isolation-valve-in-box": {
+"answer": "This symbol shows a shutoff valve installed below grade inside an access box. It tells the crew that a box and lid are part of the item, not only the valve.",
+"drawn": "Bow-tie valve outline centered inside a plain rectangle. No pipe lines, handle or letters are shown.",
+"use": "Use it on irrigation plans where valve and box should be counted as one assembly. Write the valve type and size next to it, since the drawing does not say. Set the lid flush with finished grade and add gravel under the box so it drains.",
+"aka": ["valve in box", "boxed shutoff valve", "buried isolation valve"],
+"similar": [["rectangular-valve-box", "The box symbol lettered VB shows only the enclosure and its lid."], ["irrigation-gate-valve", "The bare gate valve has pipe lines and a handle with no box around it."]]
+},
+"quick-coupling-valve": {
+"answer": "A quick coupling valve is a buried outlet where a worker inserts a key to get water for a hose. It stays under pressure, so it works without running a zone from the controller.",
+"drawn": "Circle divided on a diagonal, the lower right half black and the upper left half empty.",
+"use": "Space them so a normal hose reaches all planting and paved areas that need washing. Connect them to the mainline, not a lateral, or they will be dry between cycles. Note the swing joint and the cover color if the water is reclaimed.",
+"aka": ["QCV", "quick coupler", "quick coupler valve"],
+"similar": [["hose-bib-elevation", "A hose bib is a faucet above ground that needs no key."], ["spray-head-half-circle", "Sprinkler head marks can also be part-filled circles, so check the legend before counting."]]
+},
+"irrigation-pressure-regulating-valve": {
+"answer": "An irrigation pressure regulating valve holds the pressure after it at a set level, even when supply pressure is higher or changes. Heads that get too much pressure make mist that blows away.",
+"drawn": "Bow-tie valve with a half dome lettered P above. A thin sensing line runs from the dome to a black dot on the outlet pipe at the right.",
+"use": "Write inlet pressure and the desired outlet setting beside it. The side with the dot is downstream, so orient it to match flow. Confirm that the supply is actually higher than the target, because a regulator cannot add pressure.",
+"aka": ["PRV", "pressure regulator", "pressure reducing valve"],
+"similar": [["remote-control-valve", "The zone valve has a black dome and no sensing line, and it opens on an electrical signal."], ["drip-pressure-regulator", "Drip regulators are small preset units on one low-flow zone."]]
+},
+"manual-drain-valve-section": {
+"answer": "A manual drain valve lets someone empty water from an irrigation pipe before freezing weather. It sits at a low point, and the water runs into a gravel pocket below.",
+"drawn": "Thick pipe across the top with a vertical bow-tie valve below it, handle at right. Under it, a dashed rectangle holds small circles for gravel.",
+"use": "Show one at every low point of the mainline and give access by a sleeve or box. Work out the gravel volume from the water it must take. Clay soil drains poorly, so a dry sump there may still be full when the next freeze comes.",
+"aka": ["low point drain", "manual drain", "drain cock"],
+"similar": [["automatic-drain-valve-section", "The automatic drain has a ball and spring inside and opens without anyone turning it."], ["winterization-blowout-port-section", "The blowout port is for pushing water out with compressed air, not letting it drain by gravity."]]
+},
+"automatic-drain-valve-section": {
+"answer": "An automatic drain valve opens by itself when the pipe loses pressure and lets the remaining water seep out. A spring pushes the seal open, and water pressure closes it again at the next start.",
+"drawn": "Tapered body hanging from a thick pipe, with a black ball above a zigzag spring. An arrow points down into a dashed pocket of round stones.",
+"use": "Use it on lateral lines, not on a main that stays under pressure. Set it at the lowest point with gravel around it. It wastes the pipe's contents after every cycle, so many water-saving designs leave it out and depend on blowout.",
+"aka": ["auto drain", "spring drain valve", "self-draining valve"],
+"similar": [["manual-drain-valve-section", "The manual type is a bow-tie valve with a handle and stays closed until someone opens it."], ["drip-flush-valve", "A flush valve at the end of dripline clears sediment and is not placed for frost."]]
+},
+"irrigation-wye-strainer": {
+"answer": "A wye strainer catches sand and debris in an angled leg before it reaches valves, regulators and heads. The screen slides out from the leg for cleaning.",
+"drawn": "Horizontal body with a small black flow triangle. A leg slants down to the right with a mesh screen inside.",
+"use": "Place it upstream of the parts it protects, with the leg pointing down and in the direction of flow. Note mesh size. Allow room to pull the screen out of a valve box, and add a flush valve on the leg if the source is a well or pond.",
+"aka": ["Y strainer", "wye filter", "Y-type strainer"],
+"similar": [["drip-filter", "A drip filter has a finer element made to protect small emitters on one zone."], ["plumbing-piping/y-strainer", "The plumbing version is a simplified mark used on building piping plans."]]
+},
+"winterization-blowout-port-section": {
+"answer": "A winterization blowout port is a capped connection where an air compressor is hooked up to clear water from the irrigation pipes. In freezing climates, this prevents split pipe and cracked valves.",
+"drawn": "Valve box at grade with a thick lid and an arrow pointing down onto it. Inside, a capped vertical valve rises from a thick buried pipe.",
+"use": "Locate it just downstream of the backflow preventer so air is not forced through that device. Give the fitting size for the compressor hose. Put the box where a truck with a compressor can get close, and note a pressure limit suited to the piping.",
+"aka": ["blowout connection", "blow-out port", "air compressor connection"],
+"similar": [["manual-drain-valve-section", "The drain valve empties low spots by gravity into gravel and needs no compressor."], ["quick-coupling-valve", "A quick coupler is for hoses, though some crews also use one to connect air."]]
+},
+"irrigation-valve-manifold": {
+"answer": "An irrigation valve manifold is a row of zone valves fed from one shared pipe. Grouping them saves trenching and puts all the wiring and service work in one place.",
+"drawn": "Thick horizontal supply line with four small vertical bow-tie valves above it. Each has a black half dome on its right side and an arrow pointing up.",
+"use": "Tag every valve separately with its station and flow. The four drawn are only a sample, so match the count to the plan. Leave space between valves to unscrew a solenoid or bonnet, and plan larger or multiple boxes before the trench is dug.",
+"aka": ["valve manifold", "zone valve manifold", "valve header"],
+"similar": [["remote-control-valve", "A single bow tie with a dome is one zone valve, not a group on a common header."]]
+},
+"round-valve-box": {
+"answer": "A round valve box is a small buried enclosure with a lid that gives access to one valve, splice or fitting. Its size suits a hand and a tool, not major repairs.",
+"drawn": "Heavy circle with a thinner circle inside, lettered VB over a short thick bar for the lift slot.",
+"use": "Use it for single gate valves, quick couplers, flush valves and wire splices. Set the lid at finished grade, higher than mulch wash but low enough for mowers. Write the diameter and what is inside, so nobody has to lift lids to find a shutoff.",
+"aka": ["VB", "round access box", "10 inch valve box"],
+"similar": [["rectangular-valve-box", "The rectangular box has two finger slots and fits full valves and small manifolds."]]
+},
+"rectangular-valve-box": {
+"answer": "A rectangular valve box is a buried enclosure large enough for one or more irrigation valves and their wiring. It keeps soil off the parts and leaves room to work.",
+"drawn": "Two nested rectangles lettered VB, with a short vertical slot at each end of the lid.",
+"use": "Square boxes up with walks and walls on the plan, since a crooked lid is very noticeable. Note standard or jumbo size and the lid color. Lawn-grade lids will break under vehicles, so call for a traffic-rated box near any drive.",
+"aka": ["jumbo valve box", "irrigation box", "valve access box"],
+"similar": [["round-valve-box", "The round box is for a single small item and has one slot in its lid."], ["wire-splice-box", "A splice box is shown with wires running into a black connector, not VB lettering."]]
+},
+"irrigation-controller": {
+"answer": "An irrigation controller is the timer that decides when each zone runs and for how long. It sends low-voltage power to the zone valves through buried control wire.",
+"drawn": "Two nested rectangles with a capital C in the center.",
+"use": "Show it on both irrigation and electrical plans, since it needs power. Note number of stations, wall or pedestal mounting, and indoor or outdoor location. Leave spare stations, and check that the person running it can see or walk to the zones for testing.",
+"aka": ["irrigation timer", "sprinkler timer", "irrigation clock", "sprinkler controller"],
+"similar": [["smart-irrigation-controller", "The smart type is lettered SC with radio waves above and changes its own schedule."], ["battery-operated-valve-controller", "Battery units sit right on a valve and need no wire back to a central clock."]]
+},
+"smart-irrigation-controller": {
+"answer": "A smart irrigation controller adjusts watering by itself using weather or soil data. After rain or in cool weather it waters less, without someone changing the program.",
+"drawn": "Nested rectangles lettered SC, topped by a dot and two curved wireless signal arcs.",
+"use": "Label the connection it needs, such as Wi-Fi, cellular or Ethernet, and confirm signal at the mounting spot. List the sensors tied to it. It works only as well as its setup, so give plant type, soil and slope for each zone on the plan.",
+"aka": ["weather-based irrigation controller", "ET controller", "WBIC", "Wi-Fi sprinkler controller"],
+"similar": [["irrigation-controller", "A basic controller is lettered C and follows a fixed schedule."]]
+},
+"battery-operated-valve-controller": {
+"answer": "A battery-operated valve controller runs an irrigation valve without any wire to a main timer. It suits medians, remote beds and additions where trenching for wire would cost too much.",
+"drawn": "Battery outline with a black terminal on top and plus and minus signs, connected by a stem to a bow-tie valve below.",
+"use": "Mark every one on the plan and put battery changes in the maintenance notes, because a dead battery may give no warning. The valve must have a latching solenoid that suits battery power. Use a box deep enough to close over the unit.",
+"aka": ["battery timer", "battery powered irrigation controller"],
+"similar": [["irrigation-controller", "The wired controller mounts on a wall or pedestal and runs many zones from one place."], ["remote-control-valve", "A standard electric valve has a black dome and depends on control wire."]]
+},
+"two-wire-decoder": {
+"answer": "A two-wire decoder lets one irrigation valve answer only its own address on a shared pair of wires. With decoders, a single cable can serve many valves instead of one wire for each.",
+"drawn": "Box lettered DEC with a pair of parallel wires on each side, and two short leads below ending in a black connector.",
+"use": "Place it in the valve box of the station it controls and write its address there. Splices have to be fully waterproof, since one bad joint can upset the whole path. Show surge protection and grounding at the intervals the manufacturer gives.",
+"aka": ["irrigation decoder", "valve decoder", "2-wire decoder"],
+"similar": [["wire-splice-box", "A splice box only joins wires and has no address or electronics."], ["two-wire-path-twisted-pair", "The twisted line is the cable itself, on which decoders are connected."]]
+},
+"irrigation-flow-sensor": {
+"answer": "An irrigation flow sensor measures how fast water moves through the mainline and reports it to the controller. High flow can point to a broken pipe, and low flow can mean a closed valve or clogged heads.",
+"drawn": "Circle lettered FS on a stem from a thick horizontal pipe, with a short dashed signal line at the right.",
+"use": "Leave straight pipe before and after it as the maker asks, because turbulence spoils the reading. Put it after the master valve and backflow preventer. Show its signal cable separately from valve wire, and enter each zone's learned flow at startup.",
+"aka": ["FS", "flow meter", "irrigation flow meter"],
+"similar": [["irrigation-water-meter", "The meter symbol is a square with a circled M and is read for total use."], ["rain-sensor", "RS with slanted strokes above senses rainfall, not flow in a pipe."]]
+},
+"soil-moisture-sensor-section": {
+"answer": "A soil moisture sensor measures how wet the root zone is so irrigation can be skipped when the soil has enough water. It reads the soil directly instead of guessing from the weather.",
+"drawn": "Black sensor head with three pointed probes below a ground line. Dashed arcs spread to each side, and a cable curves up to the right.",
+"use": "Bury it at root depth in a spot typical of the zone, away from heads, low areas and paving. Note the depth on the detail. One reading speaks for one hydrozone, so do not let a shady bed control sunny turf.",
+"aka": ["SMS", "moisture probe", "soil sensor"],
+"similar": [["rain-sensor", "A rain sensor sits above ground and reacts to rainfall instead of soil water."], ["irrigation-weather-station-elevation", "A weather station estimates plant water use from wind, sun and temperature."]]
+},
+"irrigation-weather-station-elevation": {
+"answer": "An irrigation weather station gathers local wind, sun, temperature and similar data so the controller can match watering to real conditions. Large campuses and parks use one to serve many controllers.",
+"drawn": "Pole on hatched ground with wind cups and a vane arrow on the crossbar, a small louvered box in the middle and a tilted panel lower down.",
+"use": "Site it in the open, clear of trees, roofs, paving heat and sprinkler spray. Show the height, the footing and how it gets power and sends data. The location should represent the landscape being watered, not the nearest convenient post.",
+"aka": ["ET weather station", "on-site weather station", "evapotranspiration station"],
+"similar": [["rain-sensor", "A rain sensor detects only rainfall and is the size of a hand."], ["soil-moisture-sensor-section", "The soil probe goes underground and measures one spot."]]
+},
+"rain-sensor": {
+"answer": "A rain sensor stops irrigation when enough rain has fallen. Many contain discs that swell when wet and open the control circuit until they dry out again.",
+"drawn": "Circle lettered RS with three short slanted strokes above it for falling rain.",
+"use": "Mount it where rain reaches it freely, such as a gutter edge or fence top, away from eaves, trees and sprinkler spray. Show the wire or wireless link to the controller. Some water suppliers ask for one, so check before leaving it off.",
+"aka": ["RS", "rain shutoff device", "rain switch"],
+"similar": [["irrigation-flow-sensor", "FS on a stem connects to the pipe and measures moving water."], ["soil-moisture-sensor-section", "A moisture sensor waits for the soil itself to dry before allowing watering."]]
+},
+"wire-splice-box": {
+"answer": "A wire splice box holds connections in irrigation control wire where a later crew can find them. Buried splices without a box are among the hardest faults to locate in an old system.",
+"drawn": "Square box with two wires entering on each side. All four bend toward a black tapered connector in the center.",
+"use": "Mark every splice on the as-built plan, including repairs. Use waterproof connectors and leave a loop of slack so the joint can be lifted out for testing. Splices can share a valve box where there is room, since fewer lids are better.",
+"aka": ["splice box", "control wire junction box", "wire junction box"],
+"similar": [["rectangular-valve-box", "The VB rectangle encloses valves, not just wiring."], ["low-voltage-splice-connection", "That mark is for landscape lighting cable, which carries far more current than control wire."]]
+},
+"grounding-rod-irrigation-control-section": {
+"answer": "This detail shows a ground rod that gives lightning and surge energy a path to earth, protecting irrigation controls. Controllers and two-wire systems are easily damaged by nearby strikes.",
+"drawn": "Pointed rod below grade in an open-bottom box with a lid. A black clamp near the top connects to a wire, and an earth ground sign sits at the right.",
+"use": "Use it on control details at the controller and along two-wire paths. State rod length, conductor size and the resistance goal from the manufacturer. Keep the box over the clamp so it can be inspected, and measure resistance after installation.",
+"aka": ["ground rod", "earth ground rod", "grounding electrode"],
+"similar": [["electrical-one-line/ground", "The one-line ground mark is only the stacked bars and gives no rod or box detail."]]
+},
+"control-wire-line": {
+"answer": "CW marks the low-voltage control wire running from the irrigation controller to the zone valves. Each valve needs its own station wire along with a shared common wire.",
+"drawn": "Fine line of short dashes with CW lettered in the middle.",
+"use": "Route it with the mainline trench and note the number of conductors, wire size and color of the common. Pull spare wires to the end of the run now, since adding one later means digging. Show sleeves at every paved crossing.",
+"aka": ["CW", "valve wire", "irrigation control wire", "multi-strand sprinkler wire"],
+"similar": [["two-wire-path-twisted-pair", "The two-wire path is drawn as a braid and serves all decoders on a single pair."], ["low-voltage-lighting-cable-run", "Lighting cable feeds landscape fixtures and is sized for much larger loads."]]
+},
+"two-wire-path-twisted-pair": {
+"answer": "A two-wire path is one twisted pair of wires that carries power and signals to every valve decoder in an irrigation system. It replaces the thick bundle of single wires used in a conventional layout.",
+"drawn": "Two thin wavy lines that cross again and again, forming a long braid with no lettering.",
+"use": "Draw the actual route, including branches, because the installer needs to find it years later. Note the cable type and maximum length for the wire gauge. Loops need care, since some systems do not allow a closed loop without a switch.",
+"aka": ["2-wire path", "two-wire cable", "decoder cable"],
+"similar": [["control-wire-line", "Conventional control wire is a dashed line lettered CW, with one conductor per valve."], ["two-wire-decoder", "The DEC box is the device attached to the cable at each valve."]]
+},
+"irrigation-mainline": {
+"answer": "The irrigation mainline is the pipe that feeds all the zone valves. It normally stays under pressure, unless a master valve shuts it off between cycles. A leak here can run all day, so it is buried deeper and often built from stronger pipe than the laterals.",
+"drawn": "Very thick solid line with a gap in the center lettered 2\" M, a sample size.",
+"use": "Label pipe size, class and depth on the plan. Keep it out of tree root zones and next to paving edges where it can be found. Show isolation valves at branches, and pressure test it before backfilling the fittings.",
+"aka": ["irrigation main", "pressure line", "pressure mainline"],
+"similar": [["irrigation-lateral-line", "The lateral is a thin line marked L and has pressure only while its zone runs."], ["reclaimed-water-line-nonpotable", "RW - NP on a dash-dot line tells you the water is recycled."]]
+},
+"irrigation-lateral-line": {
+"answer": "An irrigation lateral is the pipe between a zone valve and its sprinkler heads. It holds pressure only while that zone is running, so a break shows up as a wet spot or weak heads.",
+"drawn": "Thin solid line, broken at the center by the example label 1\" L.",
+"use": "Size each section by the flow left in it, getting smaller toward the last head. Show tees where heads branch off. Keep pipes from different zones from crossing without need, and avoid running beneath planned trees and light pole footings.",
+"aka": ["lateral pipe", "zone pipe", "non-pressure line"],
+"similar": [["irrigation-mainline", "The mainline is drawn much heavier, marked M, and normally stays pressurized between cycles."], ["drip-emitter-line", "Drip line waters along its own length instead of feeding separate heads."]]
+},
+"irrigation-sleeve-under-paving": {
+"answer": "An irrigation sleeve is a larger empty pipe placed under paving so water lines and wires can pass through. It lets you replace the pipe inside without cutting the pavement.",
+"drawn": "Thin pipe line passing through a long dashed rectangle with solid ends. Two vertical dashed lines show the edges of the paving.",
+"use": "Get sleeves onto the civil and paving plans early, because they have to go in before the base. Note diameter, depth and how far each end extends past the edge. Provide a separate sleeve for control wire, and mark the ends so they can be found.",
+"aka": ["pipe sleeve", "SLV", "paving sleeve", "conduit sleeve"],
+"similar": [["irrigation-capped-stub-out", "A stub-out is a pipe end closed for a future extension, not a casing around another pipe."]]
+},
+"irrigation-pipe-crossing-no-connection": {
+"answer": "This crossing shows two irrigation pipes that pass each other without joining. The bump means one goes over the other, so water in one never enters the second.",
+"drawn": "Horizontal line with a half-circle hump at the center. A vertical line stops just above and below the hump.",
+"use": "Use it wherever a mainline and lateral cross, or two zones overlap. Without the hump, a crew may read the crossing as a tee and join a zone to the main. Allow vertical clearance between the pipes with soil packed in between.",
+"aka": ["pipe jumper", "jump over", "pipe crossover"],
+"similar": [["irrigation-pipe-tee", "A tee has solid joint bars and means all three legs share water."]]
+},
+"irrigation-pipe-tee": {
+"answer": "A tee is a three-way fitting that splits one irrigation pipe into two paths. On plans it confirms that lines meeting at that point really are connected.",
+"drawn": "Horizontal pipe with a branch dropping from the center. Thick bars cap the fitting at all three openings.",
+"use": "Most irrigation plans show tees only as lines meeting, so save this symbol for details, large mains and takeoffs. Give the size as run by run by branch. Tees on a pressurized main may need thrust restraint opposite the branch.",
+"aka": ["pipe tee", "T fitting", "branch tee"],
+"similar": [["irrigation-pipe-crossing-no-connection", "The humped crossing keeps the two pipes separate."], ["plumbing-piping/tee", "The plumbing tee is used on building piping and does not imply buried pipe."]]
+},
+"irrigation-pipe-reducer": {
+"answer": "An irrigation pipe reducer joins a larger pipe to a smaller one. Laterals step down in size after each group of heads because less water is left to carry.",
+"drawn": "Solid black trapezoid that tapers to the right, between a wide pair of pipe lines and a narrower pair.",
+"use": "Put it exactly where the size changes, and label both sizes. The wide side faces the water source. In takeoffs, remember that many size changes happen in a reducing tee, so a separate reducer may not be needed there.",
+"aka": ["reducing coupling", "reducer bushing", "pipe size reducer"],
+"similar": [["pipe-size-callout-irrigation", "A size callout names the diameter of one pipe but does not mark where it changes."], ["plumbing-piping/concentric-reducer", "The plumbing reducer is an outline shape for building piping."]]
+},
+"irrigation-capped-stub-out": {
+"answer": "A capped stub-out is a short length of irrigation pipe left closed so it can be extended later. It is common at phase lines and beside areas planned for future planting.",
+"drawn": "Heavy dashed line ending at a thick vertical bar with a small open box on its far side.",
+"use": "Dimension the end from something permanent and call for a marker or valve box over it. State whether it is on the main or a lateral. On a live main, add a valve before the cap so the extension can go in without a shutdown.",
+"aka": ["stub out", "capped line", "future connection", "pipe cap"],
+"similar": [["dripline-end-cap", "A dripline end cap closes the end of drip tubing and is not meant for extension."], ["plumbing-piping/pipe-cap", "The plumbing cap marks the end of a pipe in a building."]]
+},
+"pipe-size-callout-irrigation": {
+"answer": "This callout gives the diameter of the irrigation pipe it points to. The 1 1/4\" shown is just an example and is normally read as the nominal size, not the measured outside diameter.",
+"drawn": "Stretched hexagon with 1 1/4\" inside and an arrow dropping to a horizontal pipe line.",
+"use": "Place one on each section where flow changes, and check that sizes go down as you move away from the valve. Check the notes for how to size a run with no callout, since offices differ. Add the pipe class if more than one is on the job.",
+"aka": ["pipe size tag", "pipe diameter label", "pipe size flag"],
+"similar": [["valve-tag-station-and-flow", "The valve tag is a divided circle, and its bottom number is the valve size."]]
+},
+"thrust-block-at-irrigation-elbow-plan": {
+"answer": "A thrust block is concrete poured between a buried pipe bend and firm soil to stop the fitting from being pushed apart. Water pressure tries to move an elbow outward, toward the outside of the turn.",
+"drawn": "Pipe bend turning from horizontal to downward, with a speckled concrete wedge set against the outside of the curve.",
+"use": "Show one at bends, tees and dead ends on larger gasketed mains. The block has to bear on undisturbed soil, so dig carefully behind the fitting. Keep concrete off the joints and bolts. Bearing size depends on pressure and soil, so take it from the engineer or pipe maker.",
+"aka": ["thrust block", "kicker block", "concrete thrust block"],
+"similar": [["irrigation-pipe-tee", "The tee symbol shows only the fitting, with no concrete behind it."]]
+},
+"irrigation-trench-section": {
+"answer": "An irrigation trench section shows how pipe and control wire sit in the ground and how they are covered. It tells the crew what goes at the bottom, what surrounds the pipe and what goes on top.",
+"drawn": "Rectangular trench cut into grade. Two pipes and a small wire bundle lie in dotted bedding, with a dashed line above and loose soil marks up to the surface.",
+"use": "Add depth of cover for the main and the lateral, since they often differ. The dashed line can be used for warning tape. Keep rocks out of the backfill near the pipe, tuck wire beside or below the main, and compact in layers so the trench does not settle.",
+"aka": ["pipe trench detail", "irrigation trench detail", "bedding and backfill detail"],
+"similar": [["site-prep-excavation/pipe-trench-section", "The excavation version is a general utility trench without irrigation wire."], ["french-drain-section", "A French drain is filled with stone around perforated pipe to collect water."]]
+},
+"valve-tag-station-and-flow": {
+"answer": "An irrigation valve tag lists the station, flow and valve size for one zone. The sample reads station A-4, 12 gallons per minute, through a 1 inch valve.",
+"drawn": "Large circle cut into three bands by two horizontal lines, reading A-4, 12 GPM and 1\" from top to bottom.",
+"use": "Connect one to every remote control valve with a leader. The letter is often the controller and the number its station, so check the legend. Add up the head flows to confirm the middle number, and use it when choosing zones that can run together.",
+"aka": ["valve callout", "zone tag", "station tag", "RCV tag"],
+"similar": [["pipe-size-callout-irrigation", "The pipe callout is a hexagon holding a single dimension."], ["hvac-ductwork/air-device-tag", "The HVAC tag has two bands for type and airflow."]]
+},
+"hydrozone-area-low-water-use": {
+"answer": "A low water use hydrozone is an area of plants with similar small water needs, irrigated together. Grouping this way keeps drought-tolerant plants from being watered on a lawn schedule.",
+"drawn": "Dash-dot rectangle holding a water drop that is black only at the bottom, with HZ-1 and LOW lettered beside it.",
+"use": "Draw the real outline of the planting area and give each one its own number. No valve should cross from one hydrozone into another. Record the square footage, plant factor and irrigation method, since water budget worksheets ask for them.",
+"aka": ["hydrozone", "low water use zone", "xeric zone"],
+"similar": [["drip-zone-area", "The drip zone area describes how water is delivered, while a hydrozone describes how much the plants need."]]
+}
+}

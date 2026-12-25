@@ -1,0 +1,331 @@
+{
+"fillet-weld-callout": {
+"answer": "This welding symbol calls for a fillet weld, a triangular bead joining two surfaces that meet at about a right angle. The triangle sits below the reference line, so the weld goes on the side the arrow touches.",
+"drawn": "Bent arrow leading to a horizontal reference line. A small right triangle hangs below the line with 1/4 to its left.",
+"use": "Read the number at the left as the leg size, 1/4 inch in this sample. With no length given at the right, the weld normally runs the full length of the joint. Check that the arrow touches the exact joint, since a nearby edge could be welded by mistake.",
+"aka": ["fillet weld symbol", "arrow side fillet weld"],
+"similar": [["fillet-weld-callout-both-sides", "Triangles above and below the line mean a weld on each side of the joint."], ["intermittent-fillet-weld", "Added figures at the right, such as 3-12, mean short spaced welds instead of a continuous one."]]
+},
+"fillet-weld-callout-both-sides": {
+"answer": "A triangle on each side of the reference line calls for fillet welds on both sides of the joint. The lower triangle is the arrow side, and the upper triangle is the other side.",
+"drawn": "Two right triangles share a vertical edge on the reference line, one above and one below, each marked 1/4. The leader arrow points down and left.",
+"use": "Look for it at stiffeners, base plates and beam webs. The two sizes can differ, so read each one. Before release, ask whether a welder can really reach the far side once the piece is in place.",
+"aka": ["double fillet weld", "fillet both sides"],
+"similar": [["fillet-weld-callout", "The single version has one triangle below the line and welds only the arrow side."], ["staggered-intermittent-fillet-weld", "Staggered welds show the two triangles shifted sideways from each other, with length and spacing numbers."]]
+},
+"field-weld-fillet": {
+"answer": "The flag on this symbol means the fillet weld is made in the field, at the job site, not in the fabrication shop. Everything else reads like a normal fillet weld callout.",
+"drawn": "Black pennant flag on a short pole at the bend of the leader. Below the reference line are 5/16 and a right triangle.",
+"use": "Search erection drawings for flags to plan welders, access, power and inspection. Joints with flags should reach the site free of paint in the weld area. A missing flag is a common shop drawing comment, because the shop will weld whatever is not flagged.",
+"aka": ["field weld flag", "site weld symbol", "erection weld"],
+"similar": [["fillet-weld-callout", "With no flag, the weld is normally done in the shop."], ["weld-all-around-fillet", "An open circle at the bend, not a flag, means the weld goes completely around the joint."]]
+},
+"weld-all-around-fillet": {
+"answer": "An open circle where the arrow meets the reference line means weld all the way around the joint. Combined with the triangle, it calls for a continuous fillet around the whole perimeter of the part.",
+"drawn": "Small circle at the bend of the leader, with 1/4 and a right triangle below the reference line.",
+"use": "Often used for posts, tubes and pipe on plates. Think about it before applying it to a wide flange or angle, where wrapping some corners can cause notches or be impractical. Estimators should measure the full perimeter, not one side.",
+"aka": ["weld all around symbol", "all-around weld", "circle on weld symbol"],
+"similar": [["field-weld-fillet", "A flag at the same spot means the weld is done on site."], ["arc-spot-puddle-weld", "The puddle weld circle is larger and sits below the line, away from the bend."]]
+},
+"intermittent-fillet-weld": {
+"answer": "An intermittent fillet weld is a row of short welds with gaps between them. The figures 3-12 mean welds 3 inches long spaced 12 inches from center to center.",
+"drawn": "Leader and reference line with 1/4, a right triangle and 3-12 lettered from left to right below the line.",
+"use": "Remember that the second number is the center-to-center pitch, not the clear gap, which here would be 9 inches. It saves weld metal and limits warping on long parts. Avoid it where water can enter the unwelded gaps and cause rust.",
+"aka": ["stitch weld", "skip weld", "intermittent weld symbol"],
+"similar": [["staggered-intermittent-fillet-weld", "The staggered type welds both sides of the joint with the segments offset."], ["fillet-weld-callout", "A callout with no length and pitch numbers is a continuous weld."]]
+},
+"staggered-intermittent-fillet-weld": {
+"answer": "This symbol calls for short fillet welds on both sides of a joint, with the welds on one side set opposite the gaps on the other. The offset triangles are what say staggered.",
+"drawn": "One triangle above the line sits to the right of the one below. Each has 1/4 on its left and 2-8 on its right.",
+"use": "Used on long stiffeners and built-up members to keep them from bending toward one side. In this sample each weld is 2 inches long at 8 inch centers per side. Lay out the first weld on each side carefully, since the pattern follows from it.",
+"aka": ["staggered stitch weld", "staggered skip weld"],
+"similar": [["intermittent-fillet-weld", "A single triangle with 3-12 is a row of welds on one side only."], ["fillet-weld-callout-both-sides", "Aligned triangles without spacing numbers mean full-length welds on both sides."]]
+},
+"cjp-single-bevel-weld-with-backing": {
+"answer": "This callout is a complete joint penetration weld on a joint with one beveled edge and a backing bar behind it. The weld metal goes through the full thickness, and the backing supports the first pass.",
+"drawn": "Zigzag arrow to a reference line with a vertical-and-slant bevel mark and 45 degrees below, an open rectangle above, and a tail at right lettered CJP.",
+"use": "Follow the jog in the arrow, because it points toward the member that gets beveled. Common at beam flanges in moment connections. Note root opening, whether the backing stays or comes off, and the inspection required, which is often ultrasonic testing.",
+"aka": ["CJP weld", "full penetration weld", "single bevel groove weld", "FPW"],
+"similar": [["vee-groove-weld", "A vee groove bevels both edges and has two slanted lines instead of one vertical and one slanted."], ["flare-bevel-weld", "Flare bevel has a curved line and fills the natural gap beside a rounded edge."]]
+},
+"vee-groove-weld": {
+"answer": "A vee groove weld joins two edges that are both beveled so they form a V. The number inside gives the total angle of the opening, 60 degrees in this example.",
+"drawn": "Leader with a horizontal line. Two slanted lines spread downward from one point on the line, with 60 degrees written below them.",
+"use": "Shown for butt joints in plate and pipe. Look for a depth of bevel, or a weld size in parentheses, at the left. Under the AWS convention, a symbol with neither means complete joint penetration. Structural practice asks for CJP in the tail, so state it there. Show root opening and any flush grinding too.",
+"aka": ["V-groove weld", "single V butt weld", "vee butt weld"],
+"similar": [["vee-groove-weld-with-back-weld", "The back weld version adds a half circle on the other side of the line."], ["cjp-single-bevel-weld-with-backing", "Only one part is beveled there, and an open rectangle shows a backing bar."]]
+},
+"vee-groove-weld-with-back-weld": {
+"answer": "This symbol calls for a vee groove weld on one side plus a weld on the back side of the same joint. Welding the root from behind helps get sound metal all the way through.",
+"drawn": "Open half circle on top of the reference line, directly above two slanted lines that spread downward with 60 degrees between them.",
+"use": "Check the note or tail for sequence. A back weld is made after the groove, and a backing weld is made before it, yet both use the same half circle. Both sides of the joint need access, so plan how the piece will be turned over.",
+"aka": ["back weld symbol", "V-groove with back weld"],
+"similar": [["vee-groove-weld", "Without the half circle, no weld is called for on the root side."], ["weld-all-around-fillet", "The all-around circle is a full ring at the bend of the leader, not a half circle on the line."]]
+},
+"flare-bevel-weld": {
+"answer": "A flare bevel weld fills the natural groove where a rounded edge meets a flat surface. The usual case is the rounded corner of a square or rectangular tube welded to a plate or another tube.",
+"drawn": "Below the reference line, a straight vertical line stands beside a line that curves away to the right. (3/16) is to the left.",
+"use": "Read the number in parentheses as the effective weld size, which is less than the full depth of the groove. Fit matters here, since tube corner radius varies by thickness and maker. HSS connections and rebar welded to plate are where these turn up.",
+"aka": ["flare bevel groove weld", "flare weld", "HSS corner weld"],
+"similar": [["cjp-single-bevel-weld-with-backing", "The bevel weld has a straight slanted line and needs the edge to be cut."], ["fillet-weld-callout", "A fillet uses a closed triangle and joins two flat surfaces."]]
+},
+"arc-spot-puddle-weld": {
+"answer": "An arc spot weld, commonly called a puddle weld, fastens steel deck by melting through the sheet into the beam or joist below. The sample gives a 5/8 inch weld diameter at 12 inch spacing.",
+"drawn": "Open circle touching the underside of the reference line, with 5/8 at its left and 12 at its right. A forked tail at the right end is lettered SMAW.",
+"use": "Name the welding process in the tail, because the same circle marks resistance spot and projection welds. Compare the callout with the deck attachment pattern in the notes, which often differs at panel ends, edges and side laps. Say whether the diameter is visible or effective. Thin sheet may need weld washers, and burn holes are a common rejection.",
+"aka": ["puddle weld", "arc spot weld", "deck weld"],
+"similar": [["stud-weld-callout", "The stud symbol has an X inside the circle and attaches a shear stud."], ["plug-weld-callout", "A plug weld fills a hole made beforehand and is drawn as a rectangle."]]
+},
+"stud-weld-callout": {
+"answer": "This symbol calls for welded studs, usually headed shear studs that lock a concrete slab to a steel beam. The sample means 3/4 inch studs at 12 inch spacing, 24 in total.",
+"drawn": "Circle with an X inside, tangent to the bottom of the reference line. 3/4 is at the left, 12 at the right and (24) underneath.",
+"use": "Multiply out the count for each beam and compare it with the framing plan, where stud numbers are often listed after the beam size. Note stud length as well. Studs are commonly bend-tested, and wet deck or paint causes bad welds.",
+"aka": ["shear stud symbol", "headed stud weld", "stud weld symbol"],
+"similar": [["arc-spot-puddle-weld", "The puddle weld is an empty circle and holds deck without adding a stud."], ["composite-deck-and-studs", "The deck section shows the finished studs inside concrete, not a weld instruction."]]
+},
+"plug-weld-callout": {
+"answer": "A plug weld fills a hole in one part to attach it to the part behind it. The sample shows 3/4 inch holes spaced at 3 inches, a way to connect overlapping plates without welding only at the edges.",
+"drawn": "Open rectangle hanging from the reference line, with 3/4 to the left and 3 to the right.",
+"use": "The arrow side is the side with the holes. Check whether each hole is filled completely, since a number inside the rectangle would give a partial depth. The same rectangle is used for slot welds, so the detail should show the hole shape.",
+"aka": ["plug weld symbol", "rosette weld"],
+"similar": [["arc-spot-puddle-weld", "The puddle weld circle needs no hole because the arc melts through the top sheet."], ["cjp-single-bevel-weld-with-backing", "The rectangle there sits above the line opposite a groove mark and means a backing bar."]]
+},
+"high-strength-bolt-side-view": {
+"answer": "This drawing shows a high-strength structural bolt from the side, clamping two steel plates together. You can see the head, shank, washer and nut in the order they are assembled.",
+"drawn": "Hex head at left, white shank through one black plate and one hatched plate, then a thin washer, hex nut and bolt end at right.",
+"use": "Use it in connection details to show grip, washer position and which side the nut is on. Add diameter, grade and tightening method, whether snug-tight or pretensioned. Check that there is room for a wrench and that the bolt end is not left short inside the nut.",
+"aka": ["structural bolt", "heavy hex bolt", "bolt assembly"],
+"similar": [["bolt-with-nut-and-washer-end-view", "The end view looks straight at the nut and shows no plates or grip length."]]
+},
+"bolt-with-nut-and-washer-end-view": {
+"answer": "This is a bolt seen from the nut end, with the washer behind it. It is used in connection elevations when the hardware itself matters, not just the hole location.",
+"drawn": "Three nested outlines: an outer circle for the washer, a heavy hexagon for the nut and an inner circle for the bolt.",
+"use": "Draw it to scale to check edge distance and socket clearance next to a web or flange fillet. Point out which part gets turned during tightening. For ordinary bolt layouts, a simple cross and circle is quicker to read.",
+"aka": ["hex nut end view"],
+"similar": [["high-strength-bolt-side-view", "The side view shows bolt length and the plates being joined."], ["bolt-group-2-x-3", "The bolt group marks holes with crosshairs and leaves out the nuts."]]
+},
+"bolt-group-2-x-3": {
+"answer": "A 2 x 3 bolt group is a plate with six bolts in two columns of three. The number and spacing of bolts decide how much load the connection can carry.",
+"drawn": "Upright rectangular plate with six small circles in two columns and three rows, each with crosshair center lines.",
+"use": "Dimension gage across the columns, pitch between rows, and edge distances all around. Write how many bolts go across and how many down, since 2 x 3 and 3 x 2 can be confused. Match hole type and bolt size to the note.",
+"aka": ["bolt pattern", "six bolt connection", "bolt layout"],
+"similar": [["anchor-rod-plan-layout", "The anchor layout has four holes around column center lines and a dashed plate outline."], ["bolt-with-nut-and-washer-end-view", "The single end view shows the nut and washer of one bolt."]]
+},
+"short-slotted-hole": {
+"answer": "A short-slotted hole is slightly longer than the bolt needs, giving a small amount of adjustment in one direction. It helps erectors line up steel when parts are a little off.",
+"drawn": "Compact oval with straight top and bottom, not much longer than it is tall, with dash-dot center lines both ways.",
+"use": "Mark which way the slot runs compared with the load, since that affects the design. Fabricators need length and width on the detail. Washers are frequently called for over slots, so check the notes. Do not swap it for a long slot in the field.",
+"aka": ["SSL", "SSLT", "short slot", "slotted hole"],
+"similar": [["long-slotted-hole", "The long slot is well over twice as long as it is tall and allows much more movement."]]
+},
+"long-slotted-hole": {
+"answer": "A long-slotted hole lets a bolt slide a good distance in one direction. It is used for field adjustment or to let parts move, as in expansion joints and deflection connections.",
+"drawn": "Stretched slot with round ends and flat sides, crossed by a long horizontal center line and a short vertical one.",
+"use": "Say whether the bolt should be tightened to hold or left to slide, because the two details look identical. Show where the bolt sits in the slot at installation. A plate washer or bar is often needed to cover the opening.",
+"aka": ["LSL", "long slot", "elongated hole"],
+"similar": [["short-slotted-hole", "The short slot is only a little longer than a round hole and allows small adjustments."]]
+},
+"anchor-rod-plan-layout": {
+"answer": "An anchor rod plan shows where rods must stand in the concrete to receive a column base plate. The concrete crew sets the rods long before the steel arrives, so errors here cause expensive repairs.",
+"drawn": "Dashed square for the base plate with dash-dot center lines crossing in the middle, and four small circles with crosshairs near the corners.",
+"use": "Tie the center lines to the column grid and give spacing both ways. Add rod diameter, grade, projection and top-of-concrete elevation. Survey the rods after the pour and send the results to the erector. Patterns that are not square need a north mark.",
+"aka": ["anchor bolt plan", "anchor bolt layout", "AB plan"],
+"similar": [["column-base-plate-elevation", "The elevation shows rods, plate, grout and column from the side."], ["structural/base-plate-plan", "The structural base plate plan includes the column shape on the plate."]]
+},
+"wide-flange-section-w": {
+"answer": "This is a wide flange, or W shape, the common steel beam and column section. Two flat flanges carry most of the bending, and the web between them carries shear.",
+"drawn": "Solid black letter I with top and bottom flanges of equal width and thickness, joined by a thinner vertical web.",
+"use": "Use it in sections and details, turned to match the real direction of the web. Label it like W12x26, where the first number is nominal depth in inches and the second is weight in pounds per foot. Column web direction on plan is a detail erectors check first.",
+"aka": ["W shape", "W beam", "I-beam", "wide flange beam"],
+"similar": [["structural-tee-section-wt", "A WT is a W shape cut along its web, so it has only one flange."], ["channel-section-c", "A channel has flanges on one side of the web and looks like a C."]]
+},
+"channel-section-c": {
+"answer": "A C section is a rolled steel channel, with a web and two flanges that point the same way. Stair stringers, edge framing, lintels and equipment frames use it because the back is flat.",
+"drawn": "Solid black C shape open to the right. The inside faces of the flanges taper, thicker at the web and thinner at the tips.",
+"use": "Show which way the toes point, since the flat back decides what can be bolted to it. Label depth and weight. Loads on a channel tend to twist it, so look for bracing. Note tapered washers under bolts on the sloped flange faces.",
+"aka": ["C shape", "C channel", "American standard channel", "steel channel"],
+"similar": [["angle-section-l", "An angle has two legs and only one corner."], ["wide-flange-section-w", "The W shape extends its flanges to both sides of the web."]]
+},
+"angle-section-l": {
+"answer": "An L section is a steel angle, two flat legs joined at a right corner. Clip connections, braces, lintels and shelf supports are made from it.",
+"drawn": "Solid black L with a tall vertical leg at left and a horizontal leg along the bottom.",
+"use": "Label it with both leg lengths and the thickness, such as L4x3x1/4. For unequal angles write LLV or LLH to say whether the long leg is vertical or horizontal. Show where the back of the angle sits, because dimensions are taken from there.",
+"aka": ["L shape", "angle iron", "steel angle"],
+"similar": [["structural-tee-section-wt", "The tee has its stem in the middle of the flange, not at the end."], ["double-angle-shear-connection", "That detail uses a pair of angles to bolt a beam web to a column."]]
+},
+"structural-tee-section-wt": {
+"answer": "A WT is a structural tee made by splitting a wide flange beam along its web. Truss chords, hangers and braces use it because a stem makes an easy place to attach other parts.",
+"drawn": "Solid black T with a wide top flange and a thinner stem hanging from its center.",
+"use": "Call it out by its own depth and weight. Two WT pieces come from one W, so a WT6 is cut from a W12. Show stem up or stem down, since strength differs with direction. Splitting causes bending, so expect the piece to need straightening.",
+"aka": ["WT shape", "structural tee", "split tee", "T section"],
+"similar": [["wide-flange-section-w", "The full W has a matching flange at the bottom."], ["angle-section-l", "An angle has its vertical leg at one end instead of the center."]]
+},
+"hss-section-square": {
+"answer": "This is a square hollow structural section, a steel tube with rounded corners. It resists twisting well and looks clean, so it is popular for exposed columns, braces and canopies.",
+"drawn": "Thick black square ring with rounded inside and outside corners and an open center.",
+"use": "Give outside dimensions and wall thickness, such as HSS6x6x1/4. Moisture can collect inside, so show cap plates, seal welds or weep holes for outdoor use. Bolting through the wall needs special hardware, which is why most connections use welded plates.",
+"aka": ["HSS", "square tube steel", "TS", "box section"],
+"similar": [["pipe-section", "Pipe is a circular ring with no flat faces."], ["structural/hss-section-rectangular", "The rectangular HSS has one side longer, so its orientation must be shown."]]
+},
+"pipe-section": {
+"answer": "This shows a steel pipe cut across, used as a structural member and not for carrying fluid. Handrails, posts, bollards and sign supports commonly use pipe.",
+"drawn": "Thick black circular ring with a large empty center and no lettering.",
+"use": "Specify nominal size with weight class or wall thickness, since nominal pipe size is not the true outside diameter. Round shapes have no strong direction, so rotation does not matter, but any attached plates do need orientation. Note a filled core for bollards.",
+"aka": ["steel pipe", "round pipe column", "standard pipe"],
+"similar": [["hss-section-square", "The square tube has flat sides that are easier to weld plates to."], ["structural/hss-section-round", "Round HSS looks the same but is ordered by actual outside diameter and wall."]]
+},
+"double-angle-shear-connection": {
+"answer": "A double angle shear connection joins a beam to a column with an angle on each side of the beam web. It carries vertical load but lets the beam end rotate a little, so it is not a moment connection.",
+"drawn": "Column at left, beam at right with a break line. A narrow plate shape with three black bolts sits on the beam web beside the column.",
+"use": "Give angle size, bolt count and whether each leg is bolted or welded. Only the near angle shows in elevation, so a note must say there are two. Look for a small gap between beam end and column. Shared bolts on two-sided framing need an erection plan.",
+"aka": ["double clip angle connection", "framed beam connection", "clip angles"],
+"similar": [["welded-flange-moment-connection", "The moment connection also welds the beam flanges to the column."], ["structural/shear-tab-connection", "A shear tab uses one plate welded to the support instead of two angles."]]
+},
+"welded-flange-moment-connection": {
+"answer": "This is a rigid beam-to-column connection with the beam flanges welded to the column and the web bolted to a plate. The welds carry bending, which lets the frame resist sideways loads.",
+"drawn": "Beam at right meets the column with small black weld wedges at both flanges. A web plate has three bolts, and thin stiffener lines cross the column.",
+"use": "Look for the flange weld type, backing bar treatment and weld access holes on the full detail. The lines across the column are continuity plates and must be ordered with it. Plan inspection time, since these welds usually get tested before the crew moves on.",
+"aka": ["rigid connection", "moment connection", "MC"],
+"similar": [["double-angle-shear-connection", "The shear connection leaves the flanges free, so it does not transfer much bending."], ["extended-end-plate-connection", "The end plate type is shop welded and only bolted in the field."]]
+},
+"extended-end-plate-connection": {
+"answer": "An extended end plate connection uses a plate welded to the end of a beam and bolted to the column flange. The plate runs past the beam flanges so bolts outside them can resist bending.",
+"drawn": "Column at left with a tall thin plate against its flange. The beam frames in at right, and four horizontal bolts pass through, some above and below the beam.",
+"use": "Popular where the owner wants no field welding. Beam length must be accurate, so look for shims in the detail. State bolt size and pretension, because the joint depends on it. Check that bolts clear the column web and stiffeners.",
+"aka": ["end plate moment connection", "EEP connection", "bolted end plate"],
+"similar": [["welded-flange-moment-connection", "The welded type joins flanges to the column with field welds and has no plate across the beam end."], ["seated-beam-connection", "A seat holds the beam from beneath on an angle."]]
+},
+"bolted-beam-splice": {
+"answer": "A bolted beam splice joins two beam lengths end to end with plates on the web and flanges. It is used when a beam is too long to ship or when erection calls for a field joint.",
+"drawn": "Two beam ends with break lines meet at a small gap. A web plate has two columns of three bolts, and thin plates are bolted across both flanges.",
+"use": "Locate it on the framing plan by dimension from a grid line, normally away from the point of highest bending. List plate sizes and bolts for both web and flange. Different beam depths or flange thicknesses need filler plates.",
+"aka": ["beam field splice", "girder splice", "flange and web splice"],
+"similar": [["bolted-column-splice", "The column splice stands vertical and joins an upper column to a lower one."], ["field-splice-location", "The SPLICE mark shows only where the joint is on a plan, without the plates."]]
+},
+"bolted-column-splice": {
+"answer": "A bolted column splice joins an upper column length to the one below with plates on the flanges. It lets tall columns be shipped and set in manageable pieces.",
+"drawn": "Vertical column with break lines at top and bottom and a double line at the joint. Side plates run across it, each with four bolts.",
+"use": "Give the height above finished floor so erectors can reach it and safety cables can be attached. Note whether the ends are finished to bear on each other. If the upper column is smaller, show fillers. Check the splice level against the crane plan.",
+"aka": ["column field splice", "column joint"],
+"similar": [["bolted-beam-splice", "The beam splice runs horizontally and usually has a web plate as well."], ["column-base-plate-elevation", "A base plate joins the column to concrete, not to another column."]]
+},
+"column-base-plate-elevation": {
+"answer": "A column base plate spreads the column load onto the concrete footing or pier. Anchor rods hold it in place, and grout fills the space beneath so the plate bears evenly.",
+"drawn": "Cut column on a thick black plate over hatched grout and a concrete line. Two anchor rods pass through with nuts on top and hooks or plates at the bottom.",
+"use": "Show plate size, rod diameter and embedment, grout thickness and leveling method. Oversized holes in the plate need plate washers. The grout is often forgotten in the schedule, yet the column should not take full load until it is placed and cured.",
+"aka": ["base plate detail", "column base detail", "BP"],
+"similar": [["anchor-rod-plan-layout", "The plan gives rod spacing seen from above, before any steel is set."], ["structural/base-plate-plan", "The plan version shows plate and column outline without grout or rod length."]]
+},
+"brace-gusset-connection": {
+"answer": "A brace gusset connection uses a flat plate to join a diagonal brace to the corner where a beam meets a column. The gusset passes the brace force into both members.",
+"drawn": "Column at left and beam below, with a cut-corner plate between them. A diagonal member is attached to the plate by three bolts along its center line.",
+"use": "Trace the brace center line and see whether it passes through the beam and column intersection, because an offset adds bending. List plate thickness, weld to beam and column, and bolts. Seismic frames need extra clearance at the brace end, given by the engineer.",
+"aka": ["gusset plate", "brace connection", "diagonal brace connection"],
+"similar": [["x-bracing-bay", "The bay elevation shows the whole braced panel, with gussets only as black corners."], ["chevron-bracing-bay", "In a chevron bay the upper gusset is at mid-beam instead of at the corner."]]
+},
+"seated-beam-connection": {
+"answer": "A seated beam connection rests the beam on an angle fixed to the column. A smaller angle at the top keeps the beam from tipping but is not there to carry the load.",
+"drawn": "Column at left, beam at right. Solid black angles sit at the top and bottom of the beam, each with bolts through it.",
+"use": "Erectors like it because the seat supports the beam while the bolts go in. The crane still holds the beam until the required bolts are in. Give the seat angle size and whether it is stiffened. Check that the seat fits within ceiling and door clearances below. The top angle is flexible by design, so do not thicken it casually.",
+"aka": ["beam seat", "seat angle connection", "unstiffened seat"],
+"similar": [["double-angle-shear-connection", "Double angles hold the beam by its web, with nothing beneath the bottom flange."], ["extended-end-plate-connection", "The end plate is bolted to the column to resist bending, with no supporting ledge."]]
+},
+"coped-beam-at-girder": {
+"answer": "A coped beam has a notch cut from its end so it can frame into a girder with the tops at the same level. The cut lets the beam flange clear the girder flange.",
+"drawn": "Black I-shaped girder at left. The beam at right has a rectangular notch in its top corner and a web plate with three bolts.",
+"use": "Dimension length and depth of the cope and ask for a rounded inside corner, since sharp corners can start cracks. The cut weakens the beam end, so the engineer must check it. Note single or double cope and the top-of-steel elevation of both members.",
+"aka": ["beam cope", "coped connection", "notched beam", "beam-to-girder connection"],
+"similar": [["double-angle-shear-connection", "At a column flange there is usually no need for a notch in the beam."]]
+},
+"x-bracing-bay": {
+"answer": "An X-braced bay has two diagonals crossing between columns to keep a frame from leaning sideways. When wind or earthquake pushes one way, one diagonal is pulled tight, and the other works when the force reverses.",
+"drawn": "Frame of two columns and a top beam with thin crossing diagonals. A small diamond marks the crossing, and black gussets fill the corners.",
+"use": "Show bay locations on the framing plan and draw the elevation for each. Doors, ducts and windows often conflict with the diagonals, so check early. These bays should be bolted up early in erection, and temporary guys may be needed until then.",
+"aka": ["cross bracing", "X brace", "braced frame"],
+"similar": [["chevron-bracing-bay", "The chevron leaves the middle at floor level open because both braces meet at the top beam."], ["structural/x-bracing-bay", "The structural set has its own version of the same braced bay."]]
+},
+"chevron-bracing-bay": {
+"answer": "A chevron-braced bay has two diagonals that rise from the column bases and meet at the middle of the beam above. The layout braces the frame and leaves room for a door or corridor below.",
+"drawn": "Two columns and a beam with an upside-down V inside. Black gussets sit at the lower corners and at the center of the beam.",
+"use": "Check door swings and headroom against the slope of the braces, not only the center opening. The beam is loaded where the braces meet, so do not change its size without the engineer. Some offices call the opposite shape a V brace.",
+"aka": ["inverted V bracing", "chevron brace"],
+"similar": [["x-bracing-bay", "X bracing crosses in the middle and blocks most of the bay."], ["brace-gusset-connection", "The gusset detail enlarges one corner of a braced frame."]]
+},
+"open-web-steel-joist": {
+"answer": "An open web steel joist is a light truss used to hold up roofs and floors. Its open webs save weight and leave space to run small pipe, conduit and duct.",
+"drawn": "Long thin truss with a full-length top chord, a shorter bottom chord and zigzag webs. Bearing seats sit beneath both ends.",
+"use": "Name the joist by its designation, such as 24K7, and give spacing. Hang loads only at panel points or as the joist maker allows, since the chords are thin. Keep loads off joists until bridging is installed, because an unbraced joist can roll over.",
+"aka": ["bar joist", "OWSJ", "K-series joist", "steel joist"],
+"similar": [["joist-bridging-plan", "Bridging is the set of light lines that tie joists together, shown on plan."], ["wide-flange-section-w", "A W beam has a solid web and is seen here in cross section."]]
+},
+"joist-bridging-plan": {
+"answer": "Joist bridging is a row of light members connecting steel joists so they stay upright and in line. It braces the chords during erection and under load.",
+"drawn": "Four heavy vertical lines for joists, crossed by two dashed horizontal lines. A black dot marks each crossing.",
+"use": "Count rows from the joist drawings, since the number depends on joist type and span. Show where each row is anchored at a wall or beam, a step that is often left out. Note horizontal or diagonal type, and which rows go in before the hoisting line is released.",
+"aka": ["bridging", "horizontal bridging", "joist bracing"],
+"similar": [["open-web-steel-joist", "The joist symbol shows one truss from the side."], ["bolt-group-2-x-3", "Bolt groups have circles with crosshairs on a plate, not dots on long lines."]]
+},
+"roof-deck-profile": {
+"answer": "This is a ribbed steel roof deck seen from the end. The folds give a thin sheet the stiffness to span between joists while supporting insulation and roofing.",
+"drawn": "Single continuous line that steps down into flat-bottomed ribs with sloped sides. There is no concrete or beam.",
+"use": "Label depth, gauge, finish and rib type, such as 1 1/2 inch wide rib. Ribs span across the joists, so show the span direction on plan. Fastener length for insulation and hangers depends on whether you hit a high or low flute.",
+"aka": ["metal roof deck", "B deck", "corrugated steel deck", "ribbed deck"],
+"similar": [["composite-deck-and-studs", "Composite deck is covered with concrete and has studs welded through it."]]
+},
+"composite-deck-and-studs": {
+"answer": "This section shows a floor where concrete on steel deck is tied to the beam by headed studs. The studs make slab and beam act as one, so a lighter beam can carry the same load.",
+"drawn": "Speckled concrete over a ribbed deck line. Two headed studs rise from the ribs, and a thick black band below is the beam flange.",
+"use": "Give total slab thickness, deck depth and gauge, concrete strength and stud size. Say if the thickness is measured from the top or bottom of the flutes. Look for shoring notes, and check that the studs have cover above the head.",
+"aka": ["composite slab", "composite floor deck", "slab on metal deck", "SOMD"],
+"similar": [["roof-deck-profile", "Roof deck is bare ribbed sheet with no concrete or studs."], ["stud-weld-callout", "The stud callout is the welding instruction that tells how many studs to install."]]
+},
+"erection-piece-mark": {
+"answer": "A piece mark is the unique label given to a fabricated steel member so it can be found and set in the right place. B101A is a sample, with B often used for beams.",
+"drawn": "Heavy horizontal line for the member with a rectangular box above it reading B101A.",
+"use": "Match the mark on the erection plan with the one painted or tagged on the steel. Many shops mark a certain end, such as north or west, so place the label at that end on the plan too. Use the list to check deliveries and find missing pieces.",
+"aka": ["piece mark", "shipping mark", "assembly mark", "member mark"],
+"similar": [["erection-sequence-number", "The diamond number gives the order of erection for a group, not the identity of one piece."], ["deck-bundle-landing-location", "A deck bundle mark such as D-3 names a whole stack of sheets."]]
+},
+"field-splice-location": {
+"answer": "This mark shows where a steel member arrives in two pieces and is joined on site. It locates the joint only, and a separate detail gives the plates, bolts or welds.",
+"drawn": "Horizontal member line interrupted by two short vertical bars with a gap between them. SPLICE is lettered above.",
+"use": "Dimension it from the nearest grid line and reference the splice detail. It affects shipping length, crane picks and temporary support, so check it with the erector. Shop splices to make up stock length are different and should not get this mark.",
+"aka": ["field splice", "splice point"],
+"similar": [["bolted-beam-splice", "The beam splice detail shows the actual plates and bolts at the joint."]]
+},
+"lifting-point-with-sling": {
+"answer": "This symbol shows where to rig a steel member for hoisting, using a two-leg sling. The pick points should balance the load so it rises level or at the planned angle.",
+"drawn": "Beam with a center mark. Two sling legs rise from small rings near its ends to a larger ring above the middle.",
+"use": "Write the piece weight, sling length and angle beside it, because low sling angles add tension in the legs. Show the center of gravity on pieces that are not symmetrical. The qualified rigger makes the final call on hardware.",
+"aka": ["pick point", "rigging point", "two-leg bridle", "lift point"],
+"similar": [["safety-engineering/overhead-load-hazard", "The hazard triangle warns people below and gives no rigging information."], ["crane-location-plan", "The crane symbol shows where the machine stands, not where the load is attached."]]
+},
+"crane-location-plan": {
+"answer": "This marks where a mobile or crawler crane stands on the erection plan. The position decides which picks are within reach and what the ground beneath must support.",
+"drawn": "Top view with two long track rectangles, a round turntable under a square cab, and a laced boom reaching right to a small circle.",
+"use": "Dimension the center pin from grid lines, then add swing circle and radius at each heavy pick. Capacity drops as the radius grows, so check both the farthest and the heaviest pieces. Note underground utilities, overhead lines and mats.",
+"aka": ["crane position", "crane setup location", "crane pad plan"],
+"similar": [["site-logistics/crawler-crane-plan", "The logistics version shows crane placement along with gates, roads and laydown."], ["lifting-point-with-sling", "The sling drawing is a side view of rigging on a beam."]]
+},
+"temporary-guy-cable": {
+"answer": "A temporary guy cable braces steel that is not yet stable, holding a column or frame plumb until permanent bracing is in place. It is part of the erection plan, not the finished structure.",
+"drawn": "Vertical column with a sloping line from near its top to a black anchor at the ground. A turnbuckle sits partway down, lettered GUY.",
+"use": "Show the direction of each cable, the anchor and which bays it braces. Mark cables so vehicles do not hit them. Do not remove any until the person in charge confirms that decks, bracing and connections are complete enough to stand alone.",
+"aka": ["guy wire", "erection guy", "temporary bracing cable", "plumbing cable"],
+"similar": [["x-bracing-bay", "Permanent X bracing stays in the building and connects with gusset plates."]]
+},
+"deck-bundle-landing-location": {
+"answer": "This shows where a bundle of steel deck is to be set on the frame. Correct placement puts sheets near where they will be laid and avoids overloading a few joists.",
+"drawn": "Rectangle with horizontal lines for stacked sheets and a box in the center lettered D-3, an example bundle mark.",
+"use": "Place bundles over beams or where the engineer allows, never in the middle of unbridged joists. Match the bundle number to the deck layout. Note bundle weight for the crane, and orient the sheets so nobody has to turn them.",
+"aka": ["deck landing plan", "deck bundle location", "decking drop location"],
+"similar": [["erection-piece-mark", "A piece mark is a small box beside one member line."], ["site-logistics/laydown-area", "A laydown area is storage on the ground, not on the frame."]]
+},
+"erection-sequence-number": {
+"answer": "A number in a diamond gives the erection sequence, telling the crew which section of steel goes up in what order. Fabrication and delivery are usually scheduled by the same numbers.",
+"drawn": "Open diamond outline standing on one point, with the numeral 2 inside.",
+"use": "Put one in each zone of the erection plan and outline the zone boundary. Work through the order to confirm that each sequence is stable once built and that the crane is not boxed in. Diamonds have other uses on some drawings, so include it in the legend.",
+"aka": ["sequence number", "erection zone number", "sequence tag"],
+"similar": [["erection-piece-mark", "The piece mark names a single member and sits in a rectangle."], ["safety-engineering/hazard-rating-diamond", "The hazard diamond is split into four parts with a number or letters in each."]]
+}
+}

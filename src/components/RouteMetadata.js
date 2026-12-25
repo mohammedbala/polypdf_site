@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { useLocation } from 'react-router';
 import routeMetadata from '../lib/route-metadata.json';
 import siteRelease from '../lib/siteRelease.json';
+import { symbolPageData } from '../lib/symbolPage';
 import { languageAlternates } from '../lib/internationalRoutes';
 
 const SITE_ORIGIN = 'https://www.polypdf.com';
@@ -24,7 +25,7 @@ export const normalizeRoutePath = (pathname) => pathname.replace(/\/+$/, '') || 
 export const resolveRouteMetadata = (pathname) => {
   const normalizedPathname = normalizeRoutePath(pathname);
   return {
-    route: routeMetadata[normalizedPathname] || NOT_FOUND_METADATA,
+    route: routeMetadata[normalizedPathname] || symbolPageData(normalizedPathname)?.metadata || NOT_FOUND_METADATA,
     url: `${SITE_ORIGIN}${normalizedPathname === '/' ? '/' : `${normalizedPathname}/`}`
   };
 };

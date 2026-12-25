@@ -1,0 +1,387 @@
+{
+"park-bench-plan": {
+"answer": "This plan symbol shows a park bench with a backrest and arms, seen from above. The dark edge is the back, so the drawing tells you which way people will face as well as where the bench goes.",
+"drawn": "A long rectangle of horizontal slats with a solid black strip along the top edge for the back and rounded black bars at both ends for arms.",
+"use": "Put it on site furnishing and planting plans, scaled to the chosen bench. Turn the black strip toward the wall or planting and the open side toward the path or view. Count each one and note surface or embedded mounting.",
+"aka": ["Garden bench", "Outdoor bench with back"],
+"similar": [["backless-bench-plan", "A backless bench has crosswise slats, no dark back strip and no arms, so it can be used from both sides."], ["park-bench-elevation", "The elevation shows the same furniture from the front, with legs and a ground line."]]
+},
+"park-bench-elevation": {
+"answer": "The park bench elevation shows a slatted bench with back and arms as it looks from the front. It gives the seat, back and arm heights that a plan view cannot show.",
+"drawn": "A front view with horizontal back slats, a thicker seat edge, curved arms at each side and two solid legs on a ground line.",
+"use": "Place it on furnishing details and streetscape elevations. Dimension seat and arm height from finished grade, call out material and finish, and show how the legs anchor. Quantities come from the plan, not this view.",
+"aka": ["Bench front view", "Outdoor bench detail"],
+"similar": [["park-bench-plan", "The plan is the view from above, used for location and facing direction."]]
+},
+"backless-bench-plan": {
+"answer": "A backless bench in plan is a flat slatted seat with no backrest or arms, seen from above. People can sit facing either way, which suits plazas and the middle of wide walks.",
+"drawn": "A long plain rectangle divided by many evenly spaced crosswise lines for the slats.",
+"use": "Use it on furnishing plans where seating should serve two sides. Label it, because a bare slatted rectangle can be mistaken for a grate or small deck. Check whether the project also asks for some seats with backs and arms.",
+"aka": ["Flat bench", "Plank bench"],
+"similar": [["park-bench-plan", "The bench with a back has a solid black strip along one long side and arms at the ends."], ["curved-bench-plan", "Curved seating uses the same slats laid out on an arc."]]
+},
+"curved-bench-plan": {
+"answer": "A curved bench seen from above, with slats fanned along an arc. It is used around trees, circular plazas and seating nooks where the seat follows a radius.",
+"drawn": "An arched band, bowed upward, split by radial lines into tapered slats and closed at both ends.",
+"use": "Give the inside radius, the arc length and the center point, since fabricators need all three. Several can form a ring. Decide which side people face and check that leg supports miss any tree grate or root zone.",
+"aka": ["Radius bench", "Arc bench"],
+"similar": [["backless-bench-plan", "The straight version has parallel slats and needs only a length and depth."]]
+},
+"picnic-table-plan": {
+"answer": "The picnic table plan shows a table with a bench attached along each long side. It reserves the footprint for the table and also hints at the room people need to step in and out.",
+"drawn": "A large slatted rectangle with a narrower plain rectangle above and below, joined to it by short parallel support lines.",
+"use": "Lay these out on park and campus plans with walking space on every side. Note material, pad type and anchoring. Count accessible tables separately, because they have a different top and need a level route.",
+"aka": ["Picnic bench", "Park table"],
+"similar": [["accessible-picnic-table-plan", "The accessible version extends the top past the benches and shows a dashed wheelchair space."], ["cafe-table-with-umbrella-plan", "A cafe table is octagonal here, with loose chairs instead of fixed benches."]]
+},
+"accessible-picnic-table-plan": {
+"answer": "An accessible picnic table has a top that extends beyond the benches so a person using a wheelchair can pull up to it. The dashed box marks the clear floor space to keep open at that end.",
+"drawn": "A slatted table with short benches above and below at the left, and a dashed rectangle holding a wheelchair figure overlapping its right end.",
+"use": "Place it on a firm, level surface connected to an accessible path, with the dashed area free of slopes, curbs and bins. Check knee space under the extended top against the product data. State how many the plan provides.",
+"aka": ["Wheelchair accessible picnic table", "Extended-top picnic table"],
+"similar": [["picnic-table-plan", "A regular table has benches running the full length and no dashed clear space."]]
+},
+"cafe-table-with-umbrella-plan": {
+"answer": "This plan symbol is an outdoor cafe table with four chairs under an umbrella. The outer octagon is the canopy overhead and the dashed circle is the tabletop hidden beneath it.",
+"drawn": "An octagon with spokes from a black center dot, a dashed circle inside it and four rounded chairs showing at the sides.",
+"use": "Use it for patio seating layouts and seat counts, at four per symbol. Space by the canopy, not the table, so umbrellas do not collide. Note the base weight or ground sleeve needed for wind.",
+"aka": ["Patio table", "Bistro table", "Outdoor dining set"],
+"similar": [["chess-table-plan", "A chess table is square with a checkerboard and four round stools, and has no canopy."]]
+},
+"chess-table-plan": {
+"answer": "A chess table is a fixed outdoor game table with a playing board set into the top and seats around it. Parks and plazas use it as both seating and activity.",
+"drawn": "A square with rounded corners containing a black and white checkerboard, with one round stool on each side.",
+"use": "Show it on furnishing plans near shade and away from fast foot traffic. Confirm how many stools are included, since leaving one side open can make room for a wheelchair. Note whether the pedestal bolts down or is embedded.",
+"aka": ["Game table", "Checkers table"],
+"similar": [["cafe-table-with-umbrella-plan", "The cafe set is an octagonal canopy with spokes over movable chairs."]]
+},
+"trash-receptacle-plan": {
+"answer": "This symbol locates an outdoor trash can, seen from above. It fixes the position of a permanent receptacle so that paving, anchors and the emptying route can be planned.",
+"drawn": "Two concentric circles with a ring of short dashes between them and a solid black circle at the center for the opening.",
+"use": "Set them near benches, entries and crossings, but downwind of seating and out of the walking path. Count them for the furnishing schedule, and check that staff can reach the liner door from a paved side.",
+"aka": ["Litter bin", "Garbage can", "Waste bin"],
+"similar": [["trash-receptacle-elevation", "The elevation shows the slatted sides, domed lid and height."], ["round-planter-plan", "A round planter also has two circles, but holds a scalloped plant instead of a black disk."]]
+},
+"trash-receptacle-elevation": {
+"answer": "The trash receptacle elevation shows a slatted litter bin with a domed top, viewed from the side. It communicates style, height and opening position for a detail or product page.",
+"drawn": "A tapered body with vertical slats, wider at the top, under a dome with a horizontal slot, standing on two short feet.",
+"use": "Put it on the site furnishings sheet beside bench and bike rack elevations. Give capacity, liner type and finish, and note the height of the opening. Its location and count belong on the plan.",
+"aka": ["Litter bin elevation", "Trash can side view"],
+"similar": [["recycling-station-elevation", "A recycling station is a wide cabinet with three labeled compartments instead of one bin."], ["trash-receptacle-plan", "Seen from above, the same bin is a set of circles with a black center."]]
+},
+"recycling-station-elevation": {
+"answer": "A recycling station is a multi-compartment unit that sorts cans, other recyclables and trash in one place. The differently shaped openings help people put things in the right bin.",
+"drawn": "A roofed cabinet in three bays: a round hole over CANS, a slot over a recycling triangle and a rectangular opening over TRASH.",
+"use": "Use it on furnishing details for parks, campuses and transit stops. Match the stream names to what the local hauler collects, and note which side the doors open on so that carts can be pulled out.",
+"aka": ["Sorting station", "Waste and recycling center"],
+"similar": [["trash-receptacle-elevation", "A single tapered can has one opening and no sorting labels."]]
+},
+"drinking-fountain-high-low-elevation": {
+"answer": "A high-low drinking fountain has two bowls at different heights on one pedestal, so that seated, standing and shorter users can all drink. This is its side view.",
+"drawn": "A tall rounded post with a bowl on the left set higher than the bowl on the right, a spout on each and two small round buttons.",
+"use": "Show it with the furnishing details and coordinate water supply, drain and freeze protection with plumbing plans. Dimension both spout heights and keep the ground in front of the lower bowl level and clear.",
+"aka": ["Hi-lo drinking fountain", "Dual height water fountain", "Bubbler"],
+"similar": [["water-bottle-filler-elevation", "The filler has an alcove for a bottle and no bowls to drink from."]]
+},
+"water-bottle-filler-elevation": {
+"answer": "This is the front view of a freestanding bottle filling station, a pedestal that pours drinking water into a bottle from above. It may stand alone or replace one side of a drinking fountain.",
+"drawn": "A tall pedestal with a rounded top, an arched alcove holding a bottle under a black nozzle and two horizontal lines below.",
+"use": "Coordinate the water line, drain, shutoff and winter draining with the plumber. Place the activation control and alcove within easy reach, and check whether a power feed is needed for a sensor or chiller.",
+"aka": ["Bottle filling station", "Water refill station"],
+"similar": [["drinking-fountain-high-low-elevation", "The fountain has two projecting bowls with spouts at different heights."]]
+},
+"round-planter-plan": {
+"answer": "A round planter is a circular container for soil and plants, shown here from above. It can stand on pavement or a roof where planting in the ground is not possible.",
+"drawn": "Two heavy concentric circles for the wall, with a scalloped plant shape and radiating lines in the middle.",
+"use": "Note outside diameter, height and material on the furnishing plan. On roofs and decks give the filled weight to the structural engineer. Show drainage and an irrigation sleeve, because containers dry out much faster than beds.",
+"aka": ["Circular planter pot", "Round tree pot"],
+"similar": [["square-planter-plan", "The square version uses a double square with a star-shaped plant."], ["trash-receptacle-plan", "The litter bin is a pair of circles around a black disk, with no foliage."]]
+},
+"square-planter-plan": {
+"answer": "This plan view shows a square planter box with a plant inside. Square units line up neatly along walls and curbs and can be set side by side to form a barrier or edge.",
+"drawn": "One square inside another for the planter wall, filled with an eight-pointed star-shaped plant crossed by lines through its center.",
+"use": "Give the outside size, wall thickness and plant callout. Check that drain holes do not empty across a walk. If boxes serve as a vehicle barrier, that needs an engineered design and not simply a heavy pot.",
+"aka": ["Planter box", "Cube planter"],
+"similar": [["round-planter-plan", "Round planters use concentric circles and a scalloped plant."], ["tree-grate-plan", "A tree grate is also square, but it is flush with paving and shows rings of slots."]]
+},
+"rectangular-planter-with-hedge-plan": {
+"answer": "A long rectangular planter filled with a continuous hedge, seen from above. It is used to screen a patio, divide spaces or guide foot traffic without building a wall.",
+"drawn": "A long double rectangle enclosing a scalloped outline with five small center dots in a row, one per shrub.",
+"use": "The dots show individual plants, so set their spacing to the planting schedule and count them there. Give planter length and inside width, and run drip tubing in with one connection point per box.",
+"aka": ["Trough planter", "Hedge planter box"],
+"similar": [["square-planter-plan", "A square box holds a single star-shaped plant instead of a row."]]
+},
+"bollards-with-chain-elevation": {
+"answer": "Bollards with chain are short posts joined by hanging chain that steer pedestrians away from an area. The chain is a visual and physical cue for people on foot, not a vehicle stop.",
+"drawn": "Three round-topped posts on a ground line, linked by two drooping chains made of small dark links.",
+"use": "Use it on details for lawns, monuments and plaza edges. State the post spacing, chain height at its low point and which bays unhook. Avoid placing it where people cut through at night, as low chain is easy to trip on.",
+"aka": ["Chain bollards", "Post and chain barrier"],
+"similar": [["removable-bollard-section", "That drawing shows one post lifting out of a ground sleeve, with no chain."], ["fencing-gates/pipe-bollard-section", "A pipe bollard is a fixed steel post set in concrete to resist vehicles."]]
+},
+"removable-bollard-section": {
+"answer": "A removable bollard is a post that lifts out of a sleeve cast in the ground, so maintenance or emergency vehicles can pass. The section shows the post, its sleeve and the concrete around them.",
+"drawn": "A round-topped post with a handle, sitting in a U-shaped sleeve within speckled concrete, and an up arrow beside it.",
+"use": "Include it on paving details where access is occasional. Specify the lock type, sleeve cover and drainage from the sleeve, since trapped water freezes and jams the post. Mark the access route on the plan too.",
+"aka": ["Lift-out bollard", "Drop-in bollard"],
+"similar": [["bollards-with-chain-elevation", "Chain bollards are a row of posts seen above ground, with no sleeve shown."], ["fencing-gates/pipe-bollard-section", "The pipe bollard is embedded permanently and has no handle or lifting arrow."]]
+},
+"flagpole-elevation": {
+"answer": "The flagpole elevation is a side view of a ground-set pole with a flag flying near the top. It shows height and position relative to the building, entry or sign.",
+"drawn": "A slender vertical pole with a black ball finial, a wavy striped flag to the right and a small trapezoid base.",
+"use": "Give exposed height, pole type and whether the halyard is internal or external. The foundation depends on height and wind, so refer to its own detail. Keep the flag clear of trees, wires and light fixtures when it swings.",
+"aka": ["Flag pole", "Flagstaff"],
+"similar": [["outdoor-clock-on-post-elevation", "The post clock has a round dial at the top instead of a flag."]]
+},
+"tree-grate-plan": {
+"answer": "A tree grate covers the planting pit around a street tree so that people can walk close to the trunk while air and water reach the soil. This is the view from above.",
+"drawn": "A square frame with two dashed rings around a central open circle, and a short split line at the top and bottom.",
+"use": "Place it on streetscape plans with the tree centered in the opening. Specify the frame and the expandable inner ring, because a fixed opening will strangle a growing trunk. Set the frame flush with finished paving.",
+"aka": ["Tree pit grate", "Tree well cover"],
+"similar": [["tree-filter-box-plan", "A tree filter box treats stormwater through its soil, while a grate is only a walkable cover."], ["square-planter-plan", "A planter stands above the paving and has plant foliage drawn inside."]]
+},
+"bike-rack-plan": {
+"answer": "This plan shows bicycles parked in pairs at a row of racks, seen from above. It helps test how much space parked bikes really take, which is far more than the racks themselves.",
+"drawn": "Six bicycles seen from above as thin vertical shapes with handlebars, with a short thick black bar between each pair.",
+"use": "Set it on site plans near entrances and check the aisle needed to back bikes out. The drawing shows three racks holding two bikes each. Count racks and bike spaces as separate numbers in the schedule.",
+"aka": ["Bicycle parking", "Cycle stands"],
+"similar": [["inverted-u-bike-rack-elevation", "The elevation shows a single U rack with a bike leaned against it from the side."]]
+},
+"inverted-u-bike-rack-elevation": {
+"answer": "An inverted-U rack is a bent pipe that supports a bicycle at two points and lets the frame and a wheel be locked to it. One rack normally serves a bike on each side.",
+"drawn": "A bicycle in side view on a ground line, with a thick upside-down U standing in front of its frame.",
+"use": "Use it in furnishing details to give rack height, pipe size and mounting. Choose embedded legs or a bolted flange to suit the slab. In plan, orient the U so bikes do not stick out into the walk.",
+"aka": ["Staple rack", "Hoop rack", "Bike loop"],
+"similar": [["bike-rack-plan", "Seen from above, each rack is a short black bar between two bikes."], ["bike-repair-stand-elevation", "The repair stand has arms to hang a bike, tools and a pump, and is not for parking."]]
+},
+"bike-repair-stand-elevation": {
+"answer": "A bike repair stand is a public post with hanging arms, tethered tools and an air pump for quick fixes. Trailheads, campuses and transit stations are common places for one.",
+"drawn": "A tall post with a horizontal arm on each side, two tools hanging on its face and a floor pump connected by a hose.",
+"use": "Leave room around the post for a bicycle hung by its saddle and a person working beside it. Note anchoring, pump valve types and tool tethers, and assign someone to maintain it in the operations notes.",
+"aka": ["Bike fix-it station", "Bicycle work stand"],
+"similar": [["inverted-u-bike-rack-elevation", "The U rack is for locking up and has no arms, tools or pump."]]
+},
+"information-kiosk-elevation": {
+"answer": "An information kiosk is a small roofed display that holds a map, rules or notices for visitors. The elevation shows the front face with its panel, posts and gable roof.",
+"drawn": "Two solid posts carrying a pitched roof over a framed map panel that has wavy trail lines and a location pin.",
+"use": "Use it on trailhead and park details. Give the panel size, viewing height and footing type, and face it so the sun does not wash out the map. Provide level, firm ground in front for a group.",
+"aka": ["Trailhead kiosk", "Map board", "Notice board"],
+"similar": [["wayfinding-sign-post-elevation", "A sign post carries directional blades and has no panel or roof."]]
+},
+"wayfinding-sign-post-elevation": {
+"answer": "A wayfinding sign post carries arrow-shaped blades that point people toward destinations. The elevation shows how many blades there are and which way each one faces.",
+"drawn": "A single solid post with three pointed blades, two aimed right and one aimed left, each with a line standing for text.",
+"use": "Draw one for each sign type and list the message for every blade in a sign schedule. Check directions on site after the post is set, since a post rotated a few degrees can send people down the wrong path.",
+"aka": ["Fingerpost", "Directional sign", "Guide post"],
+"similar": [["information-kiosk-elevation", "The kiosk displays a full map under a roof instead of pointing blades."], ["surveying/sign-single-post", "The survey symbol locates an existing sign of any type on a plan."]]
+},
+"mailbox-elevation": {
+"answer": "This is a side view of a curbside mailbox on a single post, with the carrier flag raised. It is used to show the box style, height and post for a driveway or streetscape detail.",
+"drawn": "A box with an arched door at the left end, a black flag standing up near the right and a braced post below.",
+"use": "Dimension the box height and its setback from the curb using the postal service's current guidance. Locate it on the approach side for the carrier, and keep buried utilities and sprinkler heads clear of the post hole.",
+"aka": ["Curbside mailbox", "Post-mounted mailbox", "Letter box"],
+"similar": [["surveying/mailbox", "The survey symbol records where an existing mailbox stands, instead of detailing a new one."]]
+},
+"air-conditioning-condenser-plan": {
+"answer": "This symbol shows an outdoor air conditioning condenser on its pad, seen from above. Landscape plans include it so planting and fencing leave room for airflow and service.",
+"drawn": "A square pad with a rounded square unit on it, a circular fan guard with slanted spokes and the letters AC in the hub.",
+"use": "Keep shrubs, mulch and spray heads back from the unit by the distance in the manufacturer's instructions, and keep the service panel side open. Plan screening around the airflow. Confirm the final position with the mechanical plan.",
+"aka": ["AC unit", "Condensing unit", "Outdoor unit"],
+"similar": [["utility-transformer-pad-with-clearance-plan", "The transformer pad is marked XFMR and belongs to the electric utility, with a dashed clear zone."], ["roofing-waterproofing/roof-exhaust-fan-plan", "A roof exhaust fan moves building air out and sits on a roof curb."]]
+},
+"utility-transformer-pad-with-clearance-plan": {
+"answer": "This plan symbol is a pad-mounted utility transformer with the area around it that must stay open. Crews need that space to open the cabinet and work safely, so planting and fences stay out of it.",
+"drawn": "A box marked XFMR inside a dashed rectangle, with two double-headed arrows and the word CLEAR in front of its lower side.",
+"use": "Point the CLEAR side the way the doors open. Get the actual distances from the electric utility, since they differ by company and equipment. Show no trees, walls, boulders or irrigation boxes inside the dashed line.",
+"aka": ["Pad-mounted transformer", "Padmount", "Green box"],
+"similar": [["low-voltage-transformer", "That is the small plug-in or hardwired unit for landscape lighting, not utility equipment."], ["air-conditioning-condenser-plan", "A condenser is shown with a round fan and the letters AC."]]
+},
+"dog-waste-station-elevation": {
+"answer": "A dog waste station combines a sign, a bag dispenser and a bin on one post so owners can clean up after pets. It is common on trails, in dog parks and at apartment grounds.",
+"drawn": "A post with a dog silhouette sign at the top, a small slotted dispenser box below it and a tapered bin near the ground.",
+"use": "Place stations at entrances and along long stretches of path, within reach of whoever empties them. Add them to the maintenance list, because an overflowing bin or empty dispenser defeats the purpose.",
+"aka": ["Pet waste station", "Dog bag dispenser"],
+"similar": [["trash-receptacle-elevation", "The general litter bin is a larger slatted can with a domed lid and no sign."]]
+},
+"sculpture-on-plinth-elevation": {
+"answer": "This elevation stands for a piece of sculpture set on a raised base, or plinth. It reserves a location and approximate height for artwork that may be selected or designed later.",
+"drawn": "A twisted, looping abstract form standing on a square pedestal with solid black slabs at its top and bottom.",
+"use": "The form is generic, so label it with the artist, title or allowance. Coordinate the footing, anchor points and crane access before paving. Add uplights and conduit early, since trenching around finished work is expensive.",
+"aka": ["Statue on pedestal", "Public art", "Art plinth"],
+"similar": [["outdoor-clock-on-post-elevation", "A post clock is a round dial on a slim column, without a pedestal block."]]
+},
+"birdhouse-on-post-elevation": {
+"answer": "A birdhouse on post is a nesting box mounted on its own pole, shown from the front. The entrance hole size and mounting height decide which birds will use it.",
+"drawn": "A small gabled box with a round black entrance hole, set on a thick post at a ground line.",
+"use": "Name the target species in the note and size the hole and height to suit it. Face it away from strong prevailing wind and sun, provide a clean-out door and consider a predator guard on the post. Leave off a perch, since birds do not need one and it can help predators and house sparrows.",
+"aka": ["Nest box", "Nesting box"],
+"similar": [["playhouse-elevation", "A playhouse is a child-size building at ground level with a door and windows."]]
+},
+"outdoor-clock-on-post-elevation": {
+"answer": "An outdoor post clock is a dial on a freestanding column, used as a landmark in plazas and main streets. The elevation shows its height and proportions next to nearby lights and trees.",
+"drawn": "A round clock face with four tick marks and two hands on a slim double-line post with a tapered base.",
+"use": "Call out the number of faces, dial size and lighting. It needs a power conduit and a foundation, both easy to miss on a furnishing sheet. Keep tree canopies from growing in front of the dial.",
+"aka": ["Street clock", "Town clock", "Plaza clock"],
+"similar": [["flagpole-elevation", "The flagpole is a single line with a waving flag and needs no dial or power for hands."]]
+},
+"play-structure-plan": {
+"answer": "This plan shows a composite play structure: raised decks joined by a bridge, with slides and a climber attached. It is a layout symbol for the whole unit, not one specific product.",
+"drawn": "A hexagon with spokes and a crossed square linked by a slatted bridge, plus a straight slide, a curved slide and a ladder.",
+"use": "Swap in the supplier's footprint when it is known. Outline the safety surfacing around it, allowing extra run-out at slide exits, which the arrows show. Face metal or dark slides away from hot afternoon sun.",
+"aka": ["Playground equipment", "Composite play unit", "Jungle gym"],
+"similar": [["playhouse-elevation", "A playhouse is one small building seen from the front, without slides or decks."], ["slide-plan", "Use the single slide when it stands alone and is not attached to decks."]]
+},
+"swing-set-plan": {
+"answer": "The swing set plan shows a swing frame from above with the space the swings move through. Travel runs front and back of the beam, so the clear area is much deeper than the frame.",
+"drawn": "A horizontal beam with splayed legs at both ends, four dark seats, and arrows pointing up and down, inside a dashed rectangle.",
+"use": "Fit the dashed use zone to the equipment supplier's data, which depends on beam height. Keep walks, edging and other equipment out of it. Orient the swing so children do not travel toward a busy entry.",
+"aka": ["Playground swings", "Swing frame plan"],
+"similar": [["swing-set-elevation", "The front elevation shows A-shaped legs and hanging seats, with no use zone."], ["seesaw-elevation", "A seesaw pivots on a central support instead of hanging from a beam."]]
+},
+"swing-set-elevation": {
+"answer": "A swing set elevation shows the frame from the front, with seats hanging from a top beam between two A-shaped supports. The beam height matters because it controls how far the swings travel.",
+"drawn": "Two A-frames joined by a heavy top bar, with two curved seats each hanging on a pair of thin lines.",
+"use": "Dimension beam height, seat clearance above the surfacing and spacing between seats from the product data. Measure from the top of the finished surfacing, not the subgrade, or the seats will hang too low.",
+"aka": ["Swings front view", "A-frame swing"],
+"similar": [["swing-set-plan", "The plan view adds arrows and a dashed boundary for the swing area."]]
+},
+"slide-plan": {
+"answer": "This is a freestanding playground slide seen from above, with the arrow showing the direction children travel. The rounded end is the exit, where open space is needed.",
+"drawn": "Closely spaced ladder treads at the left, a small platform with side rails and a long chute with a rounded end and right-pointing arrow.",
+"use": "Point the exit toward open ground and away from swings. Extend safety surfacing beyond the chute end as the supplier directs. North-facing exits help keep the sliding surface cooler in hot climates.",
+"aka": ["Playground slide", "Slide top view"],
+"similar": [["slide-elevation", "The side view shows the ladder height and the curve of the chute."], ["play-structure-plan", "A play structure includes slides as parts of a larger set of decks."]]
+},
+"slide-elevation": {
+"answer": "The slide elevation is a side view of a playground slide, from its ladder up to the platform and down the chute. Platform height is the key figure because fall protection depends on it.",
+"drawn": "A sloping ladder at the left, a small guarded top and a curved double-line chute that levels out near the ground at the right.",
+"use": "Give platform height and exit height above finished surfacing. Check the depth of loose fill at the exit, where it is quickly kicked away. Pair this view with the plan for spacing.",
+"aka": ["Slide side view", "Playground slide detail"],
+"similar": [["slide-plan", "From above the slide is a straight strip with an arrow and no height information."]]
+},
+"seesaw-elevation": {
+"answer": "A seesaw is a long plank or beam balanced on a central pivot, with a seat and handle at each end. The side view shows its tilt and the ground clearance at the low end.",
+"drawn": "A thick beam sloping up to the right across a triangular support, with small L-shaped seats and handles near both ends.",
+"use": "Use it in play equipment details. Note maximum tilt and how the low end is cushioned, and keep surfacing clear at both ends. Spring-centered models move differently and need their own drawing.",
+"aka": ["Teeter-totter", "Teeterboard"],
+"similar": [["spring-rider-elevation", "A spring rider seats a child on a single coil, with no beam or second seat."]]
+},
+"climbing-dome-plan": {
+"answer": "A climbing dome is a half-sphere of bars joined at nodes that children climb over and through. This is the top view, so the outer ring is its footprint on the ground.",
+"drawn": "A ten-sided outline filled with a web of triangles, with black dots at the joints.",
+"use": "Record diameter and height, as the fall zone extends out from the ring on every side. No fixed equipment should sit under or beside it. Each ground node usually needs an anchor, so count them for footings.",
+"aka": ["Geodesic climber", "Geo dome", "Monkey dome"],
+"similar": [["net-climber-elevation", "A net climber is rope strung from a central mast, not rigid bars."]]
+},
+"net-climber-elevation": {
+"answer": "A net climber is a rope structure stretched from a tall central mast to the ground, shown here from the side. Children climb the ropes, and the tension in them has to be maintained.",
+"drawn": "A triangle with a thick center mast, sloping rope lines from its top and curved cross ropes like a spider web.",
+"use": "Give mast height and base diameter, plus the footing for the mast and for each ground anchor. Add a retensioning visit to the maintenance notes, since new rope stretches in its first season.",
+"aka": ["Rope pyramid", "Spider net", "Space net"],
+"similar": [["climbing-dome-plan", "The dome is a rigid bar frame, shown here from above with triangular bays."]]
+},
+"sandbox-plan": {
+"answer": "This plan symbol shows a framed sand play area with a seat at each corner. The ring at the center reads as a toy or play feature and does not represent a drain.",
+"drawn": "A double square border with diagonal corner seats, scattered dots for sand and two small concentric circles in the middle.",
+"use": "State sand depth and type, the fabric layer and a gravel or piped drain below, because undrained sand turns sour. Include a cover to keep animals out and place it in part shade.",
+"aka": ["Sand pit", "Sand play area"],
+"similar": [["play-safety-surfacing-zone", "The surfacing zone cushions falls around equipment and has a freeform dashed outline."]]
+},
+"spring-rider-elevation": {
+"answer": "A spring rider is a small single-seat play piece mounted on a heavy coil spring so that it rocks in all directions. This one is drawn as a horse, though the figure varies by product.",
+"drawn": "A horse outline in side view on a zigzag black spring that stands on a flat solid base.",
+"use": "Use it in toddler areas and leave clear space on every side, since a child can fall any direction. Show the buried anchor or slab under the spring, and measure seat height from finished surfacing.",
+"aka": ["Spring toy", "Spring rocker"],
+"similar": [["seesaw-elevation", "A seesaw needs two riders on a long beam over a pivot."]]
+},
+"merry-go-round-plan": {
+"answer": "A merry-go-round is a rotating playground platform with handholds, shown from above. The curved arrows mark its turning direction and remind the designer that the whole edge moves.",
+"drawn": "A circle divided by six thin spokes with looped handrails between them, a black hub and two curved arrows outside.",
+"use": "Keep a full clear ring around it, as riders leave the edge in any direction. The platform should sit level with even clearance underneath. Note the speed limiter, bearing access and drainage at the center post.",
+"aka": ["Playground spinner", "Roundabout"],
+"similar": [["trampoline-plan", "A trampoline is a circle with a zigzag spring border and a plus sign, and it does not rotate."]]
+},
+"playhouse-elevation": {
+"answer": "A playhouse is a child-size building for pretend play, shown from the front. It may be a catalog item or a custom build, so the drawing sets the intended style and size.",
+"drawn": "A gabled front with an overhanging roof, a round window above, an arched door with a knob and a small window on each side.",
+"use": "Add overall height and door size so nobody reads it as a full-size shed. Provide visibility into the inside for supervision, and check whether children can climb the roof, which would change the fall zone.",
+"aka": ["Kids playhouse", "Wendy house", "Cubby house"],
+"similar": [["birdhouse-on-post-elevation", "The birdhouse is a small box with a round hole on a pole."], ["play-structure-plan", "A play structure has climbing decks and slides, shown from above."]]
+},
+"trampoline-plan": {
+"answer": "This symbol is a round trampoline seen from above, with the jumping mat in the middle and the springs around it. Residential and in-ground models can both be shown this way.",
+"drawn": "Two concentric circles with a continuous zigzag of springs between them and a plus sign at the center.",
+"use": "Give frame diameter and whether it sits above or flush with grade. In-ground units need a pit with drainage and air release. Check overhead for branches and wires. US federal playground safety guidance lists trampolines among equipment not recommended for public playgrounds, so confirm with the owner before showing one in a park.",
+"aka": ["In-ground trampoline"],
+"similar": [["merry-go-round-plan", "The merry-go-round has a black hub, handrails and rotation arrows."]]
+},
+"play-safety-surfacing-zone": {
+"answer": "This area symbol marks the extent of impact-absorbing surfacing under and around play equipment. It could be engineered wood fiber, rubber tile or poured rubber, as named in the notes.",
+"drawn": "A rounded freeform outline with a dashed line just inside it, sparse dots and the words SAFETY SURFACING in the middle.",
+"use": "Draw it to cover every equipment use zone, then take off its area for surfacing, base and drainage. Thickness is chosen from the fall height of the equipment, so list the two together. Check the edge detail at paths.",
+"aka": ["Fall zone", "Playground surfacing", "Impact surfacing"],
+"similar": [["sandbox-plan", "A sandbox is a play feature with seats and a frame, not protection for falls."]]
+},
+"basketball-half-court-plan": {
+"answer": "A basketball half court plan shows one hoop with its lane, free throw circle and three-point line. It suits parks and driveways where a full-length court does not fit.",
+"drawn": "A rectangle with the backboard, rim and lane at the bottom edge, a large three-point arc around them and a half circle at the top.",
+"use": "Confirm the playing level, because line distances differ between school, college and professional play. Allow run-off outside the lines, slope the slab for drainage in one direction and show the goal post footing.",
+"aka": ["Half court", "Sport court"],
+"similar": [["tennis-court-plan", "A tennis court is symmetrical about a net across the middle, with no arc."]]
+},
+"tennis-court-plan": {
+"answer": "The tennis court plan shows a full doubles court with its net and service boxes. It is used to fit a court on a site and to lay out line painting.",
+"drawn": "A long rectangle with sidelines doubled along both long edges, two service boxes on each side and a thick net line extending past the court.",
+"use": "Leave room for run-off and fencing beyond the lines, which takes far more land than the court itself. Running the long axis roughly north and south keeps low sun out of players' eyes. Show net post footings and slope.",
+"aka": ["Doubles court", "Tennis court layout"],
+"similar": [["pickleball-court-plan", "A pickleball court is much smaller and has a hatched non-volley zone next to the net."]]
+},
+"pickleball-court-plan": {
+"answer": "A pickleball court plan shows the net, the service courts and the non-volley zone on both sides of the net. Players call that zone the kitchen.",
+"drawn": "A rectangle split by a thick vertical net, with a diagonally hatched band on each side of it and a center line dividing the outer courts.",
+"use": "Use it for new courts or for striping over a tennis court. Count net posts, fencing and paint by court. Think about distance to homes early, because paddle noise is a frequent complaint.",
+"aka": ["Pickleball layout", "Kitchen line layout"],
+"similar": [["tennis-court-plan", "Tennis has doubled sidelines and service boxes that run right up to the net, with no hatched band."]]
+},
+"bocce-court-plan": {
+"answer": "This is a bocce court from above, a long narrow lane with low side boards and a fine, level surface. The group of balls near one end is there to make the use clear.",
+"drawn": "A long double-line rectangle with a cross line near each end, a dashed center line, and a cluster of open and filled balls.",
+"use": "Note overall length and width, since recreational courts vary to fit the site. Specify the board height and the layers of stone and surface fines, and keep the lane level with drainage below instead of a sloped top.",
+"aka": ["Bocci court", "Bocce lane"],
+"similar": [["horseshoe-court-plan", "Horseshoes uses two separate stake pits with open ground between them."]]
+},
+"putting-green-plan": {
+"answer": "A putting green is a closely mown or synthetic turf area with cups for practice putting. The outer line is the fringe or collar and the inner line is the putting surface.",
+"drawn": "A double kidney-shaped outline with three dark cups, one with a pennant flag, and a dashed curving line suggesting a putt.",
+"use": "Show contours and cup positions, because slope is the point of the design. For synthetic turf take off the green and the fringe separately, as they use different pile. Provide drainage under low spots.",
+"aka": ["Practice green", "Backyard putting green"],
+"similar": [["bocce-court-plan", "Bocce is played on a flat straight lane with side boards."]]
+},
+"horseshoe-court-plan": {
+"answer": "A horseshoe court has a stake in a pit at each end, and players pitch shoes from one end to the other. The plan shows both pits and the throwing line between them.",
+"drawn": "Two small boxed pits, each with a black stake dot and a thick backboard, joined by a dashed line with a large horseshoe in the middle.",
+"use": "Dimension stake to stake and keep walks from crossing the throwing line. Note pit fill, backboards and stake lean. When several courts sit side by side, leave space so that stray shoes do not reach neighbors.",
+"aka": ["Horseshoe pit", "Horseshoe pitch"],
+"similar": [["bocce-court-plan", "A bocce court is one continuous framed lane, not two pits."]]
+},
+"fitness-station-elevation": {
+"answer": "This elevation shows an outdoor exercise station with a ladder, a bar, a step and hanging rings. It stands for a combined unit on a fitness trail or in a park workout area.",
+"drawn": "A tall ladder frame at the left, a horizontal bar and low step in the middle and two rings hanging from a frame at the right.",
+"use": "Replace it with the product selected and list each exercise. Show clear space for swinging and dismounting, plus surfacing where users can fall from height. Add an instruction sign and post footings to the quantities.",
+"aka": ["Outdoor gym", "Exercise station", "Calisthenics rig"],
+"similar": [["net-climber-elevation", "A net climber is play equipment made of rope around one mast."]]
+},
+"dog-agility-a-frame-elevation": {
+"answer": "The agility A-frame is a dog park obstacle made of two ramps that meet at a peak. Dogs run up one side and down the other, so the surface needs good grip.",
+"drawn": "Two thick sloping ramps forming a wide triangle with thin inner bracing, and a black dog climbing the left side.",
+"use": "Show it in dog park equipment details with peak height and ramp length. Leave a straight approach at both ends and firm, non-slip ground. Low heights suit public parks, where dogs of all sizes use it.",
+"aka": ["Dog A-frame", "Dog ramp obstacle"],
+"similar": [["dog-agility-weave-poles-elevation", "Weave poles are a line of upright sticks that a dog zigzags between at ground level."]]
+},
+"dog-agility-weave-poles-elevation": {
+"answer": "Weave poles are a row of upright poles that a dog runs through in a zigzag. In a dog park they are usually mounted on a base rail or set in ground sleeves.",
+"drawn": "Six vertical poles on a thick horizontal base, with a dashed wavy line crossing them to show the dog's path.",
+"use": "Give pole count, spacing and base type. The dashed path is an explanation and not something to build. Leave clear run-in and run-out space, and pick flexible or padded poles where the public will use them.",
+"aka": ["Slalom poles", "Weaves"],
+"similar": [["dog-agility-a-frame-elevation", "The A-frame is a climbing obstacle with two ramps and a peak."]]
+}
+}
