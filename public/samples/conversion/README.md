@@ -14,6 +14,13 @@ permit submission, life-safety review, or professional design reliance.
 - `output/pdf/site-conversion/validation.json`: structural and geometry checks.
 - `output/pdf/site-conversion/*-preview.png`: inspected Poppler previews.
 
+The current public sheets are corrected copies of that September output. The
+reception chairs face the table, the outside wall corners close, the north arrow
+stands clear of its rule, and the Revision B record lists the seat and Focus Room
+changes. Geometry used for calibration and room areas is unchanged.
+`northline-studio-reviewed.pdf` and the recorded workflow demos show the September
+drawing.
+
 Both PDFs contain a single vector page at **18 x 12 inches**, landscape
 (1296 x 864 PDF points). Furniture and plan linework use only neutral gray, black,
 and white. Text remains selectable. They have identical page boxes, origins, and
@@ -21,18 +28,16 @@ scales so compare/overlay can register directly without a manual alignment fix.
 
 ## Rebuild
 
-From the repository root, use Python with `reportlab`:
+From the repository root, use Python with `pypdf`:
 
 ```sh
-python3 marketing/site-conversion/generate_sample_drawings.py
-pdftoppm -scale-to 1800 -png -singlefile output/pdf/site-conversion/Northline-Studio-A101-Rev-A.pdf output/pdf/site-conversion/Northline-Studio-A101-Rev-A-preview
-pdftoppm -scale-to 1800 -png -singlefile output/pdf/site-conversion/Northline-Studio-A101-Rev-B.pdf output/pdf/site-conversion/Northline-Studio-A101-Rev-B-preview
-python3 marketing/site-conversion/validate_sample_drawings.py
+python3 assets-source/samples/northline-studio/correct_northline.py public/samples/conversion
 ```
 
-The generator uses ReportLab's deterministic PDF mode. Rebuilding unchanged
-source produces byte-identical PDFs. Visually inspect both previews after edits;
-text/geometry checks alone do not prove a good layout.
+The first generator is not in this repository, so the script edits the preserved
+September originals beside it. Rebuilding unchanged source produces byte-identical
+PDFs. Visually inspect both sheets after edits; text/geometry checks alone do not
+prove a good layout.
 
 ## Accurate measurement targets
 

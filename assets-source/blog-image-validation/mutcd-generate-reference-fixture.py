@@ -1,12 +1,22 @@
 #!/usr/bin/env python3
-from pathlib import Path
+"""Draw the R1-1 placement sheet. Usage: mutcd-generate-reference-fixture.py OUTPUT.pdf
 
+fixtures/ keeps the sheet that the recorded screenshots show; the current public sheet is
+public/samples/guides/mutcd-r1-1-reference-sheet.pdf.
+"""
+from pathlib import Path
+import sys
+
+from reportlab import rl_config
 from reportlab.lib.colors import HexColor
 from reportlab.lib.pagesizes import landscape, letter
 from reportlab.pdfgen import canvas
 
 
-OUTPUT = Path(__file__).resolve().parent / "fixtures" / "mutcd-r1-1-reference-sheet.pdf"
+if len(sys.argv) != 2:
+    sys.exit(__doc__)
+OUTPUT = Path(sys.argv[1])
+rl_config.invariant = 1
 
 
 def rounded_panel(pdf, x, y, width, height, fill, stroke="#9AA8B2", radius=12):
@@ -97,11 +107,11 @@ def draw():
     pdf.drawCentredString(target_x + target_w / 2, target_y + target_h - 27, "R1-1 PLACEMENT TARGET")
     pdf.setFillColor(muted)
     pdf.setFont("Helvetica", 8.5)
-    pdf.drawCentredString(target_x + target_w / 2, target_y + target_h - 44, "72 pt long edge / centered on this owned sheet")
+    pdf.drawCentredString(target_x + target_w / 2, target_y + target_h - 44, "72 pt across flats / centered in the dashed target")
     pdf.setStrokeColor(HexColor("#607581"))
     pdf.setLineWidth(1.6)
     pdf.setDash(6, 5)
-    pdf.rect(306, 216, 180, 144, fill=0, stroke=1)
+    pdf.rect(306, 216, 180, 100, fill=0, stroke=1)
     pdf.setDash()
     pdf.setFillColor(HexColor("#92A2AB"))
     pdf.setFont("Helvetica-Bold", 8)
