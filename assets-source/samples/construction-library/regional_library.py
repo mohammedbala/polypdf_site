@@ -240,7 +240,7 @@ class Sheet:
         finally:
             self.c._code.append("EMC")
 
-    def symbol(self, kind, x, y, tag=None, size=22, rotation=0, plan=True, tag_side="below", backing=True):
+    def symbol(self, kind, x, y, tag=None, size=22, rotation=0, plan=True, tag_side=None, backing=True):
         # The shapes are original illustrative symbols; no standards certification is asserted.
         self.record["symbols"].append({"kind": kind, "x": x, "y": y, "tag": tag, "plan": plan, "rotation": rotation})
         c = self.c
@@ -249,7 +249,8 @@ class Sheet:
         c.rotate(rotation)
         a = size / 2
         if backing:
-            self.rect(-a - 3, -a - 3, size + 6, size + 6, 0, fill="#ffffff")
+            half = a*1.5 if kind in ("light", "exit") else a
+            self.rect(-half - 3, -a - 3, half*2 + 6, size + 6, 0, fill="#ffffff")
         if kind == "diffuser":
             self.rect(-a, -a, size, size, 1.3)
             self.rect(-a/3, -a/3, size/3, size/3, .8)
@@ -259,18 +260,21 @@ class Sheet:
         elif kind == "light":
             self.rect(-a*1.5, -a/2, size*1.5, size/2, 1.4)
             self.line(-a*1.5, -a/2, a*1.5, a/2, .8)
-        elif kind in ("sprinkler", "smoke", "socket", "tree", "shrub"):
+        elif kind in ("sprinkler", "smoke", "tree", "shrub"):
             self.circle(0, 0, a, 1.3)
             if kind == "sprinkler":
                 self.line(-a*1.3, 0, a*1.3, 0)
                 self.line(0, -a*1.3, 0, a*1.3)
-            elif kind == "socket":
-                for xx in (-a/3, a/3):
-                    self.line(xx, -a*1.25, xx, a*1.25)
             elif kind in ("tree", "shrub"):
                 self.poly([(-a*.7, 0), (0, a*.7), (a*.7, 0), (0, -a*.7)], .8, close=True)
             else:
                 self.circle(0, 0, a/3, 1)
+        elif kind == "socket":
+            # Half circle open to the room, earth bar on the crown and stem to the wall.
+            c.setLineWidth(1.3)
+            c.arc(-a, -a/2, a, a*1.5, 180, 180)
+            self.line(-a/2, -a/2, a/2, -a/2, 1.3)
+            self.line(0, -a/2, 0, -a*1.5, 1.3)
         elif kind == "wc":
             self.rect(-a, 0, size, a, 1.2)
             self.c.ellipse(-a*.75, -a*1.3, a*.75, a*.4, stroke=1)
@@ -295,7 +299,10 @@ class Sheet:
         elif kind == "switch":
             self.circle(0, 0, a*.65, 1.2)
             self.line(a*.4, a*.4, a*1.4, a*1.4, 1.2)
-        elif kind in ("column", "ahu", "extract"):
+        elif kind == "extract":
+            self.rect(-a, -a, size, size, 1.4)
+            self.line(-a, -a, a, a, .8)
+        elif kind in ("column", "ahu"):
             self.rect(-a, -a, size, size, 1.4, fill=LIGHT)
             self.line(-a, -a, a, a, .8)
             self.line(-a, a, a, -a, .8)
@@ -303,7 +310,7 @@ class Sheet:
             raise ValueError(f"Unknown symbol: {kind}")
         c.restoreState()
         if tag:
-            tag_side = self.r.data.get("symbolTagSides", {}).get(kind, tag_side)
+            tag_side = tag_side or self.r.data.get("symbolTagSides", {}).get(kind, "below")
             tx, ty, align = x, y - a - 21, "center"
             if tag_side == "above":
                 ty = y + a + 12
@@ -659,102 +666,188 @@ def services(region, out, number):
     sh.view_title(100, 1440, "1", title, 50, 1450)
     v = View(sh)
     v.building(labels=False, faint=True)
-    entries, routes = [], {}
+    routes, plan_notes, green = {}, [], "#428062"
+
+    def arrow(x, y, dx, dy, color, size=13):
+        """Filled arrowhead with its tip at page point x, y, pointing along unit vector dx, dy."""
+        bx, by = x-dx*size, y-dy*size
+        sh.poly([(x, y), (bx-dy*size*.4, by+dx*size*.4), (bx+dy*size*.4, by-dx*size*.4)], .6, color, close=True, fill=color)
+
+    def branch(points, color, width=1.6, dash=None):
+        sh.poly([v.point(*p) for p in points], width, color, dash=dash)
+
+    # Lines come first in every locale, so that symbols and tag masks lie on top of them.
     if number == 5:
-        routes["mainDuct"] = v.route([(1.5, 7.5), (22.5, 7.5), (22.5, 12)], "mainDuct")
-        for y in (10.5, 13.5):
-            for x in (3, 9, 15, 21):
-                v.line(x, 7.5, x, y, width=1.7, color=BLUE)
-                for dx in (-1, 1):
-                    v.line(x, y, x+dx, y, width=1.4, color=BLUE)
-                    v.symbol("diffuser", x+dx, y, region.tag("diffuser", len(entries)+1), size=24)
-                    entries.append("diffuser")
-        for i, x in enumerate((19, 22)):
+        routes["mainDuct"] = v.route([(1.5, 7.5), (22.5, 7.5), (22.5, 3)], "mainDuct")
+        v.line(20.25, 3, 20.25, 7.5, width=2.4, color=BLUE)
+        for x in (3, 9, 15, 21):
+            v.line(x, 7.5, x, 13.5, width=1.7, color=BLUE)
+            for y in (10.5, 13.5):
+                v.line(x-1, y, x+1, y, width=1.4, color=BLUE)
+        for x in (13.5, 16.5):
+            branch([(x, 3), (x, -.2)], GRAY, 1.7, [7, 4])
+            arrow(*v.point(x, -.42), 0, -1, GRAY)
+        for i, (x, y) in enumerate((x+dx, y) for y in (10.5, 13.5) for x in (3, 9, 15, 21) for dx in (-1, 1)):
+            v.symbol("diffuser", x, y, region.tag("diffuser", i+1), size=24, tag_side="above" if y == 10.5 else "below")
+        for i, x in enumerate((20.25, 22.5)):
             v.symbol("ahu", x, 3, region.tag("ahu", i+1), size=36)
         for i, x in enumerate((13.5, 16.5)):
-            v.symbol("extract", x, 3, region.tag("extract", i+1), size=24)
+            v.symbol("extract", x, 3, region.tag("extract", i+1), size=24, tag_side="right")
         symbols = [("diffuser", 16), ("ahu", 2), ("extract", 2)]
+        keyed = [(region.t("mainDuct").upper(), BLUE, None), (region.t("extractDuct"), GRAY, [7, 4])]
     elif number == 6:
-        if region.data.get("maskSymbolTags"):
-            routes["circuit"] = v.route([(1, 1), (1, 7.5), (23, 7.5), (23, 13.5)], "circuit", GOLD, [6, 4])
-        for i, (x, y) in enumerate((x, y) for y in (10.5, 13.5, 3) for x in (2, 5, 8, 11, 14, 17, 20, 23)):
-            v.symbol("light", x, y, region.tag("light", i+1), size=23, rotation=90 if i % 4 == 0 else 0)
-        for i, x in enumerate((1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23)):
-            v.symbol("socket", x, .6, region.tag("socket", i+1), size=18)
-        for i, x in enumerate((2, 5, 8, 11, 14, 17, 20, 23)):
-            v.symbol("switch", x, 8.7, region.tag("switch", i+1), size=18)
-        if not region.data.get("maskSymbolTags"):
-            routes["circuit"] = v.route([(1, 1), (1, 7.5), (23, 7.5), (23, 13.5)], "circuit", GOLD, [6, 4])
+        routes["circuit"] = v.route([(1, 1), (1, 7.5), (23, 7.5), (23, 13.5)], "circuit", GOLD, [6, 4])
+        # The board stands on the south wall; the dot marks the start of the measured line.
+        v.line(1, .48, 1, 1, width=1.2)
+        sh.circle(*v.point(1, 1), 3.5, fill=INK)
+        sh.rect(*v.point(.8, .2), .4*v.ppm, .28*v.ppm, 1.4, fill=LIGHT)
+        v.text(1.12, .6, region.tag("panel", 1), size=12)
+        v.text(14, 7.62, f"{region.t('circuit')} 1", size=12, align="center")
+        # Lights 2, 4, 6 and 8 serve the corridor; each main room has a symmetrical group.
+        lights = [(x, 7.5 if i % 2 else 10.5) for i, x in enumerate((3, 5, 9, 11, 15, 17, 21, 23))]
+        lights += [(x, 13.5) for x in (1, 5, 7, 11, 13, 17, 19, 23)]
+        lights += [(x, 3) for x in (1, 5, 7, 11, 13.5, 16.5, 19.5, 22.5)]
+        for i, (x, y) in enumerate(lights):
+            v.symbol("light", x, y, region.tag("light", i+1), size=23, rotation=90 if i % 4 == 0 else 0,
+                     tag_side="right" if (x, y) == (1, 3) else "above" if y > 9 else "below")
+        sockets = [(x, .45) for x in (2.3, 3.7, 5.1, 7, 8.7, 10.2, 20, 23)] + [(x, 14.55) for x in (3, 9, 15, 21)]
+        for i, (x, y) in enumerate(sockets):
+            v.symbol("socket", x, y, region.tag("socket", i+1), size=18, rotation=180 if y > 9 else 0,
+                     tag_side="below" if y > 9 else "above")
+        switches = [(x, 9.3) for x in (3.4, 9.4, 15.4, 21.4)] + [(x, 5.7) for x in (3.4, 9.4, 20.25, 23.25)]
+        for i, (x, y) in enumerate(switches):
+            v.symbol("switch", x, y, region.tag("switch", i+1), size=18, tag_side="right" if y > 9 else "below")
         symbols = [("light", 24), ("socket", 12), ("switch", 8)]
+        plan_notes = [region.t("presenceNote")]
+        keyed = [(f"{region.t('circuit')} 1", GOLD, [6, 4]), (region.t("panel"), None, None)]
     elif number == 7:
-        if region.data.get("maskSymbolTags"):
-            for key, xx, col in (("coldWater", 13.2, BLUE), ("hotWater", 13.5, RED), ("wasteWater", 16.2, GRAY)):
-                routes[key] = v.route([(xx, 0), (xx, 7.5), (18.5, 7.5), (18.5, 3)], key, col)
-        for i, (x, y) in enumerate(((12.7, 1), (12.7, 5), (15.7, 1), (15.7, 5))):
-            v.symbol("wc", x, y, region.tag("wc", i+1), size=26)
-            v.symbol("basin", x+1.5, y, region.tag("basin", i+1), size=24)
-            v.symbol("floorDrain", x+.7, y+(.9 if y == 1 else -.9), region.tag("floorDrain", i+1), size=18)
-        if not region.data.get("maskSymbolTags"):
-            for key, xx, col in (("coldWater", 13.2, BLUE), ("hotWater", 13.5, RED), ("wasteWater", 16.2, GRAY)):
-                routes[key] = v.route([(xx, 0), (xx, 7.5), (18.5, 7.5), (18.5, 3)], key, col)
+        # Water entry at x=19.5 and outlet at x=16.4 meet the site services on C101.
+        dash = [7, 4]
+        for key, points, color, style in (
+            ("coldWater", [(19.5, 0), (19.5, 1.8), (18.5, 1.8), (18.5, 6.585), (15.1, 6.585), (15.1, .27)], BLUE, None),
+            ("hotWater", [(18.8, 1), (18.8, 7.3), (14.9, 7.3), (14.9, .5)], RED, None),
+            ("wasteWater", [(13.45, 1.05), (13.45, 6.2), (16.4, 6.2), (16.4, 0)], GRAY, dash),
+        ):
+            routes[key] = v.route(points, key, color, style)
+        for points in ([(18.5, 1.8), (18.5, 1)], [(12.6, .27), (17.2, .27)], [(15.1, 6.585), (12.6, 6.585), (12.6, 5.8)],
+                       [(14.2, 6.585), (14.2, 5.8)], [(15.6, 6.585), (15.6, 5.8)], [(17.2, 6.585), (17.2, 5.8)]):
+            branch(points, BLUE)
+        for points in ([(14.9, .5), (14.4, .5)], [(14.9, 5.6), (14.4, 5.6)], [(17.8, 5.6), (17.4, 5.6)],
+                       [(17.8, 7.3), (17.8, .5), (17.4, .5)]):
+            branch(points, RED)
+        for points in ([(12.6, .65), (13.1, .65), (13.45, 1.05)], [(14.2, .65), (13.8, .65), (13.45, 1.05)],
+                       [(12.6, 5.6), (13.45, 5.6)], [(14.2, 5.6), (13.45, 5.6)],
+                       [(15.6, .65), (16.4, .65)], [(17.2, .65), (16.4, .65)], [(15.6, 5.6), (16.4, 5.6)], [(17.2, 5.6), (16.4, 5.6)]):
+            branch(points, GRAY, dash=[5, 3])
+        arrow(*v.point(19.5, 0), 0, 1, BLUE)
+        arrow(*v.point(16.4, -.24), 0, -1, GRAY)
+        heater = (*v.point(18.25, .4), .8*v.ppm, .6*v.ppm)
+        sh.rect(*heater, 1.4, fill=LIGHT)
+        sh.line(heater[0], heater[1], heater[0]+heater[2], heater[1]+heater[3], .8)
+        for i, (x, south) in enumerate(((12.6, True), (12.6, False), (15.6, True), (15.6, False))):
+            side = "above" if south else "below"
+            v.symbol("wc", x, .5 if south else 5.68, region.tag("wc", i+1), size=26, rotation=180 if south else 0, tag_side=side)
+            v.symbol("basin", x+1.6, .48 if south else 5.7, region.tag("basin", i+1), size=24, tag_side=side)
+            v.symbol("floorDrain", 13.45 if x < 15 else 16.4, 1.9 if south else 4.1, region.tag("floorDrain", i+1), size=18, tag_side="right")
         symbols = [("wc", 4), ("basin", 4), ("floorDrain", 4)]
+        keyed = [(region.t("coldWater"), BLUE, None), (region.t("hotWater"), RED, None),
+                 (region.t("wasteWater"), GRAY, dash), (region.t("waterHeater"), None, None)]
     else:
-        if region.data.get("maskSymbolTags"):
-            routes["escapeRoute"] = v.route([(21, 12), (21, 7.5), (.5, 7.5)], "escapeRoute", "#428062", [8, 5])
+        routes["escapeRoute"] = v.route([(21, 12), (21, 7.5), (.5, 7.5)], "escapeRoute", green, [8, 5])
+        sh.circle(*v.point(21, 12), 5, color=green, fill=green)
+        arrow(*v.point(.5, 7.5), -1, 0, green, 15)
         for i, (x, y) in enumerate((x, y) for y in (3, 7.5, 12) for x in (1.5, 4.5, 7.5, 10.5, 13.5, 16.5, 19.5, 22.5)):
             v.symbol("sprinkler", x, y, region.tag("sprinkler", i+1), size=19)
-        for i, (x, y) in enumerate((x, y) for y in (4.5, 13.5) for x in (3, 9, 15, 21)):
-            v.symbol("smoke", x, y, region.tag("smoke", i+1), size=20)
-        for i, (x, y) in enumerate(((.5, 7.5), (23.5, 7.5), (11.5, .5), (11.5, 14.5))):
-            v.symbol("exit", x, y, region.tag("exit", i+1), size=21)
-        for i, x in enumerate((2, 8, 14, 20)):
-            v.symbol("extinguisher", x, 6.3, region.tag("extinguisher", i+1), size=19)
-        if not region.data.get("maskSymbolTags"):
-            routes["escapeRoute"] = v.route([(21, 12), (21, 7.5), (.5, 7.5)], "escapeRoute", "#428062", [8, 5])
+        for i, (x, y) in enumerate(((3, 4.5), (9, 4.5), (12, 8.3), (19.5, 4.5), (3, 13.5), (9, 13.5), (15, 13.5), (21, 13.5))):
+            v.symbol("smoke", x, y, region.tag("smoke", i+1), size=20, tag_side="right" if y == 8.3 else "below")
+        # Signs 1 and 3 mark the two exterior doors; 2 and 4 point along the corridor.
+        for i, (x, y) in enumerate(((.9, 8.3), (18, 8.3), (11.4, 1.35), (9, 8.3))):
+            v.symbol("exit", x, y, region.tag("exit", i+1), size=21, rotation=270 if y < 6 else 180, tag_side="above")
+        for i, x in enumerate((2, 8, 14.4, 20.4)):
+            v.symbol("extinguisher", x, 6.3, region.tag("extinguisher", i+1), size=19, tag_side="left")
         symbols = [("sprinkler", 24), ("smoke", 8), ("exit", 4), ("extinguisher", 4)]
-    sidebar(sh, [note, "calibrate", "excludeLegend"], symbols)
+        plan_notes = [region.t("sprinklerNote")]
+        keyed = [(region.t("escapeRoute"), green, [8, 5])]
+    sidebar(sh, [note, "calibrate", "excludeLegend"], symbols, plan_notes)
+    # Lines and equipment boxes are keyed below the symbols and never count as symbols.
+    y = sh.record["textBounds"][-1]["y"] - 48
+    for label, color, dash in keyed:
+        if color:
+            sh.line(1638, y+5, 1678, y+5, 2.4, color, dash)
+        else:
+            sh.rect(1643, y-4, 30, 18, 1.4, fill=LIGHT)
+            if number == 7:
+                sh.line(1643, y-4, 1673, y+14, .8)
+        sh.text(1695, y, label, 15, width=390)
+        y -= 42
     d.facts = {"planCounts": dict(symbols), "legendCounts": {kind: 1 for kind, _ in symbols}, "routesMetres": routes}
     sh = d.sheet(detail, detail_title, trade)
     diagram_title = {5: "hvacDetails", 6: "singleLine", 7: "riser", 8: "escapeRoute"}[number]
     sh.view_title(100, 1440, "1", diagram_title, None, 1300)
     if number == 5:
-        sh.rect(160, 1080, 200, 180, 2, fill=LIGHT)
-        sh.text(260, 1150, region.tag("ahu", 1), 19, True, align="center")
-        for y in (1110, 1230):
-            sh.poly([(360, y), (1080, y), (1080, y-140)], 4, BLUE)
-            for x in (540, 760, 980):
-                sh.line(x, y, x, y-80, 2, BLUE)
-                sh.symbol("diffuser", x, y-95, size=35)
-        sh.text(440, 1305, region.t("duct")+" 400 x 250 mm", 18)
+        for i, y in enumerate((1220, 1120)):
+            sh.rect(160, y-40, 200, 80, 2, fill=LIGHT)
+            sh.text(260, y-7, region.tag("ahu", i+1), 19, True, align="center")
+            sh.line(360, y, 400, y, 4, BLUE)
+        sh.line(400, 1118, 400, 1222, 4, BLUE)
+        sh.line(400, 1170, 1100, 1170, 4, BLUE)
+        for x in (500, 700, 900, 1100):
+            sh.line(x, 1170, x, 1270, 2.4, BLUE)
+            for y in (1215, 1270):
+                sh.line(x-50, y, x+50, y, 2, BLUE)
+                for dx in (-50, 50):
+                    sh.symbol("diffuser", x+dx, y, size=26)
+        sh.text(440, 1325, region.t("duct")+" 400 x 250 mm", 18)
+        for i, x in enumerate((500, 700)):
+            sh.line(x, 1040, x, 960, 2, GRAY, [7, 4])
+            arrow(x, 945, 0, -1, GRAY)
+            sh.symbol("extract", x, 1040, region.tag("extract", i+1), size=26, tag_side="right")
+        sh.text(800, 985, region.t("extractDuct"), 16)
     elif number == 6:
+        sh.line(265, 1300, 265, 1345, 2, GOLD)
+        arrow(265, 1300, 0, -1, GOLD)
         sh.rect(160, 1000, 210, 300, 1.5, fill=LIGHT)
         sh.text(265, 1140, region.tag("panel", 1), 22, True, align="center")
-        for i, kind in enumerate(("light", "socket", "switch")):
+        # Switches control the lights on their own circuit; the box is the protective device.
+        for i, kinds_on_line in enumerate((("switch", "light", "light"), ("socket",)*3, ("switch", "light", "light"))):
             y = 1250-i*95
-            sh.line(370, y, 1110, y, 2, GOLD)
-            for x in (520, 750, 980):
-                sh.symbol(kind, x, y, size=30)
+            sh.line(370, y, 980, y, 2, GOLD)
+            sh.rect(382, y-8, 16, 16, 1.2, fill="#ffffff")
+            for x, kind in zip((520, 750, 980), kinds_on_line):
+                socket = kind == "socket"
+                sh.symbol(kind, x, y-23 if socket else y, size=30, rotation=180 if socket else 0)
             sh.text(410, y+25, f"{region.t('circuit')} {i+1}", 15)
     elif number == 7:
-        for x, key, color in ((250, "coldWater", BLUE), (550, "hotWater", RED), (850, "wasteWater", GRAY)):
-            sh.line(x, 920, x, 1320, 4, color)
+        for x, key, color, fixtures in (
+            (250, "coldWater", BLUE, ((1260, "basin"), (1060, "wc"))),
+            (550, "hotWater", RED, ((1260, "basin"), (1060, "basin"))),
+            (850, "wasteWater", GRAY, ((1230, "wc"), (1110, "basin"), (1000, "floorDrain"))),
+        ):
+            waste = key == "wasteWater"
+            sh.line(x, 920, x, 1250 if waste else 1260, 4, color)
             sh.text(x, 1360, region.t(key), 16, True, align="center")
-            for y in (1020, 1200):
+            for y, kind in fixtures:
                 sh.line(x, y, x+140, y, 2.4, color)
-                sh.symbol("basin" if key != "wasteWater" else "wc", x+160, y, size=34)
-            sh.text(x+20, 950, "DN 25" if key != "wasteWater" else "DN 100", 16)
+                sh.symbol(kind, x+160, y, size=34)
+            sh.text(x+20, 950, "DN 100" if waste else "DN 25", 16)
+            arrow(x, 902 if waste else 938, 0, -1 if waste else 1, color, 18)
+        sh.line(850, 1250, 850, 1345, 2.4, GRAY, [7, 4])
+        sh.text(870, 1300, region.t("stackVent"), 16)
     else:
-        sh.rect(160, 1000, 1020, 290, 1.3)
-        sh.line(500, 1000, 500, 1290, 1)
-        sh.line(840, 1000, 840, 1290, 1)
-        sh.poly([(1080, 1180), (1080, 1090), (220, 1090)], 3, "#428062")
-        for x in (220, 650, 1080):
-            sh.symbol("exit", x, 1090, size=40)
-        sh.text(230, 1210, region.t("escapeRoute"), 20, True)
+        for x in (160, 500, 840):  # Partitions and the final exit are open where the route passes.
+            sh.line(x, 1000, x, 1060, 1.3)
+            sh.line(x, 1120, x, 1290, 1.3)
+        sh.poly([(160, 1000), (1180, 1000), (1180, 1290), (160, 1290)], 1.3)
+        sh.poly([(1080, 1180), (1080, 1090), (140, 1090)], 3, green)
+        arrow(122, 1090, -1, 0, green, 20)
+        sh.circle(1080, 1180, 7, color=green, fill=green)
+        for x in (220, 650):
+            sh.symbol("exit", x, 1090, size=40, rotation=180)
+        sh.text(230, 1210, region.t("escapeRoute"), 20, True, width=255)
     sh.table(1450, 1390, [340, 180], [region.t("description"), region.t("plan")],
              [[region.t(kind), str(count)] for kind, count in symbols], 58)
     sh.notes(1450, 920, "notes", [region.t(note), region.t("excludeLegend")], 580, 18, bottom=580)
-    sh.view_title(100, 690, "2", {5: "ductSection", 6: "luminaireDetail", 7: "plumbingDetails", 8: "legend"}[number], 5 if number in (5, 6) else None, 1300)
+    sh.view_title(100, 690, "2", {5: "ductSection", 6: "luminaireDetail", 7: "legend", 8: "legend"}[number], 5 if number in (5, 6) else None, 1300)
     if number in (5, 6):
         v = View(sh, 200, 350, 5)
         dims = (.4, .25) if number == 5 else (.6, .3)
