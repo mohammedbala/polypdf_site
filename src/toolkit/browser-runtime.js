@@ -4,7 +4,7 @@ import { encodeCanvas } from "./canvas-encode.mjs";
 export async function browserAdapter() {
   const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs");
   pdfjs.GlobalWorkerOptions.workerSrc =
-    "/pdf-runtime/5.4.624/pdf.worker.min.js";
+    "/pdf-runtime/5.5.207/pdf.worker.min.js";
   const createCanvas = (w, h) => {
     const c = document.createElement("canvas");
     c.width = w;
@@ -46,6 +46,6 @@ export async function browserAdapter() {
     createCanvas,
     encodeCanvas,
     imageToPng,
-    fontsBase: "/pdf-runtime/5.4.624/",
+    fontsBase: "/pdf-runtime/5.5.207/",
   });
 }

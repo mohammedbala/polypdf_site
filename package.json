@@ -12,7 +12,7 @@
     "framer-motion": "^10.16.4",
     "jszip": "^3.10.1",
     "pdf-lib": "^1.17.1",
-    "pdfjs-dist": "^5.4.624",
+    "pdfjs-dist": "5.5.207",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-icons": "^4.11.0",
@@ -46,7 +46,7 @@
     "smoke:international": "node scripts/international/smoke.mjs",
     "generate:evaluation-kit": "python3 scripts/generate-evaluation-kit.py",
     "verify:navigation": "node scripts/verify-site-navigation.cjs",
-    "test:pdf-tools": "node --test scripts/toolkit/engine.test.mjs scripts/toolkit/mcp.test.mjs scripts/toolkit/acceptance.test.mjs scripts/toolkit/form-edge.test.mjs scripts/toolkit/canvas-encode.test.mjs",
+    "test:pdf-tools": "node --test scripts/toolkit/engine.test.mjs scripts/toolkit/mcp.test.mjs scripts/toolkit/acceptance.test.mjs scripts/toolkit/form-edge.test.mjs scripts/toolkit/canvas-encode.test.mjs scripts/toolkit/render-adapter.test.mjs",
     "translations:tools": "TOOLKIT_EXTRACT=1 node scripts/prerender.js",
     "verify:tool-languages": "node scripts/toolkit/verify-international.cjs",
     "verify:seo": "node scripts/verify-sitewide-seo.cjs"
