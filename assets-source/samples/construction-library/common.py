@@ -18,11 +18,18 @@ pdfmetrics.registerFont(TTFont('CAD-B', str(fontdir / 'VeraBd.ttf')))
 ROOMS = [
  ('101','COMMUNITY ROOM',0,36,24,24), ('102','CLASSROOM',24,36,24,24),
  ('103','MEETING ROOM',48,36,24,24), ('104','MAKER SPACE',72,36,24,24),
- ('105','LOBBY',0,0,24,24), ('106','ADMIN OFFICE',24,0,24,24),
+ ('105','ADMIN OFFICE',0,0,24,24), ('106','LOBBY',24,0,24,24),
  ('107','RESTROOM A',48,0,12,24), ('108','RESTROOM B',60,0,12,24),
  ('109','MECHANICAL',72,0,12,24), ('110','STORAGE',84,0,12,24),
  ('111','CORRIDOR',0,24,96,12),
 ]
+WALL = 12  # 8 inch exterior wall, measured inward from the footprint line
+# Restroom fixtures and room 109 equipment, in plan feet, shared by A101 and the MEP sheets.
+# WC tanks back onto the south wall; lavatories (rotation 90) back onto the east wall of each room.
+WCS = [(start+dx,1.65) for start in (48,60) for dx in (2,5.5,8.5)]
+LAVS = [(x,y) for x in (59.1,71.1) for y in (19.5,15.5)]
+WC_SIZE, LAV_SIZE = 34, 31
+EQUIPMENT = {'AHU-1':(76.8,14,6.4,4), 'FR-1':(74.2,15,1.6,3), 'WH-1':(72.5,10,2,2)}  # x, y, w, h
 
 def pt(x,y): return OX+x*S, OY+y*S
 
@@ -117,7 +124,6 @@ class Sheet:
         return cy
     def table(self,x,y,col_widths,headers,rows,row_h=34,size=12):
         total=sum(col_widths);height=(len(rows)+1)*row_h
-        self.rect(x,y-height,total,height,.7)
         self.rect(x,y-row_h,total,row_h,0,fill=PALE)
         for i,row in enumerate([headers]+list(rows)):
             if i:self.line(x,y-i*row_h,x+total,y-i*row_h,.5,GRAY)
@@ -126,6 +132,7 @@ class Sheet:
                 self.text(xx+9,y-(i+1)*row_h+11,v,size,bold=i==0);xx+=w
         xx=x
         for w in col_widths[:-1]:xx+=w;self.line(xx,y,xx,y-height,.5,GRAY)
+        self.rect(x,y-height,total,height,.7)
         return y-height
     def view_title(self,x,y,num,title,scale,width=900):
         self.circle(x+19,y+18,19,1.2);self.text(x+19,y+12,num,17,bold=True,align='center')
@@ -145,10 +152,12 @@ class Sheet:
     def north(self,x,y):
         self.polyline([(x,y),(x-15,y-44),(x,y-35),(x+15,y-44)],1,close=True,fill=INK)
         self.line(x,y-38,x,y-80,1);self.text(x,y+13,'N',19,bold=True,align='center')
-    def symbol(self,kind,x,y,tag=None,rotation=0,size=24):
+    def symbol(self,kind,x,y,tag=None,rotation=0,size=24,mask=True):
         c=self.c;c.saveState();c.translate(x,y);c.rotate(rotation)
         q=Sheet(c);a=size/2
-        q.rect(-a-5,-a-5,size+10,size+10,0,fill=HexColor('#ffffff'))
+        # Wall-mounted fixtures keep the wall line behind them (local -y side).
+        back=0 if kind in ('wc','lav') else 5
+        if mask:q.rect(-a-5,-a-back,size+10,size+back+5,0,fill=HexColor('#ffffff'))
         if kind=='diffuser':
             q.rect(-a,-a,size,size,1.1);q.rect(-a/3,-a/3,size/3,size/3,.7)
             for sx in (-1,1):
@@ -177,28 +186,46 @@ class Sheet:
         elif kind=='smoke':q.circle(0,0,a*.7,1);q.text(0,-4,'SD',8,bold=True,align='center')
         c.restoreState()
         if tag:self.text(x,y-a-25,tag,11,align='center')
-    def door(self,x,y,r=54,orientation='up'):
+    def door(self,x,y,r=54,orientation='up',exterior=False):
+        """Hinge at x,y on the wall line; an exterior leaf opens outward through the full wall."""
         c=self.c;c.saveState();c.translate(x,y)
         c.rotate({'up':0,'left':90,'down':180,'right':270}[orientation])
-        q=Sheet(c);q.line(-2,0,r+2,0,8,HexColor('#ffffff'));q.line(0,0,0,r,1.1)
+        q=Sheet(c)
+        if exterior:
+            q.rect(0,-WALL-2,r,WALL+4,0,fill=HexColor('#ffffff'))
+            for jamb in (0,r):q.line(jamb,1.5,jamb,-WALL,.9)
+        else:q.line(-2,0,r+2,0,8,HexColor('#ffffff'))
+        q.line(0,0,0,r,1.1)
         c.setStrokeColor(GRAY);c.setLineWidth(.65);c.arc(-r,-r,r,r,0,90);c.restoreState()
+    def restroom_stalls(self,color=INK):
+        """4, 3 and 5 ft stalls in rooms 107 and 108; the 5 ft stall door swings out."""
+        c=self.c;white=HexColor('#ffffff')
+        for start in (48,60):
+            for dx in (4,7):self.line(*pt(start+dx,WALL/S),*pt(start+dx,6),.9,color)
+            self.line(*pt(start,6),*pt(start+12,6),.9,color)
+            for hinge,width,side,swing in ((1,2,1,-1),(4.5,2,1,-1),(11.75,3,-1,1)):
+                x,y=pt(start+hinge,6);r=width*S
+                self.line(x,y,x+side*r,y,4,white);self.line(x,y,x,y+swing*r,.9,color)
+                c.saveState();c.setStrokeColor(GRAY);c.setLineWidth(.5)
+                c.arc(x-r,y-r,x+r,y+r,90 if swing>0 else 270,90);c.restoreState()
     def plan_base(self,rev='A',labels=True,dimensions=True,faint=False,doors=True):
         color=GRAY if faint else INK
         self.rect(OX,OY,96*S,60*S,3,color)
-        self.rect(OX+7.5,OY+7.5,96*S-15,60*S-15,.8,color)
-        for y in (24,36):self.line(*pt(0,y),*pt(96,y),1.4,color)
+        self.rect(OX+WALL,OY+WALL,96*S-2*WALL,60*S-2*WALL,.8,color)
+        t=WALL/S  # partitions stop at the inside face
+        for y in (24,36):self.line(*pt(t,y),*pt(96-t,y),1.4,color)
         top_x=(24,48,78 if rev=='B' else 72)
-        for x in top_x:self.line(*pt(x,36),*pt(x,60),1.4,color)
-        for x in (24,48,60,72,84):self.line(*pt(x,0),*pt(x,24),1.4,color)
+        for x in top_x:self.line(*pt(x,36),*pt(x,60-t),1.4,color)
+        for x in (24,48,60,72,84):self.line(*pt(x,t),*pt(x,24),1.4,color)
         if doors:
             for x in (9,33,57,84 if rev=='B' else 81):self.door(*pt(x,36),orientation='up')
             for x in (9,33,52,64,76,88):self.door(*pt(x,24),orientation='down')
-            self.door(*pt(45,0),orientation='up');self.door(*pt(0,28),orientation='right')
+            for x,y,o in ((48,0,'down'),(0,25,'left'),(96,28,'right')):self.door(*pt(x,y),orientation=o,exterior=True)
         if labels:
             for id,name,x,y,w,h in ROOMS:
                 if rev=='B' and id=='103':w=30
                 if rev=='B' and id=='104':x=78;w=18
-                xx,yy=pt(x+w/2,y+h/2)
+                xx,yy=pt(36 if id=='111' else x+w/2,y+h/2)  # corridor label clears the grid B columns
                 self.text(xx,yy+12,name,13,bold=True,align='center',color=color)
                 self.text(xx,yy-10,id,12,align='center',color=color)
                 self.text(xx,yy-31,f'{w*h:,} SF',11,align='center',color=color)
@@ -207,7 +234,7 @@ class Sheet:
             self.dimension_y(OY,OY+60*S,OX-70,OX,'60\'-0"')
             xs=[0,24,48,78,96] if rev=='B' else [0,24,48,72,96]
             for a,b in zip(xs,xs[1:]):self.dimension(OX+a*S,OX+b*S,OY+60*S+56,OY+60*S,f'{b-a}\'-0"')
-            for a,b in [(0,24),(24,36),(36,60)]:self.dimension_y(OY+a*S,OY+b*S,OX+96*S+45,OX+96*S,f'{b-a}\'-0"')
+            for a,b in [(0,24),(24,36),(36,60)]:self.dimension_y(OY+a*S,OY+b*S,OX+96*S+62,OX+96*S,f'{b-a}\'-0"')
         self.north(2100,1450);self.scale_bar(1480,195)
     def frame(self,code,title,scale,rev,discipline,date,page):
         self.rect(36,36,W-72,H-72,1.3)

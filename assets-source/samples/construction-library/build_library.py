@@ -10,7 +10,7 @@ from pypdf.generic import DictionaryObject, NameObject, ArrayObject, TextStringO
 from common import W,H,OX,OY,S
 import architecture, civil_structure, mep
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else Path(__file__).resolve().parents[1]  # optional output directory
 TEMP=Path.cwd()/'tmp'/'pdfs'/'construction-demo'
 
 def add_coordination_objects(path):
