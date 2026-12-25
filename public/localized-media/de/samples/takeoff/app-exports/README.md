@@ -13,3 +13,5 @@ Die CSV enthält drei Messzeilen und einen getrennten Abschnitt mit gruppierten 
 Die PDF-Übersicht behält ihre sichtbaren Inhalte. Ihre drei Quelllinks wurden vom lokalen Rechner auf den deutschen Beispielplan umgestellt; sie funktionieren nach Veröffentlichung dieser Dateien. Lange Datenwerte können im Bericht abgekürzt sein; die CSV enthält die vollständigen Werte.
 
 Nur zur Übung, nicht zur Bauausführung. Diese Dateien gehören zu einem noch nicht veröffentlichten Lokalisierungspilot.
+
+Die Messungen, die Vorschaubilder und die Exporte zeigen den Planstand vom Oktober 2026. Der Übungsplan F-101 wurde am 24.12.2026 zeichnerisch überarbeitet; Maße, Raumgeometrie und Mengen sind unverändert. Die App-Ausgaben wurden nicht neu erzeugt.

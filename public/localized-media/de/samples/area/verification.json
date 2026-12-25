@@ -2,7 +2,7 @@
   "status": "passed",
   "locale": "de-DE",
   "region": "DE",
-  "sha256": "1dbc83474ca321a686720e159f007d7401899a71e781b9e009b8b415bbe323c4",
+  "sha256": "34b02824862bf7ac742796c6591811aec60979815ae717b1ad727fd261638236",
   "checks": [
     "A3 physical page and German PDF catalog language",
     "Three actual painted rectangles at 1:50",

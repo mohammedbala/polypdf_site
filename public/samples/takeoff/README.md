@@ -1,6 +1,6 @@
 # Takeoff practice resources
 
-Original fictional construction-style practice drawings, presentation updated October 17, 2026. No customer project data. Walls, doors, threshold boundaries, dimensions, title blocks, schedules and legends provide drawing context. The 9 PDF points/foot exercise geometry is unchanged.
+Original fictional construction-style practice drawings, presentation updated December 24, 2026. No customer project data. Walls, doors, threshold boundaries, dimensions, title blocks, schedules and legends provide drawing context. F-101 (Area A) and E-101 (Area B) are part plans of different areas; the building entrance is outside both. The 9 PDF points/foot exercise geometry is unchanged.
 
 ## Reference inputs
 
@@ -18,7 +18,7 @@ Verified October 16, 2026 in the installed PolyPDF **1.6.6 build 38 on macOS**, 
 - `electrical-mac-route.pdf`: app-created path through the two route legs, 42 ft. Saved, closed, and reopened with the same quantity.
 - `electrical-mac-route.csv` and `electrical-mac-route-summary.pdf`: route-only worksheet exports. They do not contain or verify the 12-fixture count. That test encountered the Free three-measurement limit.
 
-The measured PDFs keep the original annotations, scale and app measurements on the October 17 drawing backgrounds. They have not been reopened in the desktop app since that update. The CSV files are as the app exported them. Summary PDFs keep the exported content and quantities; their source links now point to the public sample files. “Open Source” links depend on the public samples being published and on the reader's link support.
+The measured PDFs keep the original annotations, scale and app measurements on the December 24, 2026 drawing backgrounds. They have not been reopened in the desktop app since that update. The CSV files are as the app exported them. Summary PDFs keep the exported content and quantities; their source links now point to the public sample files. “Open Source” links depend on the public samples being published and on the reader's link support.
 
 The flooring summary PDF abbreviates the formula to fit its column; the CSV preserves the full `SUM(228 + 180)` expression.
 

@@ -14,6 +14,7 @@ _base.FLOAT_WRITE_PRECISION = 17
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'public/samples/takeoff'; OUT.mkdir(parents=True,exist_ok=True)
 W,H=792,612
+UPDATED='2026-12-24';UPDATED_TEXT='December 24, 2026'
 INK=HexColor('#202629'); MUTED=HexColor('#60686b'); PALE=HexColor('#e5e8e8')
 def text(c,x,y,value,size=8,bold=False,align='left',color=INK):
  c.setFillColor(color);c.setFont('Helvetica-Bold' if bold else 'Helvetica',size)
@@ -97,6 +98,7 @@ def scale_bar(c,x,y):
 def view(c,x,y,num,title):
  c.setStrokeColor(INK);c.setLineWidth(.65);c.circle(x+9,y+3,9)
  text(c,x+9,y,num,8,True,align='center');text(c,x+25,y+3,title,9,True);line(c,x+25,y-2,566,y-2,.5)
+PART_PLAN='PART PLAN. BUILDING ENTRANCE IS OUTSIDE THIS AREA.'
 def flooring():
  c=frame('flooring-practice.pdf','F-101','Floor finish plan and threshold detail','ARCHITECTURAL / FINISHES')
  text(c,44,509,'01 / FLOOR FINISH PLAN',9,True);text(c,44,496,'Dimensions to inside finish faces. Dashed thresholds close takeoff boundaries.',6.8)
@@ -108,8 +110,8 @@ def flooring():
  # Original exercise's two exact finish boundaries.
  net=[(90,290),(270,290),(270,371),(234,371),(234,398),(90,398)]
  hatch(c,net,10);path(c,net,.75,close=True)
- hatch(c,[(390,290),(525,290),(525,398),(390,398)],10)
- rect(c,234,371,36,27,.75,HexColor('#e2e5e5'));hatch(c,[(234,371),(270,371),(270,398),(234,398)],4)
+ hatch(c,[(390,290),(525,290),(525,398),(390,398)],10);rect(c,390,290,135,108,.75)
+ rect(c,234,371,36,27,.75,HexColor('#e2e5e5'));hatch(c,[(234,371),(270,371),(270,398),(234,398)],4);rect(c,234,371,36,27,.75)
  text(c,251,384,'SHAFT',5.5,True,align='center');text(c,251,376,'NO FINISH',4.6,align='center')
  door(c,112,287);door(c,316,287);door(c,418,287)
  for x,w in [(111,60),(183,42),(293,60),(418,65)]:window(c,x,401,w)
@@ -126,7 +128,7 @@ def flooring():
  c.saveState();c.setDash(2,2)
  for x in [112,418]:line(c,x,290,x+27,290,.55)
  c.restoreState()
- view(c,44,195,'1','FLOOR FINISH PLAN');scale_bar(c,64,161)
+ view(c,44,195,'1','FLOOR FINISH PLAN - AREA A');text(c,69,185,PART_PLAN,6.8);scale_bar(c,64,153)
  # Small construction detail, clearly unscaled.
  text(c,312,176,'2 / TYPICAL FINISH TRANSITION',7.5,True)
  rect(c,320,128,108,11,.65);hatch(c,[(320,128),(428,128),(428,139),(320,139)],5)
@@ -151,11 +153,11 @@ def electrical():
  # Architectural underlay with circulation and partitioned workspaces.
  rect(c,66,261,508,228,1,HexColor('#ededed'));rect(c,70,265,500,220,.55,white)
  for x in [210,350,401]:rect(c,x-2,340,4,145,.55,HexColor('#eeeeee'))
- rect(c,70,336,280,4,.55,HexColor('#eeeeee'));rect(c,401,336,169,4,.55,HexColor('#eeeeee'))
+ rect(c,70,336,282,4,.55,HexColor('#eeeeee'));rect(c,399,336,171,4,.55,HexColor('#eeeeee'))
  for x in [116,256,443]:door(c,x,338)
  for x in [105,245,435]:window(c,x,487,65)
  text(c,140,412,'OFFICE 01',6.5,True,align='center');text(c,280,412,'OFFICE 02',6.5,True,align='center');text(c,487,412,'MEETING 03',6.5,True,align='center')
- text(c,211,278,'CIRCULATION',6.5,align='center');text(c,376,459,'RISER',5.5,align='center')
+ text(c,211,278,'CIRCULATION',6.5,align='center');text(c,376,459,'ELEC. ALCOVE',5.5,align='center')
  for i in range(8):
   x=105+(i%4)*70;y=445-(i//4)*65;c.setStrokeColor(INK);c.setLineWidth(.65);c.circle(x,y,8)
   line(c,x-5,y,x+5,y,.65);line(c,x,y-5,x,y+5,.65);text(c,x,y-18,'A',6,align='center')
@@ -164,7 +166,7 @@ def electrical():
  c.setStrokeColor(HexColor('#446e4a'));c.setLineWidth(1.6);p=c.beginPath();p.moveTo(100,300);p.lineTo(370,300);p.lineTo(370,408);c.drawPath(p)
  for x,y in [(100,300),(370,408)]:rect(c,x-3,y-3,6,6,.6,white);text(c,x+7,y+5,'JB',5.5)
  hdim(c,100,370,238,265,'30\'-0"');vdim(c,300,408,390,370,'12\'-0"')
- view(c,44,204,'1','LIGHTING / ROUTE PLAN');scale_bar(c,64,169)
+ view(c,44,204,'1','LIGHTING / ROUTE PLAN - AREA B');text(c,69,194,PART_PLAN,6.8);north(c,551,238);scale_bar(c,64,161)
  text(c,310,174,'SCOPE / ROUTE ONLY',7.5,True)
  for i,t in enumerate(['Trace the two green legs from JB to JB.','30 ft + 12 ft = 42 ft drawn route.','No rises, drops, slack, fittings or circuit design.','Not a wire-length or procurement schedule.']):text(c,310,158-i*13,t,6.8)
  y=notes(c,598,507,'ELECTRICAL PLAN NOTES',[
@@ -202,7 +204,8 @@ def main():
    line(c,42,yy,750,yy,.3,MUTED);text(c,51,yy+9,title,8);text(c,254,yy+9,f'{value:g} {unit}',8,True);text(c,367,yy+9,note,7.4)
   for x in xs:line(c,x,y,x,y-24-len(data)*rh,.4)
   yy=y-24-len(data)*rh-29
-  for i,t in enumerate(['01  Calibrate at 9 PDF points per foot; verify a separate labeled span.', '02  Match the scope, subject, units and formula before pricing.', '03  Do not sum detail rows, subtotals and totals together.', '04  Add a project-specific waste allowance only after reviewing net quantities.']):text(c,42,yy-i*16,t,8)
+  note4='04  Add a project-specific waste allowance only after reviewing net quantities.' if kind=='flooring' else '04  Add rises, drops, slack and fittings separately; they are not in the drawn route.'
+  for i,t in enumerate(['01  Calibrate at 9 PDF points per foot; verify a separate labeled span.', '02  Match the scope, subject, units and formula before pricing.', '03  Do not sum detail rows, subtotals and totals together.', note4]):text(c,42,yy-i*16,t,8)
   c.save()
  # Re-present historical annotations on the revised drawing without moving any
  # measurement vertices, page scale, viewport or app-specific measurement data.
@@ -215,12 +218,12 @@ def main():
   old[NameObject('/Contents')]=new.raw_get('/Contents').clone(writer)
   old[NameObject('/Resources')]=new['/Resources'].clone(writer)
   note=io.BytesIO();nc=canvas.Canvas(note,pagesize=(W,H),invariant=1)
-  text(nc,38,88,'Republished example: original Mac 1.6.6 b38 annotations; drawing background updated October 17, 2026.',6)
+  text(nc,38,88,f'Republished example: original Mac 1.6.6 b38 annotations; drawing background updated {UPDATED_TEXT}.',6)
   nc.save();note.seek(0);old.merge_page(PdfReader(note).pages[0])
-  writer.add_metadata({'/Title':f'Northline Studio Annex | {kind.title()} measured example','/Subject':'Republished derivative: October 17 drawing background with unchanged October 16 Mac measurement annotations. Not a new app export.'})
+  writer.add_metadata({'/Title':f'Northline Studio Annex | {kind.title()} measured example','/Subject':f'Republished derivative: {UPDATED_TEXT} drawing background with unchanged October 16 Mac measurement annotations. Not a new app export.'})
   with (OUT/name).open('wb') as f:writer.write(f)
-  derivatives.append({'file':name,'originalSha256':hashlib.sha256(original.read_bytes()).hexdigest(),'sha256':hashlib.sha256((OUT/name).read_bytes()).hexdigest(),'transform':'Replaced page content/resources with October 17 construction-style drawing. Page boxes, annotation objects and measurement metadata retained; not a new desktop export.'})
- manifest={'kind':'synthetic-practice-reference','updatedAt':'2026-10-17','appExport':False,'scalePdfPointsPerFoot':9,'flooringNetSqFt':408,'electricalTypeA':8,'electricalTypeB':4,'electricalDrawnRouteFt':42,'flooringNetVertices':[[90,290],[270,290],[270,371],[234,371],[234,398],[90,398]],'electricalRouteVertices':[[100,300],[370,300],[370,408]],'files':{f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(OUT.glob('*')) if f.name.endswith(('-practice.pdf','-reference.pdf','-reference.csv'))},'republishedMeasuredExamples':derivatives}
+  derivatives.append({'file':name,'originalSha256':hashlib.sha256(original.read_bytes()).hexdigest(),'sha256':hashlib.sha256((OUT/name).read_bytes()).hexdigest(),'transform':f'Replaced page content/resources with the {UPDATED_TEXT} construction-style drawing. Page boxes, annotation objects and measurement metadata retained; not a new desktop export.'})
+ manifest={'kind':'synthetic-practice-reference','updatedAt':UPDATED,'appExport':False,'scalePdfPointsPerFoot':9,'flooringNetSqFt':408,'electricalTypeA':8,'electricalTypeB':4,'electricalDrawnRouteFt':42,'flooringNetVertices':[[90,290],[270,290],[270,371],[234,371],[234,398],[90,398]],'electricalRouteVertices':[[100,300],[370,300],[370,408]],'files':{f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(OUT.glob('*')) if f.name.endswith(('-practice.pdf','-reference.pdf','-reference.csv'))},'republishedMeasuredExamples':derivatives}
  (OUT/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
  print('Generated four construction-style reference PDFs and two measured derivatives.')
 

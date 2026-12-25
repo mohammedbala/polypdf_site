@@ -2,7 +2,7 @@
   "status": "passed",
   "locale": "de-DE",
   "region": "DE",
-  "manifestSha256": "737c22b9b31472d86524d08ab6d8975da9edaba828a35a1c01e8b36123a345a0",
+  "manifestSha256": "527b58c9eca11c9c1be249c8c36f40dc8c626ce7fb6098bbb56c489c18545178",
   "verifierSha256": "10470be2e02c72de7a59c5f905603f135fdfb18105bac2860904a04276d3003c",
   "physicalReferences": {
     "areas": 2,
@@ -23,15 +23,15 @@
   "files": {
     "README.html": "8e928b6228af40527fe28d797a8a08c5b158264defb969cefe1387a50e21e52c",
     "bodenbelag-referenz.csv": "1b78cad54428d9f2580cc3e073561c714697af9d07a07833f02bd8d3bb7036f6",
-    "bodenbelag-referenz.pdf": "dbf9c90967c8039c199f0f1d739e443ddc23df4aa434e916b8fe7db88b5ebe4c",
-    "bodenbelag-referenz.png": "8415fec361d2dfc4582c8db1212c672681efa036e6bd2d4fd5eff562cee4a1ee",
-    "bodenbelag-uebung.pdf": "2225016bafc5c55964a7bdd1e51b4766a80281675f6f2c86f93287c833f4bd60",
-    "bodenbelag-uebung.png": "fe326ca26ed8aca678ff1c08f1d0492b5f24d7414abfa2aea9718e20ddaafe55",
+    "bodenbelag-referenz.pdf": "660a68622646b6045e27e2e4a53e50f43c7bd31125c25fa4716c8dabdf603e7b",
+    "bodenbelag-referenz.png": "ddd4a0eb066b5b4d662b14fd529b335efbe8d26e063619af54015c1312df031f",
+    "bodenbelag-uebung.pdf": "97598bb512781f2a9ed8277d166b7112b68628583b207591f1d70046d61eb13c",
+    "bodenbelag-uebung.png": "ec542a4e4deac2966e8444bf471dd9eb3280f71d3c3158dfd282d05078e7cc70",
     "elektro-referenz.csv": "6e4163e6d4398a204a95e5dad2be8d14641a8ca6594bf4cebfbcedd0dc9a121a",
-    "elektro-referenz.pdf": "f17fa50a92a54ceb38169f59fce6eac57fd2cf9fd4ad0d499ed40b2e08250b9e",
-    "elektro-referenz.png": "392d042c4fb4d1bb82cc049b6f07610864b602f8461e66d9da123baedaab4f99",
-    "elektro-uebung.pdf": "69b7e8654925b50eed01233e299ad9c63bad0c6cbc0585dd605a48978a4b5886",
-    "elektro-uebung.png": "3d2d30765892734954bee4737f3dbd4afdf1072f4c051ab4983870e92c6c1b76"
+    "elektro-referenz.pdf": "9a3b8f99dcfd3f6bd0ffdfcd29550a493c3ef0cdbf91c23bc3820b96b94e45cf",
+    "elektro-referenz.png": "b1154ad8e0a760966728f062733a44e53efe7aa7a4d825af35b37a550d87bf25",
+    "elektro-uebung.pdf": "045f03ce0484dd45945a57fa6cede0dd3c3b58430942601a5ef87f90adca6caa",
+    "elektro-uebung.png": "46c77efb1fad93c5f3f7650c293ce3c966bcfa17cb60c64e8122ce2491ac9211"
   },
   "limitations": [
     "Source geometry and independent references; not app-export evidence",

@@ -1,19 +1,19 @@
 {
   "status": "passed",
-  "manifestSha256": "737c22b9b31472d86524d08ab6d8975da9edaba828a35a1c01e8b36123a345a0",
+  "manifestSha256": "527b58c9eca11c9c1be249c8c36f40dc8c626ce7fb6098bbb56c489c18545178",
   "checks": [
     "Four final PDF pages inspected at full rendered size",
     "German copy, accents, dimensions, legend, title blocks and tables legible",
     "No visible clipping, overlap or missing glyphs",
     "11 generated artifacts and manifest reproduce byte-for-byte",
-    "Six legacy English source/reference files unchanged after generator refactor",
-    "Five verifier tests pass including four deliberately corrupted variants"
+    "Five verifier tests pass including four deliberately corrupted variants",
+    "December 24, 2026 drawing revision: all four pages rendered and inspected again; the guide and native app records predate it"
   ],
   "previews": {
-    "bodenbelag-referenz.png": "8415fec361d2dfc4582c8db1212c672681efa036e6bd2d4fd5eff562cee4a1ee",
-    "bodenbelag-uebung.png": "fe326ca26ed8aca678ff1c08f1d0492b5f24d7414abfa2aea9718e20ddaafe55",
-    "elektro-referenz.png": "392d042c4fb4d1bb82cc049b6f07610864b602f8461e66d9da123baedaab4f99",
-    "elektro-uebung.png": "3d2d30765892734954bee4737f3dbd4afdf1072f4c051ab4983870e92c6c1b76"
+    "bodenbelag-referenz.png": "ddd4a0eb066b5b4d662b14fd529b335efbe8d26e063619af54015c1312df031f",
+    "bodenbelag-uebung.png": "ec542a4e4deac2966e8444bf471dd9eb3280f71d3c3158dfd282d05078e7cc70",
+    "elektro-referenz.png": "b1154ad8e0a760966728f062733a44e53efe7aa7a4d825af35b37a550d87bf25",
+    "elektro-uebung.png": "46c77efb1fad93c5f3f7650c293ce3c966bcfa17cb60c64e8122ce2491ac9211"
   },
   "scope": "PDF page rendering only; HTML guide and app output review recorded separately",
   "guideSha256": "8e928b6228af40527fe28d797a8a08c5b158264defb969cefe1387a50e21e52c",

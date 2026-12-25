@@ -24,9 +24,9 @@
   "files": [
     {
       "file": "flooring-mac-measured.pdf",
-      "sha256": "3f990a66a30332a38d56ee8e71c464ea558dc985ff09c4de829d36a349585e73",
+      "sha256": "ac972b4588d1ba3b492661c4bc252ca4a98171c47e673c79096b19c0cac35a3c",
       "rawExportSha256": "f936315d2ec9b70982fc1abadac548bcbe486a6d40a2269459597dfad642d4e9",
-      "transform": "Replaced page content/resources with October 17 construction-style drawing. Page boxes, annotation objects and measurement metadata retained; not a new desktop export."
+      "transform": "Replaced page content/resources with the December 24, 2026 construction-style drawing. Page boxes, annotation objects and measurement metadata retained; not a new desktop export."
     },
     {
       "file": "flooring-mac-worksheet.csv",
@@ -42,9 +42,9 @@
     },
     {
       "file": "electrical-mac-route.pdf",
-      "sha256": "680386d2adc5fda1a99ff929dac5c4900170f820021aa41c178b2acab677b4f1",
+      "sha256": "4faa1a033236409287b2f68c44a210bd3eaf0c97cf803b7294a4ce8aeae3e5f6",
       "rawExportSha256": "f9f81c0e14db143ec79113f7de6477031d92b10bb433ef2d913179b0d8c2e130",
-      "transform": "Replaced page content/resources with October 17 construction-style drawing. Page boxes, annotation objects and measurement metadata retained; not a new desktop export."
+      "transform": "Replaced page content/resources with the December 24, 2026 construction-style drawing. Page boxes, annotation objects and measurement metadata retained; not a new desktop export."
     },
     {
       "file": "electrical-mac-route.csv",
@@ -59,6 +59,6 @@
       "transform": "source link changed from local file path to public sample URL"
     }
   ],
-  "drawingPresentationUpdatedAt": "2026-10-17",
+  "drawingPresentationUpdatedAt": "2026-12-24",
   "republishedDerivativesReopenedInApp": false
 }

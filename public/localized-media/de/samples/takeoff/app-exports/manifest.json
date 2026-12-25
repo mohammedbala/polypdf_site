@@ -48,7 +48,7 @@
       "kind": "prepared-native-drawing",
       "originalAppSha256": "0fb42d88964366b845b576eb132ee2880ff40415ed23e15010d80c123f61016c",
       "sha256": "0fb42d88964366b845b576eb132ee2880ff40415ed23e15010d80c123f61016c",
-      "sourceSha256": "3f990a66a30332a38d56ee8e71c464ea558dc985ff09c4de829d36a349585e73"
+      "sourceSha256": "ac972b4588d1ba3b492661c4bc252ca4a98171c47e673c79096b19c0cac35a3c"
     },
     "/samples/takeoff/flooring-mac-worksheet.csv": {
       "url": "/localized-media/de/samples/takeoff/app-exports/bodenbelag-mengentabelle.csv",
