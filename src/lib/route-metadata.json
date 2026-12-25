@@ -341,7 +341,8 @@
     "image": "/images/workflows/takeoff.webp",
     "imageAlt": "PolyPDF measuring a sample construction plan with quantities in the takeoff worksheet",
     "imageWidth": 1280,
-    "imageHeight": 800
+    "imageHeight": 800,
+    "dateModified": "2026-12-25"
   },
   "/pdf-measuring-tool": {
     "title": "PDF Measuring Tool for Mac & Windows | PolyPDF",
@@ -365,7 +366,7 @@
     "title": "Bluebeam Alternative for Mac & Windows | PolyPDF",
     "description": "Compare PolyPDF and Bluebeam for takeoff, markup and licensing. Use the migration checklist to test PDF handoff, quantities and Studio requirements.",
     "robots": "index, follow, max-image-preview:large",
-    "dateModified": "2026-10-16"
+    "dateModified": "2026-12-25"
   },
   "/samples": {
     "title": "Construction PDF Samples & Quantity Worksheets | PolyPDF",

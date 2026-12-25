@@ -252,5 +252,10 @@
       "path": "/localized-media/fr/samples/forms114/source-verification.json",
       "sha256": "d2a0a0bbb558d76572507ef4e69e2b812f48d97a345627a2a1dd42c1e7db086c"
     }
-  ]
+  ],
+  "drawingCorrection": {
+    "correctedAt": "2026-12-25",
+    "currentDrawingsTestedInApp": false,
+    "note": "The construction drawings were corrected after these captures. The sha256 values in resources describe the files at capture time, not the files published now."
+  }
 }

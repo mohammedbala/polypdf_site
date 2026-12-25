@@ -50,7 +50,12 @@ for (const locale of allLocales) {
     const {dom,assets,schema,meta} = c.sourcePage(build,route);
     const d = dom.window.document;
     // Regional walkthroughs supply different drawings and their own checked downloads.
-    if (page || guide) d.querySelector('[data-guide-files]')?.remove();
+    // Only the note about corrected drawings still applies there.
+    const guideFiles = (page || guide) && d.querySelector('[data-guide-files]');
+    if (guideFiles) {
+      const note = page && guideFiles.querySelector('[data-drawing-correction]');
+      if (note) guideFiles.replaceWith(note); else guideFiles.remove();
+    }
     localizePageElements(d,locale,page);
     if (useRegionalMedia) localizeRegionalCopy(d, locale, walkthroughMedia, page);
     c.translateDOM(d.body,t);

@@ -36,9 +36,9 @@ const BluebeamAlternative = () => (
         <p className="workflow-section-index">TRY THE HANDOFF</p>
         <div>
           <h2 id="handoff-heading">Start with a sample. Finish with your own file.</h2>
-          <p>The demo above uses our fictional Northline Studio drawing. Download the same source PDF, add a note and a measurement, then save a separate copy and check it in the viewer your team uses.</p>
+          <p>The demo above uses our fictional Northline Studio drawing. Download the source PDF, corrected on December 25, 2026 after the demo was recorded, add a note and a measurement, then save a separate copy and check it in the viewer your team uses.</p>
           <a className="workflow-text-link" href="/samples/conversion/northline-studio-rev-a.pdf" download onClick={() => trackEvent('sample_download', { source: 'landing_bluebeam_mac', feature: 'handoff' })}>Download the sample drawing PDF</a>
-          <p>We added a review box and a text note in PolyPDF 1.6.6 (build 38), saved the PDF, closed it, and reopened it. The saved annotations also rendered in an independent PDF viewer engine. Checked October 15, 2026.</p>
+          <p>We added a review box and a text note in PolyPDF 1.6.6 (build 38), saved the PDF, closed it, and reopened it. The saved annotations also rendered in an independent PDF viewer engine. Checked October 15, 2026. The saved review shows the drawing before that correction.</p>
           <a className="workflow-text-link" href="/samples/conversion/northline-studio-reviewed.pdf" download onClick={() => trackEvent('sample_download', { source: 'landing_bluebeam_mac', feature: 'saved_handoff' })}>Download the saved review PDF</a>
           <p className="mac-comparison-note">The sample is a demonstration drawing, not for construction. A successful sample check does not establish compatibility for every PDF, markup, signature, form, or Studio workflow.</p>
           <p>Use the <a href="/bluebeam-alternative/#handoff-checklist">Bluebeam migration checklist and blank CSV worksheet</a> to record your own scale, quantity, markup and recipient checks before switching.</p>

@@ -14,7 +14,7 @@
     "download": "Télécharger PolyPDF",
     "mac": "Mac",
     "windows": "Windows",
-    "evidence": "Captures de PolyPDF 1.6.43 sur Mac. Les valeurs de référence proviennent des plans de l’exercice. Les plans ont été corrigés le 25 décembre 2026 ; les captures montrent la version précédente. Les cotes de référence n’ont pas changé, mais les fichiers corrigés n’ont pas été mesurés de nouveau dans l’application.",
+    "evidence": "Captures de PolyPDF 1.6.43 sur Mac. Les valeurs de référence proviennent des plans de l’exercice.", "correction": "Les plans ont été corrigés le 25 décembre 2026 ; les captures montrent la version précédente. Les cotes de référence n’ont pas changé, mais les fichiers corrigés n’ont pas été mesurés de nouveau dans l’application.",
     "scope": "Projet fictif. Plans en mètres, détails en millimètres et dates au format JJ/MM/AAAA. Ces documents servent à apprendre les outils ; ils ne constituent pas un dossier d’exécution.",
     "source": "Ouvrir le dessin",
     "practice": "Formulaire A4 à remplir",

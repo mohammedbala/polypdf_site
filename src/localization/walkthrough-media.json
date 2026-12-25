@@ -824,7 +824,7 @@
           "region": "DE",
           "appBuild": "1.7.1+130",
           "status": "verified",
-          "sourceSha256": "3491c7b871e77b4816883c683cce5eeaeeae11a7749ea3cda8511eb2d5b42557",
+          "sourceSha256": "719234e8c8021620af2d8dc3f1f26db6c5e43f78cbdbb068a7bcd6b49afc9d73",
           "sha256": "8e928b6228af40527fe28d797a8a08c5b158264defb969cefe1387a50e21e52c",
           "verification": "/localized-media/de/samples/takeoff/verification.json",
           "visualReview": "/localized-media/de/samples/takeoff/visual-review.json",
@@ -1399,7 +1399,7 @@
           "target": "Der Übersichtsplan auf E501 ist ohne Maßstab. Das gesonderte Leuchtendetail hat einen eigenen Maßstab 1:5 und eine 0,50-m-Referenz."
         },
         "takeoff.area.source": {
-          "source": "Use the separate F-101 flooring practice sheet: Room 1 is 20 ft × 12 ft with a 4 ft × 3 ft corner exclusion. Room 2 is 15 ft × 12 ft. The source uses 9 PDF points per foot; the historical screenshots in this guide use a different drawing.",
+          "source": "Use the separate F-101 flooring practice sheet: Room 1 is 20 ft × 12 ft with a 4 ft × 3 ft corner exclusion. Room 2 is 15 ft × 12 ft. The source uses 9 PDF points per foot. The paving screenshot uses a separate survey.",
           "target": "Nutzen Sie für diese zusätzliche Übung den deutschen Bodenbelagsplan F-101, Übungsausgabe B: Raum 1 misst 6,00 m × 3,60 m mit einer randverbundenen Aussparung von 1,20 m × 0,90 m. Raum 2 misst 4,50 m × 3,60 m. Der Plan hat Maßstab 1:50 auf A2. Die deutsche App-Aufnahme am Seitenanfang zeigt dagegen S-102 mit zwei inneren Öffnungen."
         },
         "takeoff.area.free": {
@@ -1427,7 +1427,7 @@
           "target": "Dieser Download verwendet bei 1:50 rund 56,692913 PDF-Punkte pro Meter."
         },
         "takeoff.calibration.older": {
-          "source": " The older screenshots in this guide use a different drawing at 18 PDF points per foot. Use the scale and dimensions of the file you actually open.",
+          "source": "The M-101 screenshot uses 18 PDF points per foot. Check which plan you have open before you calibrate.",
           "target": " Die deutschen Screenshots zeigen denselben F-101-Übungsplan. Der zusätzlich verlinkte Architekturplan A101 ist eine eigene Übung mit anderen Abmessungen."
         },
         "takeoff.calibration.width": {
@@ -2611,8 +2611,7 @@
             "Translated from the English edition. Screenshots and app control names may remain in English. Original example units and verification dates are preserved. Prices are in USD; checkout, account, release feeds, and policies are in English.": "Diese Seite verwendet deutsche App-Aufnahmen und deutsche A1-Übungspläne. Vergleich, Speichern und Wiederöffnen wurden im lokalen Mac-Entwicklungsstand geprüft. Windows, natives iPad und andere PDF-Viewer wurden für diesen Durchlauf nicht geprüft. Preise sind in USD; Checkout, Konto, Release-Feeds und Richtlinien sind auf Englisch.",
             "Walkthrough verified": "Durchlauf geprüft",
             "9 min read": "9 Min. Lesezeit",
-            "The sample drawings were corrected on December 25, 2026. App screenshots, videos and saved review files show the earlier versions.": "Die Übungspläne wurden am 25. Dezember 2026 korrigiert. Die App-Aufnahmen und der gespeicherte Vergleich zeigen die frühere Fassung.",
-            "In the corrected Revision B, a door moves, the wall between the office and the pantry is removed, and a counter with a sink is added. The change note and title block also differ. The four-cloud result in this guide comes from the earlier pair, so your result can show a different number of clouds.": "Die Maße und die drei geplanten Änderungen sind unverändert. Der Vergleich wurde mit den korrigierten Plänen nicht wiederholt; die Zahl der Wolken kann daher abweichen."
+            "The sample drawings were corrected on December 25, 2026. App screenshots, videos and saved review files show the earlier versions.": "Die Übungspläne wurden am 25. Dezember 2026 korrigiert. Die App-Aufnahmen und der gespeicherte Vergleich zeigen die frühere Fassung. Die drei geplanten Änderungen sind unverändert, die Zahl der Wolken kann aber abweichen."
           },
           "links": [
             {
@@ -3194,7 +3193,7 @@
             "Keep the untouched source and save each candidate output under a distinct name so a partial cleanup does not replace the record copy.": "Bewahren Sie die unveränderte Quelle und die neue Ausgabe unter getrennten Namen auf. Öffnen Sie die Ausgabe nach einem vollständigen App-Neustart erneut.",
             "PolyPDF after Sanitize Document with a footer reporting metadata and one JavaScript action entry removed": "Deutsches PolyPDF nach Dokumentbereinigung mit sichtbarer Kennung, zwei Rasterdetails und weiterhin vorhandenem direkten Seitenanhang",
             "Scrollable image: PolyPDF after Sanitize Document with a footer reporting metadata and one JavaScript action entry removed": "Scrollbares Bild: Deutsches PolyPDF nach Dokumentbereinigung mit sichtbarer Kennung, zwei Rasterdetails und weiterhin vorhandenem direkten Seitenanhang",
-            "The dialog reports metadata and one JavaScript action removed. The saved test file still contained the 58-byte page attachment, even though the Attachments panel showed zero.": "Die Statusmeldung nennt entfernte Metadaten und einen JavaScript-/Aktions-Eintrag. Die Kennung, beide Bilder und der direkte Seitenanhang bleiben erhalten. Das gilt auch nach nativer Speicherung und erneutem Öffnen; das unabhängig gerenderte Blatt entspricht der Quelle pixelgenau.",
+            "The dialog reports metadata and one JavaScript action removed. The saved test file still contained the 58-byte page attachment, even though the Attachments panel showed zero.": "Die Statusmeldung nennt entfernte Metadaten und einen JavaScript-/Aktions-Eintrag. Die Kennung, beide Bilder und der direkte Seitenanhang bleiben erhalten. Das gilt auch nach nativer Speicherung und erneutem Öffnen; das unabhängig gerenderte Blatt entspricht der Quelle pixelgenau. Das gilt für die Quelle vor der Korrektur vom 25. Dezember 2026.",
             "The result message counts what the pass removed, not what remains. Base a release decision on the saved file you inspected, not on the dialog labels or the completion message.": "Die Ergebnismeldung zählt entfernte Einträge. Sie ist kein Verzeichnis der verbliebenen Daten. Entscheidend ist die unabhängig geprüfte gespeicherte Datei.",
             "Verify the saved bytes, not the completion message": "Die gespeicherte Datei unabhängig untersuchen",
             "Close and reopen the exact candidate file so every check is based on saved bytes rather than the in-memory view. A complete review follows the information through more than one surface: rendered pages, searchable text, document properties, embedded-file structures, annotations, form fields, bookmarks, links, and actions.": "Schließen Sie die Datei und öffnen Sie genau die gespeicherte Ausgabe erneut. Prüfen Sie die sichtbaren Seiten und den extrahierten Text sowie Metadaten, Anhänge, Anmerkungen, Formularfelder, Lesezeichen, Verknüpfungen und Aktionen, soweit sie in Ihrer Datei vorkommen.",
@@ -3205,7 +3204,7 @@
             "Record the input filename or hash, output filename, reviewer, date, tool versions, and checks performed when the process requires an audit trail.": "Halten Sie bei Bedarf Quelldatei, Ausgabe, Prüfsummen, prüfende Person, Datum, Programmstand und durchgeführte Prüfungen fest.",
             "Worked example: rehearse on a file you can throw away": "Deutsches Beispiel: Bürgerhaus Lindenhof",
             "Before you touch a real file, build a throwaway PDF that resembles it: one identifier as ordinary searchable text, a raster image, and — if the real drawing has them — text drawn through a reusable Form XObject. Redact the identifier and watch which parts PolyPDF handles and which it declines. A page whose text comes from a Form XObject is declined outright rather than half-redacted, which is the behavior you want to see before a deadline rather than during one.": "Die beiden unten verlinkten A3-Quellen zeigen einen fiktiven Umbau in Deutschland: 24,00 m × 12,00 m, 288,00 m² und Maßstab 1:100. Beschriftungen, Dezimalkommas, Meterangaben, Datum 21.10.2026 und PDF-Sprachangabe de-DE gehören zu diesem regionalen Beispiel. Es ist keine Ausführungsplanung und kein Normennachweis.",
-            "Apply the region, save under a new name, close the file, and reopen that exact file. Search for the identifier, extract the text of every page, and confirm the count comes back zero. Where it does not — or where the sensitive content was an image, an outline, or a vector path — that content needs a different tool.": "Die Schwärzungsquelle enthält genau einmal VORGANG-LINDE-742 als gewöhnlichen Seitentext. Die gespeicherte Ausgabe wurde in der deutschen App nach vollständigem Neustart sowie unabhängig auf Text- und Objektebene geprüft. Nur die Kennung fehlt; die übrigen Texte und Bildpixel bleiben erhalten. Laden Sie Quelle und Ergebnis zum Vergleich herunter.",
+            "Apply the region, save under a new name, close the file, and reopen that exact file. Search for the identifier, extract the text of every page, and confirm the count comes back zero. Where it does not — or where the sensitive content was an image, an outline, or a vector path — that content needs a different tool.": "Die Schwärzungsquelle enthält genau einmal VORGANG-LINDE-742 als gewöhnlichen Seitentext. Die gespeicherte Ausgabe wurde in der deutschen App nach vollständigem Neustart sowie unabhängig auf Text- und Objektebene geprüft. Nur die Kennung fehlt; die übrigen Texte und Bildpixel bleiben erhalten. Die Quellpläne wurden am 25. Dezember 2026 korrigiert. Die gespeicherten Ergebnisse stammen von der früheren Fassung, daher unterscheiden sich beim Vergleich auch Maßkette und Hinweise.",
             "Repeat the check on a disposable copy with metadata, a script and a page attachment. Inspect the saved objects and compare them with the original. An empty Attachments panel does not establish that all embedded files are gone.": "Die Bereinigungsquelle ergänzt Metadaten, einen harmlosen JavaScript-Eintrag, einen direkten Seitenanhang und ein zweites Rasterdetail in einem Form-XObject. In der gespeicherten Ausgabe fehlen die ursprünglichen Metadaten und der JavaScript-Eintrag; der direkte Anhang und beide Bilder bleiben erhalten. Die Speicherung ergänzt neue Erzeuger- und Änderungszeitangaben.",
             "A rehearsal tells you how PolyPDF behaves on your kind of drawing. It is not a reason to make PolyPDF the only redaction or sanitation control for sensitive documents.": "Die Bildschirmaufnahmen zeigen die Mac-Oberfläche von PolyPDF 1.6.43. Die bereits gespeicherten Beispieldateien haben einen eigenen Prüfnachweis.",
             "Does drawing a black box permanently redact a PDF?": "Ist ein schwarzes Rechteck bereits eine dauerhafte Schwärzung?",
@@ -3231,7 +3230,7 @@
             {
               "url": "/localized-media/de/samples/redaction/pruefplan-geschwaerzt.pdf",
               "label": "Gespeichertes Schwärzungsergebnis herunterladen (PDF)",
-              "note": "Native Speicherung; nach App-Neustart und unabhängiger Text- und Objektprüfung verifiziert.",
+              "note": "Native Speicherung; nach App-Neustart und unabhängiger Text- und Objektprüfung verifiziert. Aus der Fassung vor dem 25. Dezember 2026.",
               "sha256": "e563219a1c699167735260120e18c0cc2abd5233359a885472283101e3f85644"
             },
             {
@@ -3243,7 +3242,7 @@
             {
               "url": "/localized-media/de/samples/redaction/pruefplan-bereinigt.pdf",
               "label": "Gespeichertes Bereinigungsergebnis herunterladen (PDF)",
-              "note": "Ursprüngliche Metadaten und Skripteintrag entfernt; direkter Anhang, Texte und Bilder bleiben erhalten.",
+              "note": "Ursprüngliche Metadaten und Skripteintrag entfernt; direkter Anhang, Texte und Bilder bleiben erhalten. Aus der Fassung vor dem 25. Dezember 2026.",
               "sha256": "06a64a9cb3633bd319c82bdf48fe239dcb7752bd0677b33eb8f01dbda2e3a403"
             }
           ]

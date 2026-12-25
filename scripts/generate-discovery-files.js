@@ -164,7 +164,7 @@ const buildRouteMetadata = () => {
   for (const route of ['/electrical-takeoff-software', '/flooring-takeoff-software']) next[route].dateModified = '2026-11-06';
   for (const route of ['/privacy', '/cookies']) next[route].dateModified = '2026-11-01';
   // The sample drawings on these pages were corrected, and the pages say so.
-  for (const route of ['/', '/samples', '/product-facts', '/pdf-takeoff-software', '/measure-pdf-on-mac', '/pdf-measuring-tool', '/electrical-takeoff-software', '/flooring-takeoff-software', '/visual-search-pdf-count', '/compare-pdf-drawings', '/construction-pdf-markup']) next[route].dateModified = '2026-12-25';
+  for (const route of ['/', '/samples', '/product-facts', '/pdf-takeoff-software', '/measure-pdf-on-mac', '/pdf-measuring-tool', '/electrical-takeoff-software', '/flooring-takeoff-software', '/visual-search-pdf-count', '/compare-pdf-drawings', '/construction-pdf-markup', '/bluebeam-alternative', '/bluebeam-alternative-for-mac']) next[route].dateModified = '2026-12-25';
   // These pages display the published desktop build or its release notes.
   for (const route of ['/', '/windows', '/support', '/versions', '/product-facts', '/teams/guide', '/build-a-plugin']) {
     next[route].dateModified = [next[route].dateModified, siteRelease.releaseDate].filter(Boolean).sort().at(-1);

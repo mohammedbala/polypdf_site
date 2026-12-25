@@ -14,6 +14,7 @@ test('all regional workflows bind their own native interface and source drawings
   assert(!d.body.textContent.includes('Willow Creek'));
   assert(!d.body.textContent.includes('5,760'));
   assert(d.querySelector('a[href$="/DEMO-GUIDE.html"]'));
+  assert.equal(d.body.textContent.includes(guide.pack.labels.correction),guide.id!=='forms');
   assert.equal(d.querySelectorAll('.regional-downloads a').length,2);
  }
 });

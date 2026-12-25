@@ -29,7 +29,9 @@ function assets(g,base=path.join(root,'public')){
  return {capture,files,prefix,manifest};
 }
 function render(d,g,base){
- const {capture,files,prefix}=assets(g,base),l=g.pack.labels;
+ const {capture,files,prefix,manifest}=assets(g,base),l=g.pack.labels;
+ // The note belongs only where the screenshot shows a drawing that was corrected later.
+ const corrected=manifest.resources.some(r=>r.recordedSha256&&path.basename(r.path)===capture.fixture);
  const article=d.querySelector('#localized-content .blog-article');assert(article,'Guide article exists');
  article.dataset.regionalGuide=g.id;article.dataset.guideLocale=g.pack.locale;
  article.innerHTML='<header class="legal-hero blog-hero"><p class="blog-card-meta">'+esc(l.edition)+' · <time datetime="2026-12-21">'+esc(g.pack.date)+'</time></p><h1 id="blog-article-title">'+esc(g.title)+'</h1><p class="regional-intro">'+esc(g.intro)+'</p></header>'
@@ -40,7 +42,7 @@ function render(d,g,base){
  +'<section class="legal-section"'+(g.id==='calibration'?' id="practice-calibration"':'')+'><h2>'+esc(g.stepsHeading||l.steps)+'</h2><ol data-regional-steps>'+g.steps.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ol></section>'
  +'<section class="blog-quick-answer" data-regional-check><h2>'+esc(l.check)+'</h2><p>'+esc(g.check)+'</p></section>'
  +'<section class="legal-section" data-regional-pitfall><h2>'+esc(l.pitfall)+'</h2><p>'+esc(g.pitfall)+'</p></section>'
- +'<p class="regional-evidence">'+esc(l.evidence)+'</p>'
+ +'<p class="regional-evidence">'+esc(l.evidence)+(corrected?' '+esc(l.correction):'')+'</p>'
  +'<section class="legal-section"><h2>'+esc(l.download)+'</h2><div class="regional-downloads">'+['mac','windows'].map(platform=>'<a class="primary-btn" href="'+require('../../src/lib/websiteDownloads.js').websiteDownloadHref(platform==='mac'?'/downloads/PolyPDFMac.dmg':'/downloads/windows/PolyPDFSetup.exe',g.siteLocale)+'">'+esc(l[platform])+'</a>').join('')+'</div></section>'
  +'<nav class="legal-section regional-related" aria-label="'+esc(l.related)+'"><h2>'+esc(l.related)+'</h2><ul>'+g.pack.guides.map(item=>'<li><a href="/'+g.siteLocale+routes[item.id]+'/"'+(item.id===g.id?' aria-current="page"':'')+'>'+esc(item.title)+'</a></li>').join('')+'</ul></nav>';
  d.querySelector('.translation-note').textContent=l.notice;return capture;
