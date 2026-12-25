@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import test from 'node:test';
-import { verifyWorkflowHomeMarkup, verifyWorkflowResource, workflowResources } from '../scripts/workflow-demo-evidence.mjs';
+import { verifyWorkflowFiles, verifyWorkflowHomeMarkup, verifyWorkflowResource, workflowResources } from '../scripts/workflow-demo-evidence.mjs';
 
 const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex');
 const hash = 'a'.repeat(64);
@@ -26,6 +26,25 @@ test('requires all three workflows, four formats and the comparison source pair'
   const missingGif = manifest();
   missingGif.demos[0].outputs.pop();
   assert.throws(() => workflowResources(missingGif), /needs GIF, MP4, WebM, and WebP/);
+});
+
+test('checks a corrected drawing against its published hash and keeps the recorded one', () => {
+  const evidence = manifest();
+  const published = 'b'.repeat(64);
+  const path = '/samples/conversion/northline-studio-rev-a.pdf';
+  for (const demo of evidence.demos) Object.assign(demo.samples[0], { publishedSha256: published, publishedBytes: 2048 });
+  assert.throws(() => workflowResources(evidence), /does not say that the demos show the earlier drawing/);
+  evidence.sampleDrawings = { correctedAt: '2026-12-25', note: 'The videos show the earlier drawings.' };
+  assert.deepEqual(workflowResources(evidence).find((resource) => resource.path === path), { path, sha256: published, bytes: 2048 });
+  assert.equal(evidence.demos[0].samples[0].sha256, hash);
+  evidence.demos[2].samples[0].publishedSha256 = 'c'.repeat(64);
+  assert.throws(() => workflowResources(evidence), /two published hashes/);
+});
+
+test('the published manifest matches the public files', () => {
+  const { manifest: published, resources } = verifyWorkflowFiles(new URL('../public', import.meta.url).pathname);
+  assert.equal(resources.length, 14);
+  for (const demo of published.demos) for (const sample of demo.samples) assert.notEqual(sample.sha256, sample.publishedSha256);
 });
 
 test('requires capture source identity separately from the advertised release', () => {

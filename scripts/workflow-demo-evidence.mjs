@@ -41,7 +41,17 @@ export function workflowResources(manifest) {
       const samplePath = `/samples/conversion/northline-studio-rev-${revision}.pdf`;
       const sample = demo.samples.find((entry) => entry.path === samplePath);
       requireEvidence(sample && /^[a-f0-9]{64}$/.test(sample.sha256 || ''), `${id} is missing the source hash for ${samplePath}`);
-      resources.set(samplePath, sample);
+      // sha256 stays with the drawing that was recorded. A drawing corrected later has its own published hash.
+      const published = { path: samplePath, sha256: sample.publishedSha256 ?? sample.sha256, bytes: sample.publishedBytes ?? sample.bytes };
+      requireEvidence(/^[a-f0-9]{64}$/.test(published.sha256), `${id} has an invalid published hash for ${samplePath}`);
+      if (published.sha256 !== sample.sha256) {
+        requireEvidence(Number.isInteger(sample.publishedBytes), `${id} is missing the published length for ${samplePath}`);
+        requireEvidence(Number.isFinite(Date.parse(manifest.sampleDrawings?.correctedAt)) && /show the earlier/.test(manifest.sampleDrawings?.note || ''),
+          `${samplePath} changed after the capture, but the manifest does not say that the demos show the earlier drawing`);
+      }
+      const recorded = resources.get(samplePath);
+      requireEvidence(!recorded || recorded.sha256 === published.sha256, `${samplePath} has two published hashes`);
+      resources.set(samplePath, published);
     }
   }
   return [...resources.values()];

@@ -46,6 +46,10 @@
     "framework": "HyperFrames 0.8.60",
     "audio": "silent"
   },
+  "sampleDrawings": {
+    "correctedAt": "2026-12-25",
+    "note": "The videos, GIFs and posters show the earlier sample drawings. In each sample, sha256 and bytes describe the file used in the capture. publishedSha256 and publishedBytes describe the corrected file on the website. The workflows were not recorded again."
+  },
   "demos": [
     {
       "id": "takeoff",
@@ -82,7 +86,9 @@
           "path": "/samples/conversion/northline-studio-rev-a.pdf",
           "sha256": "4d666ff24720f4a1bde24288e78ff19b1f4fe160f216a3ffeda314c669404bb5",
           "bytes": 7687,
-          "source": "output/pdf/site-conversion/Northline-Studio-A101-Rev-A.pdf"
+          "source": "output/pdf/site-conversion/Northline-Studio-A101-Rev-A.pdf",
+          "publishedSha256": "a74beb2df9b74a3d5b20e1b3e660ecb487eed97b09906ffc6fd366f5e6a8b096",
+          "publishedBytes": 6382
         }
       ],
       "sourceCompositionSha256": "a408aec9d63fc66bb4e77fb45318f5b9ad42b9ca10decb872a90bd6ae2473b5e"
@@ -122,13 +128,17 @@
           "path": "/samples/conversion/northline-studio-rev-a.pdf",
           "sha256": "4d666ff24720f4a1bde24288e78ff19b1f4fe160f216a3ffeda314c669404bb5",
           "bytes": 7687,
-          "source": "output/pdf/site-conversion/Northline-Studio-A101-Rev-A.pdf"
+          "source": "output/pdf/site-conversion/Northline-Studio-A101-Rev-A.pdf",
+          "publishedSha256": "a74beb2df9b74a3d5b20e1b3e660ecb487eed97b09906ffc6fd366f5e6a8b096",
+          "publishedBytes": 6382
         },
         {
           "path": "/samples/conversion/northline-studio-rev-b.pdf",
           "sha256": "977bc9e61dc567b212a6dea6f5d284a894680beacbb3c8d75e324e3684f94405",
           "bytes": 8049,
-          "source": "output/pdf/site-conversion/Northline-Studio-A101-Rev-B.pdf"
+          "source": "output/pdf/site-conversion/Northline-Studio-A101-Rev-B.pdf",
+          "publishedSha256": "008f9119cc821b3aae1091d8ccea76c4736fe35e464e732ebb8f29e32ff2f20f",
+          "publishedBytes": 6681
         }
       ],
       "sourceCompositionSha256": "7b6ad27a0916fdd07ebde0123d292a60beeaa3ee04f812a24c39a4eb8e5f8e7f"
@@ -168,7 +178,9 @@
           "path": "/samples/conversion/northline-studio-rev-a.pdf",
           "sha256": "4d666ff24720f4a1bde24288e78ff19b1f4fe160f216a3ffeda314c669404bb5",
           "bytes": 7687,
-          "source": "output/pdf/site-conversion/Northline-Studio-A101-Rev-A.pdf"
+          "source": "output/pdf/site-conversion/Northline-Studio-A101-Rev-A.pdf",
+          "publishedSha256": "a74beb2df9b74a3d5b20e1b3e660ecb487eed97b09906ffc6fd366f5e6a8b096",
+          "publishedBytes": 6382
         }
       ],
       "sourceCompositionSha256": "94ddd4f10c971b20369a1bf811de32244c2c0913337943598fe5a3f4fe85f244"
