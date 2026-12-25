@@ -62,7 +62,7 @@ ROOMS = [
     ('21', 'منطقة الوضوء', 'CE', (24.10, 10.60, 28.65, 13.40)),
     ('22', 'مصلى النساء', 'CA', (24.10, 13.60, 28.65, 16.70)),
     ('23', 'دورة مياه لذوي الإعاقة', 'CE', (24.10, 16.90, 26.30, 19.10)),
-    ('24', 'غرفة الكهرباء والمضخات', 'EP', (26.50, 16.90, 28.65, 19.10)),
+    ('24', 'غرفة الكهرباء', 'EP', (26.50, 16.90, 28.65, 19.10)),
 ]
 ROOM = {r[0]: r for r in ROOMS}
 def rw(r): return r[3][2] - r[3][0]
@@ -107,7 +107,7 @@ def DOOR(mark, axis, at, wall, hinge, swing):
 def WIN(mark, axis, at, wall, glass=2):
     B.window(axis, at, OW[mark], wall, glass=glass); COUNT[mark] += 1
 DOOR('ب1', 'h', 18.30, Sy, 'both', -1)      # main door, opens outward onto the landing
-DOOR('ب1', 'h', 18.30, Y24, 'both', 1)      # entrance to lobby
+DOOR('ب1', 'h', 18.30, Y24, 'both', -1)     # lobby to entrance, opens toward the exit
 DOOR('ب1', 'v', 5.10, Wx, 'both', -1)       # hall 01, second exit
 DOOR('ب1', 'v', 5.10, X96, 'both', 1)       # hall 01 from corridor 07
 DOOR('ب1', 'h', 11.20, Y72, 'both', 1)      # cafeteria
@@ -315,9 +315,9 @@ v.rectm(14.50, 11.30, 15.85, 11.90, 0.13, FX)
 v.rectm(14.50, 8.95, 14.80, 10.25, 0.13, FX)                             # serving shelf at the hatch
 v.rectm(21.95, 0.20, 23.65, 0.62, 0.09, FUR)                             # security desk
 v.rectm(18.65, 9.75, 19.05, 11.85, 0.09, FUR)                            # kitchen store shelves
-v.rectm(26.55, 17.00, 26.85, 19.00, 0.13, FX)                            # switchboard wall
-v.rectm(20.40, 2.50, 22.10, 3.10, 0.18, INK)                             # reception counter
-d.text(v.X(21.25), v.Y(2.50) + 1.9, 'الاستقبال', 1.7, align='center')
+v.rectm(26.65, 16.90, 28.45, 17.20, 0.13, FX)                            # switchboard, on the dry wall to prayer room 22
+v.rectm(20.35, 3.35, 21.45, 3.80, 0.18, INK)                             # reception counter against the column, staff space behind
+d.text(v.X(20.90), v.Y(3.35) + 1.4, 'الاستقبال', 1.7, align='center')
 
 # -- outside the footprint: entrance landing, one step, ramp along the wall, stoops at the other outer doors
 v.rectm(LAND_X0, LAND_Y, RAMP_X0, -0.15, 0.18, INK)
@@ -335,7 +335,7 @@ def tag(n, x, y, name, hn=1.8, hs=1.6, lead=1.5, ha=None):
 tag('01', 4.80, 8.55, ['صالة الأنشطة', 'متعددة الأغراض'], 3.2, 2.0, 1.5, 2.5)
 tag('02', 11.42, 3.20, ['غرفة الاجتماعات'], 1.75, 1.5)
 tag('03', 15.00, 2.85, ['مكتب المدير'], 1.9, 1.6)
-tag('04', 19.20, 1.22, ['المدخل الرئيسي'], 2.0, 1.7)
+tag('04', 19.20, 0.78, ['المدخل الرئيسي'], 2.0, 1.7)
 tag('05', 22.80, 1.58, ['غرفة الأمن', 'والاتصالات'], 1.55, 1.45, 1.4)
 tag('06', 19.45, 5.25, ['بهو الاستقبال', 'والانتظار'], 2.4, 1.8, 1.45, 2.1)
 tag('07', 13.70, 6.00, ['ممر الصالة'], 1.8, 1.6)
@@ -353,7 +353,7 @@ tag('19', 22.80, 22.55, ['قاعة النساء'], 3.2, 2.0, 1.45, 2.5)
 tag('20', 27.00, 8.85, ['مصلى الرجال'], 2.1, 1.7)
 tag('21', 27.45, 12.00, ['منطقة الوضوء'], 1.7, 1.5, 1.34)
 tag('22', 27.00, 15.40, ['مصلى النساء'], 2.1, 1.7)
-tag('24', 27.72, 17.95, ['غرفة الكهرباء', 'والمضخات'], 1.5, 1.4, 1.36)
+tag('24', 27.57, 18.15, ['غرفة الكهرباء'], 1.5, 1.4, 1.36)
 def access(n, cx, cy):
     """Accessible toilet: pictogram, number and area inside the turning circle; the full name is in the schedule."""
     wheelchair(v.X(cx) - 0.3, v.Y(cy) + 1.9)
@@ -363,7 +363,7 @@ access('16', 20.70, 10.60); access('23', 24.90, 17.95)
 
 # -- opening marks
 def mk(s, x, y, align='center', h=1.7): d.text(v.X(x), v.Y(y), s, h, align=align)
-mk('ب1', 17.85, -0.82); mk('ب1', 19.20, 3.55); mk('ب1', 0.32, 5.90, 'left'); mk('ب1', 9.32, 5.90, 'right')
+mk('ب1', 17.85, -0.82); mk('ب1', 19.20, 2.72); mk('ب1', 0.32, 5.90, 'left'); mk('ب1', 9.32, 5.90, 'right')
 mk('ب1', 12.10, 8.35); mk('ب1', 22.80, 20.35); mk('ب1', 17.15, 22.10, 'left')
 mk('ب2', 11.45, 5.13); mk('ب2', 15.65, 5.13); mk('ب2', 22.75, 3.55); mk('ب2', 23.68, 4.15, 'right'); mk('ب2', 23.68, 5.65, 'right')
 mk('ب2', 15.55, 6.72); mk('ب2', 14.12, 13.30, 'right'); mk('ب2', 16.62, 11.10, 'right'); mk('ب2', 21.92, 7.65, 'left')
@@ -392,8 +392,8 @@ def lvl(x, y, val, h=1.7):
     d.text(px + 1.2 + w1 + w2 + 1.0, py + 2.0, word, h, align='right')
     d.text(px + 1.2, py + 2.0, L(val), h)
 lvl(22.00, 6.30, '+0.15'); lvl(1.35, 6.05, '+0.15'); lvl(24.45, -1.05, '±0.00')
-d.text(v.X(19.20) + 0.5, v.Y(-1.60), 'بسطة', 1.6, align='left')
-d.text(v.X(19.20) - 0.5, v.Y(-1.60), L('+0.15'), 1.6, align='right')
+d.text(v.X(19.20) + 0.5, v.Y(-1.42), 'بسطة', 1.6, align='left')
+d.text(v.X(19.20) - 0.5, v.Y(-1.42), L('+0.15'), 1.6, align='right')
 d.text(v.X(22.50), v.Y(-0.80), 'منحدر 1:20', 1.9, align='center')
 wheelchair(v.X(22.45), v.Y(-1.40), 1.4)
 
@@ -445,18 +445,18 @@ v.chain('l', [12.15, 14.55], 7, 9.45, fm, 1.8, 'tick', ext_from=5.5)
 v.chain('t', [-0.15, 9.45], 33, 12.15, fm, 2.2, 'tick', ext_from=29.5, ext_over=1.2)
 d.line(v.X(-0.15), v.Y(12.15) + 5.5, v.X(-0.15), v.Y(12.15) + 29.5, 0.13)
 
-# -- axes: bubbles at the outer end only, nothing through the rooms. Every leader breaks 5.5 mm either side of the
-# overall chain: axes 1, 6, A and G would otherwise cross it 1.5 mm inside its ends, and the app's intersection snap
-# pulled those ends inward (288 mm, gross 548.83). No leader crosses a line the user clicks.
+# -- axes: bubbles at the outer end only, nothing through the rooms. The leaders of axes 1, 6, A and G break
+# 5.5 mm either side of the overall chain: they would otherwise cross it 1.5 mm inside its ends, and the app's
+# intersection snap pulled those ends inward (288 mm, gross 548.83). The others cross it far from a clicked end and run to the bubble.
 BREAK, DASH = 5.5, (6, 1.2, 1, 1.2)
 def bubble(cx, cy, label):
     d.circle(cx, cy, 3.2, 0.18, INK, fill=WHITE)
     d.text(cx, cy - 2.3 * 0.45, label, 2.3, align='center')
 for n_, x in XAX.items():
-    d.line(v.X(x), CAL_Y + BREAK, v.X(x), S_FACE - OB[1], 0.09, INK, DASH)
+    d.line(v.X(x), CAL_Y + BREAK if n_ in '16' else CAL_Y - 6, v.X(x), S_FACE - OB[1], 0.09, INK, DASH)
     bubble(v.X(x), CAL_Y - 6 - 3.2, n_)
 for n_, y in YAX.items():
-    d.line(E_FACE + OR_[1], v.Y(y), CHK_X - BREAK, v.Y(y), 0.09, INK, DASH)
+    d.line(E_FACE + OR_[1], v.Y(y), CHK_X - BREAK if n_ in 'AG' else CHK_X + 6, v.Y(y), 0.09, INK, DASH)
     bubble(CHK_X + 6 + 3.2, v.Y(y), n_)
 
 # -- caption and scale bar
@@ -477,7 +477,7 @@ LABW, VALW = 37, 21
 STEPS = (('المعايرة', f'خط البعد الكلي أسفل المسقط، من رأس السهم إلى رأس السهم. أدخل الطول المكتوب عليه.', f'{OVER_W:.2f} م'),
          ('1. طول للتحقق', 'خط البعد الكلي يمين المسقط، من رأس السهم إلى رأس السهم.', f'{OVER_D:.2f} م'),
          ('2. إجمالي مساحة البناء', 'تتبّع الوجه الخارجي للجدران مرورًا بأركان المبنى الثمانية.', f'{m2(GROSS)} م²'),
-         ('3. تشطيب الجرانيت', 'تتبّع البهو 06 المظلَّل مرورًا بأركانه الأربعة، بمحاذاة أوجه الجدران وخطَّي تغيّر التشطيب عند الممرين.', f'{m2(BYFIN["GR"])} م²'))
+         ('3. تشطيب الجرانيت', 'تتبّع البهو 06 المظلّل مرورًا بأركانه الأربعة، بمحاذاة أوجه الجدران وخطّي تغيّر التشطيب عند الممرين.', f'{m2(BYFIN["GR"])} م²'))
 for lab_, s_, val_ in STEPS:
     y0_ = y
     d.text(PX1 - 3, y - 2.4, lab_, 2.1, True, align='right')
@@ -486,7 +486,7 @@ for lab_, s_, val_ in STEPS:
 y -= 0.2
 d.line(PX0 + 3, y, PX1 - 3, y, 0.09, GREY)
 y -= 0.9
-y = d.para(PX0 + 3, y, PX1 - PX0 - 6, 'في القياسين 2 و3 امضِ بخط مستقيم عبر فتحات الأبواب والنوافذ. لا يُحتسب المنحدر ولا البسطات، ولا تُخصم مساحة العمود القائم في البهو.', 2.0, lead=1.6, align='right') - 0.8
+y = d.para(PX0 + 3, y, PX1 - PX0 - 6, 'في القياسين 2 و3 امض بخط مستقيم عبر فتحات الأبواب والنوافذ. لا يحتسب المنحدر ولا البسطات، ولا تخصم مساحة العمود القائم في البهو.', 2.0, lead=1.6, align='right') - 0.8
 y = d.para(PX0 + 3, y, PX1 - PX0 - 6, 'كبّر العرض إلى 200% على الأقل عند اختيار كل ركن، فعند تكبير أقل قد يلتقط Snap to Content وجه جدار قريبًا من الركن.', 2.0, True, lead=1.6, align='right')
 PY0 = y - 2
 d.rect(PX0, PY0, PX1 - PX0, PY1 - PY0, 0.35)
