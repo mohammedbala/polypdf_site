@@ -98,6 +98,15 @@ test("every pin and hosted runtime file matches the installed PDF.js", async () 
     (await json("scripts/toolkit/package-lock.json")).packages["node_modules/pdfjs-dist"].version,
     version,
   );
+  const pack = await fs.readFile("scripts/toolkit/package.mjs", "utf8");
+  assert.equal(pack.match(/"pdfjs-dist": "([^"]+)"/)?.[1], version, "package.mjs");
+  // A stale folder here would put the new worker in the previous version's folder.
+  const prepare = await fs.readFile("scripts/toolkit/prepare.cjs", "utf8");
+  assert.deepEqual(
+    [...prepare.matchAll(/public\/pdf-runtime\/(\d[^/']*)/g)].map((m) => m[1]),
+    [version],
+    "prepare.cjs",
+  );
   const browser = await fs.readFile("src/toolkit/browser-runtime.js", "utf8");
   // PDF.js refuses a worker from another version.
   assert.deepEqual(
