@@ -88,7 +88,7 @@ V('V1', 'v', 4.45, W_)
 V('V2', 'v', 8.45, W_); V('V2', 'v', 12.35, W_)                         # office, despacho
 V('V3', 'v', 14.70, W_); V('V3', 'v', 16.10, W_)                        # vestibulo de aseos, aseo mujeres
 V('V1', 'v', 1.00, SP); P('P1', 'v', 4.95, SP, 'both', 1)               # sala to the terrace
-for a in (3.20, 5.25, 7.00): V('V3', 'h', a, N_W)                       # aseo accesible, aseo hombres, limpieza
+for a in (3.20, 4.85, 7.00): V('V3', 'h', a, N_W)                       # aseo accesible, aseo hombres, limpieza
 V('V2', 'h', 11.65, N_W)                                                # recepcion
 P('P1', 'h', 8.75, N_W, 'both', 1)                                      # esclusa, outer door, opens outward
 P('P1', 'h', 8.75, (16.50, 16.60), 'both', 1)                           # esclusa, inner door
@@ -237,8 +237,8 @@ cabin(v, 0.30, 1.40, 0.50); cabin(v, 1.40, 2.50, 1.60); v.linem(1.40, CAB, 1.40,
 v.basin(4.70, 16.20, 'e', FX)
 cabin(v, 4.70, 5.75, 4.87); v.linem(5.75, CAB, 5.75, 19.30, 0.25, FX)
 for y in (16.95, 17.60): v.basin(6.60, y, 'w', FX, w=0.40, depth=0.30)
-v.wc(2.95, 19.30, 's', FX); v.basin(4.25, 19.30, 's', FX)
-v.linem(2.72, 18.70, 2.72, 19.25, 0.18, FX); v.linem(3.18, 18.70, 3.18, 19.25, 0.18, FX)        # grab rails
+v.wc(3.60, 19.30, 's', FX); v.basin(4.60, 17.60, 'w', FX)            # 0,80 clear on both sides of the pan
+v.linem(3.265, 18.55, 3.265, 19.25, 0.18, FX); v.linem(3.935, 18.55, 3.935, 19.25, 0.18, FX)        # grab rails
 v.circlem(3.60, 16.55, 0.75, 0.18, INK, dash=(1.4, 1.0))
 wheelchair(v.X(3.56), v.Y(16.62))
 d.text(v.X(3.60), v.Y(15.98), 'Ø 1,50', 1.6, align='center')
@@ -280,7 +280,7 @@ tag('PB.09', 20.50, 11.60, ['TALLER 2'], 2.6, 2.1)
 tag('PB.10', 3.90, 12.60, ['DESPACHO'], 2.2, 1.9)
 tag('PB.11', 1.72, 14.85, ['VEST. ASEOS'], 1.7, 1.6, 1.28)
 tag('PB.12', 1.62, 17.22, ['ASEO', 'MUJERES'], 1.6, 1.5, 1.3)
-tag('PB.13', 3.60, 17.98, ['ASEO', 'ACCESIBLE'], 1.6, 1.5, 1.3)
+tag('PB.13', 3.45, 17.98, ['ASEO', 'ACCESIBLE'], 1.6, 1.5, 1.3)
 tag('PB.14', 5.50, 17.22, ['ASEO', 'HOMBRES'], 1.6, 1.5, 1.3)
 tag('PB.15', 7.40, 18.00, ['C. LIMP.'], 1.5, 1.3, 1.32)
 tag('PB.16', 15.20, 17.35, ['ALMACÉN', 'TALLERES'], 1.5, 1.4, 1.28)
@@ -295,7 +295,7 @@ for a in (0.75, 3.65, 7.55, 10.65): south_mark('V1', a + 1.2)
 for a in (16.70, 20.85):
     d.text(v.X(a + 1.2), v.Y(NOTCH_Y) - 3.4, 'V1', 1.7, align='center')
     d.text(v.X(a + 1.2), v.Y(D) + 1.3, 'V1', 1.7, align='center')
-for a, m_ in ((3.20, 'V3'), (5.25, 'V3'), (11.65, 'V2')):
+for a, m_ in ((3.20, 'V3'), (4.85, 'V3'), (11.65, 'V2')):
     d.text(v.X(a + OW[m_] / 2), v.Y(WEST_D) + 1.3, m_, 1.7, align='center')
 mark('V3', 7.72, 18.98)
 for y, m_ in ((4.45, 'V1'), (8.45, 'V2'), (12.35, 'V2'), (14.70, 'V3'), (16.10, 'V3')):
@@ -325,13 +325,13 @@ rW = [0, 0.30, 7.20, 7.30, 11.10, 11.20, 14.00, 14.10, 15.60, 15.70, 19.30, 19.6
 rE = [0, 8.00, 8.30, 14.45, 14.55, 20.80, 21.10]
 for side, base, o_, r_, full in (('b', 0, yS, rS, [0, W]), ('t', D, yN, rN, [0, W]), ('l', 0, yW, rW, [0, WEST_D]), ('r', W, yE, rE, [0, D])):
     OFF = OFF_H if side in 'bt' else OFF_V
-    v.chain(side, o_, OFF[0], base, es, 1.8, 'tick')
+    v.chain(side, o_, OFF[0], base, es, 1.8, 'tick', clear_short=True)
     # a wall thickness at either end of the room-line chain is lettered just past the end, clear of the strokes
     labs = [es(r_[i + 1] - r_[i]) for i in range(len(r_) - 1)]
     first, last = labs[0] if r_[1] - r_[0] < 0.5 else None, labs[-1] if r_[-1] - r_[-2] < 0.5 else None
     if first: labs[0] = ''
     if last: labs[-1] = ''
-    v.chain(side, r_, OFF[1], base, es, 1.8, 'tick', labels=labs, ext_from=OFF[0] + 3)
+    v.chain(side, r_, OFF[1], base, es, 1.8, 'tick', labels=labs, ext_from=OFF[0] + 4, clear_short=True)
     if side in 'bt':
         ly = v.Y(base) + (OFF[1] if side == 't' else -OFF[1])
         if first: d.text(v.X(r_[0]) - 1.5, ly + 0.7, first, 1.8, align='right')
@@ -340,7 +340,7 @@ for side, base, o_, r_, full in (('b', 0, yS, rS, [0, W]), ('t', D, yN, rN, [0, 
         lx = v.X(base) + (OFF[1] if side == 'r' else -OFF[1])
         if first: d.text(lx - 0.7, v.Y(r_[0]) - 1.5, first, 1.8, align='right', angle=90)
         if last: d.text(lx - 0.7, v.Y(r_[-1]) + 1.5, last, 1.8, angle=90)
-    v.chain(side, full, OFF[2], base, es, 2.2, 'tick', ext_from=OFF[1] + 2)
+    v.chain(side, full, OFF[2], base, es, 2.2, 'tick', ext_from=OFF[1] + 4)
 # the step in the north front
 v.chain('l', [WEST_D, D], 3.0, STEP_X, es, 1.7, 'tick', ext_gap=-1.0)
 d.text(v.X(0), BAND + 4.2, 'PLANTA BAJA. USOS, SUPERFICIES Y COTAS', 3.6, True)

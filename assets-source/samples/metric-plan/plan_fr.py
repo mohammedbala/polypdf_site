@@ -129,7 +129,7 @@ def _wc_box(x, y, rot):
     return {'e': (x, y - .2, x + .62, y + .2), 'w': (x - .62, y - .2, x, y + .2), 'n': (x - .2, y, x + .2, y + .62), 's': (x - .2, y - .62, x + .2, y)}[rot]
 def _ba_box(x, y, rot, w, dp):
     return {'e': (x, y - w / 2, x + dp, y + w / 2), 'w': (x - dp, y - w / 2, x, y + w / 2), 'n': (x - w / 2, y, x + w / 2, y + dp), 's': (x - w / 2, y - dp, x + w / 2, y)}[rot]
-WCS = [(8.10, 15.25, 'e'), (10.05, 16.70, 'e'), (14.95, 15.25, 'w')]
+WCS = [(8.10, 14.95, 'e'), (10.05, 16.70, 'e'), (14.95, 14.95, 'w')]     # adapted pans: axis 0,40 from the wall with the grab bar
 BASINS = [(8.10, 16.70, 'e', .45, .35), (10.05, 15.40, 'e', .5, .4), (14.95, 16.70, 'w', .45, .35), (11.55, 16.40, 'e', .5, .4), (20.95, 12.55, 'w', .5, .35)]
 URINALS = [(12.95, 15.85, 'w', .36, .3), (12.95, 16.55, 'w', .36, .3)]
 for p in WCS: fit(*_wc_box(*p), 'wc')
@@ -252,6 +252,7 @@ for x0, y0, x1, y1, name in RUNS:
     v.rectm(x0, y0, x1, y1, 0.13, FIX_COL, fill=WHITE)
 v.draw(B, {'ext': POCHE, 'ref': POCHE, 'cl': POCHE, 'san': POCHE}, lw=0.3)
 for p in WCS: v.wc(*p, col=FIX_COL)
+for x0, x1 in ((8.15, 8.80), (14.25, 14.90)): v.linem(x0, 14.60, x1, 14.60, 0.25, FIX_COL)     # barres d'appui
 for x, y, rot, w_, dp in BASINS + URINALS: v.basin(x, y, rot, col=FIX_COL, w=w_, depth=dp)
 for cx, cy in TURN:
     v.circlem(cx, cy, 0.75, 0.13, INK, dash=(1.0, 0.8))
@@ -312,12 +313,12 @@ tag('17', 20.0, 15.70, ['17 LOCAL', 'ÉLECTRIQUE'], 1.65, 1.5, 1.4, lead=1.46)
 tag('14', 20.0, 13.82, ['14 LOCAL', 'ENTRETIEN'], 1.6, 1.45, 1.35)
 tag('15', 22.35, 15.82, ['15 LOCAL', 'POUBELLES'], 1.75, 1.55, 1.42)
 # the two toilet blocks are full of fittings: their tags sit in the hall with a leader into the block
-for n, name, x, align, lx_ in (('10', '10 SANITAIRES FEMMES', 8.22, 'left', 8.50), ('11', '11 SANITAIRES HOMMES', 14.58, 'right', 14.42)):
+for n, name, x, align, lx_ in (('10', '10 SANITAIRES FEMMES', 8.22, 'left', 8.85), ('11', '11 SANITAIRES HOMMES', 14.58, 'right', 14.20)):
     r = ROOM[n]
     d.text(v.X(x), v.Y(13.70), name, 1.55, True, align=align)
     d.text(v.X(x), v.Y(13.44), f'{fr(area(r))} m² – SOL : {FIN[r[6]][1]}', 1.42, align=align)
-    hline(v.X(lx_), v.Y(13.70) + 1.8, v.X(lx_), v.Y(14.82))
-    d.circle(v.X(lx_), v.Y(14.82), 0.3, 0, fill=INK)
+    hline(v.X(lx_), v.Y(13.70) + 1.8, v.X(lx_), v.Y(15.35))
+    d.circle(v.X(lx_), v.Y(15.35), 0.3, 0, fill=INK)
 level_mark(7.20, 6.40, '0,00')
 level_mark(2.22, 5.85, '+0,60')
 level_mark(8.72, 12.56, '0,00', 3.2, 1.5)
